@@ -55,11 +55,11 @@
       "path": "public/assets/lessons/L491/images/L491-S04.webp",
       "width": 1024,
       "height": 1024,
-      "bytes": 182126,
-      "sha256": "4970f94e37465fc8924830f1136fa69173dc17d0048dd0c7a54601f3aa3e0af3",
+      "bytes": 172750,
+      "sha256": "fd92d6a41e945d5facd979cf0b67d3e9814d2e72918fac9805bef0b5a32f2584",
       "styleLock": "PASS",
       "cast": "PASS",
-      "observation": "固定爸爸一手拿吐司，視線指向電視新聞主播。"
+      "observation": "固定爸爸獨自在家中餐桌前，一手拿著吐司吃早餐，視線看向電視裡的晨間新聞主播。餐桌旁只有爸爸一人，主播只出現在電視螢幕內。"
     },
     {
       "id": "L491-S05",
@@ -91,12 +91,12 @@
       {
         "src": "/assets/lessons/L491/audio/L491-S01.m4a",
         "expected": "這家商店賣的都是無糖食品",
-        "bytes": 42151,
-        "durationMs": 3649,
+        "bytes": 46705,
+        "durationMs": 3838,
         "transcriptTraditional": "這家商店賣的都是無糖食品",
         "exactMatch": true,
         "pronunciationPASS": true,
-        "observation": "The recording matched the expected sequence with clear pronunciation and no extra or missing syllables. The final syllable was complete and accurate.",
+        "observation": "The speaker followed the expected sequence with correct syllable count. Syllables 9 and 10 were pronounced as 'wú táng' and '糖' carried the correct rising second tone. Overall the pronunciation closely matched the standard.",
         "defects": []
       },
       {
@@ -189,7 +189,7 @@
       }
     ]
   },
-  "totalAssetBytes": 1320349,
+  "totalAssetBytes": 1315527,
   "browserQA": "本機正常課程入口確認五張圖載入，S02 播放後觀察到首字高亮，G02 教字畫面可進入，G05 三個播放按鈕皆逐一觸發。實機手機錄音與重播尚未驗證。十段最終 AAC 均已完整解碼與技術聽辨。",
   "rejectedImageDrafts": [],
   "latestBoundaryChecked": {
@@ -199,5 +199,12 @@
   },
   "releaseBlockers": [
     "L490"
-  ]
+  ],
+  "targetedRepair": {
+    "reviewRef": "fb157f4f23ada5feedd337aad9238a85da328027",
+    "image": "L491-S04",
+    "audio": "L491-S01",
+    "affectedStage4": "G01 reuses the rewritten S01 sentence audio and timing",
+    "humanRecheck": "pending"
+  }
 }
