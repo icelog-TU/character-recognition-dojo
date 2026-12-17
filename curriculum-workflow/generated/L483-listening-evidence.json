@@ -1,0 +1,82 @@
+[
+  {
+    "file": "char-u9999.m4a",
+    "sha256": "b10b98bb93382e189f69d6f5dfa44f5f8052c286f8decccc04d0c2de81624688",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Identify the zhuyin and actual tone of the single Taiwan Mandarin syllable. Report clipping or added sounds. Use concise JSON.",
+    "result": "{\"zhuyin\": \"ㄒㄧㄤ\", \"tone\": 1, \"notes\": \"No clipping or added sounds detected.\"}"
+  },
+  {
+    "file": "L483-G02-prefix.m4a",
+    "sha256": "0ac1428af923d839f4da13ae1ca157ef5eff46090c9a13c686780a210c235fbb",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Listen to the recording and give the exact Traditional Chinese transcript heard, any clipping, missing or extra syllables, awkward pauses, and whether the delivery sounds like natural Taiwan Mandarin. When present, identify the actual lexical tone of 興 in 高興 or 興趣. For shorter fragments report exactly what was audible. Use concise JSON.",
+    "result": "<|im_sep|>{\"transcript\":\"媽媽的\",\"clipping\":false,\"missing_syllables\":false,\"extra_syllables\":false,\"awkward_pauses\":false,\"natural_taiwan_mandarin\":true,\"notes\":\"No occurrence of '興' so no tone to report\"}"
+  },
+  {
+    "file": "L483-G02-suffix.m4a",
+    "sha256": "b355483f6ce946eba03a2e94b2e5022a924b9c52b537ae906d84d4f5f93c474a",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Listen to the recording and give the exact Traditional Chinese transcript heard, any clipping, missing or extra syllables, awkward pauses, and whether the delivery sounds like natural Taiwan Mandarin. When present, identify the actual lexical tone of 興 in 高興 or 興趣. For shorter fragments report exactly what was audible. Use concise JSON.",
+    "result": "{\"transcript\":\"水味道好香\",\"issues\":null,\"is_natural_taiwan_mandarin\":true,\"xing_tone\":null}"
+  },
+  {
+    "file": "L483-G05-wrong-one.m4a",
+    "sha256": "e93ac2661c7f66a47e1fc1c443987a3370e2259e908dff45ba22b27f096b8943",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Listen to the recording and give the exact Traditional Chinese transcript heard, any clipping, missing or extra syllables, awkward pauses, and whether the delivery sounds like natural Taiwan Mandarin. When present, identify the actual lexical tone of 興 in 高興 or 興趣. For shorter fragments report exactly what was audible. Use concise JSON.",
+    "result": "{\"transcript\": \"看星星是小岳的興趣\", \"clipping\": false, \"missing_or_extra_syllables\": false, \"awkward_pauses\": false, \"natural_taiwan_mandarin\": true, \"tone_of_興\": \"4th tone\"}"
+  },
+  {
+    "file": "L483-G05-wrong-two.m4a",
+    "sha256": "dd94522ee4bef352057ed9efe3618a45cbc2cc1f05ef4d37fa505a4b66180cf5",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Listen to the recording and give the exact Traditional Chinese transcript heard, any clipping, missing or extra syllables, awkward pauses, and whether the delivery sounds like natural Taiwan Mandarin. When present, identify the actual lexical tone of 興 in 高興 or 興趣. For shorter fragments report exactly what was audible. Use concise JSON.",
+    "result": "{\"transcript\": \"看星星是小光的工作\", \"issues\": \"No clipping or extra syllables, pauses sound natural\", \"delivery\": \"Natural Taiwan Mandarin\", \"tones\": {\"興 in 星星\": \"first tone\"} }"
+  },
+  {
+    "file": "L483-S01.m4a",
+    "sha256": "9f283fe8635e89ff85319a58865c1420c2c594d56092ba352305e15c94641c7d",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Listen to the recording and give the exact Traditional Chinese transcript heard, any clipping, missing or extra syllables, awkward pauses, and whether the delivery sounds like natural Taiwan Mandarin. When present, identify the actual lexical tone of 興 in 高興 or 興趣. For shorter fragments report exactly what was audible. Use concise JSON.",
+    "result": "{\"transcript\": \"飯盒一打開，就有飯菜香\", \"clipping\": false, \"missing_syllables\": false, \"extra_syllables\": false, \"awkward_pauses\": false, \"natural_taiwan_mandarin\": true}"
+  },
+  {
+    "file": "L483-S02.m4a",
+    "sha256": "ab51ee8f63b824bf6e523e651e817fb1404cfb90c8e54c28c29d9a484731ec78",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Listen to the recording and give the exact Traditional Chinese transcript heard, any clipping, missing or extra syllables, awkward pauses, and whether the delivery sounds like natural Taiwan Mandarin. When present, identify the actual lexical tone of 興 in 高興 or 興趣. For shorter fragments report exactly what was audible. Use concise JSON.",
+    "result": "{\"transcript\": \"媽媽的香水味道好香\", \"pronunciation_issues\": null, \"tone_of_興\": null, \"delivery_natural_TW_Mandarin\": true}"
+  },
+  {
+    "file": "L483-S03.m4a",
+    "sha256": "d6f8ca174659bc904eba12a5612ad5ebde211c232796d49ec3efa0a27181ff2a",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Listen to the recording and give the exact Traditional Chinese transcript heard, any clipping, missing or extra syllables, awkward pauses, and whether the delivery sounds like natural Taiwan Mandarin. When present, identify the actual lexical tone of 興 in 高興 or 興趣. For shorter fragments report exactly what was audible. Use concise JSON.",
+    "result": "{\"transcript\": \"小岳聊起趣事，越說越高興。\", \"clipping\": false, \"missing_syllables\": false, \"extra_syllables\": false, \"awkward_pauses\": false, \"naturalness\": \"natural Taiwan Mandarin\", \"tone_of_興_in_高興\": \"fourth\"}"
+  },
+  {
+    "file": "L483-S04.m4a",
+    "sha256": "062f2ea7417b0cc575578c920cfa25842edf1f93da9ba6f6b1f54ed5a02184e1",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Listen to the recording and give the exact Traditional Chinese transcript heard, any clipping, missing or extra syllables, awkward pauses, and whether the delivery sounds like natural Taiwan Mandarin. When present, identify the actual lexical tone of 興 in 高興 or 興趣. For shorter fragments report exactly what was audible. Use concise JSON.",
+    "result": "{\"transcript\":\"看星星是小光的興趣。\",\"issues\":\"No clipping or missing syllables. Natural pacing. Sounded like natural Taiwan Mandarin.\",\"興_tone\":\"4th tone\"}"
+  },
+  {
+    "file": "L483-S05.m4a",
+    "sha256": "bb01ef7d3330359582134c9f643a4d1696182a4767be0ca6533339b0e2463869",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Listen to the recording and give the exact Traditional Chinese transcript heard, any clipping, missing or extra syllables, awkward pauses, and whether the delivery sounds like natural Taiwan Mandarin. When present, identify the actual lexical tone of 興 in 高興 or 興趣. For shorter fragments report exactly what was audible. Use concise JSON.",
+    "result": "{\"transcript\": \"白開水，無色、無味。\", \"clipping\": false, \"missing_extra_syllables\": false, \"awkward_pauses\": false, \"natural_taiwan_mandarin\": true, \"xing_tone\": null}"
+  }
+]
