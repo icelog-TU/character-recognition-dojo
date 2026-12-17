@@ -195,6 +195,7 @@
     "stage4": "PASS; canonical five types, each sentence used once, all target indexes/missing indexes/correctOrder mechanically verified.",
     "timing": "PASS; five sentence records plus four Stage 4 records match exact Han counts.",
     "images": "PASS; five 1024x1024 WebP under 256000 bytes.",
-    "fullVerify": "Skipped until Release integration because Production package intentionally does not modify shared production JSON."
+    "fullVerify": "Skipped until Release integration because Production package intentionally does not modify shared production JSON.",
+    "packageIntake": "PASS on pushed origin/codex/l481-complete-package."
   }
 }

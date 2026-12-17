@@ -39,3 +39,7 @@
 - L481-S05: style-lock PASS; cast PASS. Protagonist safely welcomes the family dog in a coherent four-paw mid-jump at the ground-floor home entrance. Current protagonist anchor; girl has two arms/hands and dog has exactly four natural legs/paws.
 
 Five final square 1024px WebP and ten final mono AAC M4A exist under public/assets/lessons/L481/. Rejected S01 arrow candidate and S05 motion-line candidate were not committed. Final G02 suffix 趣 was independently regenerated and AI-listened as qù ㄑㄩˋ. Five sentence timings plus four Stage 4 timing records match exact Han counts. Final listening hashes and results are in L481-listening-evidence.json; structural evidence is in L481-qa-evidence.json and L481-alignment-evidence.json.
+
+## Package intake
+
+PASS on pushed origin/codex/l481-complete-package: 5 images, 10 audio files, all five canonical Stage 4 types, and no blocking package-status defects.
