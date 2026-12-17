@@ -1086,67 +1086,67 @@
       "approved": true,
       "audio": {
         "src": "/assets/lessons/L499/audio/L499-S03.m4a",
-        "durationMs": 3445,
+        "durationMs": 4140,
         "charTimings": [
           {
             "charIndex": 0,
             "startMs": 0,
-            "endMs": 300
+            "endMs": 280
           },
           {
             "charIndex": 1,
-            "startMs": 300,
-            "endMs": 580
+            "startMs": 280,
+            "endMs": 500
           },
           {
             "charIndex": 2,
-            "startMs": 580,
-            "endMs": 900
+            "startMs": 500,
+            "endMs": 800
           },
           {
             "charIndex": 3,
-            "startMs": 900,
-            "endMs": 1220
+            "startMs": 800,
+            "endMs": 1140
           },
           {
             "charIndex": 4,
-            "startMs": 1220,
-            "endMs": 1460
+            "startMs": 1140,
+            "endMs": 1420
           },
           {
             "charIndex": 5,
-            "startMs": 1500,
-            "endMs": 1650
+            "startMs": 1970,
+            "endMs": 2225
           },
           {
             "charIndex": 6,
-            "startMs": 1650,
-            "endMs": 1840
-          },
-          {
-            "charIndex": 7,
-            "startMs": 1840,
-            "endMs": 2160
-          },
-          {
-            "charIndex": 8,
-            "startMs": 2160,
+            "startMs": 2225,
             "endMs": 2360
           },
           {
-            "charIndex": 9,
+            "charIndex": 7,
             "startMs": 2360,
-            "endMs": 2720
+            "endMs": 2660
+          },
+          {
+            "charIndex": 8,
+            "startMs": 2660,
+            "endMs": 2820
+          },
+          {
+            "charIndex": 9,
+            "startMs": 2820,
+            "endMs": 3380
           },
           {
             "charIndex": 10,
-            "startMs": 2720,
-            "endMs": 3020
+            "startMs": 3380,
+            "endMs": 3700
           },
           {
             "charIndex": 11,
-            "startMs": 3020,
-            "endMs": 3210
+            "startMs": 3700,
+            "endMs": 3910
           }
         ]
       }
@@ -1331,8 +1331,9 @@
     "assets": {
       "images": 5,
       "audio": 10,
-      "totalBytes": 1468608
-    }
+      "totalBytes": 1479771
+    },
+    "s03PronunciationRepair": "S03 re-recorded as a complete sentence after teacher reported first-tone drift on 另. Focused audio analysis heard ㄌㄧㄥˋ; measured F0 descends from 242 Hz near 2.075 s to 148 Hz near 2.225 s. Whisper and GPT-4o transcription match the approved Han sequence after simplified/traditional normalization; mini ASR inserted 一 before the first 顆."
   },
   "stage4AudioAlignment": {
     "L499-G02-prefix": {

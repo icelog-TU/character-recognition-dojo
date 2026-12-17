@@ -2692,6 +2692,8 @@ L499「另」ㄌㄧㄥˋ。dependency-blocked-asset-complete。課程邊界 L497
 - imageNotes: 公園裡固定爸爸示意主角女孩放輕腳步，女孩小心踮腳，前方幾隻小鳥仍安心吃東西。
 - imagePrompt: 公園裡固定爸爸示意主角女孩放輕腳步，女孩小心踮腳，前方幾隻小鳥仍安心吃東西。 Square 1:1 warm Taiwanese storybook illustration with refined layered transparent watercolor and colored-pencil contours, carefully painted people, props and backgrounds. L058 complete style sheet, refined L115/L118/L119/L128 and relevant cast anchors. Correct hands and proportions, safe margins, no readable words, numbers or logos.
 
-五張精緻水彩 WebP、十個獨立 M4A、九組字級對齊。資產 1468608 bytes。
+五張精緻水彩 WebP、十個獨立 M4A、九組字級對齊。資產 1479771 bytes。
 
 Browser QA at media commit `7ebc83c4afb53300fda08215be12eed0dee54993`: all five 1024-square images decoded, all ten unique audio files loaded, and G02 prefix played to its 2.01 s ending. In-lesson highlighting and microphone recording were not exercised. See L499-production-qa.json for decoded media, timing and pronunciation evidence.
+
+S03 依老師回饋重錄完整句。針對「另」的降調聽辨與基頻檢查、十二字重新對齊，詳見 L499-production-qa.json。

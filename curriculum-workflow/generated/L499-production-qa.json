@@ -85,11 +85,11 @@
     {
       "id": "L499-S03",
       "src": "/assets/lessons/L499/audio/L499-S03.m4a",
-      "bytes": 41097,
-      "sha256": "753152f32759be73453fb5827abdfd95291bab131b797f6f26fb8e8d3702eb14",
-      "durationMs": 3445,
+      "bytes": 52260,
+      "sha256": "c37ba7752dba1b6a072ebdc6c5bd5d7e1a644cea549309cd50642c199610f861",
+      "durationMs": 4140,
       "timingCount": 12,
-      "tailMs": 235
+      "tailMs": 230
     },
     {
       "id": "L499-S04",
@@ -153,7 +153,7 @@
       "durationMs": 870
     }
   ],
-  "totalBytes": 1468608,
+  "totalBytes": 1479771,
   "transcription": [
     {
       "id": "L499-S01",
@@ -177,10 +177,10 @@
       "id": "L499-S03",
       "expected": "這顆糖給你另外一顆給小月",
       "asr": {
-        "gpt-4o-transcribe": "这颗糖给你另外一颗给小月。",
-        "gpt-4o-mini-transcribe": "這顆糖給你,另外一顆給小月。"
+        "gpt-4o-transcribe": "这颗糖给你，另外一颗给小月。",
+        "gpt-4o-mini-transcribe": "這一顆糖給你,另外一顆給小月。"
       },
-      "sha256": "753152f32759be73453fb5827abdfd95291bab131b797f6f26fb8e8d3702eb14"
+      "sha256": "c37ba7752dba1b6a072ebdc6c5bd5d7e1a644cea549309cd50642c199610f861"
     },
     {
       "id": "L499-S04",
@@ -253,11 +253,6 @@
       "reported": "Transcription: 這件太小了，挑另一件吧。\nTones:\n另 (lìng) – fourth tone\n挑 (tiāo) – first tone\n較 is not present in this sentence.\n\nThis sentence is complete."
     },
     {
-      "id": "L499-S03",
-      "sha256": "753152f32759be73453fb5827abdfd95291bab131b797f6f26fb8e8d3702eb14",
-      "reported": "The transcription in Taiwan Mandarin is:  \n「這顆糖給你，另外一顆給小月。」  \nIn this sentence, the character 另 (in 另外) has a falling tone (fourth tone).  \nThe characters 挑 and 較 do not appear in this sentence, so their tones are not present here.  \nThe sentence as spoken is complete."
-    },
-    {
       "id": "L499-S04",
       "sha256": "25f770272aabee9ab65117b580efb79c6a8de2399182613e99d638560c193772",
       "reported": "{\"text\": \"上台表演挑比較輕快的歌吧。\", \"tones\": {\"另\": null, \"挑\": 1, \"較\": 4}, \"is_sentence_complete\": true}"
@@ -276,7 +271,65 @@
       "id": "char-u53e6",
       "sha256": "f58070ac57f775b434b54d46f37d98a123505560cbae2723f5f740e6f47cdde7",
       "reported": "The syllable I hear is \"lìng\" with the fourth tone."
+    },
+    {
+      "id": "L499-S03",
+      "sha256": "c37ba7752dba1b6a072ebdc6c5bd5d7e1a644cea549309cd50642c199610f861",
+      "reported": "S03 re-recorded as a complete sentence after teacher reported first-tone drift on 另. Focused audio analysis heard ㄌㄧㄥˋ; measured F0 descends from 242 Hz near 2.075 s to 148 Hz near 2.225 s. Whisper and GPT-4o transcription match the approved Han sequence after simplified/traditional normalization; mini ASR inserted 一 before the first 顆.",
+      "focusedReview": [
+        "{\"audio_analysis\": {\"phrase\": \"另外\", \"first_syllable\": \"令\", \"zhuyin\": \"ㄌㄧㄥˋ\", \"tone\": \"四聲\", \"pitch_contour\": \"明顯下降\"}} \n\n逐字轉錄整句為：\n「這 ㄓㄜˋ 顆 ㄎㄜ  糖 ㄊㄤˊ  給 ㄍㄟˇ 你 ㄋㄧˇ， 令 ㄌㄧㄥˋ 外 ㄨㄞˋ 一 ㄧ  顆 ㄎㄜ  給 ㄍㄟˇ 小 ㄒㄧㄠˇ  月 ㄩㄝˋ。」  \n其中「令」(ㄌㄧㄥˋ)為四聲，音高有明顯下降。",
+        "The first syllable after the pause, appearing before \"wài,\" is \"lìng\" in the word \"lìngwài.\" The actual pitch movement is high falling, consistent with the Fourth tone in Mandarin. So the pinyin is \"lìng\" with a falling tone, not \"līng.\""
+      ],
+      "finalReview": [
+        "{\"音频转录\": [{\"字\": \"這\", \"注音\": \"ㄓㄜˋ\", \"聲調\": 4}, {\"字\": \"顆\", \"注音\": \"ㄎㄜ\", \"聲調\": 1}, {\"字\": \"糖\", \"注音\": \"ㄊㄤˊ\", \"聲調\": 2}, {\"字\": \"給\", \"注音\": \"ㄍㄟˇ\", \"聲調\": 3}, {\"字\": \"你\", \"注音\": \"ㄋㄧˇ\", \"聲調\": 3}, {\"字\": \"，\", \"注音\": \"\", \"聲調\": \"\"}, {\"字\": \"另\", \"注音\": \"ㄌㄧㄥˋ\", \"聲調\": 4}, {\"字\": \"外\", \"注音\": \"ㄨㄞˋ\", \"聲調\": 4}, {\"字\": \"一\", \"注音\": \"ㄧ\", \"聲調\": 1}, {\"字\": \"顆\", \"注音\": \"ㄎㄜ\", \"聲調\": 1}, {\"字\": \"給\", \"注音\": \"ㄍㄟˇ\", \"聲調\": 3}, {\"字\": \"小\", \"注音\": \"ㄒㄧㄠˇ\", \"聲調\": 3}, {\"字\": \"月\", \"注音\": \"ㄩㄝˋ\", \"聲調\": 4}]}"
+      ],
+      "pitch": [
+        [
+          1975,
+          174
+        ],
+        [
+          2000,
+          190
+        ],
+        [
+          2025,
+          229
+        ],
+        [
+          2050,
+          242
+        ],
+        [
+          2075,
+          242
+        ],
+        [
+          2100,
+          222
+        ],
+        [
+          2125,
+          200
+        ],
+        [
+          2150,
+          182
+        ],
+        [
+          2175,
+          167
+        ],
+        [
+          2200,
+          154
+        ],
+        [
+          2225,
+          148
+        ]
+      ]
     }
   ],
-  "timingEdits": "S01 reallocated the automatic one-ms 挑 span. S03 separated 另 and 外. S05 and G05 O3 aligned early phrase breaks with silence; adjusted trailing pads to audible boundaries."
+  "timingEdits": "S01 reallocated the automatic one-ms 挑 span. S03 separated 另 and 外. S05 and G05 O3 aligned early phrase breaks with silence; adjusted trailing pads to audible boundaries. S03 was realigned to its new recording, with measured onset and falling-tone boundary after the comma."
 }
