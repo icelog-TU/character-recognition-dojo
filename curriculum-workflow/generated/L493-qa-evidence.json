@@ -13,8 +13,8 @@
       "id": "L493-S02",
       "styleLock": "PASS",
       "cast": "PASS",
-      "scene": "哥哥的破口袋掉出硬幣",
-      "bytes": 128736
+      "scene": "哥哥低頭發現破口袋，兩枚硬幣平放在腳邊地板。",
+      "bytes": 116592
     },
     {
       "id": "L493-S03",
@@ -59,16 +59,16 @@
       },
       {
         "file": "L493-S01.m4a",
-        "durationMs": 3861,
+        "durationMs": 3785,
         "loudness": {
-          "max": -2,
-          "mean": -19
+          "max": -3.6,
+          "mean": -17.5
         },
         "listening": {
-          "file": "L493-S01-v6.m4a",
-          "sha256": "6175880539e72ea4590000d49e687f7497c992332c252c1c279a921958109562",
+          "file": "L493-S01.m4a",
+          "sha256": "e018e6ca4277b805ee82e1274a4d4ade201b98c7790790b2a68ee06e2027411d",
           "model": "gpt-audio-1.5",
-          "result": "{\"transcript\": \"我在超商買了一袋糖果\", \"pinyin\": \"wǒ zài chāo shāng mǎi le yí dài táng guǒ\", \"omissions\": [], \"repetitions\": [], \"beginning_complete\": true, \"ending_complete\": true}"
+          "result": "{\"transcript\":\"我在超商買了一袋糖果\",\"pinyin\":\"wǒ zài chāo shāng mǎi le yí dài táng guǒ\",\"omissions\":\"none\",\"repetitions\":\"none\",\"beginning_complete\":true,\"ending_complete\":true,\"last_syllable_pitch_shape\":\"low dipping then rising\",\"last_syllable_tone\":\"third\",\"tone_on_一\":\"second\"}"
         }
       },
       {
@@ -197,7 +197,16 @@
       ],
       "reading": "Rising yí, ready to connect to fourth-tone dài."
     },
-    "s05PauseMs": 780
+    "s05PauseMs": 780,
+    "s01Repair": {
+      "teacherFinding": "句末「果」聽成二聲。",
+      "replacement": "完整重生；保留 yí dài，糖果末字 guǒ。僅縮短錄音末尾空白。",
+      "pitchTrajectoryHz": {
+        "early": 242,
+        "low": 116,
+        "late": 151
+      }
+    }
   },
   "browserQA": {
     "scope": "Local Chrome at 390 px: media decoding and completed playback. Child app highlighting, human listening, and microphone interaction were not exercised.",
@@ -262,7 +271,7 @@
       },
       {
         "src": "audio/L493-S01.m4a",
-        "duration": 3.860998,
+        "duration": 3.785011,
         "ended": true
       },
       {

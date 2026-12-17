@@ -1,7 +1,7 @@
 {
   "source": "Whisper timestamps from the final normalized media",
   "notes": [
-    "S01 aligned with vocabulary hint after independent acoustic transcript confirmed 糖果 and yí dài.",
+    "S01 replacement audio re-aligned with Whisper. Final 果 highlight ends at the measured tail of the complete spoken syllable.",
     "G02 prefix ending benchmarked against measured vowel duration.",
     "S05 split between 原 and 來 adjusted after ASR gave 原 20 ms."
   ],
@@ -10,7 +10,7 @@
       "id": "L493-S01",
       "spokenText": "我在超商買了一袋糖果",
       "src": "/assets/lessons/L493/audio/L493-S01.m4a",
-      "durationMs": 3861,
+      "durationMs": 3785,
       "charTimings": [
         {
           "charIndex": 0,
@@ -25,42 +25,42 @@
         {
           "charIndex": 2,
           "startMs": 640,
-          "endMs": 1180
+          "endMs": 1100
         },
         {
           "charIndex": 3,
-          "startMs": 1180,
-          "endMs": 1400
+          "startMs": 1100,
+          "endMs": 1380
         },
         {
           "charIndex": 4,
-          "startMs": 1400,
-          "endMs": 1760
+          "startMs": 1380,
+          "endMs": 1920
         },
         {
           "charIndex": 5,
-          "startMs": 1760,
-          "endMs": 1960
+          "startMs": 1920,
+          "endMs": 2140
         },
         {
           "charIndex": 6,
-          "startMs": 1960,
-          "endMs": 2240
+          "startMs": 2140,
+          "endMs": 2420
         },
         {
           "charIndex": 7,
-          "startMs": 2240,
-          "endMs": 2380
+          "startMs": 2420,
+          "endMs": 2640
         },
         {
           "charIndex": 8,
-          "startMs": 2380,
-          "endMs": 2820
+          "startMs": 2640,
+          "endMs": 3160
         },
         {
           "charIndex": 9,
-          "startMs": 2820,
-          "endMs": 3060
+          "startMs": 3160,
+          "endMs": 3557
         }
       ]
     },
