@@ -2664,4 +2664,4 @@ L494「件」ㄐㄧㄢˋ。dependency-blocked-asset-complete。正式邊界 L492
 
 五張精緻水彩 WebP、十個獨立 M4A、九組 Han-only 字級對齊。全課資產 1334050 bytes。
 
-Browser QA scope: final-file decode and transcription are recorded in L494-production-qa.json; the browser sample check is reported in the handoff.
+Browser QA at media commit `25b8401b68f2b8af04607b948e33d85a1d6f29e4`: five square WebPs decoded, all ten unique files loaded, and the isolated G02 prefix played to its 0.643 s end. App microphone and per-character highlighting were not exercised.
