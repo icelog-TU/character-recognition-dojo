@@ -4,7 +4,7 @@ Status: dependency-blocked-asset-complete
 
 Source main 7c230ca26057fc9a51862b7ea78b84a1273be80e (L480 / R060, 484 learned Han). Full allowed list 488, including 興、味、香、美. Release waits for L481–L483. Claim 973e593c.
 
-Allowed characters, coverage, lines, game indices/order, nine alignments, ten AAC decodes, five square WebP sizes and lesson-local production asset validation passed. Assets 1555271 bytes. G05 mean loudness spread 0.5 dB.
+Allowed characters, coverage, lines, game indices/order, nine alignments, ten AAC decodes, five square WebP sizes and lesson-local production asset validation passed. Assets 1586885 bytes. G05 mean loudness spread 0.5 dB.
 
 ## Images
 
@@ -559,3 +559,7 @@ Shared curriculum JSON restored after scoped validation and preview. Full verify
   }
 ]
 ```
+
+## S05 seating correction
+
+Removed the unused chair and reposed the mother standing beside the father. The children remain seated. The father presents the chicken cutlet and the girl holds her bitten piece. The corrected exported WebP passed the side-by-side L058 style and recurring family checks. See the technical QA record for the current image hash and package size.

@@ -161,16 +161,20 @@
     },
     {
       "filename": "L484-S05.webp",
-      "sha256": "b403ed52b7b87a0cad4e0b16500cbe2e16f525afcb2bbc61d63e9985d1aa1e6a",
+      "sha256": "a5993d1359c7ec6d333a043af3737f57555f91dfca44ac32f53b72d74d8db167",
       "width": 1024,
       "height": 1024,
-      "bytes": 213268,
+      "bytes": 244882,
       "styleLock": "PASS",
-      "cast": "PASS"
+      "cast": "PASS",
+      "repair": {
+        "previousSha256": "b403ed52b7b87a0cad4e0b16500cbe2e16f525afcb2bbc61d63e9985d1aa1e6a",
+        "description": "Removed the extra empty chair. Both parents stand naturally beside the table while both children are seated."
+      }
     }
   ],
   "optionMeanVolumeSpreadDb": 0.5,
-  "totalBytes": 1555271,
+  "totalBytes": 1586885,
   "sentenceTimingBounds": "PASS",
   "allowedCharacterAndStage4Audit": "PASS",
   "browserQA": {
