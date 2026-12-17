@@ -1,0 +1,53 @@
+{
+  "unit": "L486",
+  "imageGeneration": "Built-in imagegen",
+  "review": "Exported WebPs compared with L058, refined anchors, family and L012 cast",
+  "files": [
+    {
+      "id": "L486-S01",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "semantic": "PASS",
+      "notes": "Fixed girl at door and fixed mother in kitchen. Cookie tray visible."
+    },
+    {
+      "id": "L486-S02",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "semantic": "PASS",
+      "notes": "Fixed girl smells clean shirt, laundry drying in daylight."
+    },
+    {
+      "id": "L486-S03",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "semantic": "PASS",
+      "notes": "Fixed mother sits with exactly two trouser legs ending in two cream-socked feet on the floor, separate from the girl’s legs and pink shoes. Mother sits beside the girl with her right hand resting on her own knee and her left hand occluded. The girl’s shoulder is clear. TV shows the same girl receiving the trophy and being interviewed beside her drawing.",
+      "repair": {
+        "baselineRef": "0b6cfe3def18ade05c49c485be249c2e1f345856",
+        "reason": "The crossed posture read as three feet.",
+        "review": "Export inspected at full size and compared with the previous image and style and cast references. Two distinct feet per seated person.",
+        "teacherReview": "Awaiting review of the revised image."
+      },
+      "handRepair": {
+        "baselineRef": "61f9223b1f82444169ba8ae5f4037cd983ac2872",
+        "reason": "Mother’s left wrist and arm at the girl’s shoulder appeared anatomically implausible.",
+        "review": "The visible hand on the knee, the two hands of the girl and the accepted lower-body pose were checked in the exported WebP. Style and cast comparison PASS."
+      }
+    },
+    {
+      "id": "L486-S04",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "semantic": "PASS",
+      "notes": "Fixed girl savors fruit pudding with a small spoon."
+    },
+    {
+      "id": "L486-S05",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "semantic": "PASS",
+      "notes": "L012 blue-shirt boy catches a baseball in his glove close to the ground, with cheering classmates."
+    }
+  ]
+}

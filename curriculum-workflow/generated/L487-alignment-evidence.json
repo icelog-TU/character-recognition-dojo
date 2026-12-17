@@ -1,0 +1,472 @@
+{
+  "engine": "Whisper word timestamps on the final processed audio",
+  "notes": [
+    "G02 prefix first 聞 start adjusted to the measured onset after a zero-length ASR word timestamp.",
+    "G02 suffix onset identified phonetically as wù. Whisper transcribed the isolated rounded vowel as 嗚 and correctly timed all six syllables.",
+    "G05 wrong-two adjacent 的／香 timing boundary adjusted to avoid a 40 ms highlight."
+  ],
+  "records": [
+    {
+      "id": "L487-S01",
+      "spokenText": "我聞到媽媽做飯的香味",
+      "src": "/assets/lessons/L487/audio/L487-S01.m4a",
+      "durationMs": 4824,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 540
+        },
+        {
+          "charIndex": 1,
+          "startMs": 540,
+          "endMs": 860
+        },
+        {
+          "charIndex": 2,
+          "startMs": 860,
+          "endMs": 1420
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1420,
+          "endMs": 1780
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1780,
+          "endMs": 2060
+        },
+        {
+          "charIndex": 5,
+          "startMs": 2060,
+          "endMs": 2400
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2400,
+          "endMs": 2560
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2560,
+          "endMs": 3000
+        },
+        {
+          "charIndex": 8,
+          "startMs": 3000,
+          "endMs": 3160
+        },
+        {
+          "charIndex": 9,
+          "startMs": 3160,
+          "endMs": 3420
+        }
+      ]
+    },
+    {
+      "id": "L487-S02",
+      "spokenText": "夜市裡有好多美食",
+      "src": "/assets/lessons/L487/audio/L487-S02.m4a",
+      "durationMs": 3345,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 440
+        },
+        {
+          "charIndex": 1,
+          "startMs": 440,
+          "endMs": 760
+        },
+        {
+          "charIndex": 2,
+          "startMs": 760,
+          "endMs": 1020
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1020,
+          "endMs": 1680
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1680,
+          "endMs": 2040
+        },
+        {
+          "charIndex": 5,
+          "startMs": 2040,
+          "endMs": 2320
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2320,
+          "endMs": 2600
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2600,
+          "endMs": 2840
+        }
+      ]
+    },
+    {
+      "id": "L487-S03",
+      "spokenText": "爸爸比我還愛吃甜食",
+      "src": "/assets/lessons/L487/audio/L487-S03.m4a",
+      "durationMs": 4007,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 260
+        },
+        {
+          "charIndex": 1,
+          "startMs": 260,
+          "endMs": 520
+        },
+        {
+          "charIndex": 2,
+          "startMs": 520,
+          "endMs": 1200
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1200,
+          "endMs": 1720
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1720,
+          "endMs": 2100
+        },
+        {
+          "charIndex": 5,
+          "startMs": 2100,
+          "endMs": 2460
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2460,
+          "endMs": 2840
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2840,
+          "endMs": 3120
+        },
+        {
+          "charIndex": 8,
+          "startMs": 3120,
+          "endMs": 3380
+        }
+      ]
+    },
+    {
+      "id": "L487-S04",
+      "spokenText": "小狗聞了聞食物一口也沒吃",
+      "src": "/assets/lessons/L487/audio/L487-S04.m4a",
+      "durationMs": 4628,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 460
+        },
+        {
+          "charIndex": 1,
+          "startMs": 460,
+          "endMs": 840
+        },
+        {
+          "charIndex": 2,
+          "startMs": 840,
+          "endMs": 1180
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1180,
+          "endMs": 1400
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1400,
+          "endMs": 1720
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1720,
+          "endMs": 2020
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2020,
+          "endMs": 2340
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2840,
+          "endMs": 3020
+        },
+        {
+          "charIndex": 8,
+          "startMs": 3020,
+          "endMs": 3320
+        },
+        {
+          "charIndex": 9,
+          "startMs": 3320,
+          "endMs": 3580
+        },
+        {
+          "charIndex": 10,
+          "startMs": 3580,
+          "endMs": 3840
+        },
+        {
+          "charIndex": 11,
+          "startMs": 3840,
+          "endMs": 4080
+        }
+      ]
+    },
+    {
+      "id": "L487-S05",
+      "spokenText": "小月笑起來真甜美",
+      "src": "/assets/lessons/L487/audio/L487-S05.m4a",
+      "durationMs": 3725,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 520
+        },
+        {
+          "charIndex": 1,
+          "startMs": 520,
+          "endMs": 720
+        },
+        {
+          "charIndex": 2,
+          "startMs": 720,
+          "endMs": 1140
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1140,
+          "endMs": 1340
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1340,
+          "endMs": 1540
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1540,
+          "endMs": 2380
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2380,
+          "endMs": 2700
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2700,
+          "endMs": 2920
+        }
+      ]
+    },
+    {
+      "id": "L487-G02-prefix",
+      "spokenText": "小狗聞了聞",
+      "src": "/assets/lessons/L487/audio/L487-G02-prefix.m4a",
+      "durationMs": 2438,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 480
+        },
+        {
+          "charIndex": 1,
+          "startMs": 480,
+          "endMs": 740
+        },
+        {
+          "charIndex": 2,
+          "startMs": 925,
+          "endMs": 1280
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1280,
+          "endMs": 1460
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1460,
+          "endMs": 1660
+        }
+      ]
+    },
+    {
+      "id": "L487-G02-suffix",
+      "src": "/assets/lessons/L487/audio/L487-G02-suffix.m4a",
+      "spokenText": "物一口也沒吃",
+      "durationMs": 2723,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 320
+        },
+        {
+          "charIndex": 1,
+          "startMs": 820,
+          "endMs": 1100
+        },
+        {
+          "charIndex": 2,
+          "startMs": 1100,
+          "endMs": 1320
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1320,
+          "endMs": 1680
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1680,
+          "endMs": 1940
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1940,
+          "endMs": 2100
+        }
+      ]
+    },
+    {
+      "id": "L487-G05-O2",
+      "spokenText": "我聞到爸爸做飯的香味",
+      "src": "/assets/lessons/L487/audio/L487-G05-wrong-one.m4a",
+      "durationMs": 4077,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 540
+        },
+        {
+          "charIndex": 1,
+          "startMs": 540,
+          "endMs": 980
+        },
+        {
+          "charIndex": 2,
+          "startMs": 980,
+          "endMs": 1380
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1380,
+          "endMs": 1600
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1600,
+          "endMs": 1820
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1820,
+          "endMs": 2200
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2200,
+          "endMs": 2380
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2380,
+          "endMs": 2660
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2660,
+          "endMs": 2880
+        },
+        {
+          "charIndex": 9,
+          "startMs": 2880,
+          "endMs": 3120
+        }
+      ]
+    },
+    {
+      "id": "L487-G05-O3",
+      "spokenText": "我聞到媽媽做菜的香味",
+      "src": "/assets/lessons/L487/audio/L487-G05-wrong-two.m4a",
+      "durationMs": 4094,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 300
+        },
+        {
+          "charIndex": 1,
+          "startMs": 300,
+          "endMs": 540
+        },
+        {
+          "charIndex": 2,
+          "startMs": 540,
+          "endMs": 920
+        },
+        {
+          "charIndex": 3,
+          "startMs": 920,
+          "endMs": 1240
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1240,
+          "endMs": 1440
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1440,
+          "endMs": 1660
+        },
+        {
+          "charIndex": 6,
+          "startMs": 1660,
+          "endMs": 1840
+        },
+        {
+          "charIndex": 7,
+          "startMs": 1840,
+          "endMs": 2260
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2260,
+          "endMs": 2340
+        },
+        {
+          "charIndex": 9,
+          "startMs": 2340,
+          "endMs": 2540
+        }
+      ]
+    }
+  ]
+}
