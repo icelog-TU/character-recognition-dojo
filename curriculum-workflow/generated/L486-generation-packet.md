@@ -2766,3 +2766,8 @@ AI 必須把這份課程序列視為鎖定邊界。
   }
 }
 ```
+
+## Playback QA
+
+- PASS at `0943f12cb5d8298fa9a8e3062a7990cf9c7957a1`. 11/11 browser playback controls reached ended without media errors and 5/5 WebPs loaded at 1024×1024. The following QA metadata commit preserves these exact media assets.
+- Scope is the asset review preview. In-app live highlighting, G02 recording and subjective listening were not exercised.
