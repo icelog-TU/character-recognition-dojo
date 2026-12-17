@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L487 | 食 | claimed | Production A / parallel-a | codex/l487-complete-package | L482–L486 | 味、香、美、甜、聞 | curriculum-workflow/lesson-requests/L487.json; curriculum-workflow/generated/L487-generation-packet.md; curriculum-workflow/drafts/L487-draft.json | public/assets/lessons/L487/ | Approved Editor handoff. Base 7023f286. |
 
 ## Status Values
 
