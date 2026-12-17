@@ -2569,7 +2569,7 @@ AI 必須把這份課程序列視為鎖定邊界。
 - 正式邊界 L480、484 字、R060。依賴 L481–L485，暫列興、味、香、美、甜，共 490 字。
 - 五張 WebP、十個獨立生成 M4A。五句與 G02 前後段含最終逐字時間。
 - 完整用字、coverage、Stage 4 選項與索引檢查通過。
-- 資產大小 1487873 bytes。
+- 資產大小 1482619 bytes。
 
 ```json
 {
@@ -2607,8 +2607,8 @@ AI 必須把這份課程序列視為鎖定邊界。
         "媽媽很高興。"
       ],
       "focusChar": "聞",
-      "imageNotes": "主角女孩和固定媽媽坐在家中客廳沙發看電視，媽媽開心又驕傲地摟著女兒，女孩興奮指著螢幕裡的自己。電視清楚呈現同一女孩在全國繪畫比賽得第一名，手拿金色獎盃，旁邊有得獎彩色畫作和拿麥克風的記者。女孩在沙發及螢幕中各出現一次，省去字幕。",
-      "imagePrompt": "Square L058-style warm pencil and watercolor. Use fixed family or L012 boy cast. No readable text or numerals. 主角女孩和固定媽媽坐在家中客廳沙發看電視，媽媽開心又驕傲地摟著女兒，女孩興奮指著螢幕裡的自己。電視清楚呈現同一女孩在全國繪畫比賽得第一名，手拿金色獎盃，旁邊有得獎彩色畫作和拿麥克風的記者。女孩在沙發及螢幕中各出現一次，省去字幕。",
+      "imageNotes": "主角女孩和固定媽媽坐在家中客廳沙發看電視，媽媽自然盤坐，雙腿和雙腳都收在沙發坐墊上，開心又驕傲地摟著女兒，女孩興奮指著螢幕裡的自己。電視清楚呈現同一女孩在全國繪畫比賽得第一名，手拿金色獎盃，旁邊有得獎彩色畫作和拿麥克風的記者。女孩在沙發及螢幕中各出現一次，省去字幕。",
+      "imagePrompt": "Square L058-style warm pencil and watercolor. Use fixed family or L012 boy cast. No readable text or numerals. 主角女孩和固定媽媽坐在家中客廳沙發看電視，媽媽自然盤坐，雙腿和雙腳都收在沙發坐墊上，開心又驕傲地摟著女兒，女孩興奮指著螢幕裡的自己。電視清楚呈現同一女孩在全國繪畫比賽得第一名，手拿金色獎盃，旁邊有得獎彩色畫作和拿麥克風的記者。女孩在沙發及螢幕中各出現一次，省去字幕。",
       "zhuyinOverrides": {
         "9": "ㄒㄧㄥˋ"
       }
@@ -2771,3 +2771,7 @@ AI 必須把這份課程序列視為鎖定邊界。
 
 - PASS at `0943f12cb5d8298fa9a8e3062a7990cf9c7957a1`. 11/11 browser playback controls reached ended without media errors and 5/5 WebPs loaded at 1024×1024. The following QA metadata commit preserves these exact media assets.
 - Scope is the asset review preview. In-app live highlighting, G02 recording and subjective listening were not exercised.
+
+## S03 沙發坐姿修正
+
+媽媽盤坐，雙腿和腳都在坐墊上。匯出的 1024×1024 WebP 已與原圖、L058 畫風及固定母女角色參考逐張比對。

@@ -22,7 +22,13 @@
       "styleLock": "PASS",
       "cast": "PASS",
       "semantic": "PASS",
-      "notes": "Same girl on sofa and on television. Fixed mother embraces her. Screen shows a trophy, artwork and interview microphone."
+      "notes": "Same girl on sofa and on television. Fixed mother sits cross-legged with both feet on the sofa cushion while embracing her. Screen shows a trophy, artwork and interview microphone.",
+      "repair": {
+        "baselineRef": "4ec6c49cdca06f2d788cb851de57ad60cae7c6a5",
+        "reason": "Mother’s lower leg appeared to intersect the sofa.",
+        "review": "Exported WebP checked against the previous version, all L058 style anchors, refined examples and fixed family references. The crossed legs rest visibly on the cushion.",
+        "teacherReview": "Awaiting review of the revised image."
+      }
     },
     {
       "id": "L486-S04",
