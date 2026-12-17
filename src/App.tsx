@@ -698,7 +698,7 @@ const GUIDE_TEXT = {
   findMiss: "這個不是這一課學的字喔，再找找看。",
   blockPicture: "點發光的圖，聽我念一句話。你也要跟著念喔。",
   rewardReady: "好棒，你都念完了。請按紅色大按鈕，領取獎勵。",
-  rewardWon: "太棒了！你得到金幣和星星。要下一課，請按紅色按鈕。要回首頁休息，請按白色按鈕。",
+  rewardWon: "太棒了！你拿到金幣和星星了。要下一課，請按紅色按鈕。要回首頁休息，請按白色按鈕。",
 } as const;
 
 const PAGE_GUIDE_TEXT: Record<AppPage, string> = {
