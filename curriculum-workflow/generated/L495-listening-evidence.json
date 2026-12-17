@@ -1,0 +1,82 @@
+[
+  {
+    "file": "char-u9846.m4a",
+    "sha256": "b9d0646885b8c5d691fa67a8be89a040b779501df68f9eccfaff38f18794d454",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Identify the single audible Mandarin syllable, zhuyin and tone. Report clipping or added sounds. Use concise JSON.",
+    "result": "{\n  \"syllable\": \"kē\",\n  \"zhuyin\": \"ㄎㄜ\",\n  \"tone\": 1,\n  \"notes\": \"clear pronunciation, no clipping or added sounds detected\"\n}"
+  },
+  {
+    "file": "L495-G02-prefix.m4a",
+    "sha256": "bef268ff3070c84f24726606233bc24ed3c20b6f70fea9be9d213a43f2e54663",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Identify the single audible Mandarin syllable, zhuyin and tone. Report clipping or added sounds. Use concise JSON.",
+    "result": "{\n  \"syllable\": \"zhè\",\n  \"zhuyin\": \"ㄓㄜˋ\",\n  \"tone\": 4,\n  \"notes\": \"No clipping or added sounds.\"\n}"
+  },
+  {
+    "file": "L495-G02-suffix.m4a",
+    "sha256": "b071be8244d3a084a89a194f854caee720707318f414fff802be4d28c3108970",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Independently listen to the recording. Give the exact Traditional Chinese transcript, audible omissions, clipping, repetitions, odd pauses, and whether the delivery sounds like natural Taiwan Mandarin. If present identify the audible pronunciation of 長 in 長褲, 重 in 超重, or 顆. For the short fragment report only what is audible. Use concise JSON.",
+    "result": "{\"transcript\": \"球超重 我拿不動\", \"omissions\": null, \"clipping\": null, \"repetitions\": null, \"odd_pauses\": null, \"natural_taiwan_mandarin\": true, \"pronunciations\": {\"重\": \"zhòng\"}}"
+  },
+  {
+    "file": "L495-G05-wrong-one.m4a",
+    "sha256": "13343ed0cb73fe966e27be4a5c149ca524a8c6230ead0efbbed495b46caec166",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Independently listen to the recording. Give the exact Traditional Chinese transcript, audible omissions, clipping, repetitions, odd pauses, and whether the delivery sounds like natural Taiwan Mandarin. If present identify the audible pronunciation of 長 in 長褲, 重 in 超重, or 顆. For the short fragment report only what is audible. Use concise JSON.",
+    "result": "{\"transcript\": \"文件上怎麼有個髒腳印\", \"audible_omissions\": null, \"clipping\": null, \"repetitions\": null, \"odd_pauses\": null, \"natural_taiwan_mandarin\": true, \"pronunciations\": {\"長\": null, \"重\": null, \"顆\": null}}"
+  },
+  {
+    "file": "L495-G05-wrong-two.m4a",
+    "sha256": "8f6e414bf41e1c0bbf3010fcd19790ac40b6c1c992954cdc53b64b7fdd87a8a1",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Independently listen to the recording. Give the exact Traditional Chinese transcript, audible omissions, clipping, repetitions, odd pauses, and whether the delivery sounds like natural Taiwan Mandarin. If present identify the audible pronunciation of 長 in 長褲, 重 in 超重, or 顆. For the short fragment report only what is audible. Use concise JSON.",
+    "result": "{\"transcript\": \"桌子上怎麼有個髒手印\", \"omissions\": null, \"clipping\": null, \"repetitions\": null, \"odd_pauses\": null, \"natural_Taiwan_Mandarin\": true, \"pronunciations\": {}}"
+  },
+  {
+    "file": "L495-S01.m4a",
+    "sha256": "555006176fb1502be0a41d3b07e7bdd990a30c72425a7316fe44d1a3487fe17f",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Independently listen to the recording. Give the exact Traditional Chinese transcript, audible omissions, clipping, repetitions, odd pauses, and whether the delivery sounds like natural Taiwan Mandarin. If present identify the audible pronunciation of 長 in 長褲, 重 in 超重, or 顆. For the short fragment report only what is audible. Use concise JSON.",
+    "result": "{\"transcript\": \"這件長褲上有三顆星星\", \"omissions\": null, \"clipping\": null, \"repetitions\": null, \"odd_pauses\": null, \"natural_TW_Mandarin\": true, \"pronunciations\": {\"長\": \"cháng\", \"顆\": \"kē\"}}"
+  },
+  {
+    "file": "L495-S02.m4a",
+    "sha256": "bb62727ad2d1ae16c2a6462fa590f2b84db767ee76d7ce86fc6f1ec89bd705b6",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Independently listen to the recording. Give the exact Traditional Chinese transcript, audible omissions, clipping, repetitions, odd pauses, and whether the delivery sounds like natural Taiwan Mandarin. If present identify the audible pronunciation of 長 in 長褲, 重 in 超重, or 顆. For the short fragment report only what is audible. Use concise JSON.",
+    "result": "{\"transcript\":\"小月從口袋里拿出一顆糖\",\"omissions\":false,\"clipping\":false,\"repetitions\":false,\"odd_pauses\":false,\"natural_taiwan_mandarin\":true,\"pronunciations\":{\"顆\":\"kē\"}}"
+  },
+  {
+    "file": "L495-S03.m4a",
+    "sha256": "490727bc820c1607e8bf318615b987c1ebdef3902be6c1f71394418d4bdf7248",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Independently listen to the recording. Give the exact Traditional Chinese transcript, audible omissions, clipping, repetitions, odd pauses, and whether the delivery sounds like natural Taiwan Mandarin. If present identify the audible pronunciation of 長 in 長褲, 重 in 超重, or 顆. For the short fragment report only what is audible. Use concise JSON.",
+    "result": "{\"transcript\": \"這顆球超重，我拿不動\", \"omissions\": null, \"clipping\": null, \"repetitions\": null, \"odd_pauses\": null, \"natural_taiwan_mandarin\": true, \"pronunciations\": {\"顆\": \"kē\", \"重\": \"zhòng\"}}"
+  },
+  {
+    "file": "L495-S04.m4a",
+    "sha256": "146f802a68681b63933ed6ffbc91b9aae1c7e6f51b27b6e9e49e346be68da03c",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Independently listen to the recording. Give the exact Traditional Chinese transcript, audible omissions, clipping, repetitions, odd pauses, and whether the delivery sounds like natural Taiwan Mandarin. If present identify the audible pronunciation of 長 in 長褲, 重 in 超重, or 顆. For the short fragment report only what is audible. Use concise JSON.",
+    "result": "{\"transcript\": \"去超商記得帶袋子\", \"audible_omissions\": false, \"clipping\": false, \"repetitions\": false, \"odd_pauses\": false, \"natural_taiwan_mandarin\": true, \"pronunciations\": { \"長\": null, \"重\": \"chong4\", \"顆\": null } }"
+  },
+  {
+    "file": "L495-S05.m4a",
+    "sha256": "e32b62132d795bd8620f4b5aff85aa4417d4247b56260c1b6fb920d4c05a4fe1",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Independently listen to the recording. Give the exact Traditional Chinese transcript, audible omissions, clipping, repetitions, odd pauses, and whether the delivery sounds like natural Taiwan Mandarin. If present identify the audible pronunciation of 長 in 長褲, 重 in 超重, or 顆. For the short fragment report only what is audible. Use concise JSON.",
+    "result": "{\"transcript\": \"文件上怎麼有個髒手印\", \"omissions\": null, \"clipping\": null, \"repetitions\": null, \"odd_pauses\": null, \"natural_taiwan_mandarin\": true, \"pronunciations\": { \"長褲\": null, \"超重\": null, \"顆\": null } }"
+  }
+]
