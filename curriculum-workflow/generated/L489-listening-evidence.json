@@ -1,0 +1,82 @@
+[
+  {
+    "file": "char-u96f6.m4a",
+    "sha256": "b2113432d42167e136ff55eb717ea7c4ddf18b3c6a56d4c22bffcd0e7c94da77",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Identify the zhuyin and actual tone of the single Taiwan Mandarin syllable. Report clipping or added sounds. Use concise JSON.",
+    "result": "{\"zhuyin\": \"ㄌㄧㄥˊ\", \"tone\": \"2\", \"notes\": \"No clipping or added sounds detected\"}"
+  },
+  {
+    "file": "L489-G02-prefix.m4a",
+    "sha256": "3ef0eadc8b507b965a6d5c8e8baf0b17cf3c3ce71caefa4ee0737d1b4f441549",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Listen to the recording and give the exact Traditional Chinese transcript heard, any clipping, missing or extra syllables, awkward pauses, and whether the delivery sounds like natural Taiwan Mandarin. When present, identify the actual zhuyin of 著 in 著火 and 分 in 零分. For 零 confirm a rising second tone when clearly heard. For shorter fragments report exactly what was audible. Use concise JSON.",
+    "result": "{\"transcript\": \"我拿\", \"clipping\": false, \"missing_syllables\": false, \"extra_syllables\": false, \"awkward_pauses\": false, \"natural_taiwan_mandarin\": true}"
+  },
+  {
+    "file": "L489-G02-suffix.m4a",
+    "sha256": "47bb49bdfba4089931f2a7cea8ee7f839609921031b15f1d7415866e12f31142",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Listen to the recording and give the exact Traditional Chinese transcript heard, any clipping, missing or extra syllables, awkward pauses, and whether the delivery sounds like natural Taiwan Mandarin. When present, identify the actual zhuyin of 著 in 著火 and 分 in 零分. For 零 confirm a rising second tone when clearly heard. For shorter fragments report exactly what was audible. Use concise JSON.",
+    "result": "{\"transcript\": \"用錢買了河水彩\", \"notes\": \"No clipping or missing syllables. Delivery is smooth and natural Taiwan Mandarin. '著' and '分' not present, so no zhuyin to identify. Tone for '零' not present.\"}"
+  },
+  {
+    "file": "L489-G05-wrong-one.m4a",
+    "sha256": "ec65ce59650842a819b00a649c86b96c5104ae88ff207c90844203c56a6bd9d8",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Listen to the recording and give the exact Traditional Chinese transcript heard, any clipping, missing or extra syllables, awkward pauses, and whether the delivery sounds like natural Taiwan Mandarin. When present, identify the actual zhuyin of 著 in 著火 and 分 in 零分. For 零 confirm a rising second tone when clearly heard. For shorter fragments report exactly what was audible. Use concise JSON.",
+    "result": "{\"transcript\": \"新聞說有一家食品店開門了\", \"clipping\": false, \"missing_syllables\": false, \"extra_syllables\": false, \"awkward_pauses\": false, \"natural_taiwan_mandarin\": true, \"zhuyin_info\": {\"著火\": null, \"零分\": null}, \"tone_info\": {\"零\": null}}"
+  },
+  {
+    "file": "L489-G05-wrong-two.m4a",
+    "sha256": "3f63cbbc3f9ff5d91f9a0339ddf8f0de771c8ca650f7afbfcce7ad1128e6ea9e",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Listen to the recording and give the exact Traditional Chinese transcript heard, any clipping, missing or extra syllables, awkward pauses, and whether the delivery sounds like natural Taiwan Mandarin. When present, identify the actual zhuyin of 著 in 著火 and 分 in 零分. For 零 confirm a rising second tone when clearly heard. For shorter fragments report exactly what was audible. Use concise JSON.",
+    "result": "{\"transcript\": \"新聞說有一家食品店關門了\", \"issues\": \"No clipping or extra syllables, natural pacing\", \"taiwan_mandarin_natural\": true}"
+  },
+  {
+    "file": "L489-S01.m4a",
+    "sha256": "f237aa90198e85775318edfe395c45c1fcc2f961dd80e6a1a0e347e340375f3c",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Listen to the recording and give the exact Traditional Chinese transcript heard, any clipping, missing or extra syllables, awkward pauses, and whether the delivery sounds like natural Taiwan Mandarin. When present, identify the actual zhuyin of 著 in 著火 and 分 in 零分. For 零 confirm a rising second tone when clearly heard. For shorter fragments report exactly what was audible. Use concise JSON.",
+    "result": "{\"transcript\":\"我拿零用錢買了盒水彩\",\"issues\":\"None\",\"tone\":\"Natural Taiwan Mandarin\",\"notes\":{\"零\":\"tone2 rising, confirmed\"}}"
+  },
+  {
+    "file": "L489-S02.m4a",
+    "sha256": "636357a060b94607783a5345bf67cb32ecda3fc0b49871e0247c685bc4224a3d",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Listen to the recording and give the exact Traditional Chinese transcript heard, any clipping, missing or extra syllables, awkward pauses, and whether the delivery sounds like natural Taiwan Mandarin. When present, identify the actual zhuyin of 著 in 著火 and 分 in 零分. For 零 confirm a rising second tone when clearly heard. For shorter fragments report exactly what was audible. Use concise JSON.",
+    "result": "{\"transcript\":\"零錢包上的圖案很精美。\",\"issues\": \"None detected. No clipping, missing or extra syllables, or awkward pauses.\",\"naturalness\": \"Natural Taiwan Mandarin.\",\"details\": {\"零\": \"Rising second tone clearly heard.\"}}"
+  },
+  {
+    "file": "L489-S03.m4a",
+    "sha256": "d9a7f7c49e3e9bb8b7362e8c00370db59b48a1243b2982f59432172538b9cfc3",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Listen to the recording and give the exact Traditional Chinese transcript heard, any clipping, missing or extra syllables, awkward pauses, and whether the delivery sounds like natural Taiwan Mandarin. When present, identify the actual zhuyin of 著 in 著火 and 分 in 零分. For 零 confirm a rising second tone when clearly heard. For shorter fragments report exactly what was audible. Use concise JSON.",
+    "result": "{\"transcript\": \"這包零食聞起來好甜\", \"issues\": null, \"zhuyin\": {\"著火\": null, \"分\": null, \"零\": \"ˊ\"}, \"natural_taiwan_mandarin\": true}"
+  },
+  {
+    "file": "L489-S04.m4a",
+    "sha256": "30efce9833589a2c7e361e1cbb8df76eef32f02bde15dfe91c502ac49821c46d",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Listen to the recording and give the exact Traditional Chinese transcript heard, any clipping, missing or extra syllables, awkward pauses, and whether the delivery sounds like natural Taiwan Mandarin. When present, identify the actual zhuyin of 著 in 著火 and 分 in 零分. For 零 confirm a rising second tone when clearly heard. For shorter fragments report exactly what was audible. Use concise JSON.",
+    "result": "{\"transcript\": \"新聞說，有一家食品店著火了。\", \"issues\": [], \"natural_taiwan_mandarin\": true, \"zhuyin\": {\"著\": \"ㄓㄠˊ\"}, \"tones\": {}}"
+  },
+  {
+    "file": "L489-S05.m4a",
+    "sha256": "67da56d88126928b9190f7418838b6e19995c425e280259aa68928066ec8b1e2",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Listen to the recording and give the exact Traditional Chinese transcript heard, any clipping, missing or extra syllables, awkward pauses, and whether the delivery sounds like natural Taiwan Mandarin. When present, identify the actual zhuyin of 著 in 著火 and 分 in 零分. For 零 confirm a rising second tone when clearly heard. For shorter fragments report exactly what was audible. Use concise JSON.",
+    "result": "{\"transcript\": \"作品沒交就算零分\", \"issues\": null, \"delivery\": \"natural Taiwan Mandarin\", \"zhuyin\": {\"分\": \"ㄈㄣ1\"}, \"tones\": {\"零\": \"second tone\"}}"
+  }
+]
