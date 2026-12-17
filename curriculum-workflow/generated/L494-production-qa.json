@@ -1,9 +1,9 @@
 {
   "unit": "L494",
   "productionBase": {
-    "ref": "805bd8e6",
-    "latestLesson": "L492",
-    "learnedCharCount": 496,
+    "ref": "0a263c69",
+    "latestLesson": "L493",
+    "learnedCharCount": 497,
     "latestReview": "R060"
   },
   "images": [
@@ -32,13 +32,13 @@
     {
       "id": "L494-S03",
       "src": "/assets/lessons/L494/images/L494-S03.webp",
-      "bytes": 236828,
-      "sha256": "4a5a4c6e5d348273818d133676f4140d113bd6ced08234ac6e4b0e50a164a863",
+      "bytes": 222380,
+      "sha256": "9ac04b8702a997a47f3add37ec873caabc90f86a01e24328b5a7e73d10d5c348",
       "width": 1024,
       "height": 1024,
       "styleLock": "PASS",
       "cast": "PASS",
-      "observations": "媽媽與女孩固定造型，店員角色清楚，斷開的機器人手臂和包裝皆可辨。"
+      "observations": "主角女孩與固定媽媽帶著剛買的瑕疵玩具回店裡。兩個同款機器人仍在各自的新品托盤裡，瑕疵品出廠就少裝一隻眼睛，店員打開另一盒完好的新品當面比較。"
     },
     {
       "id": "L494-S04",
@@ -54,13 +54,13 @@
     {
       "id": "L494-S05",
       "src": "/assets/lessons/L494/images/L494-S05.webp",
-      "bytes": 231300,
-      "sha256": "3d2082af66f78e405080a79e1dc2c5f6e97283367a7b327366a24b5986a69beb",
+      "bytes": 204870,
+      "sha256": "be7ce0cd034d43c16b78eb5d2365f6bead562eeebf8b6910304461f9228b4738",
       "width": 1024,
       "height": 1024,
       "styleLock": "PASS",
       "cast": "PASS",
-      "observations": "固定哥哥與女孩清楚可辨，空袋和散落的糖果包裝紙都看得見。"
+      "observations": "主角女孩在床邊打開空糖果袋，疑惑地看進袋裡。固定哥哥在旁，小狗待在床邊。少量糖果紙藏在床底，只讓讀者看見線索。"
     }
   ],
   "audio": [
@@ -94,9 +94,9 @@
     {
       "id": "L494-S04",
       "src": "/assets/lessons/L494/audio/L494-S04.m4a",
-      "bytes": 28214,
-      "sha256": "d6952c88923f542d50afc1619d157bc062d338349ba92650dae788c9247f1e68",
-      "durationMs": 2240,
+      "bytes": 39171,
+      "sha256": "63d399e77aac6a444c37ea38d91defa6c63fc2b3d98f82ebad1aeab08fbced9d",
+      "durationMs": 3150,
       "timingCount": 8,
       "tailMs": 230
     },
@@ -152,7 +152,7 @@
       "sha256": "2904e7b88bede5744f6e4989aad80d8e7dd92ffd302450966521c5e24f695abb"
     }
   ],
-  "totalBytes": 1334050,
+  "totalBytes": 1304129,
   "finalFileTranscription": [
     {
       "id": "L494-S01",
@@ -185,10 +185,10 @@
       "id": "L494-S04",
       "expected": "超商店員什麼都會",
       "asr": {
-        "gpt-4o-transcribe": "超商店員什麼都會。",
-        "gpt-4o-mini-transcribe": "超商店员什么都会"
+        "gpt-4o-transcribe": "超商店員什麼都會",
+        "gpt-4o-mini-transcribe": "超商店員什麼都會"
       },
-      "sha256": "d6952c88923f542d50afc1619d157bc062d338349ba92650dae788c9247f1e68"
+      "sha256": "63d399e77aac6a444c37ea38d91defa6c63fc2b3d98f82ebad1aeab08fbced9d"
     },
     {
       "id": "L494-S05",
@@ -259,12 +259,6 @@
       "sha256": "d6231c9fda566c08a53a9d07928e0a902f0c51467a29d0dcb4fb42bb5be3d5e5"
     },
     {
-      "id": "L494-S04",
-      "expected": "超商店員什麼都會",
-      "reported": "{\"transcription\": \"超商店員什麼都會。\"}",
-      "sha256": "d6952c88923f542d50afc1619d157bc062d338349ba92650dae788c9247f1e68"
-    },
-    {
       "id": "L494-S05",
       "expected": "袋子裡的糖果怎麼不見了",
       "reported": "听起来他说的是：“这里的糖果怎么不见了？”  \n每个字的首音与声调（若可辨）如下：  \n- zhè（4）  \n- lǐ（3）  \n- de（轻声）  \n- táng（2）  \n- guǒ（3）  \n- zěn（3）  \n- me（轻声）  \n- bú（2）  \n- jiàn（4）  \n- le（轻声）\n\n从音频中未发现明显的漏词、重复或截断现象。",
@@ -299,6 +293,15 @@
       "expected": "袋子裡的糖果怎麼不見了",
       "reported": "The audio says: \"那这里的糖果怎么不见了？\"\n\nFirst syllable and tone if audible: \"Na4\" (那, fourth tone).  \nNo missing or repeated speech. Everything sounds complete and clear.",
       "sha256": "ce3139007e533f018e0ff98501e33f43aabe5d00e2138460e07f637a88d5add8"
+    },
+    {
+      "id": "L494-S04",
+      "expected": "超商店員什麼都會",
+      "reported": [
+        "「超商店員，什麼都會！」\n\n逐字附注音如下：\n1. 超　ㄔㄠ\n   信心：高\n2. 商　ㄕㄤ\n   信心：高\n   — 第二個音節的韻母是ㄤ（ng）\n3. 店　ㄉㄧㄢˋ\n   信心：高\n4. 員　ㄩㄢˊ\n   信心：高\n5. 什　ㄕˊ\n   信心：高\n6. 麼　˙ㄇㄜ\n   信心：高\n7. 都　ㄉㄡ\n   信心：高\n8. 會　ㄏㄨㄟˋ\n   信心：高",
+        "Sure, let's break it down.\n\nThe second syllable as heard is \"shāng\". Its vowel/coda combination is \"ang\" (with the nasal [ŋ] coda). In Zhuyin, it is ㄕㄤ, carrying the first tone.\n\nThe verbatim sentence you provided is: “超商店員什麼都會.”"
+      ],
+      "sha256": "63d399e77aac6a444c37ea38d91defa6c63fc2b3d98f82ebad1aeab08fbced9d"
     }
   ],
   "shortAudioNotes": "G02 isolated fourth-tone 這 produced with ash; 裁切頭尾靜音後兩模型皆轉寫這。字卡 cedar 版本補足尾端留白後轉寫為見／建，為件的同音字。"

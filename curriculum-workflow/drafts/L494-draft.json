@@ -12,12 +12,8 @@
   "charAudio": {
     "件": "/assets/lessons/L494/audio/char-u4ef6.m4a"
   },
-  "dependsOnLessons": [
-    "L493"
-  ],
-  "provisionalLearnedChars": [
-    "袋"
-  ],
+  "dependsOnLessons": [],
+  "provisionalLearnedChars": [],
   "allowedChars": [
     "一",
     "二",
@@ -518,16 +514,14 @@
     "袋",
     "件"
   ],
-  "packageStatus": "dependency-blocked-asset-complete",
+  "packageStatus": "asset-complete-package",
   "productionBase": {
-    "ref": "805bd8e6",
-    "latestLesson": "L492",
-    "learnedCharCount": 496,
+    "ref": "0a263c69",
+    "latestLesson": "L493",
+    "learnedCharCount": 497,
     "latestReview": "R060"
   },
-  "releaseBlockers": [
-    "L493"
-  ],
+  "releaseBlockers": [],
   "sentenceGames": [
     {
       "id": "L494-G01",
@@ -1042,8 +1036,8 @@
         "可以換嗎？"
       ],
       "focusChar": "件",
-      "imageNotes": "固定媽媽和主角女孩拿著剛買到、拆開後發現損壞的玩具機器人回到玩具店，向櫃檯店員詢問能否更換。",
-      "imagePrompt": "固定媽媽和主角女孩拿著剛買到、拆開後發現損壞的玩具機器人回到玩具店，向櫃檯店員詢問能否更換。 Square 1:1. Refined transparent layered watercolor and fine colored-pencil linework. Complete L058 style-reference set and L115/L118/L119/L128 refined examples. Warm natural illumination, detailed coherent paper texture, clean compositions, anatomically clear hands. Family identity follows L154/L162/L163; S02 uses xiaoguang.webp; S05 also uses L467 brother scenes. No readable text, numerals or logos.",
+      "imageNotes": "主角女孩與固定媽媽帶著剛買的瑕疵玩具回店裡。兩個同款機器人仍在各自的新品托盤裡，瑕疵品出廠就少裝一隻眼睛，店員打開另一盒完好的新品當面比較。",
+      "imagePrompt": "Square refined L058-style illustration, translucent layered watercolor and fine pencil throughout. Toy-store service counter, recurring mother and pink-clip bob-haired girl compare two identical red-and-blue robots in clean molded trays. One robot has a factory-missing eye, the just-opened replacement has both eyes. Keep the same pristine boxes and all arms attached. No readable text or numerals.",
       "imageSrc": "/assets/lessons/L494/images/L494-S03.webp",
       "approved": true,
       "audio": {
@@ -1108,47 +1102,47 @@
       "approved": true,
       "audio": {
         "src": "/assets/lessons/L494/audio/L494-S04.m4a",
-        "durationMs": 2240,
+        "durationMs": 3150,
         "charTimings": [
           {
             "charIndex": 0,
             "startMs": 0,
-            "endMs": 360
+            "endMs": 520
           },
           {
             "charIndex": 1,
-            "startMs": 360,
-            "endMs": 640
+            "startMs": 520,
+            "endMs": 880
           },
           {
             "charIndex": 2,
-            "startMs": 640,
-            "endMs": 940
+            "startMs": 880,
+            "endMs": 1180
           },
           {
             "charIndex": 3,
-            "startMs": 940,
-            "endMs": 1200
+            "startMs": 1180,
+            "endMs": 1520
           },
           {
             "charIndex": 4,
-            "startMs": 1200,
-            "endMs": 1390
+            "startMs": 1820,
+            "endMs": 2050
           },
           {
             "charIndex": 5,
-            "startMs": 1390,
-            "endMs": 1580
+            "startMs": 2050,
+            "endMs": 2360
           },
           {
             "charIndex": 6,
-            "startMs": 1580,
-            "endMs": 1800
+            "startMs": 2360,
+            "endMs": 2640
           },
           {
             "charIndex": 7,
-            "startMs": 1800,
-            "endMs": 2010
+            "startMs": 2640,
+            "endMs": 2920
           }
         ]
       }
@@ -1162,8 +1156,8 @@
         "怎麼不見了？"
       ],
       "focusChar": "袋",
-      "imageNotes": "主角女孩打開原本裝糖果的空袋子，神情疑惑。固定哥哥坐在旁邊，身邊散落好幾張糖果包裝紙。",
-      "imagePrompt": "主角女孩打開原本裝糖果的空袋子，神情疑惑。固定哥哥坐在旁邊，身邊散落好幾張糖果包裝紙。 Square 1:1. Refined transparent layered watercolor and fine colored-pencil linework. Complete L058 style-reference set and L115/L118/L119/L128 refined examples. Warm natural illumination, detailed coherent paper texture, clean compositions, anatomically clear hands. Family identity follows L154/L162/L163; S02 uses xiaoguang.webp; S05 also uses L467 brother scenes. No readable text, numerals or logos.",
+      "imageNotes": "主角女孩在床邊打開空糖果袋，疑惑地看進袋裡。固定哥哥在旁，小狗待在床邊。少量糖果紙藏在床底，只讓讀者看見線索。",
+      "imagePrompt": "Square fine pencil and transparent layered L058 watercolor. The recurring girl with pink clip peers into the empty bag, her recurring older brother nearby. One single bed to the right with a small pet dog by its leg and a few partly hidden wrappers underneath. Keep all other surfaces clear of wrappers. The clue is outside the girl’s gaze. No readable text or numerals.",
       "imageSrc": "/assets/lessons/L494/images/L494-S05.webp",
       "approved": true,
       "audio": {
@@ -1410,11 +1404,12 @@
     "audioPipeline": "Ten independent OpenAI gpt-4o-mini-tts takes. AAC/M4A mono at 44100 Hz. Full sentences and Stage 4 wrong choices were generated as complete takes. Silence-only trimming and loudness normalization.",
     "pronunciation": "Whisper aligned eight tracks and two separate final-file ASR models confirmed all nine timed transcripts. The short standalone 這 was recognized by both final-file ASR models and aligned with measured vocal onset/end; 件 was heard as fourth-tone jiàn homophones 見／建. S01 and S03 beginning syllables were checked in context. See QA evidence for independent AI responses.",
     "timingReview": "Nine tracks measured after output. S05 and G05 O3 short Whisper spans were redistributed. G02 prefix timing was measured against its isolated syllable. All counts match Han sequences.",
-    "browserQA": "Playback evidence includes final-file AAC decode plus automated transcription. Browser preview and sample playback are reported in the handoff.",
+    "browserQA": "The previous media preview was verified. Updated resources are checked through strict unit intake and the handoff preview.",
     "assets": {
       "images": 5,
       "audio": 10,
-      "totalBytes": 1334050
-    }
+      "totalBytes": 1304129
+    },
+    "repair": "Teacher-requested S03/S05 art replacement and S04 full re-recording. S04 focused listening confirmed 商 as ㄕㄤ, first tone, with the velar nasal /ŋ/. Speech and timing were checked on the final AAC; S04 timing around the short pause was adjusted against audio."
   }
 }

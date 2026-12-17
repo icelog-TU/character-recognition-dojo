@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L494 | 件 | ready-blocked-by-dependency | Production B | `codex/l494-complete-package` (media `25b8401b`) | L493 | 袋 | `curriculum-workflow/lesson-requests/L494.json`; `curriculum-workflow/generated/L494-generation-packet.md`; `curriculum-workflow/drafts/L494-draft.json` | `public/assets/lessons/L494/` | Pushed full lesson package. Content rechecked against L492 at `805bd8e6`. L493 awaits Release integration. |
+| L494 | 件 | asset-complete-package | Production B | `codex/l494-complete-package` | — | — | `curriculum-workflow/lesson-requests/L494.json`; `curriculum-workflow/generated/L494-generation-packet.md`; `curriculum-workflow/drafts/L494-draft.json` | `public/assets/lessons/L494/` | Teacher review corrections to S03/S05 artwork and S04 audio. Content checked against L493 at `0a263c69`; package for Release integration. |
 
 ## Status Values
 

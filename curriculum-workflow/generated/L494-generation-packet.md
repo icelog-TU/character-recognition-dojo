@@ -2620,7 +2620,7 @@ AI 必須把這份課程序列視為鎖定邊界。
 
 ## Production B 最終定稿與 QA
 
-L494「件」ㄐㄧㄢˋ。dependency-blocked-asset-complete。正式邊界 L492／805bd8e6。待整合的依賴：L493。
+L494「件」ㄐㄧㄢˋ。asset-complete-package。正式邊界 L493／0a263c69。
 
 ### L494-S01
 - text: 這件外套的口袋超大！
@@ -2643,8 +2643,8 @@ L494「件」ㄐㄧㄢˋ。dependency-blocked-asset-complete。正式邊界 L492
 - spokenText: 這件商品可以換嗎
 - focusChar: 件
 - displayLines: ["這件商品","可以換嗎？"]
-- imageNotes: 固定媽媽和主角女孩拿著剛買到、拆開後發現損壞的玩具機器人回到玩具店，向櫃檯店員詢問能否更換。
-- imagePrompt: 固定媽媽和主角女孩拿著剛買到、拆開後發現損壞的玩具機器人回到玩具店，向櫃檯店員詢問能否更換。 Square 1:1. Refined transparent layered watercolor and fine colored-pencil linework. Complete L058 style-reference set and L115/L118/L119/L128 refined examples. Warm natural illumination, detailed coherent paper texture, clean compositions, anatomically clear hands. Family identity follows L154/L162/L163; S02 uses xiaoguang.webp; S05 also uses L467 brother scenes. No readable text, numerals or logos.
+- imageNotes: 主角女孩與固定媽媽帶著剛買的瑕疵玩具回店裡。兩個同款機器人仍在各自的新品托盤裡，瑕疵品出廠就少裝一隻眼睛，店員打開另一盒完好的新品當面比較。
+- imagePrompt: Square refined L058-style illustration, translucent layered watercolor and fine pencil throughout. Toy-store service counter, recurring mother and pink-clip bob-haired girl compare two identical red-and-blue robots in clean molded trays. One robot has a factory-missing eye, the just-opened replacement has both eyes. Keep the same pristine boxes and all arms attached. No readable text or numerals.
 
 ### L494-S04
 - text: 超商店員什麼都會！
@@ -2659,9 +2659,11 @@ L494「件」ㄐㄧㄢˋ。dependency-blocked-asset-complete。正式邊界 L492
 - spokenText: 袋子裡的糖果怎麼不見了
 - focusChar: 袋
 - displayLines: ["袋子裡的糖果","怎麼不見了？"]
-- imageNotes: 主角女孩打開原本裝糖果的空袋子，神情疑惑。固定哥哥坐在旁邊，身邊散落好幾張糖果包裝紙。
-- imagePrompt: 主角女孩打開原本裝糖果的空袋子，神情疑惑。固定哥哥坐在旁邊，身邊散落好幾張糖果包裝紙。 Square 1:1. Refined transparent layered watercolor and fine colored-pencil linework. Complete L058 style-reference set and L115/L118/L119/L128 refined examples. Warm natural illumination, detailed coherent paper texture, clean compositions, anatomically clear hands. Family identity follows L154/L162/L163; S02 uses xiaoguang.webp; S05 also uses L467 brother scenes. No readable text, numerals or logos.
+- imageNotes: 主角女孩在床邊打開空糖果袋，疑惑地看進袋裡。固定哥哥在旁，小狗待在床邊。少量糖果紙藏在床底，只讓讀者看見線索。
+- imagePrompt: Square fine pencil and transparent layered L058 watercolor. The recurring girl with pink clip peers into the empty bag, her recurring older brother nearby. One single bed to the right with a small pet dog by its leg and a few partly hidden wrappers underneath. Keep all other surfaces clear of wrappers. The clue is outside the girl’s gaze. No readable text or numerals.
 
-五張精緻水彩 WebP、十個獨立 M4A、九組 Han-only 字級對齊。全課資產 1334050 bytes。
+五張精緻水彩 WebP、十個獨立 M4A、九組 Han-only 字級對齊。全課資產 1304129 bytes。
 
 Browser QA at media commit `25b8401b68f2b8af04607b948e33d85a1d6f29e4`: five square WebPs decoded, all ten unique files loaded, and the isolated G02 prefix played to its 0.643 s end. App microphone and per-character highlighting were not exercised.
+
+Teacher-requested S03/S05 art replacement and S04 full re-recording. S04 focused listening confirmed 商 as ㄕㄤ, first tone, with the velar nasal /ŋ/. Speech and timing were checked on the final AAC; S04 timing around the short pause was adjusted against audio.
