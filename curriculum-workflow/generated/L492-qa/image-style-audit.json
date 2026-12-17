@@ -1,0 +1,47 @@
+{
+  "unit": "L492",
+  "imageGeneration": "Built-in imagegen",
+  "review": "Exported WebPs compared with L058, refined anchors, family and Xiaoyue cast",
+  "files": [
+    {
+      "id": "L492-S01",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "semantic": "PASS",
+      "notes": "Fixed girl and mother in kitchen. Empty jar and coin handoff clearly visible."
+    },
+    {
+      "id": "L492-S02",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "semantic": "PASS",
+      "notes": "Fixed father pushes cart beside the astonished girl in a fully stocked supermarket."
+    },
+    {
+      "id": "L492-S03",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "semantic": "PASS",
+      "notes": "Xiaoyue with moon clip overtakes the fixed girl on the track."
+    },
+    {
+      "id": "L492-S04",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "semantic": "PASS",
+      "notes": "Fixed girl examines a palm-sized coin purse with natural hands and forearms. A distinct round inset shows the same pouch lining, coins and one wrapped candy.",
+      "repair": {
+        "baselineRef": "4fa1aa3cb75926ee8ed4f700de7c403d38fd95f8",
+        "reason": "Purse, hands and forearms were oversized.",
+        "review": "Final WebP compared with prior version, refined cast anchors and L058 style. Natural proportions and distinct circle close-up checked."
+      }
+    },
+    {
+      "id": "L492-S05",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "semantic": "PASS",
+      "notes": "Girl eats chips on bed with crumbs on sheet as her mother reminds her."
+    }
+  ]
+}

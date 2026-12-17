@@ -1,0 +1,50 @@
+{
+  "unit": "L492",
+  "packageStatus": "dependency-blocked-asset-complete",
+  "productionBase": {
+    "ref": "253581637698efcb007acdda33bb46d0242f220f",
+    "latestLesson": "L487",
+    "learnedCharCount": 491,
+    "latestReview": "R060"
+  },
+  "assetCount": {
+    "images": 5,
+    "audio": 10
+  },
+  "mediaBytes": 1478326,
+  "allowedCharacters": 496,
+  "coverage": {
+    "超": 3,
+    "商": 2,
+    "糖": 2,
+    "零": 2,
+    "品": 1,
+    "食": 1
+  },
+  "stage4": "PASS",
+  "timings": "PASS",
+  "ffmpegDecode": "PASS",
+  "releaseBlockers": [
+    "L488",
+    "L489",
+    "L490",
+    "L491"
+  ],
+  "playbackQA": {
+    "status": "PASS",
+    "previewRef": "537a59c7d3a9947ee435cf24fb3b535695a3f2f9",
+    "scope": "Fixed GitHub Pages review preview",
+    "result": "All 11 playback controls reached ended with no media error. All 5 images loaded at 1024×1024.",
+    "limitations": "Preview playback and file-level charTimings verified. In-app live highlighting, G02 microphone and subjective listening were not exercised."
+  },
+  "imageRepair": {
+    "id": "L492-S04",
+    "file": "public/assets/lessons/L492/images/L492-S04.webp",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 185348,
+    "styleLock": "PASS",
+    "cast": "PASS",
+    "composition": "PASS"
+  }
+}
