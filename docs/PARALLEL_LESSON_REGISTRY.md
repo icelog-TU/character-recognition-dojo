@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L496 | 較 | claimed | Production E | codex/l496-complete-package | R061, R062 (Release only) | — | curriculum-workflow/lesson-requests/L496.json; curriculum-workflow/generated/L496-generation-packet.md; curriculum-workflow/drafts/L496-draft.json | public/assets/lessons/L496/ | Teacher-approved normal five-sentence lesson. |
 
 ## Status Values
 
