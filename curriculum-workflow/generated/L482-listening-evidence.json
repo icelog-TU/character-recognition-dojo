@@ -1,0 +1,82 @@
+[
+  {
+    "file": "L482-G02-prefix.m4a",
+    "sha256": "be97cd73ff7d1a95b46789c49e74a9b14f3b97cb7026b973d82f4aa8630fdfa0",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Listen carefully to this Taiwan Mandarin learning recording. Return concise JSON with: transcript in Traditional Chinese; pronunciation observations including any wrong consonant, vowel, tone, Mainland-accent drift, or wrong reading of 味、興、趣、聊、無、緣 when present; whether every syllable and the final syllable are complete; clipped syllables; unnatural pauses; confidence. Report only what is actually heard. No expected sentence is supplied.",
+    "result": "{\"transcript\": \"這兩種水果的\", \"pronunciation_observations\": \"聲調與發音自然，無明顯大陸口音或錯讀\", \"syllables_complete\": true, \"final_syllable_complete\": true, \"clipped_syllables\": [], \"unnatural_pauses\": [], \"confidence\": 0.85}"
+  },
+  {
+    "file": "L482-G02-suffix.m4a",
+    "sha256": "97359b755f11934b5f7242b2d935ebdd4f141d0279b1abcf650e19f43569d709",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Listen carefully to this Taiwan Mandarin learning recording. Return concise JSON with: transcript in Traditional Chinese; pronunciation observations including any wrong consonant, vowel, tone, Mainland-accent drift, or wrong reading of 味、興、趣、聊、無、緣 when present; whether every syllable and the final syllable are complete; clipped syllables; unnatural pauses; confidence. Report only what is actually heard. No expected sentence is supplied.",
+    "result": "I'm sorry, but I can't identify speakers, even from a voice recording. If you have a recording for transcript and pronunciation analysis, please share it and I'll help with that."
+  },
+  {
+    "file": "L482-G05-wrong-one.m4a",
+    "sha256": "cb8374943e5271dd6ed30bfdbf65f5b4742e0e01ce7dd5a80bfcb874b127e3ed",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Listen carefully to this Taiwan Mandarin learning recording. Return concise JSON with: transcript in Traditional Chinese; pronunciation observations including any wrong consonant, vowel, tone, Mainland-accent drift, or wrong reading of 味、興、趣、聊、無、緣 when present; whether every syllable and the final syllable are complete; clipped syllables; unnatural pauses; confidence. Report only what is actually heard. No expected sentence is supplied.",
+    "result": "{\"transcript\": \"客廳不會無緣無故有怪味\", \"pronunciation_observations\": [], \"all_syllables_complete\": true, \"final_syllable_complete\": true, \"clipped_syllables\": [], \"unnatural_pauses\": false, \"confidence\": 0.95}"
+  },
+  {
+    "file": "L482-G05-wrong-two.m4a",
+    "sha256": "9dcde16c716f6ca3df5ec7dcaa26a9e5bbdb67bd6fc6efa5bf8b18acbbb98c5b",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Listen carefully to this Taiwan Mandarin learning recording. Return concise JSON with: transcript in Traditional Chinese; pronunciation observations including any wrong consonant, vowel, tone, Mainland-accent drift, or wrong reading of 味、興、趣、聊、無、緣 when present; whether every syllable and the final syllable are complete; clipped syllables; unnatural pauses; confidence. Report only what is actually heard. No expected sentence is supplied.",
+    "result": "{\n  \"transcript\": \"房間不會無緣無故有怪聲\",\n  \"pronunciation_observations\": \"整體發音清晰，'無緣無故'的'緣'和'無'聲調正確，無明顯大陸口音。語句自然，聲母韻母無明顯錯誤。\",\n  \"every_syllable_complete\": true,\n  \"final_syllable_complete\": true,\n  \"clipped_syllables\": [],\n  \"unnatural_pauses\": false,\n  \"confidence\": 0.98\n}"
+  },
+  {
+    "file": "L482-S01.m4a",
+    "sha256": "8b3ce24908899febccb994c78624d8c90aa6ad8f44bd1acc4df335f2133528b4",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Listen carefully to this Taiwan Mandarin learning recording. Return concise JSON with: transcript in Traditional Chinese; pronunciation observations including any wrong consonant, vowel, tone, Mainland-accent drift, or wrong reading of 味、興、趣、聊、無、緣 when present; whether every syllable and the final syllable are complete; clipped syllables; unnatural pauses; confidence. Report only what is actually heard. No expected sentence is supplied.",
+    "result": "{\"transcript\": \"這兩種水果的味道很像\", \"pronunciation_observations\": \"Consonants, vowels, and tones sound accurate with a standard Taiwan Mandarin accent. The character 味 is correctly pronounced with a falling tone. No Mainland-accent drift or wrong readings detected.\", \"every_syllable_complete\": true, \"final_syllable_complete\": true, \"clipped_syllables\": [], \"unnatural_pauses\": false, \"confidence\": 0.90}"
+  },
+  {
+    "file": "L482-S02.m4a",
+    "sha256": "a07117b86bc72261fad69f3c9118f1aaa6da9b674774de817ce239602d82f075",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Listen carefully to this Taiwan Mandarin learning recording. Return concise JSON with: transcript in Traditional Chinese; pronunciation observations including any wrong consonant, vowel, tone, Mainland-accent drift, or wrong reading of 味、興、趣、聊、無、緣 when present; whether every syllable and the final syllable are complete; clipped syllables; unnatural pauses; confidence. Report only what is actually heard. No expected sentence is supplied.",
+    "result": "{\n  \"transcript\": \"學校要辦趣味運動會\",\n  \"pronunciation_observations\": {\n    \"wrong_consonant\": false,\n    \"wrong_vowel\": false,\n    \"wrong_tone\": false,\n    \"mainland_accent_drift\": false,\n    \"wrong_reading\": []\n  },\n  \"every_syllable_complete\": true,\n  \"final_syllable_complete\": true,\n  \"clipped_syllables\": [],\n  \"unnatural_pauses\": [],\n  \"confidence\": 0.97\n}"
+  },
+  {
+    "file": "L482-S03.m4a",
+    "sha256": "8a2c1f7a557970cfabc34bedb82be4a3e8f34d16478295ff8087592465804793",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Listen carefully to this Taiwan Mandarin learning recording. Return concise JSON with: transcript in Traditional Chinese; pronunciation observations including any wrong consonant, vowel, tone, Mainland-accent drift, or wrong reading of 味、興、趣、聊、無、緣 when present; whether every syllable and the final syllable are complete; clipped syllables; unnatural pauses; confidence. Report only what is actually heard. No expected sentence is supplied.",
+    "result": "{\"transcript\": \"一聊到棒球，他就來了興趣\", \"pronunciation_observations\": [], \"all_syllables_complete\": true, \"final_syllable_complete\": true, \"clipped_syllables\": [], \"unnatural_pauses\": false, \"confidence\": 0.94}"
+  },
+  {
+    "file": "L482-S04.m4a",
+    "sha256": "7d8b45f9ac9ba387daa4ff2ab82a86daa7f9a519f9017f4c3af85dcad58e11a8",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Listen carefully to this Taiwan Mandarin learning recording. Return concise JSON with: transcript in Traditional Chinese; pronunciation observations including any wrong consonant, vowel, tone, Mainland-accent drift, or wrong reading of 味、興、趣、聊、無、緣 when present; whether every syllable and the final syllable are complete; clipped syllables; unnatural pauses; confidence. Report only what is actually heard. No expected sentence is supplied.",
+    "result": "{\"transcript\": \"爸爸和老朋友聊得很高興\", \"pronunciation_observations\": [], \"every_syllable_complete\": true, \"final_syllable_complete\": true, \"clipped_syllables\": [], \"unnatural_pauses\": false, \"confidence\": 0.83}"
+  },
+  {
+    "file": "L482-S05.m4a",
+    "sha256": "07d93057a07034683474abe30a1fb68eea198fb98c36a1fd59f34e5ecbc0243f",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Listen carefully to this Taiwan Mandarin learning recording. Return concise JSON with: transcript in Traditional Chinese; pronunciation observations including any wrong consonant, vowel, tone, Mainland-accent drift, or wrong reading of 味、興、趣、聊、無、緣 when present; whether every syllable and the final syllable are complete; clipped syllables; unnatural pauses; confidence. Report only what is actually heard. No expected sentence is supplied.",
+    "result": "{\"transcript\": \"房間不會無緣無故有怪味\", \"pronunciation_observations\": [\"No apparent errors in consonants or vowels.\", \"Tone patterns are consistent with Taiwan Mandarin.\", \"Character 無, 緣, 味 are pronounced correctly.\"], \"complete_syllables\": true, \"final_syllable_complete\": true, \"clipped_syllables\": [], \"unnatural_pauses\": [], \"confidence\": 0.94}"
+  },
+  {
+    "file": "char-u5473.m4a",
+    "sha256": "caa26b41336604e130ed21a9097cdedb162a03bed47006205272172d21df83d9",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Listen carefully to this Taiwan Mandarin learning recording. Return concise JSON with: transcript in Traditional Chinese; pronunciation observations including any wrong consonant, vowel, tone, Mainland-accent drift, or wrong reading of 味、興、趣、聊、無、緣 when present; whether every syllable and the final syllable are complete; clipped syllables; unnatural pauses; confidence. Report only what is actually heard. No expected sentence is supplied.",
+    "result": "{\"transcript\": \"味\", \"pronunciation_observations\": [], \"every_syllable_complete\": true, \"final_syllable_complete\": true, \"clipped_syllables\": [], \"unnatural_pauses\": false, \"confidence\": 0.95}"
+  }
+]

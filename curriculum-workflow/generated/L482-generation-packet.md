@@ -2566,3 +2566,13 @@ AI 必須把這份課程序列視為鎖定邊界。
 - 圖片提示不可要求文字、字母或數字。
 - 音訊要像完整句子一樣自然朗讀。
 - 正式發布前必須有字級 timing metadata。
+
+## Production asset record
+
+- Package status: `dependency-blocked-asset-complete` (L481 is not yet in `origin/main`).
+- Images: five inspected 1024×1024 refined watercolor WebPs under `public/assets/lessons/L482/images/`.
+- Audio: ten independently generated mono AAC M4As under `public/assets/lessons/L482/audio/`.
+- Timing: five sentence tracks, both G02 fragments and both G05 wrong choices aligned at Han-character level.
+- Evidence: `L482-image-provenance.json`, `L482-listening-evidence.json`, `L482-short-audio-audit.json`, `L482-focused-pronunciation.json`, `L482-timing-audit.json`, and `L482-asset-audit.json`.
+- Local lesson-only asset audit: PASS with no failures.
+- Release note: Production package only; Release must wait for L481 and re-check the allowed-character boundary before integration.
