@@ -1,7 +1,8 @@
 {
   "source": "Whisper words on final AAC clips. Han-only timing indices.",
   "notes": [
-    "Boundaries around pauses and the last syllable checked against audible sound energy; corrected overly short or overlapping ASR timings. Only silent tails shortened on the full original takes."
+    "Boundaries around pauses and the last syllable checked against audible sound energy; corrected overly short or overlapping ASR timings. Only silent tails shortened on the full original takes.",
+    "S02, S05 and G02 prefix have replacement audio. Whisper timing checked against waveform and silence boundaries; G02 repaired a collapsed 關 span."
   ],
   "records": [
     {
@@ -66,7 +67,7 @@
       "id": "L498-S02",
       "spokenText": "爸爸在午睡關門輕一點",
       "src": "/assets/lessons/L498/audio/L498-S02.m4a",
-      "durationMs": 3785,
+      "durationMs": 3506,
       "charTimings": [
         {
           "charIndex": 0,
@@ -76,47 +77,47 @@
         {
           "charIndex": 1,
           "startMs": 210,
-          "endMs": 420
+          "endMs": 460
         },
         {
           "charIndex": 2,
-          "startMs": 420,
-          "endMs": 880
+          "startMs": 460,
+          "endMs": 960
         },
         {
           "charIndex": 3,
-          "startMs": 880,
-          "endMs": 1220
+          "startMs": 960,
+          "endMs": 1260
         },
         {
           "charIndex": 4,
-          "startMs": 1220,
-          "endMs": 1540
+          "startMs": 1260,
+          "endMs": 1517
         },
         {
           "charIndex": 5,
-          "startMs": 2063,
-          "endMs": 2420
+          "startMs": 1909,
+          "endMs": 2240
         },
         {
           "charIndex": 6,
-          "startMs": 2420,
-          "endMs": 2680
+          "startMs": 2240,
+          "endMs": 2460
         },
         {
           "charIndex": 7,
-          "startMs": 2680,
-          "endMs": 3140
+          "startMs": 2460,
+          "endMs": 2890
         },
         {
           "charIndex": 8,
-          "startMs": 3140,
-          "endMs": 3320
+          "startMs": 2890,
+          "endMs": 3180
         },
         {
           "charIndex": 9,
-          "startMs": 3320,
-          "endMs": 3582
+          "startMs": 3180,
+          "endMs": 3289
         }
       ]
     },
@@ -245,16 +246,16 @@
       "id": "L498-S05",
       "spokenText": "袋子裡的糖你挑一顆吧",
       "src": "/assets/lessons/L498/audio/L498-S05.m4a",
-      "durationMs": 3436,
+      "durationMs": 3158,
       "charTimings": [
         {
           "charIndex": 0,
           "startMs": 0,
-          "endMs": 340
+          "endMs": 180
         },
         {
           "charIndex": 1,
-          "startMs": 340,
+          "startMs": 180,
           "endMs": 500
         },
         {
@@ -265,79 +266,79 @@
         {
           "charIndex": 3,
           "startMs": 720,
-          "endMs": 900
+          "endMs": 920
         },
         {
           "charIndex": 4,
-          "startMs": 900,
-          "endMs": 1260
+          "startMs": 920,
+          "endMs": 1320
         },
         {
           "charIndex": 5,
-          "startMs": 1940,
-          "endMs": 2240
+          "startMs": 1756,
+          "endMs": 2100
         },
         {
           "charIndex": 6,
-          "startMs": 2240,
-          "endMs": 2460
+          "startMs": 2100,
+          "endMs": 2240
         },
         {
           "charIndex": 7,
-          "startMs": 2460,
-          "endMs": 2760
+          "startMs": 2240,
+          "endMs": 2440
         },
         {
           "charIndex": 8,
-          "startMs": 2760,
-          "endMs": 2960
+          "startMs": 2490,
+          "endMs": 2680
         },
         {
           "charIndex": 9,
-          "startMs": 2960,
-          "endMs": 3254
+          "startMs": 2680,
+          "endMs": 2948
         }
       ]
     },
     {
       "id": "L498-G02-prefix",
       "src": "/assets/lessons/L498/audio/L498-G02-prefix.m4a",
-      "durationMs": 3181,
+      "durationMs": 2833,
       "charTimings": [
         {
           "charIndex": 0,
           "startMs": 0,
-          "endMs": 250
+          "endMs": 190
         },
         {
           "charIndex": 1,
-          "startMs": 250,
-          "endMs": 500
+          "startMs": 190,
+          "endMs": 380
         },
         {
           "charIndex": 2,
-          "startMs": 500,
-          "endMs": 1040
+          "startMs": 380,
+          "endMs": 820
         },
         {
           "charIndex": 3,
-          "startMs": 1040,
-          "endMs": 1380
+          "startMs": 820,
+          "endMs": 1140
         },
         {
           "charIndex": 4,
-          "startMs": 1380,
-          "endMs": 1710
+          "startMs": 1140,
+          "endMs": 1402
         },
         {
           "charIndex": 5,
-          "startMs": 2270,
-          "endMs": 2640
+          "startMs": 1975,
+          "endMs": 2260
         },
         {
           "charIndex": 6,
-          "startMs": 2640,
-          "endMs": 2976
+          "startMs": 2260,
+          "endMs": 2618
         }
       ],
       "spokenText": "爸爸在午睡關門"

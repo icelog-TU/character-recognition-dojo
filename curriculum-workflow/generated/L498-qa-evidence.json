@@ -20,8 +20,8 @@
       "id": "L498-S03",
       "styleLock": "PASS",
       "cast": "PASS",
-      "scene": "相簿照片中可見年輕媽媽跳舞",
-      "bytes": 172580
+      "scene": "媽媽和女孩看平攤在茶几上的相簿。左右頁等大、中央裝訂線清楚，右頁照片呈現年輕媽媽跳舞。",
+      "bytes": 186460
     },
     {
       "id": "L498-S04",
@@ -59,16 +59,16 @@
       },
       {
         "file": "L498-G02-prefix.m4a",
-        "durationMs": 3181,
+        "durationMs": 2833,
         "loudness": {
           "max": -2,
-          "mean": -18
+          "mean": -18.4
         },
         "listening": {
           "file": "L498-G02-prefix.m4a",
-          "sha256": "0af96be36ee1a216689b337207e1fdf06ec5858611361bd88c7fda25c1062a5e",
+          "sha256": "688038eb1db98b04584baeb3a7058890d25d42190865fe5bc99a0d40416df017",
           "model": "gpt-audio-1.5",
-          "result": "{\"transcript\": \"爸爸在午睡，關門\", \"pinyin\": \"bà ba zài wǔ shuì, guān mén\", \"omitted_repeated_syllables\": null, \"beginning_complete\": true, \"ending_complete\": true}"
+          "result": "JSON:\n{\"transcript\":\"爸爸在午睡，關門。\",\"pinyin\":\"bà ba zài wǔ shuì, guān mén.\",\"omissions_repetitions\":\"The kinship term 爸爸 is repeated as in standard usage, no omissions.\",\"completeness\":\"The beginning and ending appear complete.\",\"pitch_details\":{\"爸爸_first_syllable\":\"The first syllable 'bà' was heard with a low falling pitch, consistent with a fourth tone.\",\"一_before_measure_word\":\"There was no occurrence of 一 before a measure word in the audio.\"},\"vowel_tone_accuracy\":\"All vowels and tones matched standard pronunciation.\"}"
         }
       },
       {
@@ -129,16 +129,16 @@
       },
       {
         "file": "L498-S02.m4a",
-        "durationMs": 3785,
+        "durationMs": 3506,
         "loudness": {
-          "max": -2,
-          "mean": -18.5
+          "max": -2.5,
+          "mean": -18.2
         },
         "listening": {
           "file": "L498-S02.m4a",
-          "sha256": "b2e22325f37284d2392b1f586a46a9ced63e4d5bf367ab612532c595ddc8eade",
+          "sha256": "b37d31dfbc7bb8611660a5112185d87add69c7558742d288752432252682adf9",
           "model": "gpt-audio-1.5",
-          "result": "{\"transcript\":\"爸爸在午睡，關門輕一點。\",\"pinyin_tone\":\"bàba zài wǔ shuì, guān mén qīng yī diǎn.\",\"omissions_repetitions\":\"none\",\"completeness\":{\"beginning\":\"complete\",\"ending\":\"complete\"}}"
+          "result": "{\"transcript\":\"爸爸在午睡，關門輕一點。\",\"pinyin\":\"bà ba zài wǔ shuì, guān mén qīng yī diǎn.\",\"omissions\":\"No omitted or repeated syllables.\",\"completeness\":\"The beginning and ending are complete.\",\"pitch_description\":{\"kinship_term_first_syllable\":\"The first syllable of 爸爸 (爸) is heard with a falling pitch, consistent with a fourth tone.\",\"yi_before_measure_word\":\"The 一 before 點 is pronounced with a high level pitch, consistent with a first tone.\"}}"
         }
       },
       {
@@ -171,23 +171,54 @@
       },
       {
         "file": "L498-S05.m4a",
-        "durationMs": 3436,
+        "durationMs": 3158,
         "loudness": {
-          "max": -2,
-          "mean": -18.1
+          "max": -2.1,
+          "mean": -17.8
         },
         "listening": {
           "file": "L498-S05.m4a",
-          "sha256": "3e30fb88426d76ce7012bc1134e63e203f80ddb373ac6ffe35f173fe7a750c00",
+          "sha256": "7ad6b58075bd8673cd290e2a406b8cff9e899d706bb7d29f8bf55184d59f9699",
           "model": "gpt-audio-1.5",
-          "result": "{\"transcript\": \"袋子裡的糖你挑一顆吧\", \"pinyin\": \"dài zi lǐ de táng nǐ tiāo yī kē ba\", \"omissions_repetitions\": null, \"beginning_complete\": true, \"ending_complete\": true}"
+          "result": "{\"transcript\": \"袋子裡的糖，你挑一顆吧\", \"pinyin\": \"dai4 zi li3 de tang2, ni3 tiao1 yi0 ke1 ba0\", \"omissions\": [], \"repetitions\": [], \"beginning_complete\": true, \"ending_complete\": true, \"pitch_direction_first_kinship\": null, \"pitch_direction_yi\": \"neutral before measure word\"}"
         }
       }
     ],
-    "g05MeanSpreadDb": 0.2,
+    "g05MeanSpreadDb": 0.4,
     "method": "Independent AI acoustic QA on final decoded audio. Human listening not claimed.",
-    "s02PauseMs": 522,
-    "teachPrefixPauseMs": 560
+    "s02PauseMs": 392,
+    "teachPrefixPauseMs": 573,
+    "targetedRepair": {
+      "scope": [
+        "S02",
+        "S05",
+        "G02 prefix"
+      ],
+      "note": "Full original utterances independently regenerated. On final S05 the full-clip AI tone label differed from the candidate review; the measured vowel window shows a clear high-to-low fall on 一. S02 and G02 agree on first 爸 falling. S02 一 likewise falls in the voiced segment.",
+      "targetPitchHz": {
+        "S02_firstBa": [
+          286,
+          267,
+          239,
+          219,
+          199
+        ],
+        "S05_yi": [
+          225,
+          219,
+          195,
+          170,
+          151
+        ],
+        "G02_firstBa": [
+          172,
+          167,
+          160,
+          152,
+          134
+        ]
+      }
+    }
   },
   "browserQA": {
     "scope": "Local Chrome media harness at 390 px. All five images decoded, and all ten audio files played to ended. Child app highlighting, human listening and microphone interaction were not exercised.",
@@ -232,7 +263,7 @@
       },
       {
         "src": "audio/L498-G02-prefix.m4a",
-        "duration": 3.180998,
+        "duration": 2.832993,
         "ended": true
       },
       {
@@ -257,7 +288,7 @@
       },
       {
         "src": "audio/L498-S02.m4a",
-        "duration": 3.785011,
+        "duration": 3.506009,
         "ended": true
       },
       {
@@ -272,9 +303,14 @@
       },
       {
         "src": "audio/L498-S05.m4a",
-        "duration": 3.436009,
+        "duration": 3.158005,
         "ended": true
       }
     ]
+  },
+  "targetedImageRepair": {
+    "id": "L498-S03",
+    "originalIssue": "相簿左右頁大小不一致。",
+    "inspection": "與 L058 畫風、L154／L162 固定角色參考比對，確認成品 WebP 為 1024×1024。逐張檢查兩頁外緣、中央裝訂、頁面透視及照片內容。"
   }
 }
