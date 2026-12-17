@@ -1,0 +1,61 @@
+{
+  "unit": "R061",
+  "method": "AI auditory analysis of decoded final M4A; not human listening; no expected transcript supplied",
+  "documentation": "https://developers.openai.com/api/docs/guides/audio-chat-completions",
+  "results": [
+    {
+      "id": "R061-S01",
+      "sha256": "235d9d3074d0302088ec55767672762228b8f609eae3a7508aca6c4fb77441f0",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\": \"雙手各運一顆球是他的結合\", \"heardPronunciation\": \"ㄕㄨㄤ ㄕㄡˇ ㄍㄜˋ ㄩㄣˋ ㄧ ㄎㄜ ㄑㄧㄡˊ ㄕˋ ㄊㄚ ㄉㄜ˙ ㄐㄧㄝˊ ㄏㄜˊ\", \"uncertainty\": \"low\"}"
+    },
+    {
+      "id": "R061-S02",
+      "sha256": "8c80fa2e09a97295f8488f350ad409cb4da3b97929f940fa13be70fb23b9ebc5",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\":\"具體的答案應該在下一頁\",\"heardPronunciation\":\"ㄐㄩˋ ㄊㄧˇ ˙ㄉㄜ˙ ㄉㄚˊ ㄢˋ ㄧㄥ ㄍㄞ ㄗㄞˋ ㄒㄧㄚˋ ㄧˋ ㄧㄝˋ\",\"uncertainty\":\"No omissions or repetitions detected.\"}"
+    },
+    {
+      "id": "R061-S03",
+      "sha256": "5c462c3958d4bf8081eb3d5fb20f12e83eacf5d6ab57ebf58dd4ec7bc5ad6c76",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\": \"用手擦眼睛，反而更髒了\", \"heardPronunciation\": \"ㄩㄥˋ ㄕㄡˇ ㄘㄚ ㄧㄢˇ ㄐㄧㄥ ， ㄈㄢˇ ㄦˊ ㄍㄥˋ ㄗㄤ ㄌㄜ˙\", \"uncertainty\": \"low\"}"
+    },
+    {
+      "id": "R061-S04",
+      "sha256": "85fa4a4036e0f6588ede419ef3b5c9cf8359bf6f8c7eba96cfd4a5587fdecd64",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\":\"我們真有緣，又是同一組\",\"heardPronunciation\":\"ㄨㄛˇ ㄇㄣ˙ ㄓㄣ ㄧㄡˇ ㄩㄢˊ ， ㄧㄡˋ ㄕˋ ㄊㄨㄥˊ ㄧ ㄗㄨˇ\",\"uncertainty\":\"low\"}"
+    },
+    {
+      "id": "R061-S05",
+      "sha256": "c180a8d2ff245af40eb905172228c60014b36c562dacd2bee051626d3f6a58c0",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\":\"這個故事又長又無聊\",\"heardPronunciation\":\"ㄓㄜˋ ㄍㄜ˙ ㄍㄨˋ ㄕˋ ㄧㄡˋ ㄔㄤˊ ㄧㄡˋ ㄨˊ ㄌㄧㄠˊ\",\"uncertainty\":\"No omissions or repetitions detected.\"}"
+    },
+    {
+      "id": "R061-G02-prefix",
+      "sha256": "6dec98051f277232b39a857d5bc63c57ea6c41bf88a9a2d110766693b9326eca",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\":\"這題的答案\",\"heardPronunciation\":\"ㄓㄜˋ ㄊㄧˊ ㄉㄜ˙ ㄉㄚˊ ㄢˋ\",\"uncertainty\":\"certain\"}"
+    },
+    {
+      "id": "R061-G02-suffix",
+      "sha256": "cbe59ad018a86bc414a5283b1165cde8dc45cd8268ef6b96897ff003902301f7",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\": \"應該在下頁\", \"heardPronunciation\": \"ㄧㄥˋ ㄍㄞ ㄗㄞˋ ㄒㄧㄚˋ ㄧㄝˋ\", \"uncertainty\": 0.15}"
+    },
+    {
+      "id": "R061-G05-wrong-one",
+      "sha256": "88e7a5183aabc6ee8942c64008379b06114d80c02f2ba8382f1b0402ba478da1",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\":\"這個故事又長又有趣\",\"heardPronunciation\":\"ㄓㄜˋ ㄍㄜ˙ ㄍㄨˋ ˙ㄕˋ ㄧㄡˋ ㄔㄤˊ ㄧㄡˋ ㄧㄡˇ ㄑㄩˋ\",\"uncertainty\":\"low\"}"
+    },
+    {
+      "id": "R061-G05-wrong-two",
+      "sha256": "8b8acb23253d1fe60654efca64d426656394c7609118f4b6fbcfc9b0ac02bcf2",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\":\"這個故事又長又好笑\",\"heardPronunciation\":\"ㄓㄜˋ ㄍㄜ˙ ㄍㄨˋ ㄕˋ ㄧㄡˋ ㄔㄤˊ ㄧㄡˋ ㄏㄠˇ ㄒㄧㄠˋ\",\"uncertainty\":\"no omissions or repetitions detected\"}"
+    }
+  ]
+}

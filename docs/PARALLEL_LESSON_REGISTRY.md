@@ -16,8 +16,8 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| R061 | review module; pair R061/R062 | claimed | Production D | codex/r061-r062-complete-package | L495; milestone after L495 | 顆 | curriculum-workflow/review-requests/R061.json; curriculum-workflow/generated/R061-generation-packet.md; curriculum-workflow/drafts/R061-draft.json | public/assets/reviews/R061/ | Teacher-approved pair, base 0a263c69. |
-| R062 | review module; pair R061/R062 | claimed | Production D | codex/r061-r062-complete-package | L494, L495; milestone after L495 | 件、顆 | curriculum-workflow/review-requests/R062.json; curriculum-workflow/generated/R062-generation-packet.md; curriculum-workflow/drafts/R062-draft.json | public/assets/reviews/R062/ | Teacher-approved pair, base 0a263c69. |
+| R061 | review module; pair R061/R062 | asset-complete-package | Production D | codex/r061-r062-complete-package | milestone after L495 (integrated) | none | curriculum-workflow/review-requests/R061.json; curriculum-workflow/generated/R061-generation-packet.md; curriculum-workflow/drafts/R061-draft.json | public/assets/reviews/R061/ | Teacher-approved pair, assets prepared and checked against 3b2117d4. |
+| R062 | review module; pair R061/R062 | asset-complete-package | Production D | codex/r061-r062-complete-package | milestone after L495 (integrated) | none | curriculum-workflow/review-requests/R062.json; curriculum-workflow/generated/R062-generation-packet.md; curriculum-workflow/drafts/R062-draft.json | public/assets/reviews/R062/ | Teacher-approved pair, assets prepared and checked against 3b2117d4. |
 
 ## Status Values
 
