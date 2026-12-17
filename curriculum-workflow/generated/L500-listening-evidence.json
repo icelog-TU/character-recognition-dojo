@@ -17,11 +17,11 @@
   },
   {
     "file": "L500-G02-suffix.m4a",
-    "sha256": "69f64c7bde879847d04ca34734118cb4e5855f6a92a1f4730aa15bc53d6e10e1",
+    "sha256": "60519442fec82189e62dd32690607f7128de9c9da86a945b9a9b2ba0da80f978",
     "model": "gpt-audio-1.5",
     "method": "AI listening, not human QA",
     "prompt": "Write every audible Mandarin syllable in pinyin with tone. Pay special attention to how many syllables come before māma, and how the consonants sound. Also return a Traditional Chinese transcript. Do not add context.",
-    "result": "{\"TraditionalTranscript\": \"前，媽媽輕輕親了我一下。\", \"Pinyin\": \"qián, māma qīng qīng qīn le wǒ yí xià.\"}"
+    "result": "{\"text\": \"qi\\u00e1n m\\u0101ma q\\u012bngq\\u012bng q\\u012bn le w\\u01d2 y\\u00ed xi\\u00e0.\\n\\n\\u524d\\u5abd\\u5abd\\u8f7b\\u8f7b\\u89aa\\u4e86\\u6211\\u4e00\\u4e0b\\u3002\"}"
   },
   {
     "file": "L500-G05-wrong-one.m4a",

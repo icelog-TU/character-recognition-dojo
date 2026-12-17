@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L500 | 覺 | asset-complete-package | Production C / parallel-c | codex/l500-complete-package | — | — | curriculum-workflow/lesson-requests/L500.json; curriculum-workflow/generated/L500-generation-packet.md; curriculum-workflow/drafts/L500-draft.json | public/assets/lessons/L500/ | Asset-complete package. Five WebPs, ten M4As, nine timed tracks. Dependencies L498 and L499 are merged at 74d6bb90. |
+| L500 | 覺 | asset-complete-package | Production C / parallel-c | codex/l500-complete-package | — | — | curriculum-workflow/lesson-requests/L500.json; curriculum-workflow/generated/L500-generation-packet.md; curriculum-workflow/drafts/L500-draft.json | public/assets/lessons/L500/ | Asset-complete package. Five WebPs, ten M4As, nine timed tracks. Dependencies L498 and L499 are merged at 74d6bb90. Teacher requested S03 bed positioning and G02 suffix repairs, and approved keeping the S04 arrows at 39c75402c8257593b6961d3444f32bcfc65c1a20. |
 
 ## Status Values
 

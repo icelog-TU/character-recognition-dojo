@@ -35,9 +35,9 @@ globalThis.fetch = async (...args) => {
       body.instructions = '台灣華語，只念一個音節 shuì，ㄕㄨㄟˋ，高起往下降，像睡覺的睡，只念一次。';
     }
     if (body.input === '前媽媽輕輕親了我一下') {
-      body.voice = 'shimmer';
-      body.input = '前，媽媽輕輕親了我一下。';
-      body.instructions = '台灣華語，錄製一句話的後半，從單一個前字起頭，直接接媽媽輕輕親了我一下。逐字朗讀一次，開頭不加別的音。';
+      body.voice = 'cedar';
+      body.input = '前媽媽輕輕親了我一下。';
+      body.instructions = '自然溫柔的臺灣華語，從前 qián 開始，連貫接著完整平順念媽媽輕輕親了我一下。輕輕 qīng qīng 緊接親 qīn，口齒分明，親了我一下穩定收尾。只念輸入一次，輕輕後不加地，不加任何字。';
     }
     if (body.input === '睡覺前媽媽輕輕親了我一下') body.input = '睡覺前，媽媽輕輕親了我一下。';
     if (body.input === '這顆球破了挑另一顆吧') body.input = '這顆球破了，挑另一顆吧！';
@@ -48,7 +48,7 @@ globalThis.fetch = async (...args) => {
   if (String(args[0]).includes('/audio/transcriptions')) {
     const form = args[1].body;
     if (form.get('file')?.name === 'L500-G02-prefix.m4a') form.set('prompt', '臺灣華語單字：睡。');
-    if (form.get('file')?.name === 'L500-G02-suffix.m4a') form.set('prompt', '片段：前，媽媽輕輕親了我一下。');
+    if (form.get('file')?.name === 'L500-G02-suffix.m4a') form.set('prompt', '開頭有一字「前」，接著媽媽輕輕親了我一下。');
   }
   const response = await fetchOriginal(...args);
   if (!String(args[0]).includes('/audio/transcriptions') || !response.ok) return response;
