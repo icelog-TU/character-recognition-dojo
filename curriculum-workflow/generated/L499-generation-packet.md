@@ -2694,4 +2694,4 @@ L499「另」ㄌㄧㄥˋ。dependency-blocked-asset-complete。課程邊界 L497
 
 五張精緻水彩 WebP、十個獨立 M4A、九組字級對齊。資產 1468608 bytes。
 
-Browser QA scope and decoded media evidence are recorded in the package and handoff. See L499-production-qa.json.
+Browser QA at media commit `7ebc83c4afb53300fda08215be12eed0dee54993`: all five 1024-square images decoded, all ten unique audio files loaded, and G02 prefix played to its 2.01 s ending. In-lesson highlighting and microphone recording were not exercised. See L499-production-qa.json for decoded media, timing and pronunciation evidence.
