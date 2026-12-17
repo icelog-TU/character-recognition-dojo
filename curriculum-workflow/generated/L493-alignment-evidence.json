@@ -1,0 +1,472 @@
+{
+  "source": "Whisper timestamps from the final normalized media",
+  "notes": [
+    "S01 replacement audio re-aligned with Whisper. Final 果 highlight ends at the measured tail of the complete spoken syllable.",
+    "G02 prefix ending benchmarked against measured vowel duration.",
+    "S05 split between 原 and 來 adjusted after ASR gave 原 20 ms."
+  ],
+  "records": [
+    {
+      "id": "L493-S01",
+      "spokenText": "我在超商買了一袋糖果",
+      "src": "/assets/lessons/L493/audio/L493-S01.m4a",
+      "durationMs": 3785,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 320
+        },
+        {
+          "charIndex": 1,
+          "startMs": 320,
+          "endMs": 640
+        },
+        {
+          "charIndex": 2,
+          "startMs": 640,
+          "endMs": 1100
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1100,
+          "endMs": 1380
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1380,
+          "endMs": 1920
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1920,
+          "endMs": 2140
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2140,
+          "endMs": 2420
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2420,
+          "endMs": 2640
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2640,
+          "endMs": 3160
+        },
+        {
+          "charIndex": 9,
+          "startMs": 3160,
+          "endMs": 3557
+        }
+      ]
+    },
+    {
+      "id": "L493-S02",
+      "spokenText": "口袋破了零錢都掉了",
+      "src": "/assets/lessons/L493/audio/L493-S02.m4a",
+      "durationMs": 4113,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 360
+        },
+        {
+          "charIndex": 1,
+          "startMs": 360,
+          "endMs": 840
+        },
+        {
+          "charIndex": 2,
+          "startMs": 840,
+          "endMs": 1180
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1180,
+          "endMs": 1820
+        },
+        {
+          "charIndex": 4,
+          "startMs": 2180,
+          "endMs": 2280
+        },
+        {
+          "charIndex": 5,
+          "startMs": 2280,
+          "endMs": 2500
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2500,
+          "endMs": 2880
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2880,
+          "endMs": 3080
+        },
+        {
+          "charIndex": 8,
+          "startMs": 3080,
+          "endMs": 3340
+        }
+      ]
+    },
+    {
+      "id": "L493-S03",
+      "spokenText": "超市有些商品可以試吃",
+      "src": "/assets/lessons/L493/audio/L493-S03.m4a",
+      "durationMs": 3801,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 400
+        },
+        {
+          "charIndex": 1,
+          "startMs": 400,
+          "endMs": 680
+        },
+        {
+          "charIndex": 2,
+          "startMs": 680,
+          "endMs": 1280
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1280,
+          "endMs": 1560
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1560,
+          "endMs": 1820
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1820,
+          "endMs": 2080
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2080,
+          "endMs": 2340
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2340,
+          "endMs": 2600
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2600,
+          "endMs": 2900
+        },
+        {
+          "charIndex": 9,
+          "startMs": 2900,
+          "endMs": 3120
+        }
+      ]
+    },
+    {
+      "id": "L493-S04",
+      "spokenText": "紅糖和白糖有什麼不同",
+      "src": "/assets/lessons/L493/audio/L493-S04.m4a",
+      "durationMs": 3373,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 380
+        },
+        {
+          "charIndex": 1,
+          "startMs": 380,
+          "endMs": 640
+        },
+        {
+          "charIndex": 2,
+          "startMs": 640,
+          "endMs": 1000
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1000,
+          "endMs": 1300
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1300,
+          "endMs": 1580
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1580,
+          "endMs": 2120
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2120,
+          "endMs": 2250
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2250,
+          "endMs": 2380
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2380,
+          "endMs": 2610
+        },
+        {
+          "charIndex": 9,
+          "startMs": 2610,
+          "endMs": 2840
+        }
+      ]
+    },
+    {
+      "id": "L493-S05",
+      "spokenText": "好冷原來睡袋破了個洞",
+      "src": "/assets/lessons/L493/audio/L493-S05.m4a",
+      "durationMs": 4799,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 580
+        },
+        {
+          "charIndex": 1,
+          "startMs": 580,
+          "endMs": 1000
+        },
+        {
+          "charIndex": 2,
+          "startMs": 1780,
+          "endMs": 1940
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1940,
+          "endMs": 2140
+        },
+        {
+          "charIndex": 4,
+          "startMs": 2140,
+          "endMs": 2500
+        },
+        {
+          "charIndex": 5,
+          "startMs": 2500,
+          "endMs": 2700
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2700,
+          "endMs": 3520
+        },
+        {
+          "charIndex": 7,
+          "startMs": 3520,
+          "endMs": 3680
+        },
+        {
+          "charIndex": 8,
+          "startMs": 3680,
+          "endMs": 3940
+        },
+        {
+          "charIndex": 9,
+          "startMs": 3940,
+          "endMs": 4200
+        }
+      ]
+    },
+    {
+      "id": "L493-G02-prefix",
+      "src": "/assets/lessons/L493/audio/L493-G02-prefix.m4a",
+      "durationMs": 2652,
+      "spokenText": "我在超商買了一",
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 210
+        },
+        {
+          "charIndex": 1,
+          "startMs": 210,
+          "endMs": 420
+        },
+        {
+          "charIndex": 2,
+          "startMs": 420,
+          "endMs": 900
+        },
+        {
+          "charIndex": 3,
+          "startMs": 900,
+          "endMs": 1140
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1140,
+          "endMs": 1720
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1720,
+          "endMs": 1960
+        },
+        {
+          "charIndex": 6,
+          "startMs": 1960,
+          "endMs": 2184
+        }
+      ]
+    },
+    {
+      "id": "L493-G02-suffix",
+      "src": "/assets/lessons/L493/audio/L493-G02-suffix.m4a",
+      "durationMs": 1602,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 640
+        },
+        {
+          "charIndex": 1,
+          "startMs": 640,
+          "endMs": 1040
+        }
+      ],
+      "spokenText": "糖果"
+    },
+    {
+      "id": "L493-G05-O2",
+      "src": "/assets/lessons/L493/audio/L493-G05-wrong-one.m4a",
+      "durationMs": 3278,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 380
+        },
+        {
+          "charIndex": 1,
+          "startMs": 380,
+          "endMs": 600
+        },
+        {
+          "charIndex": 2,
+          "startMs": 600,
+          "endMs": 880
+        },
+        {
+          "charIndex": 3,
+          "startMs": 880,
+          "endMs": 1140
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1140,
+          "endMs": 1320
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1320,
+          "endMs": 1600
+        },
+        {
+          "charIndex": 6,
+          "startMs": 1600,
+          "endMs": 1850
+        },
+        {
+          "charIndex": 7,
+          "startMs": 1850,
+          "endMs": 2100
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2100,
+          "endMs": 2340
+        },
+        {
+          "charIndex": 9,
+          "startMs": 2340,
+          "endMs": 2520
+        }
+      ],
+      "spokenText": "超市有些商品可以試用"
+    },
+    {
+      "id": "L493-G05-O3",
+      "src": "/assets/lessons/L493/audio/L493-G05-wrong-two.m4a",
+      "durationMs": 5137,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 420
+        },
+        {
+          "charIndex": 1,
+          "startMs": 420,
+          "endMs": 640
+        },
+        {
+          "charIndex": 2,
+          "startMs": 640,
+          "endMs": 920
+        },
+        {
+          "charIndex": 3,
+          "startMs": 920,
+          "endMs": 1160
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1160,
+          "endMs": 1440
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1440,
+          "endMs": 1700
+        },
+        {
+          "charIndex": 6,
+          "startMs": 1700,
+          "endMs": 2040
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2040,
+          "endMs": 2380
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2380,
+          "endMs": 2660
+        },
+        {
+          "charIndex": 9,
+          "startMs": 2660,
+          "endMs": 2840
+        }
+      ],
+      "spokenText": "超市有些商品可以試喝"
+    }
+  ]
+}

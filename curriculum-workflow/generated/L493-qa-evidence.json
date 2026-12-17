@@ -1,0 +1,299 @@
+{
+  "unit": "L493",
+  "packageStatus": "dependency-blocked-asset-complete",
+  "images": [
+    {
+      "id": "L493-S01",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "一整袋透明包裝糖果",
+      "bytes": 142402
+    },
+    {
+      "id": "L493-S02",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "哥哥低頭發現破口袋，兩枚硬幣平放在腳邊地板。",
+      "bytes": 116592
+    },
+    {
+      "id": "L493-S03",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "媽媽陪女孩試吃水果",
+      "bytes": 182130
+    },
+    {
+      "id": "L493-S04",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "兩碗透明玻璃容器內的紅糖與白糖",
+      "bytes": 172452
+    },
+    {
+      "id": "L493-S05",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "夜間帳篷裡女孩看向睡袋腳端破洞及襪腳",
+      "bytes": 156046
+    }
+  ],
+  "rejectedImages": [
+    "S02 and S05 initial images included other family members; selected versions keep the approved focal character."
+  ],
+  "audio": {
+    "metrics": [
+      {
+        "file": "char-u888b.m4a",
+        "durationMs": 1277,
+        "loudness": {
+          "max": -2,
+          "mean": -20.6
+        },
+        "listening": {
+          "file": "char-u888b-v1.m4a",
+          "sha256": "87b3dbc8448a543bb7977ddd0e4015b484dc64dd131ebb2d73fbe570ec4a4ee0",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"帶\",\"pinyin\":\"dài\",\"omissions\":null,\"repetitions\":null,\"beginning_complete\":true,\"ending_complete\":true}"
+        }
+      },
+      {
+        "file": "L493-S01.m4a",
+        "durationMs": 3785,
+        "loudness": {
+          "max": -3.6,
+          "mean": -17.5
+        },
+        "listening": {
+          "file": "L493-S01.m4a",
+          "sha256": "e018e6ca4277b805ee82e1274a4d4ade201b98c7790790b2a68ee06e2027411d",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"我在超商買了一袋糖果\",\"pinyin\":\"wǒ zài chāo shāng mǎi le yí dài táng guǒ\",\"omissions\":\"none\",\"repetitions\":\"none\",\"beginning_complete\":true,\"ending_complete\":true,\"last_syllable_pitch_shape\":\"low dipping then rising\",\"last_syllable_tone\":\"third\",\"tone_on_一\":\"second\"}"
+        }
+      },
+      {
+        "file": "L493-S02.m4a",
+        "durationMs": 4113,
+        "loudness": {
+          "max": -2.1,
+          "mean": -18.3
+        },
+        "listening": {
+          "file": "L493-S02.m4a",
+          "sha256": "10d6e420eceb8be73e2f1a6c85f1a575bfedcc08c4c7fa0ec3b5cdc9ec71da24",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\": \"口袋破了，零錢都掉了。\", \"pinyin\": \"kǒu dài pò le, líng qián dōu diào le.\", \"omissions_repetitions\": \"none\", \"beginning_complete\": true, \"ending_complete\": true}"
+        }
+      },
+      {
+        "file": "L493-S03.m4a",
+        "durationMs": 3801,
+        "loudness": {
+          "max": -2,
+          "mean": -18.1
+        },
+        "listening": {
+          "file": "L493-S03.m4a",
+          "sha256": "d368aa6f989d8d9e23333fd1a30136e82671e038ab2b9bdae5c6f7cec5852ab7",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"超市有些商品可以試吃\",\"pinyin\":\"chāo4 shì4 yǒu3 xiē1 shāng1 pǐn3 kě3 yǐ3 shì4 chī1\",\"omissions_or_repetitions\":\"none\",\"beginning_complete\":true,\"ending_complete\":true}"
+        }
+      },
+      {
+        "file": "L493-S04.m4a",
+        "durationMs": 3373,
+        "loudness": {
+          "max": -2.1,
+          "mean": -18.1
+        },
+        "listening": {
+          "file": "L493-S04.m4a",
+          "sha256": "8b12c15d8e204801881f152188da7069ba418287a490870f471f21c7e959a14a",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"紅糖和白糖有什麼不同？\",\"pinyin\":\"hóng2 táng2 hé2 bái2 táng2 yǒu3 shén2 me5 bù4 tóng2\",\"omissions_repetitions\":\"None\",\"audio_complete\":true}"
+        }
+      },
+      {
+        "file": "L493-S05.m4a",
+        "durationMs": 4799,
+        "loudness": {
+          "max": -2,
+          "mean": -16.8
+        },
+        "listening": {
+          "file": "L493-S05.m4a",
+          "sha256": "4666e2fde8986f7f2b35aff751fe64ac8e4dd652e8acd37f8a88dd17298ca539",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"好冷，原來睡袋破了個洞。\",\"pinyin\":\"hǎo3 lěng3, yuán2 lái2 shuì4 dài4 pò4 le5 gè5 dòng4.\",\"omissions_repetitions\":\"None\",\"beginning_complete\":true,\"ending_complete\":true}"
+        }
+      },
+      {
+        "file": "L493-G02-prefix.m4a",
+        "durationMs": 2652,
+        "loudness": {
+          "max": -2.5,
+          "mean": -18.5
+        },
+        "listening": {
+          "file": "L493-G02-prefix-v4.m4a",
+          "sha256": "7fe00ece74f4cf4f4088b0014fb03ee48358c821f3ebdd875541506f9772babb",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\": \"我在超商買了一\", \"pinyin\": \"wǒ zài chāo shāng mǎi le yī\", \"omissions_repetitions\": \"No omissions or repetitions detected.\", \"completeness\": \"The beginning seems complete, but the ending is incomplete, the speaker seems to be cut off after '一'.\"}"
+        }
+      },
+      {
+        "file": "L493-G02-suffix.m4a",
+        "durationMs": 1602,
+        "loudness": {
+          "max": -3.6,
+          "mean": -19
+        },
+        "listening": {
+          "file": "L493-G02-suffix.m4a",
+          "sha256": "b0638caa17924cedb26a056197174a4ed6160aa22462e31b339b6500f2edd631",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"糖果\",\"pinyin\":\"táng guǒ\",\"omissions_or_repetitions\":null,\"beginning_complete\":true,\"ending_complete\":true}"
+        }
+      },
+      {
+        "file": "L493-G05-wrong-one.m4a",
+        "durationMs": 3278,
+        "loudness": {
+          "max": -2,
+          "mean": -18.2
+        },
+        "listening": {
+          "file": "L493-G05-wrong-one.m4a",
+          "sha256": "8ec5fb5635ecba8a7c0b169ff45a36b21b1f4fb22e3ec34530721155be1f8e4f",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\": \"超市有些商品可以試用\", \"pinyin\": \"chāoshì yǒu xiē shāngpǐn kěyǐ shì yòng\", \"omissions_repetitions\": \"none\", \"beginning_complete\": true, \"ending_complete\": true}"
+        }
+      },
+      {
+        "file": "L493-G05-wrong-two.m4a",
+        "durationMs": 5137,
+        "loudness": {
+          "max": -4.7,
+          "mean": -20.2
+        },
+        "listening": {
+          "file": "L493-G05-wrong-two.m4a",
+          "sha256": "de20889df4aa77792ab4c4528b30c62840023a9531813d1a0f685601176d0425",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"超市有些商品可以試喝。\",\"pinyin\":\"chāo4 shì4 yǒu3 xiē1 shāng1 pǐn3 kě3 yǐ3 shì4 hē1\",\"omissions_or_repetitions\":\"none\",\"complete_beginning\":true,\"complete_ending\":true}"
+        }
+      }
+    ],
+    "g05MeanSpreadDb": 2.1,
+    "method": "Final media acoustic QA, no human listening claimed.",
+    "prefixFinalYi": {
+      "firstBlindResult": "ASR correctly recovered all seven syllables but labeled the final as yī.",
+      "measuredVoicedQuintileMedianHz": [
+        166,
+        185,
+        210,
+        230,
+        256
+      ],
+      "reading": "Rising yí, ready to connect to fourth-tone dài."
+    },
+    "s05PauseMs": 780,
+    "s01Repair": {
+      "teacherFinding": "句末「果」聽成二聲。",
+      "replacement": "完整重生；保留 yí dài，糖果末字 guǒ。僅縮短錄音末尾空白。",
+      "pitchTrajectoryHz": {
+        "early": 242,
+        "low": 116,
+        "late": 151
+      }
+    }
+  },
+  "browserQA": {
+    "scope": "Local Chrome at 390 px: media decoding and completed playback. Child app highlighting, human listening, and microphone interaction were not exercised.",
+    "viewport": 390,
+    "img": [
+      {
+        "src": "images/L493-S01.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L493-S02.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L493-S03.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L493-S04.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L493-S05.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      }
+    ],
+    "clips": [
+      {
+        "src": "audio/char-u888b.m4a",
+        "duration": 1.277007,
+        "ended": true
+      },
+      {
+        "src": "audio/L493-G02-prefix.m4a",
+        "duration": 2.651995,
+        "ended": true
+      },
+      {
+        "src": "audio/L493-G02-suffix.m4a",
+        "duration": 1.601995,
+        "ended": true
+      },
+      {
+        "src": "audio/L493-G05-wrong-one.m4a",
+        "duration": 3.278005,
+        "ended": true
+      },
+      {
+        "src": "audio/L493-G05-wrong-two.m4a",
+        "duration": 5.137007,
+        "ended": true
+      },
+      {
+        "src": "audio/L493-S01.m4a",
+        "duration": 3.785011,
+        "ended": true
+      },
+      {
+        "src": "audio/L493-S02.m4a",
+        "duration": 4.112993,
+        "ended": true
+      },
+      {
+        "src": "audio/L493-S03.m4a",
+        "duration": 3.800998,
+        "ended": true
+      },
+      {
+        "src": "audio/L493-S04.m4a",
+        "duration": 3.372993,
+        "ended": true
+      },
+      {
+        "src": "audio/L493-S05.m4a",
+        "duration": 4.799002,
+        "ended": true
+      }
+    ]
+  }
+}
