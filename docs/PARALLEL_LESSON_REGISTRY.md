@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L482 | 味 | ready-blocked-by-dependency | Production B | `codex/l482-complete-package` | L481 | 興 | `curriculum-workflow/lesson-requests/L482.json`; `curriculum-workflow/generated/L482-generation-packet.md`; `curriculum-workflow/drafts/L482-draft.json` | `public/assets/lessons/L482/` | Complete lesson-local package and QA evidence; waiting for L481 to enter main. Built from `origin/main` `7c230ca2`. |
+| L482 | 味 | ready-blocked-by-dependency | Package Rescue | `codex/l482-package-rescue` | L481 | 興 | `curriculum-workflow/lesson-requests/L482.json`; `curriculum-workflow/generated/L482-generation-packet.md`; `curriculum-workflow/drafts/L482-draft.json` | `public/assets/lessons/L482/` | Recompressed S01-S04 under 250 KiB and refreshed image hashes; waiting for L481 to enter main. Built from `origin/main` `7c230ca2`. |
 
 ## Status Values
 

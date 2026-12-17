@@ -8,7 +8,7 @@
       "format": "webp",
       "width": 1024,
       "height": 1024,
-      "bytes": 335688
+      "bytes": 246920
     },
     {
       "id": "L482-S02",
@@ -16,7 +16,7 @@
       "format": "webp",
       "width": 1024,
       "height": 1024,
-      "bytes": 383026
+      "bytes": 247214
     },
     {
       "id": "L482-S03",
@@ -24,7 +24,7 @@
       "format": "webp",
       "width": 1024,
       "height": 1024,
-      "bytes": 350026
+      "bytes": 246584
     },
     {
       "id": "L482-S04",
@@ -32,7 +32,7 @@
       "format": "webp",
       "width": 1024,
       "height": 1024,
-      "bytes": 357044
+      "bytes": 246068
     },
     {
       "id": "L482-S05",
@@ -212,5 +212,9 @@
     }
   ],
   "failures": [],
-  "result": "PASS"
+  "result": "PASS",
+  "packageRescue": {
+    "source": "5845382fffca0c26f2862668abb0b049877d9de3",
+    "scope": "S01-S04 WebP recompression only. Side-by-side comparison preserved composition, cast and scene. All four remain 1024x1024 and below 250 KiB."
+  }
 }
