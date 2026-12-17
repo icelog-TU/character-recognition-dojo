@@ -1,0 +1,195 @@
+{
+  "unit": "L485",
+  "status": "dependency-blocked-asset-complete",
+  "productionBase": {
+    "ref": "7c230ca26057fc9a51862b7ea78b84a1273be80e",
+    "latestLesson": "L480",
+    "latestReview": "R060",
+    "learnedCharCount": 484
+  },
+  "allowedCount": 489,
+  "coverage": {
+    "甜": 4,
+    "美": 2,
+    "香": 2,
+    "味": 2,
+    "興": 1,
+    "趣": 1
+  },
+  "images": [
+    {
+      "id": "L485-S01",
+      "path": "public/assets/lessons/L485/images/L485-S01.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 207948,
+      "sha256": "ababda510ae3acaba4e624151ec4d508c69cd7a778aa97cadbf6abed6c0e3a59",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "女孩和爸爸在水果店試吃哈密瓜，店員端切好的水果。"
+    },
+    {
+      "id": "L485-S02",
+      "path": "public/assets/lessons/L485/images/L485-S02.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 232798,
+      "sha256": "d816dd389a7018eea22c5b26c4575c9ce20ae95567efc5a63f091acb343c94ff",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "小月的捲髮、月形髮夾及紫外套符合角色參考，主角在台下聽歌。"
+    },
+    {
+      "id": "L485-S03",
+      "path": "public/assets/lessons/L485/images/L485-S03.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 247452,
+      "sha256": "69513d73f6ad9b688902a2e93f81c2a490d69cbbf2e465d60a622000112c5f9a",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "主角女孩穿圍裙在水果蛋糕上擠奶油。"
+    },
+    {
+      "id": "L485-S04",
+      "path": "public/assets/lessons/L485/images/L485-S04.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 238510,
+      "sha256": "b5cf102ad5b43a538b78bf0061b436970e155bda45abb59db54494ccc2074bb4",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "主角女孩俯身聞花，神情疑惑。"
+    },
+    {
+      "id": "L485-S05",
+      "path": "public/assets/lessons/L485/images/L485-S05.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 195234,
+      "sha256": "72680e38fd7f97d5a3db106eb4edf62ab374435f2d21a2b47f49952f75a891da",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "主角喝水後面露驚訝，媽媽手中蜂蜜罐清楚可見。"
+    }
+  ],
+  "audio": {
+    "model": "gpt-audio-1.5",
+    "method": "Final AAC M4A FFmpeg decode, FFprobe format and independent auditory review",
+    "results": [
+      {
+        "src": "/assets/lessons/L485/audio/char-u751c.m4a",
+        "expected": "甜",
+        "bytes": 23891,
+        "durationMs": 2952,
+        "transcriptTraditional": "甜",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The syllable was pronounced clearly with a rising second tone, matching the expected 'tián' accurately.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L485/audio/L485-S01.m4a",
+        "expected": "這間店賣的水果又香又甜",
+        "bytes": 55980,
+        "durationMs": 5112,
+        "transcriptTraditional": "這間店賣的水果又香又甜",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The audio matches the expected sentence. Pronunciation is clear with all syllables, including the last one, fully articulated.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L485/audio/L485-S02.m4a",
+        "expected": "小月的歌聲真甜美",
+        "bytes": 48052,
+        "durationMs": 3922,
+        "transcriptTraditional": "小月的歌聲真甜美",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker pronounced each syllable clearly and completely, with the last syllable '美' fully articulated.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L485/audio/L485-S03.m4a",
+        "expected": "我的興趣是做甜點",
+        "bytes": 41050,
+        "durationMs": 3633,
+        "transcriptTraditional": "我的興趣是做甜點",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker pronounced 興 as xìng with a proper fourth tone, matching the expected Taiwan Mandarin tone. The entire sentence was clear and aligned with the expected sequence.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L485/audio/L485-S04.m4a",
+        "expected": "這朵花很美卻沒有香味",
+        "bytes": 42216,
+        "durationMs": 3711,
+        "transcriptTraditional": "這朵花很美卻沒有香味",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The entire phrase was articulated clearly and the last syllable '味' was complete.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L485/audio/L485-S05.m4a",
+        "expected": "這水怎麼有點甜味",
+        "bytes": 33385,
+        "durationMs": 2973,
+        "transcriptTraditional": "這水怎麼有點甜味",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker said the phrase clearly with no extra syllables. Pronunciation was accurate and the first two words matched '這水' without any insertions.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L485/audio/L485-G02-prefix.m4a",
+        "expected": "小月的歌聲真",
+        "bytes": 29815,
+        "durationMs": 2466,
+        "transcriptTraditional": "小月的歌聲真",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The recording matches the expected sequence clearly. The last syllable '真' sounded complete and properly articulated.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L485/audio/L485-G02-suffix.m4a",
+        "expected": "美",
+        "bytes": 27446,
+        "durationMs": 2532,
+        "transcriptTraditional": "美",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The syllable was pronounced clearly with a natural third tone and audible finish.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L485/audio/L485-G05-wrong-one.m4a",
+        "expected": "這水怎麼有點香味",
+        "bytes": 28249,
+        "durationMs": 2382,
+        "transcriptTraditional": "這水怎麼有點香味",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker pronounced each word clearly and matched the expected sequence with no extra or missing syllables. The first two words '這水' were accurate and without inserted syllables.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L485/audio/L485-G05-wrong-two.m4a",
+        "expected": "這水怎麼有點怪味",
+        "bytes": 33993,
+        "durationMs": 2832,
+        "transcriptTraditional": "這水怎麼有點怪味",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker pronounced the phrase clearly. The first two words were indeed '這水' with no extra syllables. Overall pronunciation was natural and accurate.",
+        "defects": []
+      }
+    ]
+  },
+  "totalAssetBytes": 1486019,
+  "browserQA": "已在本機課程入口開啟 L485，五張圖載入成功，S03 播放時觀察到逐字高亮，並核對 G02 畫面及 G05 三個播放選項。實機手機錄音與重播尚未驗證。",
+  "rejectedImageDrafts": []
+}
