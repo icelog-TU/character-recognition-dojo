@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L483 | 香 | ready-blocked-by-dependency | Production C / parallel-c | codex/l483-complete-package | L481, L482 before Release | 興、味 | curriculum-workflow/lesson-requests/L483.json; curriculum-workflow/generated/L483-generation-packet.md; curriculum-workflow/drafts/L483-draft.json | public/assets/lessons/L483/ | Dependency-blocked asset-complete package. L481 and L482 before Release; origin/main base 7c230ca2 through L480/R060. 5 final WebPs, 10 final M4As, 9 timed tracks. Curriculum, style/cast, scoped production/format checks and mobile-width browser media playback PASS. |
+| L483 | 香 | ready-blocked-by-dependency | Package Rescue | codex/l483-package-rescue | L481, L482 before Release | 興、味 | curriculum-workflow/lesson-requests/L483.json; curriculum-workflow/generated/L483-generation-packet.md; curriculum-workflow/drafts/L483-draft.json | public/assets/lessons/L483/ | Restored S01-S05 imagePrompt from final generation records. Dependency-blocked asset-complete package. L481 and L482 before Release; origin/main base 7c230ca2 through L480/R060. 5 final WebPs, 10 final M4As, 9 timed tracks. Curriculum, style/cast, scoped production/format checks and mobile-width browser media playback PASS. |
 
 ## Status Values
 

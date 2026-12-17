@@ -536,6 +536,7 @@ Package status: dependency-blocked-asset-complete
       ],
       "focusChar": "香",
       "imageNotes": "午餐時主角女孩在教室打開飯盒，白飯、青菜和煎蛋冒著淡淡熱氣，女孩低頭聞，還沒動筷就笑了。",
+      "imagePrompt": "Create ONE square educational picture-book illustration. Taiwan preschool classroom at lunch. Recurring black short bob girl with pink clip and cardigan, cream blouse navy skirt opens bento at her classroom desk, smiles as she leans down to smell cooked rice, leafy greens and fried egg with faint steam. Chopsticks still on desk. Match the immediately preceding reference montage: first row is the style only (warm luminous colored-pencil and watercolor/gouache technique, fine detailed uncluttered backgrounds, expressive naturally proportioned preschool faces), second row is refined style and recurring girl/mother identity, third row is exact Xiaoyue and Xiaoguang identities. Preserve the referenced cast for this scene. Mobile readable composition with margins, warm physical materials. No legible text, numerals, brands, or watermarks.",
       "approved": true,
       "imageSrc": "/assets/lessons/L483/images/L483-S01.webp",
       "audio": {
@@ -605,6 +606,7 @@ Package status: dependency-blocked-asset-complete
       ],
       "focusChar": "香",
       "imageNotes": "在媽媽的化妝台前，固定媽媽坐在鏡前，剛往手腕噴了一點香水。主角女孩站在身旁，湊近媽媽伸出的手腕聞，笑著抬頭看她。無標籤香水瓶放在鏡旁。排除玄關、出門場景。",
+      "imagePrompt": "Create ONE square educational picture-book illustration. Taiwan home dressing table and mirror. Recurring mother shoulder-length dark wavy hair, cream blouse, sits and holds out the wrist she has just lightly sprayed. Recurring short dark bob preschool girl with pink clip and cardigan, cream blouse and navy skirt stands next to her, smells the wrist and smiles up at mother. Small unlabelled perfume bottle beside mirror. Clearly home vanity. Match the immediately preceding reference montage: first row is the style only (warm luminous colored-pencil and watercolor/gouache technique, fine detailed uncluttered backgrounds, expressive naturally proportioned preschool faces), second row is refined style and recurring girl/mother identity, third row is exact Xiaoyue and Xiaoguang identities. Preserve the referenced cast for this scene. Mobile readable composition with margins, warm physical materials. No legible text, numerals, brands, or watermarks.",
       "approved": true,
       "imageSrc": "/assets/lessons/L483/images/L483-S02.webp",
       "audio": {
@@ -670,6 +672,7 @@ Package status: dependency-blocked-asset-complete
       ],
       "focusChar": "聊",
       "imageNotes": "下課時固定小月和主角女孩聊天。小月笑著用手比出貓耳朵，旁邊小回想泡泡畫球滾進紙箱，小貓跟著跳進去，只露出兩隻耳朵。聊天為主，使用 xiaoyue.webp。",
+      "imagePrompt": "Create ONE square educational picture-book illustration. At school during recess, distinguish two preschool friends: Xiaoyue exact long soft curly dark chestnut hair, crescent clip, lavender cardigan, pale cream shirt, teal pleated skirt, violet shoes; protagonist short dark bob pink clip and cardigan, cream blouse navy skirt. Xiaoyue cheerfully gestures cat ears while talking. Small silent memory vignette shows ball having rolled into a cardboard box with only the kitten ears peeking out. Conversation dominant. Match the immediately preceding reference montage: first row is the style only (warm luminous colored-pencil and watercolor/gouache technique, fine detailed uncluttered backgrounds, expressive naturally proportioned preschool faces), second row is refined style and recurring girl/mother identity, third row is exact Xiaoyue and Xiaoguang identities. Preserve the referenced cast for this scene. Mobile readable composition with margins, warm physical materials. No legible text, numerals, brands, or watermarks.",
       "approved": true,
       "imageSrc": "/assets/lessons/L483/images/L483-S03.webp",
       "audio": {
@@ -747,6 +750,7 @@ Package status: dependency-blocked-asset-complete
       ],
       "focusChar": "興",
       "imageNotes": "晚上固定小光在院子用望遠鏡看星星，一手扶鏡筒、一眼靠近目鏡，望遠鏡朝向清晰星空。用 xiaoguang.webp，保留圓眼鏡。",
+      "imagePrompt": "From the fourth picture in the top row of the immediately preceding montage, create a standalone square of the telescope scene. Keep exactly Xiaoguang with round glasses, neat dark side-parted hair, navy vest, white shirt, khaki shorts and brown shoes, the night courtyard and gorgeous clear stars, and the same warm detailed colored-pencil and watercolor style. Remove the mother and girl completely; Xiaoguang is the only person. He looks through the telescope, one hand on tube and glasses still visible; telescope points up toward the clear stars. Slightly closer composition makes boy and telescope unmistakable. No text, numbers or logos.",
       "approved": true,
       "imageSrc": "/assets/lessons/L483/images/L483-S04.webp",
       "audio": {
@@ -814,6 +818,7 @@ Package status: dependency-blocked-asset-complete
       ],
       "focusChar": "味",
       "imageNotes": "家中餐桌，主角女孩剛喝一口透明玻璃杯中的白開水，神情自然。白色桌面襯托透明無色的水，杯緣反光和水面清晰可見。",
+      "imagePrompt": "Edit the fourth panel of the immediately preceding montage into a standalone square scene. Keep exactly the existing protagonist girl, her same black bob, pink hair clip and pink cardigan, cream top and navy skirt, and the detailed warm colored pencil and watercolor treatment. Remove the adult, boy and bowl of fruit entirely. The only person in the new square should be the girl at home at the white dining table, just lowering a transparent glass of colorless water after taking a sip. Emphasize the waterline and light through the glass against the white tabletop. Neutral natural expression. No text, labels, numerals or watermarks. Deliver just that one standalone image with no panel borders.",
       "approved": true,
       "imageSrc": "/assets/lessons/L483/images/L483-S05.webp",
       "audio": {
