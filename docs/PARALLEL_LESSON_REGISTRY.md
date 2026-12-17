@@ -1,4 +1,4 @@
-﻿# Parallel Lesson Registry
+# Parallel Lesson Registry
 
 This file is the shared coordination board for parallel lesson and review-module production.
 
@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L482 | 味 | claimed | Production B | `codex/l482-complete-package` | L481 | 興 | `curriculum-workflow/lesson-requests/L482.json`; `curriculum-workflow/generated/L482-generation-packet.md`; `curriculum-workflow/drafts/L482-draft.json` | `public/assets/lessons/L482/` | Teacher-approved five-sentence Production handoff received; dependency-blocked production work started from `origin/main` `7c230ca2`. |
+| L482 | 味 | request-ready | Production B | `codex/l482-complete-package` | L481 | 興 | `curriculum-workflow/lesson-requests/L482.json`; `curriculum-workflow/generated/L482-generation-packet.md`; `curriculum-workflow/drafts/L482-draft.json` | `public/assets/lessons/L482/` | Teacher-approved five-sentence Production handoff received; dependency-blocked production work started from `origin/main` `7c230ca2`. |
 
 ## Status Values
 
