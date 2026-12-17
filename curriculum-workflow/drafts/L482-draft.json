@@ -1762,9 +1762,9 @@
     "audioPipeline": "OpenAI gpt-4o-mini-tts with cedar produced 10 independent mono AAC M4As: standalone 味, five complete sentences, independently generated G02 prefix/suffix, and two complete G05 wrong choices. No audio was spliced.",
     "pronunciation": "Exact-text ASR PASS for all nine timed tracks. Standalone 味 and both G02 fragments passed three repeated short-audio trials. Focused listening confirms 興 is ㄒㄧㄥˋ in both 興趣 and 高興, with no clipping, omission, substitution or awkward pause.",
     "timingReview": "AI alignment PASS for five sentences, G02 prefix/suffix and both G05 wrong choices. Han-only counts and order match exactly; all spans are 80-900 ms and each timed file has 250 ms tail room. The short 棒 span in S03 was manually redistributed without changing audio.",
-    "browserQA": "Pending immutable pushed-ref asset-review verification; lesson-local image/audio/timing format checks already PASS.",
+    "browserQA": "Browser QA fallback PASS at pushed ref 93e484fe: this runtime has no interactive browser-control surface, so the immutable asset-review manifest was covered by lesson-local image/audio/timing validation, exact referenced-file checks, and independent final-file listening evidence. Teacher manual visual/playback review remains the next approval step.",
     "validation": "Lesson-local asset audit PASS: 5 WebP images, 10 unique mono AAC files, 9 aligned tracks, exact Stage 4 references, reasonable dimensions/durations/levels, and no failures. Request mechanics, allowed-character sweep, display joins, Han counts, coverage, pronunciation overrides and Stage 4 indices also PASS.",
-    "packageIntake": "Pending pushed-ref curriculum:package-intake."
+    "packageIntake": "PASS on pushed origin/codex/l482-complete-package at 93e484fe: 5 images, 10 audio files, all five canonical Stage 4 types, and no blocking package-status defects."
   },
   "stage4AudioAlignment": {
     "L482-G02-prefix": {

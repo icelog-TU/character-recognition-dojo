@@ -2575,4 +2575,6 @@ AI 必須把這份課程序列視為鎖定邊界。
 - Timing: five sentence tracks, both G02 fragments and both G05 wrong choices aligned at Han-character level.
 - Evidence: `L482-image-provenance.json`, `L482-listening-evidence.json`, `L482-short-audio-audit.json`, `L482-focused-pronunciation.json`, `L482-timing-audit.json`, and `L482-asset-audit.json`.
 - Local lesson-only asset audit: PASS with no failures.
+- Browser QA fallback: the runtime had no interactive browser-control surface; exact referenced-file checks, lesson-local format/timing validation, and independent final-file listening evidence passed at pushed ref `93e484fe`.
+- Pushed-ref package intake at `93e484fe`: PASS with 5 images, 10 audio files, all five canonical Stage 4 types, and no blocking package-status defects.
 - Release note: Production package only; Release must wait for L481 and re-check the allowed-character boundary before integration.
