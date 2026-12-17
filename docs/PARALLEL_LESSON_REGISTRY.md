@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L497 | 挑 | claimed | Production F / parallel-f | `codex/l497-complete-package` | R061/R062 after L495; L496 | 較 | `curriculum-workflow/lesson-requests/L497.json`; `curriculum-workflow/generated/L497-generation-packet.md`; `curriculum-workflow/drafts/L497-draft.json` | `public/assets/lessons/L497/` | Teacher-approved sentences and scenes. |
+| L497 | 挑 | ready-blocked-by-dependency | Production F / parallel-f | `codex/l497-complete-package` | R061/R062 after L495; L496 | 較 | `curriculum-workflow/lesson-requests/L497.json`; `curriculum-workflow/generated/L497-generation-packet.md`; `curriculum-workflow/drafts/L497-draft.json` | `public/assets/lessons/L497/` | Teacher-approved sentences and scenes. |
 
 ## Status Values
 
