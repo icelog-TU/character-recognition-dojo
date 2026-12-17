@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L494 | 件 | claimed | Production B | `codex/l494-complete-package` | L492, L493 | 超、袋 | `curriculum-workflow/lesson-requests/L494.json`; `curriculum-workflow/generated/L494-generation-packet.md`; `curriculum-workflow/drafts/L494-draft.json` | `public/assets/lessons/L494/` | Teacher-approved normal lesson. Production base `bd6177f8`. |
 
 ## Status Values
 
