@@ -1,0 +1,208 @@
+{
+  "unit": "L487",
+  "packageStatus": "dependency-blocked-asset-complete",
+  "images": [
+    {
+      "id": "L487-S01",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "返家女孩聞到媽媽炒菜香味",
+      "bytes": 166220
+    },
+    {
+      "id": "L487-S02",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "爸爸陪女孩逛臺灣夜市",
+      "bytes": 192180
+    },
+    {
+      "id": "L487-S03",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "爸爸面前有三種甜點，女孩只有一份",
+      "bytes": 150298
+    },
+    {
+      "id": "L487-S04",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "室內小狗走離滿碗飼料",
+      "bytes": 127676
+    },
+    {
+      "id": "L487-S05",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "小月在花園雙手捧花",
+      "bytes": 151004
+    }
+  ],
+  "rejectedImages": [
+    "S04 初稿多畫爸媽，第二版改成屋外，兩版皆淘汰。"
+  ],
+  "audio": {
+    "method": "Standard repository processing. AI acoustic review of the final decoded audio, with hashes.",
+    "metrics": [
+      {
+        "file": "char-u98df.m4a",
+        "durationMs": 1632,
+        "loudness": {
+          "max": -10.2,
+          "mean": -26.1
+        },
+        "listening": {
+          "file": "char-u98df-v1.m4a",
+          "sha256": "73f2429b3e78cbf759b0613cd41baf2e355bda21399fd5de3870ac7fae719cb6",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"十\",\"pinyin\":\"shí2\",\"omissions\":null,\"repetitions\":null,\"beginning_complete\":true,\"ending_complete\":true}"
+        }
+      },
+      {
+        "file": "L487-S01.m4a",
+        "durationMs": 4824,
+        "loudness": {
+          "max": -2.1,
+          "mean": -19.4
+        },
+        "listening": {
+          "file": "L487-S01.m4a",
+          "sha256": "7fecee80060923f38b00df45e5e41e44cda56893451a999fd0e1bc7dc8501161",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\": \"我聞到媽媽做飯的香味\", \"pinyin\": \"wǒ wén dào mā ma zuò fàn de xiāng wèi\", \"omissions_repetitions\": \"None observed\", \"beginning_complete\": true, \"ending_complete\": true}"
+        }
+      },
+      {
+        "file": "L487-S02.m4a",
+        "durationMs": 3345,
+        "loudness": {
+          "max": -2.8,
+          "mean": -18.1
+        },
+        "listening": {
+          "file": "L487-S02.m4a",
+          "sha256": "37eb74deec77f2ebdc1666c51ead9537ae366c042cd1209650ddd2a85c2e0f01",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"夜市裡有好多美食\",\"pinyin\":\"yè shì lǐ yǒu hǎo duō měi shí\",\"omissions_repetitions\":\"none\",\"beginning_complete\":true,\"ending_complete\":true}"
+        }
+      },
+      {
+        "file": "L487-S03.m4a",
+        "durationMs": 4007,
+        "loudness": {
+          "max": -2,
+          "mean": -18.6
+        },
+        "listening": {
+          "file": "L487-S03.m4a",
+          "sha256": "bbc1e528972847e36b843a1f14c63657511de0a593daf91df6599469e700b8f2",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\": \"爸爸比我還愛吃甜食。\", \"pinyin\": \"bàba bǐ wǒ hái ài chī tiánshí\", \"syllable_notes\": \"No omitted or repeated syllables.\", \"audio_bounds\": \"The beginning and ending are complete.\"}"
+        }
+      },
+      {
+        "file": "L487-S04.m4a",
+        "durationMs": 4628,
+        "loudness": {
+          "max": -2.1,
+          "mean": -18.5
+        },
+        "listening": {
+          "file": "L487-S04.m4a",
+          "sha256": "fa3122255bf2ef7b4ab2228274ab4c25c6daca7e1ed8a7ba681b4a577b47d5ae",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"小狗聞了聞食物，一口也沒吃。\",\"pinyin\":\"xiǎo gǒu wén le wén shí wù, yī kǒu yě méi chī.\",\"omitted_or_repeated\": \"聞了聞 is a deliberate repetition for emphasis, no omissions.\",\"beginning_complete\": true,\"ending_complete\": true}"
+        }
+      },
+      {
+        "file": "L487-S05.m4a",
+        "durationMs": 3725,
+        "loudness": {
+          "max": -2.1,
+          "mean": -19.6
+        },
+        "listening": {
+          "file": "L487-S05.m4a",
+          "sha256": "a6d04b1229ed67192f4cce9c3afd899fc23d3b67dbf73301ecb461d5675d2778",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"小月笑起來真甜美\",\"pinyin\":\"Xiǎo Yuè xiào qǐ lái zhēn tián měi\",\"omissions_or_repetitions\":null,\"beginning_complete\":true,\"ending_complete\":true}"
+        }
+      },
+      {
+        "file": "L487-G02-prefix.m4a",
+        "durationMs": 2438,
+        "loudness": {
+          "max": -2.4,
+          "mean": -19
+        },
+        "listening": {
+          "file": "L487-G02-prefix.m4a",
+          "sha256": "f932125425dbf7e954311c6af77e191b7b5df0a064466c4b291f9fc139216157",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"小狗聞了聞\",\"pinyin\":\"xiǎo gǒu wén le wén\",\"omissions_or_repetitions\":null,\"beginning_complete\":true,\"ending_complete\":true}"
+        }
+      },
+      {
+        "file": "L487-G02-suffix.m4a",
+        "durationMs": 2723,
+        "loudness": {
+          "max": -5.1,
+          "mean": -19.9
+        },
+        "listening": {
+          "file": "L487-G02-suffix-v15.m4a",
+          "sha256": "d7ed5562909c1498ed9b6a35cb3d7d1063c2d14a985acfac4bfa60eebb6a425d",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"一口也沒吃\",\"pinyin\":\"yī kǒu yě méi chī\",\"omissions\":null,\"repetitions\":null,\"beginning_complete\":true,\"ending_complete\":true}"
+        }
+      },
+      {
+        "file": "L487-G05-wrong-one.m4a",
+        "durationMs": 4077,
+        "loudness": {
+          "max": -4.8,
+          "mean": -19
+        },
+        "listening": {
+          "file": "L487-G05-wrong-one.m4a",
+          "sha256": "a0ffff60e1455bd564ebf5a2b41abf22475fb3dbdb348c4c1636939ba47257fe",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"我聞到爸爸做飯的香味\",\"pinyin\":\"wǒ wén dào bà ba zuò fàn de xiāng wèi\",\"omissions_repetitions\":\"None\",\"beginning_complete\":true,\"ending_complete\":true}"
+        }
+      },
+      {
+        "file": "L487-G05-wrong-two.m4a",
+        "durationMs": 4094,
+        "loudness": {
+          "max": -3.1,
+          "mean": -19.5
+        },
+        "listening": {
+          "file": "L487-G05-wrong-two.m4a",
+          "sha256": "e4ab065093a7fbf3c3292d963ba87a3e88fc52570539efe8d9ae86247611cdab",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"我聞到媽媽做菜的香味\",\"pinyin\":\"wǒ wén dào mā ma zuò cài de xiāng wèi\",\"omissions\":[],\"repetitions\":[],\"beginning_complete\":true,\"ending_complete\":true}"
+        }
+      }
+    ],
+    "g05MeanSpreadDb": 0.5,
+    "suffix": {
+      "onsetAudit": {
+        "file": "L487-G02-suffix-v15.m4a",
+        "sha256": "d7ed5562909c1498ed9b6a35cb3d7d1063c2d14a985acfac4bfa60eebb6a425d",
+        "model": "gpt-audio-1.5",
+        "result": "{\"transcription\":\"wù\"}"
+      },
+      "pitchMedianHz": [
+        278,
+        254,
+        196,
+        151,
+        129
+      ],
+      "whisper": "嗚!一口也沒吃!",
+      "interpretation": "Whole-clip AI transcript omitted the isolated first syllable; focused review and measured pitch establish rounded /u/ and falling tone. The rest of the fragment matches."
+    }
+  },
+  "playback": "All final assets decoded for AI acoustic review. No human playback, physical microphone run, or teacher approval claimed."
+}
