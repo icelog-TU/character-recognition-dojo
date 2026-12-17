@@ -1,7 +1,7 @@
 # L487「食」生成資料包
 
-正式邊界 L480「趣」 R060，基線 7023f286。已學 484 字、暫列 5 字及本課「食」，共 490 字。
-依賴 L482–L486，暫列 味、香、美、甜、聞。
+正式邊界 L483「香」 R060，核對 87612f07。已學 487 字、暫列 3 字及本課「食」，共 491 字。
+依賴 L484–L486，暫列 美、甜、聞。
 
 ## 定稿
 - L487-S01 我聞到媽媽做飯的香味。｜spokenText 我聞到媽媽做飯的香味｜displayLines ["我聞到媽媽","做飯的香味。"]｜focusChar 聞｜imageNotes 主角女孩剛放學回到一樓家中，背著書包站在客廳和廚房之間，微閉眼、抬起鼻子聞香，露出期待笑容。固定媽媽在廚房炒菜，鍋冒熱氣，旁邊已有幾道家常菜。｜imagePrompt Square 1:1 modern children's picture-book illustration, match the full L058 style-only set and the refined course look: warm natural light, fine pencil-and-watercolor linework, detailed but clean Taiwanese environments, soft cheeks, natural preschool proportions, bright warm palette, phone-readable framing and safe margins. Additional images after the five L058 references are identity/refinement anchors. Recurring girl: short dark-brown bob, pink hair clip, pink cardigan, cream blouse, navy skirt, pink shoes. Recurring mother: adult with warm brown bob, cream blouse, blue jeans. Recurring father: adult short dark hair, pale blue collared shirt, khaki trousers. Proper anatomy, exactly two arms and hands per person; no doubled limbs. No readable text, letters, numbers, logos, labels, arrows, signage, or watermark. At the threshold between the living room and kitchen, the recurring girl has just arrived home from school, backpack on, eyes half closed, nose lifted as she smells cooking and smiles in anticipation. Her recurring mother stirs vegetables at the stove, steam above the wok and several cooked family dishes nearby. Both roles and smell action clear.
