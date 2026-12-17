@@ -1,0 +1,61 @@
+{
+  "unit": "R062",
+  "method": "AI auditory analysis of decoded final M4A; not human listening; no expected transcript supplied",
+  "documentation": "https://developers.openai.com/api/docs/guides/audio-chat-completions",
+  "results": [
+    {
+      "id": "R062-S01",
+      "sha256": "8909f1e3e9d6c60a86145b9cceac7d3fd8ca6e2c9f08435ecb5d97c278fad0a8",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\": \"小月對跳舞越來越有興趣了\", \"heardPronunciation\": \"ㄒㄧㄠˇ ㄩㄝˋ ㄉㄨㄟˋ ㄑㄧㄠˋ ˙ㄨ ㄩㄝˋ ㄌㄞˊ ㄩㄝˋ ㄧㄡˇ ㄒㄧㄥˋ ㄑㄩˋ ˙ㄌㄜ\", \"uncertainty\": \"low\"}"
+    },
+    {
+      "id": "R062-S02",
+      "sha256": "d629d597085b4b5ab69c5a19d7c8cad97e7e87e45e86e8f54be9ba003655b977",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\":\"这种水果很甜而且能连皮吃\",\"heardPronunciation\":\"ㄓㄟˋ ㄓㄨㄥˇ ㄕㄨㄟˇ ㄍㄨㄛˇ ㄏㄣˇ ㄊㄧㄢˊ ㄦˊ ㄑㄧㄝˇ ㄋㄥˊ ㄌㄧㄢˊ ㄆㄧˊ ㄔ\",\"uncertainty\":\"Certain\"}"
+    },
+    {
+      "id": "R062-S03",
+      "sha256": "6e5ed74803dc641a704f49895159f0ba5147dc15acf8ede7bff944182c0ebdff",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\":\"光聞香味就能認出這種零食\",\"heardPronunciation\":\"ㄍㄨㄤ 2 ㄨㄣ 2 ㄒㄧㄤ 1 ㄨㄟ 4 ㄐㄧㄡ 4 ㄋㄥ 2 ㄖㄣ 4 ㄔㄨ 1 ㄓㄟ 4 ㄓㄨㄥ 3 ㄌㄧㄥ 2 ㄕ 2\",\"uncertainty\":\"low\"}"
+    },
+    {
+      "id": "R062-S04",
+      "sha256": "876705055c7f4fdd03110306f47e218ba933fc9d33c03d6ccdc12c13f84a5feb",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\": \"偷生買的那袋糖只剩一顆了\", \"heardPronunciation\": \"ㄊㄡ ㄕㄥ ㄇㄞˇ ㄉㄜ˙ ㄋㄚˋ ㄉㄞˋ ㄊㄤˊ ㄓˇ ㄕㄥˋ ㄧˋ ㄎㄜ ㄌㄜ˙\", \"uncertainty\": 0.17}"
+    },
+    {
+      "id": "R062-S05",
+      "sha256": "f66444c7205e89d72bd769979991fe4ddfc191374b3c8b8dbc59fb656621cca8",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\":\"這件用泥土做的作品真美\",\"heardPronunciation\":\"ㄓㄜˋ ㄐ一ㄢˋ ㄩㄥˋ ㄋ一ˊ ㄊㄨˇ ㄗㄨㄛˋ ㄉㄜ˙ ㄗㄨㄛˋ ㄆ一ㄣˇ ㄓㄣ ㄇㄟˇ\",\"uncertainty\":\"No repetitions or omissions detected.\"}"
+    },
+    {
+      "id": "R062-G02-prefix",
+      "sha256": "611a353ffbc85908a8b2d46d83c0527d288eb47f6aea795da85eb0bb12339256",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\": \"王\", \"heardPronunciation\": \"ㄨㄤˊ\", \"uncertainty\": \"low\"}"
+    },
+    {
+      "id": "R062-G02-suffix",
+      "sha256": "f314b46ba103034f273486fe69cb96f6c1c986263af52b86d68d4b6d57ad64a7",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\": \"香味就能認出這種零食\", \"heardPronunciation\": \"ㄒㄧㄤ ㄨㄟˋ ㄐㄧㄡˋ ㄋㄥˊ ㄖㄣˋ ㄔㄨ ㄓㄟˋ ㄓㄨㄥˇ ㄌㄧㄥˊ ㄕˊ\", \"uncertainty\": \"clear\"}"
+    },
+    {
+      "id": "R062-G05-wrong-one",
+      "sha256": "8f97b0d51e8c4084c03e131fa47aa07963533d8b08293aeae83c96410c06152c",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\":\"這件用木頭做的作品真美\",\"heardPronunciation\":\"ㄓㄜˋ ㄐㄧㄢˋ ㄩㄥˋ ㄇㄨˋ ㄊㄡˊ ㄗㄨㄛˋ ㄉㄜ˙ ㄗㄨㄛˋ ㄆㄧㄣˇ ㄓㄣ ㄇㄟˇ\",\"uncertainty\":\"low\"}"
+    },
+    {
+      "id": "R062-G05-wrong-two",
+      "sha256": "d31ed58abfb0845173c7eda80575f028f561512ab35b67a4c31f25728fceb12d",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\":\"这件用材质作的作品真美\",\"heardPronunciation\":\"ㄓㄜˋ ㄐㄧㄢˋ ㄩㄥˋ ㄘㄞˊ ㄓˋ ㄗㄨㄛˋ ˙ㄉㄜ ㄗㄨㄛˋ ㄆㄧㄥˇ ㄓㄣ ㄇㄟˇ\",\"uncertainty\":\"No omissions or repetitions detected.\"}"
+    }
+  ]
+}

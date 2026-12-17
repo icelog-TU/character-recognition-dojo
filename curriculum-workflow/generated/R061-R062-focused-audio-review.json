@@ -1,0 +1,60 @@
+{
+  "method": "AI analysis excerpt from final files; no production audio cut/splice",
+  "results": [
+    {
+      "id": "R061-G02-prefix",
+      "analysisExcerptOnly": {
+        "startSeconds": 0,
+        "durationSeconds": 1.25
+      },
+      "review": "{\"syllables\":[{\"text\":\"zhè\",\"zhuyin\":\"ㄓㄜˋ\"},{\"text\":\"qí\",\"zhuyin\":\"ㄑ一ˊ\"},{\"text\":\"de\",\"zhuyin\":\"˙ㄉㄜ\"},{\"text\":\"dá\",\"zhuyin\":\"ㄉㄚˊ\"}]}",
+      "sha256": "6dec98051f277232b39a857d5bc63c57ea6c41bf88a9a2d110766693b9326eca"
+    },
+    {
+      "id": "R062-G02-prefix",
+      "analysisExcerptOnly": {
+        "startSeconds": 0,
+        "durationSeconds": 0.65
+      },
+      "review": "{\"syllables\":[{\"pinyin\":\"guāng\",\"zhuyin\":\"ㄍㄨㄤ\",\"tone\":\"1\"}]}",
+      "sha256": "611a353ffbc85908a8b2d46d83c0527d288eb47f6aea795da85eb0bb12339256"
+    },
+    {
+      "id": "R062-S01",
+      "analysisExcerptOnly": {
+        "startSeconds": 3.08,
+        "durationSeconds": 1
+      },
+      "review": "{\"syllables\":[{\"pinyin\":\"xìn\",\"zhuyin\":\"ㄒㄧㄣˋ\",\"tone\":\"falling\"},{\"pinyin\":\"qù\",\"zhuyin\":\"ㄑㄩˋ\",\"tone\":\"falling\"},{\"pinyin\":\"le\",\"zhuyin\":\"˙ㄌㄜ\",\"tone\":\"neutral\"}]}",
+      "sha256": "8909f1e3e9d6c60a86145b9cceac7d3fd8ca6e2c9f08435ecb5d97c278fad0a8"
+    },
+    {
+      "id": "R062-S04",
+      "analysisExcerptOnly": {
+        "startSeconds": 2.05,
+        "durationSeconds": 1.6
+      },
+      "review": "{\"syllables\":[{\"hanzi\":\"只\",\"zhuyin\":\"ㄓˇ\"},{\"hanzi\":\"剩\",\"zhuyin\":\"ㄕㄥˋ\"},{\"hanzi\":\"一\",\"zhuyin\":\"ㄧ\"},{\"hanzi\":\"口\",\"zhuyin\":\"ㄎㄡˇ\"}]}",
+      "sha256": "876705055c7f4fdd03110306f47e218ba933fc9d33c03d6ccdc12c13f84a5feb"
+    },
+    {
+      "id": "R061-G02-suffix",
+      "analysisExcerptOnly": {
+        "startSeconds": 0,
+        "durationSeconds": 4
+      },
+      "review": "{\"syllables\": [\n  {\"pinyin\": \"ying\", \"zhuyin\": \"ㄧㄥ\", \"tone\": 1}, \n  {\"pinyin\": \"gai\", \"zhuyin\": \"ㄍㄞ\", \"tone\": 1},\n  {\"pinyin\": \"zai\", \"zhuyin\": \"ㄗㄞˋ\", \"tone\": 4},\n  {\"pinyin\": \"xia\", \"zhuyin\": \"ㄒㄧㄚˋ\", \"tone\": 4},\n  {\"pinyin\": \"yi\", \"zhuyin\": \"ㄧˊ\", \"tone\": 2},\n  {\"pinyin\": \"ye\", \"zhuyin\": \"ㄧㄝˋ\", \"tone\": 4}\n]}",
+      "sha256": "545a267f2fbdf8d4ce9833a63ad64c0cfeaa1bfef798b202045d23755e28914f"
+    },
+    {
+      "id": "R061-G02-suffix",
+      "analysisExcerptOnly": {
+        "startSeconds": 1.6,
+        "durationSeconds": 1.5
+      },
+      "review": "{\"syllables\":[{\"hanzi\":\"\",\"zhuyin\":\"ㄒㄧㄚˋ\"},{\"hanzi\":\"\",\"zhuyin\":\"ㄧˊ\"},{\"hanzi\":\"\",\"zhuyin\":\"ㄧㄝˋ\"}]}",
+      "sha256": "545a267f2fbdf8d4ce9833a63ad64c0cfeaa1bfef798b202045d23755e28914f"
+    }
+  ],
+  "interpretation": "AI excerpts are diagnostics. Different model passes may render short syllables differently; alignment and final audio evidence are separate."
+}

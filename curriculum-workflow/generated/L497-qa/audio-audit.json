@@ -1,0 +1,738 @@
+{
+  "decoder": "FFmpeg",
+  "alignment": "Repository word-to-character alignment algorithm using whisper-1",
+  "manualListeningClaimed": false,
+  "rows": [
+    {
+      "fileName": "L497-S01.m4a",
+      "expected": "我挑了一件有口袋的上衣",
+      "transcript": "我挑了一件有口袋的上衣。",
+      "actual": "我挑了一件有口袋的上衣",
+      "durationMs": 5378,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "我",
+          "start": 0,
+          "end": 0.5400000214576721
+        },
+        {
+          "word": "挑",
+          "start": 0.5400000214576721,
+          "end": 0.9200000166893005
+        },
+        {
+          "word": "了",
+          "start": 0.9200000166893005,
+          "end": 1.1799999475479126
+        },
+        {
+          "word": "一",
+          "start": 1.1799999475479126,
+          "end": 1.440000057220459
+        },
+        {
+          "word": "件",
+          "start": 1.440000057220459,
+          "end": 1.7400000095367432
+        },
+        {
+          "word": "有",
+          "start": 1.7400000095367432,
+          "end": 2.5
+        },
+        {
+          "word": "口",
+          "start": 2.5,
+          "end": 2.880000114440918
+        },
+        {
+          "word": "袋",
+          "start": 2.880000114440918,
+          "end": 3.0799999237060547
+        },
+        {
+          "word": "的",
+          "start": 3.0799999237060547,
+          "end": 3.4000000953674316
+        },
+        {
+          "word": "上",
+          "start": 3.4000000953674316,
+          "end": 3.7200000286102295
+        },
+        {
+          "word": "衣。",
+          "start": 3.7200000286102295,
+          "end": 3.859999895095825
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 540
+        },
+        {
+          "charIndex": 1,
+          "startMs": 540,
+          "endMs": 920
+        },
+        {
+          "charIndex": 2,
+          "startMs": 920,
+          "endMs": 1180
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1180,
+          "endMs": 1440
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1440,
+          "endMs": 1740
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1740,
+          "endMs": 2500
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2500,
+          "endMs": 2880
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2880,
+          "endMs": 3080
+        },
+        {
+          "charIndex": 8,
+          "startMs": 3080,
+          "endMs": 3400
+        },
+        {
+          "charIndex": 9,
+          "startMs": 3400,
+          "endMs": 3720
+        },
+        {
+          "charIndex": 10,
+          "startMs": 3720,
+          "endMs": 3860
+        }
+      ]
+    },
+    {
+      "fileName": "L497-S02.m4a",
+      "expected": "把壞掉的零件挑出來",
+      "transcript": "把壞掉的零件挑出來",
+      "actual": "把壞掉的零件挑出來",
+      "durationMs": 4215,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "把",
+          "start": 0,
+          "end": 0.23999999463558197
+        },
+        {
+          "word": "壞",
+          "start": 0.23999999463558197,
+          "end": 0.6399999856948853
+        },
+        {
+          "word": "掉",
+          "start": 0.6399999856948853,
+          "end": 0.8799999952316284
+        },
+        {
+          "word": "的",
+          "start": 0.8799999952316284,
+          "end": 1.2200000286102295
+        },
+        {
+          "word": "零",
+          "start": 1.2200000286102295,
+          "end": 1.2799999713897705
+        },
+        {
+          "word": "件",
+          "start": 1.2799999713897705,
+          "end": 1.5399999618530273
+        },
+        {
+          "word": "挑",
+          "start": 1.5399999618530273,
+          "end": 2.1600000858306885
+        },
+        {
+          "word": "出來",
+          "start": 2.1600000858306885,
+          "end": 2.5999999046325684
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 240
+        },
+        {
+          "charIndex": 1,
+          "startMs": 240,
+          "endMs": 640
+        },
+        {
+          "charIndex": 2,
+          "startMs": 640,
+          "endMs": 880
+        },
+        {
+          "charIndex": 3,
+          "startMs": 880,
+          "endMs": 1220
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1220,
+          "endMs": 1280
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1280,
+          "endMs": 1540
+        },
+        {
+          "charIndex": 6,
+          "startMs": 1540,
+          "endMs": 2160
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2160,
+          "endMs": 2380
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2380,
+          "endMs": 2600
+        }
+      ]
+    },
+    {
+      "fileName": "L497-S03.m4a",
+      "expected": "我家的小狗超挑食",
+      "transcript": "我家的小狗超挑食",
+      "actual": "我家的小狗超挑食",
+      "durationMs": 3513,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "我",
+          "start": 0,
+          "end": 0.3400000035762787
+        },
+        {
+          "word": "家",
+          "start": 0.3400000035762787,
+          "end": 0.6200000047683716
+        },
+        {
+          "word": "的",
+          "start": 0.6200000047683716,
+          "end": 0.9200000166893005
+        },
+        {
+          "word": "小",
+          "start": 0.9200000166893005,
+          "end": 1.1200000047683716
+        },
+        {
+          "word": "狗",
+          "start": 1.1200000047683716,
+          "end": 1.3200000524520874
+        },
+        {
+          "word": "超",
+          "start": 1.3200000524520874,
+          "end": 2.0799999237060547
+        },
+        {
+          "word": "挑",
+          "start": 2.0799999237060547,
+          "end": 2.4600000381469727
+        },
+        {
+          "word": "食",
+          "start": 2.4600000381469727,
+          "end": 2.680000066757202
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 340
+        },
+        {
+          "charIndex": 1,
+          "startMs": 340,
+          "endMs": 620
+        },
+        {
+          "charIndex": 2,
+          "startMs": 620,
+          "endMs": 920
+        },
+        {
+          "charIndex": 3,
+          "startMs": 920,
+          "endMs": 1120
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1120,
+          "endMs": 1320
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1320,
+          "endMs": 2080
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2080,
+          "endMs": 2460
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2460,
+          "endMs": 2680
+        }
+      ]
+    },
+    {
+      "fileName": "L497-S04.m4a",
+      "expected": "這兩顆糖哪顆比較甜",
+      "transcript": "这两颗糖,哪颗比较甜?",
+      "actual": "這兩顆糖哪顆比較甜",
+      "durationMs": 3591,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "这",
+          "start": 0,
+          "end": 0.25999999046325684
+        },
+        {
+          "word": "两",
+          "start": 0.25999999046325684,
+          "end": 0.5799999833106995
+        },
+        {
+          "word": "颗",
+          "start": 0.5799999833106995,
+          "end": 0.8199999928474426
+        },
+        {
+          "word": "糖",
+          "start": 0.8199999928474426,
+          "end": 1.1200000047683716
+        },
+        {
+          "word": "哪",
+          "start": 1.7200000286102295,
+          "end": 1.840000033378601
+        },
+        {
+          "word": "颗",
+          "start": 1.840000033378601,
+          "end": 2.119999885559082
+        },
+        {
+          "word": "比",
+          "start": 2.119999885559082,
+          "end": 2.5199999809265137
+        },
+        {
+          "word": "较",
+          "start": 2.5199999809265137,
+          "end": 2.7799999713897705
+        },
+        {
+          "word": "甜",
+          "start": 2.7799999713897705,
+          "end": 3
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 260
+        },
+        {
+          "charIndex": 1,
+          "startMs": 260,
+          "endMs": 580
+        },
+        {
+          "charIndex": 2,
+          "startMs": 580,
+          "endMs": 820
+        },
+        {
+          "charIndex": 3,
+          "startMs": 820,
+          "endMs": 1120
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1720,
+          "endMs": 1840
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1840,
+          "endMs": 2120
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2120,
+          "endMs": 2520
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2520,
+          "endMs": 2780
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2780,
+          "endMs": 3000
+        }
+      ]
+    },
+    {
+      "fileName": "L497-S05.m4a",
+      "expected": "走哪條路回家比較近",
+      "transcript": "走哪條路回家比較近?",
+      "actual": "走哪條路回家比較近",
+      "durationMs": 3625,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "走",
+          "start": 0,
+          "end": 0.3400000035762787
+        },
+        {
+          "word": "哪",
+          "start": 0.3400000035762787,
+          "end": 0.7599999904632568
+        },
+        {
+          "word": "條",
+          "start": 0.7599999904632568,
+          "end": 1.159999966621399
+        },
+        {
+          "word": "路",
+          "start": 1.159999966621399,
+          "end": 1.4800000190734863
+        },
+        {
+          "word": "回",
+          "start": 1.4800000190734863,
+          "end": 1.7999999523162842
+        },
+        {
+          "word": "家",
+          "start": 1.7999999523162842,
+          "end": 2.0999999046325684
+        },
+        {
+          "word": "比較",
+          "start": 2.0999999046325684,
+          "end": 2.5799999237060547
+        },
+        {
+          "word": "近",
+          "start": 2.5799999237060547,
+          "end": 2.8399999141693115
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 340
+        },
+        {
+          "charIndex": 1,
+          "startMs": 340,
+          "endMs": 760
+        },
+        {
+          "charIndex": 2,
+          "startMs": 760,
+          "endMs": 1160
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1160,
+          "endMs": 1480
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1480,
+          "endMs": 1800
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1800,
+          "endMs": 2100
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2100,
+          "endMs": 2340
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2340,
+          "endMs": 2580
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2580,
+          "endMs": 2840
+        }
+      ]
+    },
+    {
+      "fileName": "L497-G02-prefix.m4a",
+      "expected": "把壞掉的零件",
+      "transcript": "把壞掉的零件。",
+      "actual": "把壞掉的零件",
+      "durationMs": 2668,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "把",
+          "start": 0,
+          "end": 0.41999998688697815
+        },
+        {
+          "word": "壞",
+          "start": 0.41999998688697815,
+          "end": 0.7799999713897705
+        },
+        {
+          "word": "掉",
+          "start": 0.7799999713897705,
+          "end": 1.0399999618530273
+        },
+        {
+          "word": "的",
+          "start": 1.0399999618530273,
+          "end": 1.3200000524520874
+        },
+        {
+          "word": "零",
+          "start": 1.3200000524520874,
+          "end": 1.5199999809265137
+        },
+        {
+          "word": "件。",
+          "start": 1.5199999809265137,
+          "end": 1.7200000286102295
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 420
+        },
+        {
+          "charIndex": 1,
+          "startMs": 420,
+          "endMs": 780
+        },
+        {
+          "charIndex": 2,
+          "startMs": 780,
+          "endMs": 1040
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1040,
+          "endMs": 1320
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1320,
+          "endMs": 1520
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1520,
+          "endMs": 1720
+        }
+      ]
+    },
+    {
+      "fileName": "L497-G02-suffix.m4a",
+      "expected": "出來",
+      "transcript": "出來",
+      "actual": "出來",
+      "durationMs": 2415,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "出",
+          "start": 0,
+          "end": 0.5600000023841858
+        },
+        {
+          "word": "來",
+          "start": 0.5600000023841858,
+          "end": 0.8999999761581421
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 560
+        },
+        {
+          "charIndex": 1,
+          "startMs": 560,
+          "endMs": 900
+        }
+      ]
+    },
+    {
+      "fileName": "L497-G05-wrong-one.m4a",
+      "expected": "走哪條路回家比較快",
+      "transcript": "走哪條路回家比較快",
+      "actual": "走哪條路回家比較快",
+      "durationMs": 3589,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "走",
+          "start": 0,
+          "end": 0.3400000035762787
+        },
+        {
+          "word": "哪",
+          "start": 0.3400000035762787,
+          "end": 0.5799999833106995
+        },
+        {
+          "word": "條",
+          "start": 0.5799999833106995,
+          "end": 0.8199999928474426
+        },
+        {
+          "word": "路",
+          "start": 0.8199999928474426,
+          "end": 1.1200000047683716
+        },
+        {
+          "word": "回",
+          "start": 1.1200000047683716,
+          "end": 1.399999976158142
+        },
+        {
+          "word": "家",
+          "start": 1.399999976158142,
+          "end": 1.6399999856948853
+        },
+        {
+          "word": "比較",
+          "start": 1.6399999856948853,
+          "end": 2
+        },
+        {
+          "word": "快",
+          "start": 2,
+          "end": 2.259999990463257
+        }
+      ]
+    },
+    {
+      "fileName": "L497-G05-wrong-two.m4a",
+      "expected": "走哪條路上山比較近",
+      "transcript": "走哪條路 上山比較近",
+      "actual": "走哪條路上山比較近",
+      "durationMs": 3522,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "走",
+          "start": 0,
+          "end": 0.3400000035762787
+        },
+        {
+          "word": "哪",
+          "start": 0.3400000035762787,
+          "end": 0.6600000262260437
+        },
+        {
+          "word": "條",
+          "start": 0.6600000262260437,
+          "end": 0.9200000166893005
+        },
+        {
+          "word": "路",
+          "start": 0.9200000166893005,
+          "end": 1.4199999570846558
+        },
+        {
+          "word": "上",
+          "start": 1.9199999570846558,
+          "end": 1.9800000190734863
+        },
+        {
+          "word": "山",
+          "start": 1.9800000190734863,
+          "end": 2.200000047683716
+        },
+        {
+          "word": "比較",
+          "start": 2.200000047683716,
+          "end": 2.700000047683716
+        },
+        {
+          "word": "近",
+          "start": 2.700000047683716,
+          "end": 2.9200000762939453
+        }
+      ]
+    },
+    {
+      "fileName": "char-u6311.m4a",
+      "expected": "挑",
+      "transcript": "挑",
+      "actual": "挑",
+      "durationMs": 3216,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "挑",
+          "start": 0,
+          "end": 1.059999942779541
+        }
+      ],
+      "phoneticCheck": "Whisper transcribed the regenerated isolated audio as 挑. The TTS instruction specified first tone ㄊㄧㄠ and silence detection found one voiced region."
+    }
+  ],
+  "result": "PASS"
+}
