@@ -28,5 +28,12 @@
     "R061",
     "R062",
     "L496"
-  ]
+  ],
+  "playbackQA": {
+    "status": "PASS",
+    "previewRef": "63440cea2331a48b40497be43f537959f280cc20",
+    "scope": "Fixed GitHub Pages review preview",
+    "result": "All 11 playback controls reached ended with no media error. All 5 images loaded at 1024×1024.",
+    "limitations": "Preview playback and file-level charTimings verified. In-app live highlighting, G02 microphone and subjective listening were not exercised."
+  }
 }
