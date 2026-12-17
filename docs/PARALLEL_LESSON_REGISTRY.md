@@ -1,4 +1,4 @@
-﻿# Parallel Lesson Registry
+# Parallel Lesson Registry
 
 This file is the shared coordination board for parallel lesson and review-module production.
 
@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L492 | 超 | claimed | Production F / parallel-f | `codex/l492-complete-package` | L488–L491 | 品、零、糖、商 | `curriculum-workflow/lesson-requests/L492.json`; `curriculum-workflow/generated/L492-generation-packet.md`; `curriculum-workflow/drafts/L492-draft.json` | `public/assets/lessons/L492/` | Teacher-approved sentences and scenes. |
 
 ## Status Values
 
