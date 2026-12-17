@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L499 | 另 | claimed | Production B | `codex/l499-complete-package` | L498 | 輕 | `curriculum-workflow/lesson-requests/L499.json`; `curriculum-workflow/generated/L499-generation-packet.md`; `curriculum-workflow/drafts/L499-draft.json` | `public/assets/lessons/L499/` | Teacher-approved lesson; production base `65e18797`. |
 
 ## Status Values
 
