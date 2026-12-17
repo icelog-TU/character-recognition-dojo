@@ -1,0 +1,481 @@
+{
+  "source": "Whisper words on final AAC clips. Han-only timing indices.",
+  "notes": [
+    "Boundaries around pauses and the last syllable checked against audible sound energy; corrected overly short or overlapping ASR timings. Only silent tails shortened on the full original takes.",
+    "S02, S05 and G02 prefix have replacement audio. Whisper timing checked against waveform and silence boundaries; G02 repaired a collapsed 關 span."
+  ],
+  "records": [
+    {
+      "id": "L498-S01",
+      "spokenText": "我挑了一顆比較輕的球",
+      "src": "/assets/lessons/L498/audio/L498-S01.m4a",
+      "durationMs": 3552,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 500
+        },
+        {
+          "charIndex": 1,
+          "startMs": 500,
+          "endMs": 840
+        },
+        {
+          "charIndex": 2,
+          "startMs": 840,
+          "endMs": 1060
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1060,
+          "endMs": 1280
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1280,
+          "endMs": 1580
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1580,
+          "endMs": 1890
+        },
+        {
+          "charIndex": 6,
+          "startMs": 1890,
+          "endMs": 2200
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2200,
+          "endMs": 2640
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2640,
+          "endMs": 2860
+        },
+        {
+          "charIndex": 9,
+          "startMs": 2860,
+          "endMs": 3354
+        }
+      ]
+    },
+    {
+      "id": "L498-S02",
+      "spokenText": "爸爸在午睡關門輕一點",
+      "src": "/assets/lessons/L498/audio/L498-S02.m4a",
+      "durationMs": 3506,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 210
+        },
+        {
+          "charIndex": 1,
+          "startMs": 210,
+          "endMs": 460
+        },
+        {
+          "charIndex": 2,
+          "startMs": 460,
+          "endMs": 960
+        },
+        {
+          "charIndex": 3,
+          "startMs": 960,
+          "endMs": 1260
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1260,
+          "endMs": 1517
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1909,
+          "endMs": 2240
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2240,
+          "endMs": 2460
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2460,
+          "endMs": 2890
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2890,
+          "endMs": 3180
+        },
+        {
+          "charIndex": 9,
+          "startMs": 3180,
+          "endMs": 3289
+        }
+      ]
+    },
+    {
+      "id": "L498-S03",
+      "spokenText": "媽媽年輕時很會跳舞",
+      "src": "/assets/lessons/L498/audio/L498-S03.m4a",
+      "durationMs": 4620,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 500
+        },
+        {
+          "charIndex": 1,
+          "startMs": 500,
+          "endMs": 845
+        },
+        {
+          "charIndex": 2,
+          "startMs": 1410,
+          "endMs": 1960
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1960,
+          "endMs": 2260
+        },
+        {
+          "charIndex": 4,
+          "startMs": 2260,
+          "endMs": 2680
+        },
+        {
+          "charIndex": 5,
+          "startMs": 2680,
+          "endMs": 3500
+        },
+        {
+          "charIndex": 6,
+          "startMs": 3500,
+          "endMs": 3800
+        },
+        {
+          "charIndex": 7,
+          "startMs": 3800,
+          "endMs": 4140
+        },
+        {
+          "charIndex": 8,
+          "startMs": 4140,
+          "endMs": 4412
+        }
+      ]
+    },
+    {
+      "id": "L498-S04",
+      "spokenText": "這件雨衣比較長能蓋住書包",
+      "src": "/assets/lessons/L498/audio/L498-S04.m4a",
+      "durationMs": 4551,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 280
+        },
+        {
+          "charIndex": 1,
+          "startMs": 280,
+          "endMs": 560
+        },
+        {
+          "charIndex": 2,
+          "startMs": 560,
+          "endMs": 800
+        },
+        {
+          "charIndex": 3,
+          "startMs": 800,
+          "endMs": 1040
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1040,
+          "endMs": 1480
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1480,
+          "endMs": 1920
+        },
+        {
+          "charIndex": 6,
+          "startMs": 1920,
+          "endMs": 2460
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2900,
+          "endMs": 3180
+        },
+        {
+          "charIndex": 8,
+          "startMs": 3180,
+          "endMs": 3440
+        },
+        {
+          "charIndex": 9,
+          "startMs": 3440,
+          "endMs": 3760
+        },
+        {
+          "charIndex": 10,
+          "startMs": 3760,
+          "endMs": 4040
+        },
+        {
+          "charIndex": 11,
+          "startMs": 4040,
+          "endMs": 4351
+        }
+      ]
+    },
+    {
+      "id": "L498-S05",
+      "spokenText": "袋子裡的糖你挑一顆吧",
+      "src": "/assets/lessons/L498/audio/L498-S05.m4a",
+      "durationMs": 3158,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 180
+        },
+        {
+          "charIndex": 1,
+          "startMs": 180,
+          "endMs": 500
+        },
+        {
+          "charIndex": 2,
+          "startMs": 500,
+          "endMs": 720
+        },
+        {
+          "charIndex": 3,
+          "startMs": 720,
+          "endMs": 920
+        },
+        {
+          "charIndex": 4,
+          "startMs": 920,
+          "endMs": 1320
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1756,
+          "endMs": 2100
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2100,
+          "endMs": 2240
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2240,
+          "endMs": 2440
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2490,
+          "endMs": 2680
+        },
+        {
+          "charIndex": 9,
+          "startMs": 2680,
+          "endMs": 2948
+        }
+      ]
+    },
+    {
+      "id": "L498-G02-prefix",
+      "src": "/assets/lessons/L498/audio/L498-G02-prefix.m4a",
+      "durationMs": 2833,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 190
+        },
+        {
+          "charIndex": 1,
+          "startMs": 190,
+          "endMs": 380
+        },
+        {
+          "charIndex": 2,
+          "startMs": 380,
+          "endMs": 820
+        },
+        {
+          "charIndex": 3,
+          "startMs": 820,
+          "endMs": 1140
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1140,
+          "endMs": 1402
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1975,
+          "endMs": 2260
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2260,
+          "endMs": 2618
+        }
+      ],
+      "spokenText": "爸爸在午睡關門"
+    },
+    {
+      "id": "L498-G02-suffix",
+      "src": "/assets/lessons/L498/audio/L498-G02-suffix.m4a",
+      "durationMs": 975,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 210
+        },
+        {
+          "charIndex": 1,
+          "startMs": 210,
+          "endMs": 772
+        }
+      ],
+      "spokenText": "一點"
+    },
+    {
+      "id": "L498-G05-O2",
+      "src": "/assets/lessons/L498/audio/L498-G05-wrong-one.m4a",
+      "durationMs": 3506,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 260
+        },
+        {
+          "charIndex": 1,
+          "startMs": 260,
+          "endMs": 480
+        },
+        {
+          "charIndex": 2,
+          "startMs": 480,
+          "endMs": 740
+        },
+        {
+          "charIndex": 3,
+          "startMs": 740,
+          "endMs": 900
+        },
+        {
+          "charIndex": 4,
+          "startMs": 900,
+          "endMs": 1320
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1863,
+          "endMs": 2090
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2090,
+          "endMs": 2420
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2420,
+          "endMs": 2780
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2780,
+          "endMs": 3000
+        },
+        {
+          "charIndex": 9,
+          "startMs": 3000,
+          "endMs": 3280
+        }
+      ],
+      "spokenText": "袋子裡的糖，你挑兩顆吧"
+    },
+    {
+      "id": "L498-G05-O3",
+      "src": "/assets/lessons/L498/audio/L498-G05-wrong-two.m4a",
+      "durationMs": 3134,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 280
+        },
+        {
+          "charIndex": 1,
+          "startMs": 280,
+          "endMs": 460
+        },
+        {
+          "charIndex": 2,
+          "startMs": 460,
+          "endMs": 640
+        },
+        {
+          "charIndex": 3,
+          "startMs": 640,
+          "endMs": 840
+        },
+        {
+          "charIndex": 4,
+          "startMs": 840,
+          "endMs": 1420
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1532,
+          "endMs": 1770
+        },
+        {
+          "charIndex": 6,
+          "startMs": 1770,
+          "endMs": 2040
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2040,
+          "endMs": 2500
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2500,
+          "endMs": 2700
+        },
+        {
+          "charIndex": 9,
+          "startMs": 2700,
+          "endMs": 2940
+        }
+      ],
+      "spokenText": "袋子裡的糖，你挑三顆吧"
+    }
+  ]
+}
