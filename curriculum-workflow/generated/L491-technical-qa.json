@@ -1,0 +1,221 @@
+{
+  "unit": "L491",
+  "status": "dependency-blocked-asset-complete",
+  "productionBase": {
+    "ref": "8e80477ed479a793511dfe5a54fea9b801166317",
+    "latestLesson": "L487",
+    "latestReview": "R060",
+    "learnedCharCount": 491
+  },
+  "allowedCount": 495,
+  "coverage": {
+    "商": 3,
+    "糖": 2,
+    "零": 2,
+    "品": 2,
+    "食": 1,
+    "聞": 1
+  },
+  "images": [
+    {
+      "id": "L491-S01",
+      "path": "public/assets/lessons/L491/images/L491-S01.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 196316,
+      "sha256": "49f13e6f78b52447296e0c1a391db74ed17c8a8a49747fe49e7ebc7893a1ed5e",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "固定母女與店員在無糖食品店，方糖加紅色斜線圖示清楚。"
+    },
+    {
+      "id": "L491-S02",
+      "path": "public/assets/lessons/L491/images/L491-S02.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 168338,
+      "sha256": "aa725b5ba47be01875d1dee52297d6ce56bc399fdecd623cc7f059dc142f95fb",
+      "styleLock": "PASS",
+      "cast": "PASS (generic clerk, no recurring role)",
+      "observation": "通用店員整理玩具車、機器人和玩偶，分類清楚。"
+    },
+    {
+      "id": "L491-S03",
+      "path": "public/assets/lessons/L491/images/L491-S03.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 175074,
+      "sha256": "09add5cfe340d763a03b88703d1f3fb66926b70be286e8894274bf052899b72c",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "固定母女在商場出口，女孩翻找背包，泡泡清楚畫出座椅上的零錢包。"
+    },
+    {
+      "id": "L491-S04",
+      "path": "public/assets/lessons/L491/images/L491-S04.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 172750,
+      "sha256": "fd92d6a41e945d5facd979cf0b67d3e9814d2e72918fac9805bef0b5a32f2584",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "固定爸爸獨自在家中餐桌前，一手拿著吐司吃早餐，視線看向電視裡的晨間新聞主播。餐桌旁只有爸爸一人，主播只出現在電視螢幕內。"
+    },
+    {
+      "id": "L491-S05",
+      "path": "public/assets/lessons/L491/images/L491-S05.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 186922,
+      "sha256": "98ecb7c322bdb5fa9e879b9eb67dcf52d94c9e419f8c5d602613d165aa8dd2ec",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "固定女孩抱滿糖果，櫃上可見零錢包，固定媽媽在旁提醒。"
+    }
+  ],
+  "audio": {
+    "model": "gpt-audio-1.5",
+    "method": "Final AAC M4A FFmpeg decode, FFprobe format and independent auditory review",
+    "results": [
+      {
+        "src": "/assets/lessons/L491/audio/char-u5546.m4a",
+        "expected": "商",
+        "bytes": 16683,
+        "durationMs": 1992,
+        "transcriptTraditional": "商",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker produced a clear shāng with the correct first tone and complete 'ang' ending.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L491/audio/L491-S01.m4a",
+        "expected": "這家商店賣的都是無糖食品",
+        "bytes": 51704,
+        "durationMs": 4450,
+        "transcriptTraditional": "這家商店賣的都是無糖食品",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "Syllables 9 and 10 were clearly 'wú táng' with the correct rising second tone on 糖. No extra or missing syllables detected.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L491/audio/L491-S02.m4a",
+        "expected": "店員把商品排得很整齊",
+        "bytes": 48193,
+        "durationMs": 5123,
+        "transcriptTraditional": "店員把商品排得很整齊",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker articulated '排得' with a neutral-tone 得 and maintained clear, standard pronunciation throughout.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L491/audio/L491-S03.m4a",
+        "expected": "我把零錢包忘在商場了",
+        "bytes": 52044,
+        "durationMs": 4262,
+        "transcriptTraditional": "我把零錢包忘在商場了",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker articulated each syllable clearly with no extra or missing sounds. The final syllable '了' was complete and properly finished.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L491/audio/L491-S04.m4a",
+        "expected": "爸爸一邊吃早餐一邊看新聞",
+        "bytes": 57722,
+        "durationMs": 4590,
+        "transcriptTraditional": "爸爸一邊吃早餐一邊看新聞",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker delivered each syllable clearly and accurately, with proper endings and no extra or missing sounds. The final syllable '聞' was complete.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L491/audio/L491-S05.m4a",
+        "expected": "別把零用錢全拿去買糖",
+        "bytes": 45198,
+        "durationMs": 3942,
+        "transcriptTraditional": "別把零用錢全拿去買糖",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker clearly articulated each syllable, including the final 音 '糖', without extra or missing sounds.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L491/audio/L491-G02-prefix.m4a",
+        "expected": "店員把",
+        "bytes": 15351,
+        "durationMs": 1374,
+        "transcriptTraditional": "店員把",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "All three syllables were pronounced clearly with complete finals. No extra or missing sounds detected.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L491/audio/L491-G05-wrong-one.m4a",
+        "expected": "別把零用錢全拿去買書",
+        "bytes": 39821,
+        "durationMs": 3304,
+        "transcriptTraditional": "別把零用錢全拿去買書",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The recording matches the expected sequence with clear pronunciation. The final syllable '書' is complete with no extra or missing sounds.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L491/audio/L491-G05-wrong-two.m4a",
+        "expected": "別把零用錢全拿去買花",
+        "bytes": 59050,
+        "durationMs": 4961,
+        "transcriptTraditional": "別把零用錢全拿去買花",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker delivered the sentence clearly with no missing or extra syllables. The final syllable '花' was complete and accurate.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L491/audio/L491-G02-suffix.m4a",
+        "expected": "品排得很整齊",
+        "bytes": 35360,
+        "durationMs": 3214,
+        "transcriptTraditional": "品排得很整齊",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The syllables matched the expected sentence, and '得' was pronounced as a neutral tone 'de' without accent issues.",
+        "defects": []
+      }
+    ]
+  },
+  "totalAssetBytes": 1320526,
+  "browserQA": "本機正常課程入口確認五張圖載入，S02 播放後觀察到首字高亮，G02 教字畫面可進入，G05 三個播放按鈕皆逐一觸發。實機手機錄音與重播尚未驗證。十段最終 AAC 均已完整解碼與技術聽辨。",
+  "rejectedImageDrafts": [],
+  "latestBoundaryChecked": {
+    "ref": "253581637698efcb007acdda33bb46d0242f220f",
+    "latestLesson": "L489",
+    "learnedCharCount": 493
+  },
+  "releaseBlockers": [
+    "L490"
+  ],
+  "targetedRepair": {
+    "reviewRef": "fb157f4f23ada5feedd337aad9238a85da328027",
+    "image": "L491-S04",
+    "audio": "L491-S01",
+    "affectedStage4": "G01 reuses the rewritten S01 sentence audio and timing",
+    "humanRecheck": "pending"
+  },
+  "s01ToneRepair": {
+    "reviewRef": "dad818806143056ba62d7cf1641039b92f272949",
+    "method": "Autocorrelation pitch estimates in the syllable voiced portion, compared before and after; independent exact-text transcription and technical listening",
+    "priorVoicedPitch": "約 205 降至 124 Hz",
+    "finalVoicedPitch": "約 110 升至 140 Hz",
+    "references": [
+      "L491-S01",
+      "L491-G01"
+    ],
+    "manualRecheck": "pending"
+  }
+}
