@@ -1,10 +1,10 @@
 # L490 糖 Production D
 
-Status: dependency-blocked-asset-complete
+Status: asset-complete-package
 
-Source main 8e80477ed479a793511dfe5a54fea9b801166317 (L487 / R060, 491 learned Han). Full allowed list 494, including 品、零、糖. Release waits for L488–L489. Claim 8d6c1d26.
+Production started from L487. Current source main 253581637698efcb007acdda33bb46d0242f220f (L489 / R060, 493 learned Han). Allowed list remains 494, including 糖. L488 and L489 are integrated. Claim 8d6c1d26.
 
-Allowed characters, exact display lines, coverage 糖3 零2 品2 食2 聞2 甜1, game indices and order, nine audio alignments, ten AAC decodes, and five square WebP sizes checked. Assets 1387798 bytes. G05 option mean volume spread 0.6 dB.
+Allowed characters, exact display lines, coverage 糖3 零2 品2 食2 聞2 甜1, game indices and order, nine audio alignments, ten AAC decodes, and five square WebP sizes checked. Assets 1475004 bytes. G05 option mean volume spread 0.6 dB.
 
 ## Images
 
@@ -19,3 +19,7 @@ Ten gpt-4o-mini-tts audio files. Coral by default. S01, S05, the standalone 糖 
 390×844 local fixture: Stage 1 糖 ㄊㄤˊ playback control exercised. Stage 3 five playback controls triggered and the stage reached completion. Stage 4 accepted G01, G03 and G04 answers. All three G05 reader playback controls exercised. G02 showed the correct target and was skipped because the real microphone flow was not exercised. Press-and-hold recording, cue and stitched replay remain unverified. See QA for final technical checks.
 
 Shared main curriculum and tooling restored. Release owns integrated validation.
+
+## S04 seating revision
+
+Teacher approved using a living-room sofa. Both children now sit on a home sofa facing the television and share popcorn. Final exported WebP passes L058 style and fixed sibling cast checks. Sentence and audio references stay aligned with the previously checked audio.

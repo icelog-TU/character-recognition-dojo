@@ -1,10 +1,10 @@
 # L490 糖 Production D
 
-Status: dependency-blocked-asset-complete
+Status: asset-complete-package
 
-Source main 8e80477ed479a793511dfe5a54fea9b801166317 (L487 / R060, 491 learned Han). Full allowed list 494, including 品、零、糖. Release waits for L488–L489. Claim 8d6c1d26.
+Production started from L487. Current source main 253581637698efcb007acdda33bb46d0242f220f (L489 / R060, 493 learned Han). Allowed list remains 494, including 糖. L488 and L489 are integrated. Claim 8d6c1d26.
 
-Allowed characters, exact display lines, coverage 糖3 零2 品2 食2 聞2 甜1, game indices and order, nine audio alignments, ten AAC decodes, and five square WebP sizes checked. Assets 1387798 bytes. G05 option mean volume spread 0.6 dB.
+Allowed characters, exact display lines, coverage 糖3 零2 品2 食2 聞2 甜1, game indices and order, nine audio alignments, ten AAC decodes, and five square WebP sizes checked. Assets 1475004 bytes. G05 option mean volume spread 0.6 dB.
 
 ## Images
 
@@ -249,8 +249,8 @@ Shared main curriculum and tooling restored. Release owns integrated validation.
       "邊看電影。"
     ],
     "focusChar": "零",
-    "imageNotes": "固定主角女孩和固定哥哥坐在電影院裡，兩人朝銀幕看電影，同時分享一大桶爆米花，女孩正拿起爆米花吃。",
-    "imagePrompt": "One square 1:1 illustration, match the Taiwanese preschool picture-book pencil and layered watercolor of the reference mosaic (top two rows style only, soft warm light, visible paper texture, refined natural preschool proportions). Bottom row family anchors fix identity, especially the recurring girl with short dark bob, pink clip, pink cardigan, cream blouse, navy skirt, pink shoes; mother is cream blouse blue jeans with dark short bob, older brother blue striped long sleeve with dark hair. Clean composition that reads on mobile, hands anatomically clear, no letters, numerals, logos, signs or readable marks, no borders. 固定主角女孩和固定哥哥坐在電影院裡，兩人朝銀幕看電影，同時分享一大桶爆米花，女孩正拿起爆米花吃。 Frame from front three-quarter with implied movie screen just out of frame, soft reflected light so faces and popcorn stay clear. Both children look toward screen. Fixed brother is blue striped shirt from family panel lower middle; only two children are main subjects.",
+    "imageNotes": "固定主角女孩和固定哥哥坐在家裡客廳的布沙發上，一起看大電視播放的電影並分享爆米花。女孩拿起一粒要吃，哥哥托住兩人共用的爆米花碗。兩人朝電視看，畫面無可讀文字。",
+    "imagePrompt": "Edit the attached L490-S04 illustration into the SAME two recurring children watching a movie together at HOME on a normal family sofa. Preserve their recognizable facial identities, age difference, hair, clothes (little girl dark short bob with pink clip, pink cardigan, navy skirt; older brother dark short hair, blue striped long sleeves and tan pants), and exact warm textured Taiwanese children's book layered watercolor and colored-pencil style. Change only the scene and seating composition as needed. At home in a cozy living room, one believable simple full-sized fabric sofa for two with normal seat depth, two clearly aligned cushions on one base and left/right arms only. Both children sit naturally next to each other, both hips clearly resting on horizontal cushions, knees and lower legs anatomically straight in perspective. Girl holds one popped kernel near her mouth, brother steadies one large clearly visible shared popcorn bowl in his lap between them. Both look toward a clearly recognizable large home TV opposite the sofa, visible at the front-right edge of the square, on a low media console, showing a simple colorful animated movie image (e.g. small boat at sea) without text. Use a side three-quarter view from near the TV so we see both children's happy faces, and a little bit of the tilted TV screen, plus the sofa and cozy living-room elements in a spatially coherent arrangement. Only these two people. No cinema chairs, no theater rows, no cupholder, no text/numerals/logos. Same square composition and warm tangible paper texture. Make people and popcorn the focus.",
     "approved": true,
     "imageSrc": "/assets/lessons/L490/images/L490-S04.webp",
     "audio": {
@@ -563,3 +563,7 @@ Shared main curriculum and tooling restored. Release owns integrated validation.
   }
 ]
 ```
+
+## S04 seating revision
+
+Teacher approved using a living-room sofa. Both children now sit on a home sofa facing the television and share popcorn. Final exported WebP passes L058 style and fixed sibling cast checks. Sentence and audio references stay aligned with the previously checked audio.
