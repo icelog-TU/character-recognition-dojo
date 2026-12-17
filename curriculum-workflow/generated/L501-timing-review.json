@@ -1,0 +1,23 @@
+[
+  {
+    "id": "L501-S01",
+    "index": 7,
+    "startMs": 2320,
+    "endMs": 2660,
+    "reason": "Audible 換 begins after the pause ending around 2329ms; excerpt recognizes huan4."
+  },
+  {
+    "id": "L501-S03",
+    "index": 4,
+    "startMs": 1880,
+    "endMs": 2180,
+    "reason": "Audible 挑 begins after the pause ending around 1881ms; keep the onset through the next-character boundary."
+  },
+  {
+    "id": "L501-S05",
+    "index": 8,
+    "startMs": 3200,
+    "endMs": 3680,
+    "reason": "Final M4A silence after 音樂 ends at about 3202 ms. Restore the full onset of 放; keep the next syllable boundary."
+  }
+]

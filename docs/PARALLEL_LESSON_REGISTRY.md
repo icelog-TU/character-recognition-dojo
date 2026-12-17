@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L501 | 鬆 | claimed | Production D | codex/l501-complete-package | none | none | curriculum-workflow/lesson-requests/L501.json; curriculum-workflow/generated/L501-generation-packet.md; curriculum-workflow/drafts/L501-draft.json | public/assets/lessons/L501/ | Teacher-approved handoff; source main e378f7e7. |
+| L501 | 鬆 | asset-complete-package | Production D | codex/l501-complete-package | none | none | curriculum-workflow/lesson-requests/L501.json; curriculum-workflow/generated/L501-generation-packet.md; curriculum-workflow/drafts/L501-draft.json | public/assets/lessons/L501/ | Teacher-approved handoff; source main e378f7e7; package complete for pre-merge review. |
 
 ## Status Values
 
