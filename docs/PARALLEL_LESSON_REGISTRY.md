@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L493 | 袋 | claimed | Production A / parallel-a | codex/l493-complete-package | L490–L492 | 糖、商、超 | curriculum-workflow/lesson-requests/L493.json; curriculum-workflow/generated/L493-generation-packet.md; curriculum-workflow/drafts/L493-draft.json | public/assets/lessons/L493/ | Approved Editor handoff. Base 25358163. |
 
 ## Status Values
 
