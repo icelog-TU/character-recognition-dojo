@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L483 | 香 | claimed | Production C / parallel-c | codex/l483-complete-package | L481, L482 before Release | 興、味 | curriculum-workflow/lesson-requests/L483.json; curriculum-workflow/generated/L483-generation-packet.md; curriculum-workflow/drafts/L483-draft.json | public/assets/lessons/L483/ | Teacher-approved Production handoff; base origin/main 7c230ca2 through L480 and R060. |
 
 ## Status Values
 
