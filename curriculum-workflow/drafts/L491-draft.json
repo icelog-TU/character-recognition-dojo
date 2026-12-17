@@ -15,13 +15,9 @@
   "requiredRounds": 5,
   "targetSentenceCount": 5,
   "dependsOnLessons": [
-    "L488",
-    "L489",
     "L490"
   ],
   "provisionalLearnedChars": [
-    "品",
-    "零",
     "糖"
   ],
   "allowedChars": [
@@ -528,8 +524,6 @@
     "learnedCharCount": 491
   },
   "releaseBlockers": [
-    "L488",
-    "L489",
     "L490"
   ],
   "packageStatus": "dependency-blocked-asset-complete",
@@ -1033,8 +1027,6 @@
       "商"
     ],
     "provisionalLearnedChars": [
-      "品",
-      "零",
       "糖"
     ],
     "requiredCoverageChars": [
@@ -1951,5 +1943,11 @@
     "timings": "Nine exact-text Whisper word-timestamp tracks, including G02 and G05; G05 correct reuses S05.",
     "browserQA": "本機正常課程入口確認五張圖載入，S02 播放後觀察到首字高亮，G02 教字畫面可進入，G05 三個播放按鈕皆逐一觸發。實機手機錄音與重播尚未驗證。十段最終 AAC 均已完整解碼與技術聽辨。",
     "packageIntake": "See final handoff for intake at pushed branch tip."
+  },
+  "latestBoundaryChecked": {
+    "ref": "253581637698efcb007acdda33bb46d0242f220f",
+    "latestLesson": "L489",
+    "learnedCharCount": 493,
+    "latestReview": "R060"
   }
 }
