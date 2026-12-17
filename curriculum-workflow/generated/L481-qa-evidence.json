@@ -100,9 +100,9 @@
       },
       {
         "name": "char-u8208.m4a",
-        "durationMs": 2113,
-        "maxDb": -2,
-        "meanDb": -19.1
+        "durationMs": 2786,
+        "maxDb": -1.9,
+        "meanDb": -19.5
       }
     ],
     "g05MeanVolumeSpreadDb": 0.9,
@@ -173,10 +173,10 @@
       },
       {
         "file": "char-u8208.m4a",
-        "sha256": "0059e26acfa69495e1c8a9b1d0994033c598f62eb2ee9970dff8741efe01f76e",
+        "sha256": "da778c4061637668362bb7583b27f63d0654317b9a4395dfdc9dee14aa5d468f",
         "model": "gpt-audio-1.5",
-        "method": "AI listening, not human QA",
-        "result": "{\"transcription\":\"xing\",\"pinyin\":\"xìng\",\"zhuyin\":\"ㄒㄧㄥˋ\",\"tone\":\"4\",\"matches_target\":true,\"notes\":\"Single clear fourth-tone fall, no added word or clipping.\",\"uncertainty\":\"low\"}"
+        "method": "Blind AI listening, not human QA",
+        "result": "{\"pinyin\": \"xìng\", \"zhuyin\": \"ㄒㄧㄥˋ\", \"tone\": \"fourth tone (falling)\", \"final\": \"ng\", \"clarity\": \"clear and complete\"}"
       }
     ],
     "pronunciationChecks": {
@@ -187,7 +187,31 @@
       "G02 suffix 趣": "qu4 ㄑㄩˋ",
       "S04 開賽": "kai1 sai4"
     },
-    "regenerations": "Rejected S01 candidate with diagram arrows and S05 candidate with motion lines were not committed. G02 suffix 趣 was independently regenerated after the first TTS output was transcribed as 氣; final audio is independently heard as qù ㄑㄩˋ."
+    "regenerations": "Rejected S01 candidate with diagram arrows and S05 candidate with motion lines were not committed. G02 suffix 趣 was independently regenerated after the first TTS output was transcribed as 氣; final audio is independently heard as qù ㄑㄩˋ.",
+    "charAudioRepair": {
+      "reason": "Teacher identified first tone in the prior standalone 興.",
+      "oldSha256": "0059e26acfa69495e1c8a9b1d0994033c598f62eb2ee9970dff8741efe01f76e",
+      "previousBlindListening": "{\"pinyin\":\"xīng\",\"tone\":1,\"zhuyin\":\"ㄒㄧㄥ\",\"pitch_contour\":\"flat\",\"syllable_count\":1,\"completeness\":\"complete\",\"uncertainty\":\"low\"}",
+      "input": "「興」",
+      "voice": "coral",
+      "pitchMedianHzByVoicedQuintile": {
+        "old": [
+          267,
+          258,
+          258,
+          262,
+          254
+        ],
+        "replacement": [
+          286,
+          238,
+          168,
+          134,
+          114
+        ]
+      },
+      "assessment": "Standalone regeneration and standard normalization. Blind acoustic review identified xìng (ㄒㄧㄥˋ), complete falling fourth tone and ng final."
+    }
   },
   "validation": {
     "allowedCharacterAudit": "PASS; 485 unique allowed Han and zero unlearned Han in five sentences or Stage 4 options.",
