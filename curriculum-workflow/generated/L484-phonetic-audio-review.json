@@ -1,0 +1,37 @@
+{
+  "unit": "L484",
+  "method": "AI auditory analysis of decoded final M4A; not human listening; no expected transcript supplied",
+  "documentation": "https://developers.openai.com/api/docs/guides/audio-chat-completions",
+  "results": [
+    {
+      "id": "char-u7f8e",
+      "sha256": "a50bf81cc1118cf7604f39a29a3373bb3b60b3345375b8353d2f7a905638d3ba",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\":\"mei\",\"heardPronunciation\":\"mei3\",\"uncertainty\":\"low\"}"
+    },
+    {
+      "id": "L484-S03",
+      "sha256": "7cf1649de0a4a0ca72c72eaccc98ff8ba7840723b5f2f1f8eba8cb6e850c575a",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\":\"小月对美人鱼很有兴趣。\",\"heardPronunciation\":\"xiao3 yue4 dui4 mei3 ren2 yu2 hen3 you3 xing4 qu4\",\"uncertainty\":\"low\"}"
+    },
+    {
+      "id": "L484-S04",
+      "sha256": "a04eb50705f10fdc895b121103a312c1ef486a7750103241912be50bd6e0d09c",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\":\"大家聊得正高兴，突然停电了\",\"heardPronunciation\":\"da4 jia1 liao2 de2 zheng4 gao1 xing4, tu2 ran2 ting2 dian4 le5\",\"uncertainty\":\"low\"}"
+    },
+    {
+      "id": "L484-G02-prefix",
+      "sha256": "148c385245af990c946e1ea9ec45e543f6a4a012eff8e90795c8cc31c76fecb0",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\":\"晓月 对\",\"heardPronunciation\":\"xiao3 yue4 dui4\",\"uncertainty\":\"low\"}"
+    },
+    {
+      "id": "L484-G02-suffix",
+      "sha256": "4278c52983f95fad0df5a126dff2170cda6a1a0fe6ef4c00fda74011a9834f4f",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\":\"人类对宇宙很有兴趣\",\"heardPronunciation\":\"ren2 lei4 dui4 yu3 zhou4 hen3 you3 xing4 qu4\",\"uncertainty\":\"No omissions or repetitions detected.\"}"
+    }
+  ]
+}

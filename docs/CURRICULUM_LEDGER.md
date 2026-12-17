@@ -12,13 +12,13 @@ The purpose is to keep the sequence visible when the course grows to 600-700 cha
 
 ## Current Character State
 
-Characters taught after Lesson 483:
+Characters taught after Lesson 484:
 
-`一二三人個大的小手我有山上下你水在高很家和隻鳥孩指看女飛男門前後也是不到走他沒裡兩狗都爸媽愛書可會這吃做好樣要更邊多少比來起去坐站開左著拿包花朵了畫出學路誰校問找同帶筆借那本給紙心放把桌子盒掉壞眼用鏡鼻臉紅圓太難得過分幾點玩打球棒頭帽草地面外空天雨雲黑白棋鞋穿戴衣脫氣套熱冷喝飯菜老卻麼什為以怎所房間時還燈關窗車等再風吹樹動葉綠滿掃擦先洗又髒亂回就快事跑馬停叫聲聽見說師話課像想真力能火發電生明光亮陽月影長星行道流河從進早晚海船魚游泳池身濕乾服褲換改錯知認新舊半只剩夠錢買貴賣店場市夜具工作忙幫急腳步跳床搬重沙張椅累死睡倒病假才剛裝養休息久體神精變差緊卡住蓋橋座木積堆洞破口傷皮痛受忍耐敢當然怕哭被嚇罵對爬蟲條泥土種澆照顧忘每次記完收彩色粉哪些最西東方圖向線直轉右角落因原別特處理整齊全今們年跟常請嗎客讓廳餐位正排雞公園物怪奇驚喜歡笑但吧謝感情朋友親交通往經已近接送連傳相信寫字名第念號數報頁碼翻印單雙選或者勇強算弱越加減法辦試定成功決解果如結合教室班組隊各輪員自己主由意願互助補修習練運賽機操器樂音拍歌唱舞台候演表現突實其中午文日期待招絕活該應答題案反而且故緣無聊趣興味香`
+`一二三人個大的小手我有山上下你水在高很家和隻鳥孩指看女飛男門前後也是不到走他沒裡兩狗都爸媽愛書可會這吃做好樣要更邊多少比來起去坐站開左著拿包花朵了畫出學路誰校問找同帶筆借那本給紙心放把桌子盒掉壞眼用鏡鼻臉紅圓太難得過分幾點玩打球棒頭帽草地面外空天雨雲黑白棋鞋穿戴衣脫氣套熱冷喝飯菜老卻麼什為以怎所房間時還燈關窗車等再風吹樹動葉綠滿掃擦先洗又髒亂回就快事跑馬停叫聲聽見說師話課像想真力能火發電生明光亮陽月影長星行道流河從進早晚海船魚游泳池身濕乾服褲換改錯知認新舊半只剩夠錢買貴賣店場市夜具工作忙幫急腳步跳床搬重沙張椅累死睡倒病假才剛裝養休息久體神精變差緊卡住蓋橋座木積堆洞破口傷皮痛受忍耐敢當然怕哭被嚇罵對爬蟲條泥土種澆照顧忘每次記完收彩色粉哪些最西東方圖向線直轉右角落因原別特處理整齊全今們年跟常請嗎客讓廳餐位正排雞公園物怪奇驚喜歡笑但吧謝感情朋友親交通往經已近接送連傳相信寫字名第念號數報頁碼翻印單雙選或者勇強算弱越加減法辦試定成功決解果如結合教室班組隊各輪員自己主由意願互助補修習練運賽機操器樂音拍歌唱舞台候演表現突實其中午文日期待招絕活該應答題案反而且故緣無聊趣興味香美`
 
 Recent review pool for the next lesson:
 
-`香 味 興 趣 聊 無 緣 故 且 而 反 案 題 答 應 該`
+`美 香 味 興 趣 聊 無 緣 故 且 而 反 案 題 答 應`
 
 ## Visual Continuity Ledger
 
@@ -651,6 +651,7 @@ Note: R001-R004 have been migrated to the current 15-lesson review schedule. R00
 | L481 | 興 | 一二三人個大的小手我有山上下你水在高很家和隻鳥孩指看女飛男門前後也是不到走他沒裡兩狗都爸媽愛書可會這吃做好樣要更邊多少比來起去坐站開左著拿包花朵了畫出學路誰校問找同帶筆借那本給紙心放把桌子盒掉壞眼用鏡鼻臉紅圓太難得過分幾點玩打球棒頭帽草地面外空天雨雲黑白棋鞋穿戴衣脫氣套熱冷喝飯菜老卻麼什為以怎所房間時還燈關窗車等再風吹樹動葉綠滿掃擦先洗又髒亂回就快事跑馬停叫聲聽見說師話課像想真力能火發電生明光亮陽月影長星行道流河從進早晚海船魚游泳池身濕乾服褲換改錯知認新舊半只剩夠錢買貴賣店場市夜具工作忙幫急腳步跳床搬重沙張椅累死睡倒病假才剛裝養休息久體神精變差緊卡住蓋橋座木積堆洞破口傷皮痛受忍耐敢當然怕哭被嚇罵對爬蟲條泥土種澆照顧忘每次記完收彩色粉哪些最西東方圖向線直轉右角落因原別特處理整齊全今們年跟常請嗎客讓廳餐位正排雞公園物怪奇驚喜歡笑但吧謝感情朋友親交通往經已近接送連傳相信寫字名第念號數報頁碼翻印單雙選或者勇強算弱越加減法辦試定成功決解果如結合教室班組隊各輪員自己主由意願互助補修習練運賽機操器樂音拍歌唱舞台候演表現突實其中午文日期待招絕活該應答題案反而且故緣無聊趣興 | 小光對機器人很有興趣。 / 我和小月聊起了各自的興趣。 / 無聊時，我會找爸爸下棋。 / 因為大雨的緣故，無法開賽。 / 小狗看到我，高興得直跳。 | 趣 聊 無 緣 故 | Source e7464c4fb27c822c76113dff323a9c20e1850713. Strict intake passed. Dependencies and R059/R060 satisfied. Source content, assets and timings preserved. |
 | L482 | 味 | 一二三人個大的小手我有山上下你水在高很家和隻鳥孩指看女飛男門前後也是不到走他沒裡兩狗都爸媽愛書可會這吃做好樣要更邊多少比來起去坐站開左著拿包花朵了畫出學路誰校問找同帶筆借那本給紙心放把桌子盒掉壞眼用鏡鼻臉紅圓太難得過分幾點玩打球棒頭帽草地面外空天雨雲黑白棋鞋穿戴衣脫氣套熱冷喝飯菜老卻麼什為以怎所房間時還燈關窗車等再風吹樹動葉綠滿掃擦先洗又髒亂回就快事跑馬停叫聲聽見說師話課像想真力能火發電生明光亮陽月影長星行道流河從進早晚海船魚游泳池身濕乾服褲換改錯知認新舊半只剩夠錢買貴賣店場市夜具工作忙幫急腳步跳床搬重沙張椅累死睡倒病假才剛裝養休息久體神精變差緊卡住蓋橋座木積堆洞破口傷皮痛受忍耐敢當然怕哭被嚇罵對爬蟲條泥土種澆照顧忘每次記完收彩色粉哪些最西東方圖向線直轉右角落因原別特處理整齊全今們年跟常請嗎客讓廳餐位正排雞公園物怪奇驚喜歡笑但吧謝感情朋友親交通往經已近接送連傳相信寫字名第念號數報頁碼翻印單雙選或者勇強算弱越加減法辦試定成功決解果如結合教室班組隊各輪員自己主由意願互助補修習練運賽機操器樂音拍歌唱舞台候演表現突實其中午文日期待招絕活該應答題案反而且故緣無聊趣興味 | 這兩種水果的味道很像。 / 學校要辦趣味運動會。 / 一聊到棒球，他就來了興趣。 / 爸爸和老朋友聊得很高興。 / 房間不會無緣無故有怪味。 | 興 趣 聊 無 緣 | Source 3c7fdfd090d05442ffaf4220f02068f1b9fbf634. Strict intake passed. Dependencies and R059/R060 satisfied. Source content, assets and timings preserved. |
 | L483 | 香 | 一二三人個大的小手我有山上下你水在高很家和隻鳥孩指看女飛男門前後也是不到走他沒裡兩狗都爸媽愛書可會這吃做好樣要更邊多少比來起去坐站開左著拿包花朵了畫出學路誰校問找同帶筆借那本給紙心放把桌子盒掉壞眼用鏡鼻臉紅圓太難得過分幾點玩打球棒頭帽草地面外空天雨雲黑白棋鞋穿戴衣脫氣套熱冷喝飯菜老卻麼什為以怎所房間時還燈關窗車等再風吹樹動葉綠滿掃擦先洗又髒亂回就快事跑馬停叫聲聽見說師話課像想真力能火發電生明光亮陽月影長星行道流河從進早晚海船魚游泳池身濕乾服褲換改錯知認新舊半只剩夠錢買貴賣店場市夜具工作忙幫急腳步跳床搬重沙張椅累死睡倒病假才剛裝養休息久體神精變差緊卡住蓋橋座木積堆洞破口傷皮痛受忍耐敢當然怕哭被嚇罵對爬蟲條泥土種澆照顧忘每次記完收彩色粉哪些最西東方圖向線直轉右角落因原別特處理整齊全今們年跟常請嗎客讓廳餐位正排雞公園物怪奇驚喜歡笑但吧謝感情朋友親交通往經已近接送連傳相信寫字名第念號數報頁碼翻印單雙選或者勇強算弱越加減法辦試定成功決解果如結合教室班組隊各輪員自己主由意願互助補修習練運賽機操器樂音拍歌唱舞台候演表現突實其中午文日期待招絕活該應答題案反而且故緣無聊趣興味香 | 飯盒一打開，就有飯菜香。 / 媽媽的香水，味道好香。 / 小月聊起趣事，越說越高興。 / 看星星是小光的興趣。 / 白開水無色無味。 | 味 興 趣 聊 無 | Source e386ea4be82faf1703aa18dd2035971ec897e4da. Strict intake passed. Dependencies and R059/R060 satisfied. Source content, assets and timings preserved. |
+| L484 | 美 | 一二三人個大的小手我有山上下你水在高很家和隻鳥孩指看女飛男門前後也是不到走他沒裡兩狗都爸媽愛書可會這吃做好樣要更邊多少比來起去坐站開左著拿包花朵了畫出學路誰校問找同帶筆借那本給紙心放把桌子盒掉壞眼用鏡鼻臉紅圓太難得過分幾點玩打球棒頭帽草地面外空天雨雲黑白棋鞋穿戴衣脫氣套熱冷喝飯菜老卻麼什為以怎所房間時還燈關窗車等再風吹樹動葉綠滿掃擦先洗又髒亂回就快事跑馬停叫聲聽見說師話課像想真力能火發電生明光亮陽月影長星行道流河從進早晚海船魚游泳池身濕乾服褲換改錯知認新舊半只剩夠錢買貴賣店場市夜具工作忙幫急腳步跳床搬重沙張椅累死睡倒病假才剛裝養休息久體神精變差緊卡住蓋橋座木積堆洞破口傷皮痛受忍耐敢當然怕哭被嚇罵對爬蟲條泥土種澆照顧忘每次記完收彩色粉哪些最西東方圖向線直轉右角落因原別特處理整齊全今們年跟常請嗎客讓廳餐位正排雞公園物怪奇驚喜歡笑但吧謝感情朋友親交通往經已近接送連傳相信寫字名第念號數報頁碼翻印單雙選或者勇強算弱越加減法辦試定成功決解果如結合教室班組隊各輪員自己主由意願互助補修習練運賽機操器樂音拍歌唱舞台候演表現突實其中午文日期待招絕活該應答題案反而且故緣無聊趣興味香美 | 海上的日出真美！ / 風把花的香味吹進教室。 / 小月對美人魚很有興趣。 / 大家聊得正高興，突然停電了。 / 爸爸做的香雞排真美味！ | 香 味 興 趣 聊 | Source 034de9041581305ee56c54f23c5d34db47e6e6a0. Strict intake passed. Dependencies and R059/R060 satisfied. Source content, assets and timings preserved. |
 | R043 | review module | same as L360 | 這個角落特別髒。 / 今年天氣特別熱，原因不明。 / 彩色筆請別到處亂放。 / 把房間整理好，全都放整齊。 / 我們常跟爸爸去公園。 | 落 因 原 別 特 處 理 整 齊 全 今 們 年 跟 常 請 公 園 | 複習四十三 after L360. R043/R044 cover 30/30 introduced characters from L331-L360; no new characters. Rescue source 6e0ef7639778b6d4203405b60a619a66b4a77eff. Intake, audio hash/decode/timing and strict format checks passed. Teacher asset review is post-main. G03 repair: added two milestone-safe single-Han distractors; three choices, one correct answer; source package synchronized. |
 | R044 | review module | same as L360 | 客人到了，請讓客人進客廳。 / 這家餐廳正好有位子。 / 公園裡有一排長椅。 / 小雞也是動物，對嗎？ / 小月對怪物玩具很好奇。 | 請 嗎 客 讓 廳 餐 位 正 排 雞 公 園 物 怪 奇 | 複習四十四 after L360. R043/R044 cover 30/30 introduced characters from L331-L360; no new characters. Rescue source 6e0ef7639778b6d4203405b60a619a66b4a77eff. Intake, audio hash/decode/timing and strict format checks passed. Teacher asset review is post-main. G03 repair: added two milestone-safe single-Han distractors; three choices, one correct answer; source package synchronized. |
 | R045 | review module | same as L375 | 餐廳客滿，請在門口排好。 / 公車上有位子，讓你坐吧。 / 菜園裡的公雞正在吃菜。 / 書裡的怪物長得真奇怪。 / 收到想要的小車，我又驚又喜。 | 請 嗎 客 讓 廳 餐 位 正 排 雞 公 園 物 怪 奇 驚 喜 歡 笑 但 吧 謝 感 情 朋 友 親 交 通 往 經 | 複習四十五 after L375. Pair coverage 31/31 from L346-L375 (including both characters of L370); allowed ceiling 379 characters. Rescue source 534c85cdec635e73e6867589ca7d3486e2ee5fcc. Pair intake, official validators and strict format checks passed. G03 has three single-Han choices. Teacher asset review is post-main. |
@@ -672,7 +673,7 @@ Note: R001-R004 have been migrated to the current 15-lesson review schedule. R00
 
 ## Planned Lessons
 
-Merged curriculum is complete through L483. Review modules R001-R060 are valid for the current 15-lesson schedule through the L480 milestone. Use `docs/PARALLEL_LESSON_REGISTRY.md` for not-yet-merged parallel lesson claims and provisional dependencies.
+Merged curriculum is complete through L484. Review modules R001-R060 are valid for the current 15-lesson schedule through the L480 milestone. Use `docs/PARALLEL_LESSON_REGISTRY.md` for not-yet-merged parallel lesson claims and provisional dependencies.
 
 Do not duplicate active parallel lesson rows here. Move information from the registry into this ledger only after a lesson is merged into `src/curriculum/sample-lessons.json`.
 
