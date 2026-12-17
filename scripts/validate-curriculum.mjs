@@ -46,6 +46,15 @@ const lessonIds = new Set();
 const reviewLessonIds = new Set();
 const introducedChars = new Set();
 const unlocked = new Set();
+// A parallel package has a declared character ceiling, not a full course or review pair.
+const packageUnit = process.argv[2] === "--package-unit" ? process.argv[3] : null;
+if (packageUnit) {
+  const units = [...lessons, ...reviewLessons];
+  if (units.length !== 1 || units[0].id !== packageUnit || !Array.isArray(curriculum.allowedChars) || !curriculum.allowedChars.length) {
+    throw new Error("Expected one matching package unit and its request allowedChars.");
+  }
+  for (const char of curriculum.allowedChars) unlocked.add(char);
+}
 
 function validateSentenceContent({ unitLabel, sentence, currentAllowed }) {
   const chars = hanChars(sentence.text);
@@ -104,7 +113,7 @@ function validateSentenceContent({ unitLabel, sentence, currentAllowed }) {
     errors.push(`${sentence.id}: approved must be true before entering curriculum.`);
   }
 
-  if (!sentence.imagePrompt || typeof sentence.imagePrompt !== "string") {
+  if (!sentence.imagePrompt || typeof sentence.imagePrompt !== "string" || (packageUnit && !sentence.imagePrompt.trim())) {
     errors.push(`${sentence.id}: imagePrompt is required for picture-book ${unitLabel} planning.`);
   }
 
@@ -290,7 +299,7 @@ function validateSentenceGames({ unit, currentAllowed, enforceUniqueStageFourSen
 
 for (let i = 0; i < sorted.length; i += 1) {
   const lesson = sorted[i];
-  const expectedOrder = i + 1;
+  const expectedOrder = packageUnit ? Number(packageUnit.slice(1)) : i + 1;
   const newChars = Array.isArray(lesson.newChars) ? lesson.newChars : [];
 
   if (lesson.order !== expectedOrder) {
@@ -352,25 +361,26 @@ for (const review of reviewLessons) {
     errors.push(`${review.id}: afterLessonOrder must be a positive lesson order.`);
   }
   const afterLesson = sorted.find((lesson) => lesson.order === review.afterLessonOrder);
-  if (!afterLesson) errors.push(`${review.id}: afterLessonOrder ${review.afterLessonOrder} does not exist.`);
+  if (!packageUnit && !afterLesson) errors.push(`${review.id}: afterLessonOrder ${review.afterLessonOrder} does not exist.`);
 
   const range = review.targetLessonRange;
   if (!range || !Number.isInteger(range.startOrder) || !Number.isInteger(range.endOrder) || range.startOrder > range.endOrder) {
     errors.push(`${review.id}: targetLessonRange must include valid startOrder and endOrder.`);
   }
 
-  const currentAllowed = new Set(sorted.filter((lesson) => lesson.order <= review.afterLessonOrder).flatMap((lesson) => lesson.newChars ?? []));
-  const targetChars = new Set(
+  const currentAllowed = packageUnit ? unlocked : new Set(sorted.filter((lesson) => lesson.order <= review.afterLessonOrder).flatMap((lesson) => lesson.newChars ?? []));
+  const targetChars = packageUnit ? currentAllowed : new Set(
     sorted
       .filter((lesson) => range && lesson.order >= range.startOrder && lesson.order <= range.endOrder)
       .flatMap((lesson) => lesson.newChars ?? []),
   );
   for (const char of review.requiredCoverageChars ?? []) {
     if (!targetChars.has(char)) {
-      errors.push(`${review.id}: requiredCoverageChars includes ${char}, but it is not introduced in targetLessonRange.`);
+      const scope = packageUnit ? "allowedChars" : "targetLessonRange";
+      errors.push(`${review.id}: requiredCoverageChars includes ${char}, but it is not in ${scope}.`);
     }
   }
-  for (const char of targetChars) {
+  for (const char of packageUnit ? [] : targetChars) {
     if (!(review.requiredCoverageChars ?? []).includes(char)) {
       errors.push(`${review.id}: requiredCoverageChars is missing target character ${char}.`);
     }
@@ -384,6 +394,7 @@ for (const review of reviewLessons) {
     usedChars.push(...validateSentenceContent({ unitLabel: "review module", sentence, currentAllowed }));
   }
   validateSentenceGames({ unit: review, currentAllowed, enforceUniqueStageFourSentences: false });
+  if (packageUnit) continue;
 
   const groupKey = `${review.afterLessonOrder}:${range?.startOrder ?? "?"}-${range?.endOrder ?? "?"}`;
   const group = reviewGroups.get(groupKey) ?? { reviews: [], usedChars: [] };
@@ -413,4 +424,4 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-console.log(`Curriculum OK: ${sorted.length} lessons checked.`);
+console.log(packageUnit ? `Curriculum OK: ${packageUnit} only.` : `Curriculum OK: ${sorted.length} lessons checked.`);

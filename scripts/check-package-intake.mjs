@@ -1,5 +1,9 @@
 #!/usr/bin/env node
-import { execFileSync } from "node:child_process";
+import { execFileSync, spawnSync } from "node:child_process";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
 import { lessonAudioSources } from "./lib/lesson-audio-sources.mjs";
 
 const COMPLETE_STATUSES = new Set(["asset-complete-package", "dependency-blocked-asset-complete"]);
@@ -37,7 +41,7 @@ function usage() {
 Options:
   --unit    Unit id, such as L357 or R047. Required.
   --ref     Git ref to inspect. Defaults to HEAD.
-  --strict  Treat warnings as failures.
+  --strict  Fail on intake warnings. The unit asset audit is always strict.
 `);
 }
 
@@ -70,9 +74,39 @@ function readJson(ref, file) {
   return JSON.parse(gitShow(ref, file));
 }
 
-function listFiles(ref, prefix) {
-  const raw = git(["ls-tree", "-r", "--name-only", ref, prefix]);
-  return raw.trim() ? raw.trim().split(/\r?\n/) : [];
+function validateSnapshot(ref, config, draft, request, mediaFiles, errors) {
+  // Validators resolve data from cwd; run trusted scripts against only this commit's unit.
+  const cwd = fs.mkdtempSync(path.join(os.tmpdir(), "unit-intake-"));
+  try {
+    const curriculum = {
+      lessons: config.kind === "lesson" ? [draft] : [],
+      reviewLessons: config.kind === "review" ? [draft] : [],
+      allowedChars: request.allowedChars,
+    };
+    const json = path.join(cwd, "src/curriculum/sample-lessons.json");
+    fs.mkdirSync(path.dirname(json), { recursive: true });
+    fs.writeFileSync(json, JSON.stringify(curriculum));
+    for (const file of mediaFiles) {
+      const dest = path.resolve(cwd, file);
+      if (!dest.startsWith(path.join(cwd, config.mediaPrefix) + path.sep)) {
+        throw new Error(`Invalid package path: ${file}`);
+      }
+      fs.mkdirSync(path.dirname(dest), { recursive: true });
+      fs.writeFileSync(dest, git(["show", `${ref}:${file}`], { encoding: "buffer" }));
+    }
+    for (const [script, ...flags] of [
+      ["validate-curriculum.mjs", "--package-unit", draft.id],
+      ["validate-production-assets.mjs"],
+      ["audit-asset-formats.mjs", "--strict"],
+    ]) {
+      const file = fileURLToPath(new URL(script, import.meta.url));
+      const result = spawnSync(process.execPath, [file, ...flags], { cwd, stdio: "inherit" });
+      if (result.error) throw result.error;
+      if (result.status !== 0) errors.push(`${draft.id}: ${script} failed.`);
+    }
+  } finally {
+    fs.rmSync(cwd, { recursive: true, force: true });
+  }
 }
 
 function hanChars(text) {
@@ -118,7 +152,7 @@ function main() {
   const errors = [];
   const warnings = [];
   const unit = args.unit;
-  const ref = args.ref;
+  const ref = git(["rev-parse", "--verify", "--end-of-options", `${args.ref}^{commit}`]).trim();
   const config = unitConfig(unit);
   const draftPath = `curriculum-workflow/drafts/${unit}-draft.json`;
   const requestPath = config.requestPath;
@@ -129,7 +163,7 @@ function main() {
   const packet = gitShow(ref, packetPath);
   const registry = gitShow(ref, "docs/PARALLEL_LESSON_REGISTRY.md");
   const row = findRegistryRow(registry, unit);
-  const mediaFiles = listFiles(ref, config.mediaPrefix);
+  const mediaFiles = git(["ls-tree", "-rz", "--name-only", ref, config.mediaPrefix]).split("\0").filter(Boolean);
   const imageFiles = mediaFiles.filter((file) => file.endsWith(".webp"));
   const audioFiles = mediaFiles.filter((file) => file.endsWith(".m4a"));
   const newChars = Array.isArray(draft.newChars) ? draft.newChars : [];
@@ -249,6 +283,18 @@ function main() {
   }
 
   console.log(`Package intake: ${unit} @ ${ref}`);
+  if (!errors.length) {
+    if (draft.sentences?.length !== 5 || request.approvedSentences?.length !== 5) {
+      errors.push(`${unit}: expected five draft and five approved sentences.`);
+    }
+    for (const sentence of draft.sentences ?? []) {
+      const approved = request.approvedSentences?.find((item) => item.id === sentence.id);
+      if (typeof approved?.imagePrompt !== "string" || !approved.imagePrompt.trim()) {
+        errors.push(`${sentence.id}: request approvedSentences requires imagePrompt.`);
+      }
+    }
+    validateSnapshot(ref, config, draft, request, mediaFiles, errors);
+  }
   console.log(`packageStatus: ${draft.packageStatus}`);
   console.log(`assets: ${imageFiles.length} images, ${audioFiles.length} audio files`);
   console.log(`stage4: ${actualOrder.join(", ")}`);
@@ -267,7 +313,7 @@ function main() {
     process.exitCode = 1;
     return;
   }
-  console.log("\nPASS: package intake gate found no blocking package-status defects.");
+  console.log(`\nPASS: ${unit} @ ${ref} intake + unit curriculum + production + strict assets.`);
 }
 
 try {

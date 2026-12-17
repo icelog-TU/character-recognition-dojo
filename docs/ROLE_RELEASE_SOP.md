@@ -104,11 +104,11 @@ Before integrating a Production package, classify it:
 
 Release intake is intentionally strict. Missing image/audio files, missing timings, missing Stage 4 referenced audio, failed package intake, or package files that still say `partial-package` are not release integration problems. Stop before transplanting files and route the unit to Production or Package Rescue.
 
-Run the package intake gate on the package branch or exact SHA before transplanting files:
+For incoming packages, resolve the remote tip and run current strict intake on that exact SHA before transplanting. Compare with Production evidence. Recheck changed tips. This is unit-only; do not reopen released packages. Preserve integration checks for actual dependencies, review pairs and the integrated build.
 
 ```bash
-npm run curriculum:package-intake -- --unit L### --ref origin/codex/l###-complete-package
-npm run curriculum:package-intake -- --unit R### --ref origin/codex/r###-r###-complete-package
+npm run curriculum:package-intake -- --unit L### --ref <pushed-sha> --strict
+npm run curriculum:package-intake -- --unit R### --ref <pushed-sha> --strict
 ```
 
 For a two-module review pair, run the `R###` intake once for each review module on the shared pair branch before integrating either module.
@@ -151,7 +151,7 @@ For a normal lesson whose `newChars` has two characters because the teacher appr
 - Stage 1 renders the word target and both zhuyin readings without overlap on phone width.
 - Stage 2 accepts both introduced characters as target finds. The intended six-card rule is exact: one-character lessons use 3 current-target cards plus 3 distractors; two-character word lessons use 2 cards for each current lesson character plus 2 distractors, completing after all 4 target cards are tapped.
 - Stage 4 uses canonical order and single-Han interactions. No `targetChar`, missing slot, or option card may be the whole two-character word.
-- `npm run curriculum:package-intake -- --unit L### --ref <package-ref>` passes on the package branch or exact SHA.
+- `npm run curriculum:package-intake -- --unit L### --ref <pushed-sha> --strict` passes on the package branch or exact SHA.
 
 The first two-character word lesson after this SOP change is a pilot. Do not block Release solely because a pre-merge card-count simulation cannot prove the 2+2 Stage 2 distribution; record it as a post-merge teacher verification item. Stop before pushing only for hard package defects, failed validation, a missing/unsupported target character, broken Stage 4 single-Han data, or another app/UI issue that prevents the lesson from being opened and tested on `main`.
 

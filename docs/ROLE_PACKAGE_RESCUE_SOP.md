@@ -95,8 +95,8 @@ Use `r###-r###-package-rescue` for review pairs. If the branch already exists, f
 1. Run package intake for the package type:
 
 ```bash
-npm run curriculum:package-intake -- --unit L### --ref HEAD
-npm run curriculum:package-intake -- --unit R### --ref HEAD
+npm run curriculum:package-intake -- --unit L### --ref <pushed-sha> --strict
+npm run curriculum:package-intake -- --unit R### --ref <pushed-sha> --strict
 ```
 
 For a two-module review pair, run the `R###` intake once per review module on the same rescue branch.
@@ -110,13 +110,12 @@ Package Rescue may use the same technical fallback rules as Production when brow
 
 ## Required Checks
 
-Before reporting `asset-complete-package` or `dependency-blocked-asset-complete`, run:
+After pushing the repair, fetch and verify its full remote SHA. Run current strict intake for the assigned unit only, report the checked SHA and final PASS. A changed tip needs fresh evidence. Before reporting completion, run:
 
 ```bash
 npm run tools:check
-npm run validate:production
-npm run curriculum:package-intake -- --unit L### --ref HEAD
-npm run curriculum:package-intake -- --unit R### --ref HEAD
+npm run curriculum:package-intake -- --unit L### --ref <pushed-sha> --strict
+npm run curriculum:package-intake -- --unit R### --ref <pushed-sha> --strict
 git diff --stat
 git diff --name-only
 git diff --check
@@ -124,7 +123,7 @@ git diff --check
 
 Run the `L###` or `R###` intake command that matches the assigned package; for a review pair, run both `R###` ids.
 
-Run `npm run verify` only when the rescue branch has a meaningful current production JSON state for that command. For dependency-blocked packages that intentionally leave shared-state integration to Release, report `verify skipped: dependency-blocked, shared state left for Release`.
+For package-only work, leave full verification to Release. Intake already runs production validation and strict asset checks against the specified unit.
 
 If a check fails, either fix it or report the package as still blocked. Do not call the package complete while required checks fail.
 

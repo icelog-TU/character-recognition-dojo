@@ -16,7 +16,7 @@ Do not report `asset-complete-package` or `dependency-blocked-asset-complete` un
 - No package file still says `partial-package`, `needs-rework`, `Do not integrate`, `NOT COMPLETED`, `FAIL`, `unresolved`, or similar incomplete language.
 - Every referenced image, sentence audio, `charAudio`, `G02` teach audio, `G05` wrong-choice audio, and final timing/alignment file exists.
 - Every sentence has final `audio.src`, `durationMs`, and non-empty `charTimings`.
-- The pushed branch passes `npm run curriculum:package-intake -- --unit L### --ref origin/codex/l###-complete-package` for a normal lesson, or `npm run curriculum:package-intake -- --unit R### --ref origin/codex/r###-r###-complete-package` for each review module in a review pair.
+- The pushed branch passes `npm run curriculum:package-intake -- --unit L### --ref <pushed-sha> --strict` for a normal lesson, or `npm run curriculum:package-intake -- --unit R### --ref <pushed-sha> --strict` for each review module in a review pair.
 
 If any item fails, report `partial-package` / `needs-rework` with exact missing items. Do not rely on the branch name, chat summary, or intent to finish later. Package Rescue exists for already-pushed incomplete branches, but Production's goal is still to avoid needing Rescue.
 
@@ -186,7 +186,7 @@ For audio-only corrections:
 - Regenerate or normalize only the touched audio files.
 - Regenerate `charTimings` only when sentence audio changed.
 - Recheck the touched unit's playback/highlight and any affected Stage 4 audio.
-- Run `validate:production` and diff checks.
+- Run the unit intake on the corrected commit and check the diff.
 - Use unit-scoped/file-scoped audio checks when available; do not default to a full-course audio sweep.
 
 Run full-course `assets:audit`, full `verify`, or another repository-wide scan only when the change touches shared app code, shared scripts, production JSON asset references, planner data, multiple units, or when Release/Supervisor explicitly requests that broader check.
@@ -213,11 +213,11 @@ Before reporting done, run a fast lesson-local audit. This should be minutes, no
 - `choose-pronunciation` wrong-option audio was generated from the exact full wrong-option text after final text changes.
 - All referenced images and audio files exist in the owned lesson/review asset folder.
 - Touched asset folder size was checked.
-- The pushed branch passes package intake for the unit type:
+- Use current origin/main tooling. After push and fetch, resolve the remote tip to its full SHA. Run the matching command below (substitute the SHA). The final PASS must name that SHA and include unit curriculum, production and strict assets. If your package branch predates this tool, run from an up-to-date checkout of the same repository with the exact package SHA; do not merge main into an active package just for validation.
 
 ```bash
-npm run curriculum:package-intake -- --unit L### --ref origin/codex/l###-complete-package
-npm run curriculum:package-intake -- --unit R### --ref origin/codex/r###-r###-complete-package
+npm run curriculum:package-intake -- --unit L### --ref <pushed-sha> --strict
+npm run curriculum:package-intake -- --unit R### --ref <pushed-sha> --strict
 ```
 
 For a two-module review pair, run the `R###` command once per review module against the shared pair branch. If this gate fails, report `partial-package` or `needs-rework`; do not report `asset-complete-package` or `dependency-blocked-asset-complete`.
@@ -225,12 +225,11 @@ For a two-module review pair, run the `R###` command once per review module agai
 Run these commands when feasible:
 
 ```bash
-npm run validate:production
 git diff --stat
 git diff --name-only
 ```
 
-Run `npm run verify` only when the branch has a valid production JSON entry on a current enough base for that command to test the lesson meaningfully. For dependency-blocked packages that intentionally do not touch production JSON, report `verify skipped: dependency-blocked, shared state left for Release`.
+For package-only work, leave repository-wide validation to Release. The intake command runs the production validator against the actual draft, including dependency-blocked packages. Do not scan old units or ask the teacher for new pre-merge listening.
 
 Also inspect touched asset folder size as required by `docs/CURRICULUM_PRODUCTION_SOP.md`.
 
@@ -240,7 +239,7 @@ Push the production branch and report:
 - Full pushed package ref, such as `origin/codex/l###-complete-package`, plus the full tip commit SHA.
 - Unit id and new character/review kind.
 - Whether it is `asset-complete-package`, `dependency-blocked-asset-complete`, `partial-package`, or `assets-only`.
-- The `curriculum:package-intake` result. A final report that says complete while the gate fails, or while repo files still say `partial-package`, `needs-rework`, `Do not integrate`, `NOT COMPLETED`, `FAIL`, or `unresolved`, is invalid and must be corrected before Release receives it.
+- Report the unit, pushed SHA, final intake PASS line and strict asset counts. Any new commit invalidates prior evidence. Fix failures before handoff; if blocked, report partial status and exact diagnostics.
 - Per-image L058 side-by-side style-lock result and recurring cast identity result for every changed image, written explicitly as `S01 style-lock PASS, cast PASS; S02 style-lock PASS, cast PASS ...`. Do not replace this with a vague range note when any people or recurring roles appear.
 - Any image drafts rejected for style/cast drift, and confirmation that rejected drafts were not committed.
 - Any failed checks or skipped manual QA.

@@ -344,7 +344,7 @@ npm run curriculum:packet -- --request curriculum-workflow/lesson-requests/L###.
 npm run assets:images -- --lesson L### --remove-original
 ```
 
-9. Check the lesson/review asset folder size and largest files. New or touched production images must be WebP, longest edge `<= 1024px`, target `<= 250 KB`, hard maximum `<= 400 KB`; the lesson/review folder target is `<= 2.0 MB`, hard maximum `<= 2.5 MB`.
+9. Check the lesson/review asset folder size and largest files. New or touched production images must be WebP, longest edge `<= 1024px`, strict package limit `<= 250 KiB`, hard maximum `<= 400 KB`; the lesson/review folder strict package limit is `<= 2.0 MB`, hard maximum `<= 2.5 MB`.
 10. Generate reviewed AI audio for every new character and every approved full sentence.
 11. Normalize audio:
 
@@ -490,7 +490,7 @@ A lesson is done only when all of these are true:
 - Every sentence uses only previously learned characters plus current new character(s).
 - `charAudio`, sentence audio, images, and Stage 4 option audio exist where referenced.
 - Character audio passes the production audibility check.
-- New or touched sentence images satisfy the production hard limits: WebP, longest edge `<= 1024px`, target `<= 250 KB`, hard maximum `<= 400 KB`, and no oversized public PNG/JPG source files.
+- New or touched sentence images satisfy the production hard limits: WebP, longest edge `<= 1024px`, strict package limit `<= 250 KiB`, hard maximum `<= 400 KB`, and no oversized public PNG/JPG source files.
 - New or touched normal lesson/review asset folder size is checked: target `<= 2.0 MB`, hard maximum `<= 2.5 MB`.
 - Sentence and option audio are normalized `.m4a` files and are audibly clear on first tap.
 - Sentence `charTimings` match final processed audio.

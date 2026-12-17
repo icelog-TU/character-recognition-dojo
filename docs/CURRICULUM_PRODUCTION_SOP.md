@@ -130,11 +130,12 @@ Before reporting `asset-complete-package` or `dependency-blocked-asset-complete`
 - `lesson-requests/L###.json`, `generated/L###-generation-packet.md`, and `drafts/L###-draft.json` agree on lesson id, order, new character(s), Taiwan zhuyin, final sentence text, `spokenText`, `focusChar`, and `displayLines`.
 - For a two-character word lesson, those files also agree on the target word/title, both `newChars`, both zhuyin entries, both `charAudio` paths, the Stage 2 target-card rule, and the single-Han Stage 2/Stage 4 interaction rule.
 - The generation packet must contain the final approved sentence set exactly as implemented in the draft, including final `text`, `spokenText`, `focusChar`, `displayLines`, and `imageNotes`. Missing final records or stale candidate text is a Production package defect even if request/draft/assets pass validators; fix it before reporting `asset-complete-package`.
-- Run the package intake gate against the pushed package ref before final handoff:
+- For new handoffs only, fetch and resolve the pushed package tip. Run the current shared intake on that exact SHA. Any later change requires a fresh PASS for the changed unit. Never reopen released courses for this rule.
+- Intake automatically checks only that unit's snapshot: request and draft require a nonblank imagePrompt for every sentence (imageNotes alone is insufficient), then unit curriculum using request allowedChars, production assets and strict format audit. Asset warnings fail even without --strict; --strict also rejects intake warnings. Curriculum advisories retain Release severity. Release still checks cross-unit dependencies and review-pair coverage at integration. A custom audit or validation of unchanged production JSON is not evidence.
 
 ```bash
-npm run curriculum:package-intake -- --unit L### --ref origin/codex/l###-complete-package
-npm run curriculum:package-intake -- --unit R### --ref origin/codex/r###-r###-complete-package
+npm run curriculum:package-intake -- --unit L### --ref <pushed-sha> --strict
+npm run curriculum:package-intake -- --unit R### --ref <pushed-sha> --strict
 ```
 
 Use the `L###` command for normal lessons. For a two-module review pair, run the `R###` command once for each review module against the same pushed pair branch.
@@ -157,19 +158,18 @@ If the command fails, do not report `asset-complete-package` or `dependency-bloc
 - Stage 4 option schema is complete: option ids, `correct`, and `correctOrder` metadata exist where the game type requires them.
 - `choose-pronunciation` wrong options are near misses, normally same sentence length and only 1-2 Han characters different from the correct option.
 - If any `choose-pronunciation` option text changes, regenerate the corresponding whole-sentence wrong-option audio from the exact final text, then rerun `npm run assets:audio -- --lesson L###`.
-- `choose-pronunciation` option audio should pass the `3 dB` mean-volume spread check. If `npm run assets:audit` reports a spread issue for the new lesson, normalize or regenerate before handoff.
+- `choose-pronunciation` option audio should pass the `3 dB` mean-volume spread check. If the unit intake reports a spread issue for the new lesson, normalize or regenerate before handoff.
 - All image and audio paths referenced by the draft exist under the owned lesson/review asset folder.
 - The final report lists per-image style/cast results, for example: `S01 style-lock PASS, cast PASS; S02 style-lock PASS, cast PASS ...`. If any image was rejected during generation, say it was rejected and regenerated before final commit. Do not call a rejected draft image final, and do not commit rejected draft images.
 
-Production should run:
+In addition to intake, Production should inspect the diff:
 
 ```bash
-npm run validate:production
 git diff --stat
 git diff --name-only
 ```
 
-Run `npm run verify` only when the branch has a current production JSON entry and dependencies are already present in latest `origin/main`. For dependency-blocked packages, report that `verify` was skipped because shared-state integration is Release-owned.
+Leave full verify to Release for package-only changes.
 
 ## Cloud Device Authorization
 
@@ -306,13 +306,13 @@ Production asset hard limits for every new or touched lesson/review module:
 - Final referenced sentence images must be `.webp`. Do not ship referenced `.png`, `.jpg`, or `.jpeg` files in `src/curriculum/sample-lessons.json`.
 - New or replacement sentence images must be generated as square `1:1` compositions. Prompt every image with `square image / 1:1 composition`, keep the full scene's meaning-bearing people, objects, actions, and count relationships centered, and leave safe margins so the app's square display does not cut off required content.
 - Longest image edge must be no more than `1024px`.
-- Target sentence image size is `<= 250 KB`.
+- Strict handoff requires each sentence image <= 250 KiB (256000 bytes) and the unit folder <= 2.0 MiB. Higher hard limits below are diagnostics only, never a passing allowance.
 - Hard maximum sentence image size is `<= 400 KB`. If an image exceeds this, re-compress or regenerate before merge.
 - Target normal lesson folder size is `<= 2.0 MB`; hard maximum is `<= 2.5 MB`.
 - Target review module folder size is `<= 2.0 MB`; hard maximum is `<= 2.5 MB`.
 - Do not leave oversized source PNG/JPG files under `public/assets/lessons/` or `public/assets/reviews/`. Keep raw sources outside shipping assets if they must be preserved.
 
-Before merging any lesson/review that adds or changes assets, inspect sizes:
+Optional diagnostics for an oversized unit:
 
 ```bash
 Get-ChildItem public/assets/lessons/L### -Recurse -File | Sort-Object Length -Descending | Select-Object @{Name='KB';Expression={[math]::Round($_.Length/1KB,1)}}, FullName
@@ -321,7 +321,7 @@ Get-ChildItem public/assets/lessons/L### -Recurse -File | Measure-Object Length 
 
 For review modules, use `public/assets/reviews/R###` in the same commands.
 
-Until these hard limits are enforced in `npm run validate:production`, the thread preparing the lesson must paste or summarize the size check in its final handoff. Do not describe a lesson as asset-complete if the size check was skipped.
+Report the strict unit audit result and checked SHA.
 
 For whole-repo asset diagnostics, run:
 
@@ -601,7 +601,7 @@ Starting after L045, every 15-lesson milestone gets two review modules. These ar
 - Do not add empty review placeholders to `src/curriculum/sample-lessons.json`; placeholders belong in the website UI only until the reviewed sentences and production assets are ready.
 - Do not create numbered `L###` placeholders for review modules. After L045, L046 is reserved for the next new-character lesson; the playable path is `L045` -> `R001` -> `R002` -> `L046`.
 - Review modules must satisfy the same production asset hard limits as normal lessons: WebP images, normalized `.m4a` sentence/option audio, AI-generated `charTimings`, manual playback QA, and review folder size `<= 2.5 MB`.
-- Review module packages must pass `npm run curriculum:package-intake -- --unit R### --ref <package-branch-or-sha>`. For a two-module review pair, run the command once for each `R###` id against the same pair branch. The tool uses `curriculum-workflow/review-requests/R###.json` and `public/assets/reviews/R###/`; do not use lesson request paths or lesson asset folders for review modules.
+- Review module packages must pass `npm run curriculum:package-intake -- --unit R### --ref <pushed-sha> --strict`. For a two-module review pair, run the command once for each `R###` id against the same pair branch. The tool uses `curriculum-workflow/review-requests/R###.json` and `public/assets/reviews/R###/`; do not use lesson request paths or lesson asset folders for review modules.
 
 ## Image Rules
 
@@ -760,7 +760,7 @@ Current production data starts Stage 4 at L006. Stage 4 uses a fixed `sentenceGa
 - `choose-pronunciation` wrong choices should be near misses: same sentence length and only 1-2 Han characters different from the correct sentence. Do not use a completely different reviewed sentence as a wrong audio choice.
 - `choose-pronunciation` wrong-choice audio must be generated from the complete wrong-choice text as a whole sentence. Do not splice, stitch, patch, overdub, or replace one or two syllables inside the correct sentence audio to create a wrong option. This produces unnatural rhythm and obvious volume/tone discontinuities.
 - For a normal lesson's fifth Stage 4 round, first write the final `options[].text` values for `correct`, `wrong-one`, and `wrong-two`; then generate or regenerate `L###-G05-wrong-one.m4a` and `L###-G05-wrong-two.m4a` from those exact complete texts. The correct option may reuse the reviewed sentence audio, usually `L###-S05.m4a`.
-- After generating wrong-choice audio, process it through `npm run assets:audio -- --lesson L###`, run `npm run assets:audit`, and manually tap every `choose-pronunciation` reader on a phone-width viewport. Reject wrong-choice files with mismatched loudness, clipped final syllables, robotic inserts, or audible edit seams. All three option files in the same round must pass the `3 dB` mean-volume spread check.
+- After generating wrong-choice audio, process it through `npm run assets:audio -- --lesson L###`, run the unit intake above, and manually tap every `choose-pronunciation` reader on a phone-width viewport. Reject wrong-choice files with mismatched loudness, clipped final syllables, robotic inserts, or audible edit seams. All three option files in the same round must pass the `3 dB` mean-volume spread check.
 - Every Stage 4 game must provide spoken guidance when the game becomes active. Assume the child cannot read the prompt text.
 - Stage 4 spoken guidance must avoid Mandarin words that browser TTS commonly misreads in this context. For `teach-character`, do not say `請教我念`, `請教牠念`, or `卡在不會念的字`; use unambiguous wording such as `請你幫我念`, `請你幫牠念`, or `停在不會念的字`.
 - Stage 4 helper openings must match the game type. Do not reuse "I will read this sentence" for games where the rabbit is not the reader, especially `choose-pronunciation`.
