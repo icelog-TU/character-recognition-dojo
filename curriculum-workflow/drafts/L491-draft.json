@@ -1057,67 +1057,67 @@
       "imageSrc": "/assets/lessons/L491/images/L491-S01.webp",
       "audio": {
         "src": "/assets/lessons/L491/audio/L491-S01.m4a",
-        "durationMs": 3838,
+        "durationMs": 4450,
         "charTimings": [
           {
             "charIndex": 0,
             "startMs": 0,
-            "endMs": 260
+            "endMs": 200
           },
           {
             "charIndex": 1,
-            "startMs": 260,
-            "endMs": 600
+            "startMs": 200,
+            "endMs": 680
           },
           {
             "charIndex": 2,
-            "startMs": 600,
-            "endMs": 840
+            "startMs": 680,
+            "endMs": 940
           },
           {
             "charIndex": 3,
-            "startMs": 840,
-            "endMs": 1060
+            "startMs": 940,
+            "endMs": 1180
           },
           {
             "charIndex": 4,
-            "startMs": 1060,
-            "endMs": 1380
+            "startMs": 1180,
+            "endMs": 1480
           },
           {
             "charIndex": 5,
-            "startMs": 1380,
-            "endMs": 1500
+            "startMs": 1480,
+            "endMs": 1640
           },
           {
             "charIndex": 6,
-            "startMs": 1500,
-            "endMs": 1900
+            "startMs": 1640,
+            "endMs": 2090
           },
           {
             "charIndex": 7,
-            "startMs": 1900,
-            "endMs": 2300
+            "startMs": 2090,
+            "endMs": 2540
           },
           {
             "charIndex": 8,
-            "startMs": 2300,
-            "endMs": 2680
+            "startMs": 2540,
+            "endMs": 2860
           },
           {
             "charIndex": 9,
-            "startMs": 2680,
-            "endMs": 2840
+            "startMs": 2860,
+            "endMs": 3100
           },
           {
             "charIndex": 10,
-            "startMs": 2840,
-            "endMs": 3180
+            "startMs": 3100,
+            "endMs": 3440
           },
           {
             "charIndex": 11,
-            "startMs": 3180,
-            "endMs": 3360
+            "startMs": 3440,
+            "endMs": 3620
           }
         ]
       }
@@ -1943,7 +1943,8 @@
     "timings": "Nine exact-text Whisper word-timestamp tracks, including G02 and G05; G05 correct reuses S05.",
     "browserQA": "本機正常課程入口確認五張圖載入，S02 播放後觀察到首字高亮，G02 教字畫面可進入，G05 三個播放按鈕皆逐一觸發。實機手機錄音與重播尚未驗證。十段最終 AAC 均已完整解碼與技術聽辨。",
     "packageIntake": "See final handoff for intake at pushed branch tip.",
-    "repair": "教師回報 S01「糖」聲調及 S04 全家入鏡。S01 整句重錄，成品確認糖 ㄊㄤˊ 並更新 12 字 timing。S04 改成固定爸爸獨自吃早餐看新聞，style-lock 與 cast PASS。實機手機複驗尚未進行。"
+    "repair": "教師回報 S01「糖」聲調及 S04 全家入鏡。S01 整句重錄，成品確認糖 ㄊㄤˊ 並更新 12 字 timing。S04 改成固定爸爸獨自吃早餐看新聞，style-lock 與 cast PASS。實機手機複驗尚未進行。",
+    "s01ToneRepair": "教師於 dad818806143056ba62d7cf1641039b92f272949 複聽仍聽成「無躺食品」。S01 再獨立重錄整句，核對整句轉錄、12 字逐字時間及實際音高。舊版「糖」發聲段明顯下滑（約 205 降至 124 Hz），新版由較低處升高（約 110 升至 140 Hz），支持 ㄊㄤˊ。G01 共用 S01。新版人工複聽尚未進行。"
   },
   "latestBoundaryChecked": {
     "ref": "253581637698efcb007acdda33bb46d0242f220f",

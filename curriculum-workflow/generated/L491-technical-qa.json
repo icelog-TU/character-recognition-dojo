@@ -91,12 +91,12 @@
       {
         "src": "/assets/lessons/L491/audio/L491-S01.m4a",
         "expected": "這家商店賣的都是無糖食品",
-        "bytes": 46705,
-        "durationMs": 3838,
+        "bytes": 51704,
+        "durationMs": 4450,
         "transcriptTraditional": "這家商店賣的都是無糖食品",
         "exactMatch": true,
         "pronunciationPASS": true,
-        "observation": "The speaker followed the expected sequence with correct syllable count. Syllables 9 and 10 were pronounced as 'wú táng' and '糖' carried the correct rising second tone. Overall the pronunciation closely matched the standard.",
+        "observation": "Syllables 9 and 10 were clearly 'wú táng' with the correct rising second tone on 糖. No extra or missing syllables detected.",
         "defects": []
       },
       {
@@ -189,7 +189,7 @@
       }
     ]
   },
-  "totalAssetBytes": 1315527,
+  "totalAssetBytes": 1320526,
   "browserQA": "本機正常課程入口確認五張圖載入，S02 播放後觀察到首字高亮，G02 教字畫面可進入，G05 三個播放按鈕皆逐一觸發。實機手機錄音與重播尚未驗證。十段最終 AAC 均已完整解碼與技術聽辨。",
   "rejectedImageDrafts": [],
   "latestBoundaryChecked": {
@@ -206,5 +206,16 @@
     "audio": "L491-S01",
     "affectedStage4": "G01 reuses the rewritten S01 sentence audio and timing",
     "humanRecheck": "pending"
+  },
+  "s01ToneRepair": {
+    "reviewRef": "dad818806143056ba62d7cf1641039b92f272949",
+    "method": "Autocorrelation pitch estimates in the syllable voiced portion, compared before and after; independent exact-text transcription and technical listening",
+    "priorVoicedPitch": "約 205 降至 124 Hz",
+    "finalVoicedPitch": "約 110 升至 140 Hz",
+    "references": [
+      "L491-S01",
+      "L491-G01"
+    ],
+    "manualRecheck": "pending"
   }
 }
