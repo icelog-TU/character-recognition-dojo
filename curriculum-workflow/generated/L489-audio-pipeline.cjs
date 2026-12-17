@@ -33,9 +33,9 @@ globalThis.fetch = async (...args) => {
       body.instructions += '圖案兩字清楚完整連念，再自然接很精美。';
     }
     if (body.input === '新聞說有一家食品店著火了') {
-      body.input = '新聞說有一家食品店ㄓㄠˊ火了。';
-      body.voice = 'cedar';
-      body.instructions += '像臺灣的新聞口語說話，句子連貫。著火同「打著了」那個著，聲母 zh 加韻母 ao，第二聲。輸入中的ㄓㄠˊ是單一漢語音節，不念符號名稱，與火連成自然詞組；一句只念一次。';
+      body.input = '新聞說，有一家食品店著火了。';
+      body.voice = 'alloy';
+      body.instructions = '自然臺灣日常口語。著火是火燒起來，著跟睡著同音，輕鬆說「店著火了」。';
     }
     args[1] = { ...args[1], body: JSON.stringify(body) };
   }

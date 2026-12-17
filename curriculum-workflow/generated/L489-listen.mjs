@@ -10,7 +10,7 @@ const rows=[];
 for(const file of fs.readdirSync(folder).filter(f=>f.endsWith('.m4a')&&(!only||f===only)).sort()){
  const original=fs.readFileSync(folder+'/'+file),sha256=createHash('sha256').update(original).digest('hex');
  const wav=execFileSync(ff,['-v','error','-i',folder+'/'+file,'-f','wav','-acodec','pcm_s16le','pipe:1'],{maxBuffer:8000000});
- const filePrompt=file==='char-u96f6.m4a'?'Identify the zhuyin and actual tone of the single Taiwan Mandarin syllable. Report clipping or added sounds. Use concise JSON.':prompt;
+ const filePrompt=file==='char-u96f6.m4a'?'Identify the zhuyin and actual tone of the single Taiwan Mandarin syllable. Report clipping or added sounds. Use concise JSON.':file==='L489-S04.m4a'?'Transcribe the whole recording in Traditional Chinese and assess the naturalness of the phrase after 食品店. In the syllable between 店 and 火, identify the audible rhyme and pitch movement separately. Do not give a dictionary reading in place of what you hear; state uncertainty. Return concise JSON.':prompt;
  const response=await fetch('https://api.openai.com/v1/chat/completions',{method:'POST',headers:{Authorization:'Bearer '+requireOpenAIKey(),'Content-Type':'application/json'},body:JSON.stringify({model:'gpt-audio-1.5',modalities:['text'],messages:[{role:'user',content:[{type:'text',text:filePrompt},{type:'input_audio',input_audio:{data:wav.toString('base64'),format:'wav'}}]}]})});
  if(!response.ok)throw Error('Audio QA HTTP '+response.status+' '+(await response.text()).slice(0,300));
  const data=await response.json();const row={file,sha256,model:data.model,method:'AI listening, not human QA',prompt:filePrompt,result:data.choices[0].message.content};rows.push(row);console.log(file+': '+row.result);

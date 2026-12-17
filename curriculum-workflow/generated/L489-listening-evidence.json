@@ -65,11 +65,11 @@
   },
   {
     "file": "L489-S04.m4a",
-    "sha256": "30efce9833589a2c7e361e1cbb8df76eef32f02bde15dfe91c502ac49821c46d",
+    "sha256": "d9143b0be2e2700a413d99821d86d7d836277e9c4f2893b3e8ae0cc8c68ed237",
     "model": "gpt-audio-1.5",
     "method": "AI listening, not human QA",
-    "prompt": "Listen to the recording and give the exact Traditional Chinese transcript heard, any clipping, missing or extra syllables, awkward pauses, and whether the delivery sounds like natural Taiwan Mandarin. When present, identify the actual zhuyin of 著 in 著火 and 分 in 零分. For 零 confirm a rising second tone when clearly heard. For shorter fragments report exactly what was audible. Use concise JSON.",
-    "result": "{\"transcript\": \"新聞說，有一家食品店著火了。\", \"issues\": [], \"natural_taiwan_mandarin\": true, \"zhuyin\": {\"著\": \"ㄓㄠˊ\"}, \"tones\": {}}"
+    "prompt": "Transcribe the whole recording in Traditional Chinese and assess the naturalness of the phrase after 食品店. In the syllable between 店 and 火, identify the audible rhyme and pitch movement separately. Do not give a dictionary reading in place of what you hear; state uncertainty. Return concise JSON.",
+    "result": "{\"transcription\": \"新聞說，有一家食品店著火了。\", \"phrase_naturalness\": \"自然，語境合理。\", \"between店and火\": {\"rhyme\": \"聽起來像 'o' 音，略帶模糊\", \"pitch\": \"似乎有小幅上揚，但不十分確定。\"}}"
   },
   {
     "file": "L489-S05.m4a",

@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L489 | 零 | ready-blocked-by-dependency | Production C / parallel-c | codex/l489-complete-package | L484, L485, L486, L487, L488 before Release | 美、甜、聞、食、品 | curriculum-workflow/lesson-requests/L489.json; curriculum-workflow/generated/L489-generation-packet.md; curriculum-workflow/drafts/L489-draft.json | public/assets/lessons/L489/ | Dependency-blocked asset-complete package. L484–L488 before Release; source d8c91606 through L483. Five final WebPs, ten final M4As, nine timed tracks, and mobile-width browser media playback evidence. |
+| L489 | 零 | ready-blocked-by-dependency | Production C / parallel-c | codex/l489-complete-package | L484, L485, L486, L487, L488 before Release | 美、甜、聞、食、品 | curriculum-workflow/lesson-requests/L489.json; curriculum-workflow/generated/L489-generation-packet.md; curriculum-workflow/drafts/L489-draft.json | public/assets/lessons/L489/ | Dependency-blocked asset-complete package. L485–L488 before Release; source d8c91606 through L483. Five final WebPs, ten final M4As, nine timed tracks, and mobile-width browser media playback evidence. Teacher-requested S01/S02 zipper and S04 full-sentence audio repairs ready for re-review. |
 
 ## Status Values
 
