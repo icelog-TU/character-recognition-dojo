@@ -1,0 +1,195 @@
+{
+  "unit": "L496",
+  "status": "dependency-blocked-asset-complete",
+  "productionBase": {
+    "ref": "3b2117d43d51e0e917a0809c5cba8f9001799bd1",
+    "latestLesson": "L495",
+    "latestReview": "R060",
+    "learnedCharCount": 499
+  },
+  "allowedCount": 500,
+  "coverage": {
+    "較": 3,
+    "顆": 2,
+    "件": 2,
+    "袋": 2,
+    "超": 1,
+    "商": 1
+  },
+  "images": [
+    {
+      "id": "L496-S01",
+      "path": "public/assets/lessons/L496/images/L496-S01.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 145582,
+      "sha256": "adf9242b8cfade3bd7da957c064ab24eab99b181d851951f39b37b2afcea507c",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "主角和戴圓眼鏡的小光在夜空下指認一亮一暗的星星。"
+    },
+    {
+      "id": "L496-S02",
+      "path": "public/assets/lessons/L496/images/L496-S02.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 170274,
+      "sha256": "9b78ef28ca2b8ad00e5c8c3fbf954b652f00f37071ea7389aebd26eeffc4a328",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "固定媽媽展示同款紅綠外套，女孩明確指向紅色。"
+    },
+    {
+      "id": "L496-S03",
+      "path": "public/assets/lessons/L496/images/L496-S03.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 193290,
+      "sha256": "271dd35852679e9ebaa51981fa4f28f638d7cb119fbd64d905c14a4dd04174fa",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "固定爸爸提起裝滿水果的重袋，女孩提另一小袋。"
+    },
+    {
+      "id": "L496-S04",
+      "path": "public/assets/lessons/L496/images/L496-S04.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 167110,
+      "sha256": "2a0e0ba3936feb8f28e84106419dc713f450285c22f0bfd4f005d40be7811668",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "固定爸爸在便利商店操作多功能影印機，出紙口送出紙張。"
+    },
+    {
+      "id": "L496-S05",
+      "path": "public/assets/lessons/L496/images/L496-S05.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 192442,
+      "sha256": "f0d896fcf983c0cdb8bb784901b64ee79cba686c90758993bf553f811736da1f",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "固定女孩撐開網袋，固定你角色抱恰好兩顆籃球。"
+    }
+  ],
+  "audio": {
+    "model": "gpt-audio-1.5",
+    "method": "Final AAC M4A FFmpeg decode, FFprobe format and independent auditory review",
+    "results": [
+      {
+        "src": "/assets/lessons/L496/audio/char-u8f03.m4a",
+        "expected": "較",
+        "bytes": 18743,
+        "durationMs": 1200,
+        "transcriptTraditional": "較",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The pronunciation was clear with a proper falling fourth tone.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L496/audio/L496-S01.m4a",
+        "expected": "哪一顆星星比較亮",
+        "bytes": 29262,
+        "durationMs": 3469,
+        "transcriptTraditional": "哪一顆星星比較亮",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker’s pronunciation was clear and accurate. The fourth tone on 較 was correctly pronounced, and there were no extra or missing syllables. No instances of 重 were present.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L496/audio/L496-S02.m4a",
+        "expected": "這兩件外套我比較喜歡紅的",
+        "bytes": 46666,
+        "durationMs": 4092,
+        "transcriptTraditional": "這兩件外套我比較喜歡紅的",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The recording matches the expected sequence with clear pronunciation. '較' is pronounced in the fourth tone correctly. There was no '重' character expected or presented.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L496/audio/L496-S03.m4a",
+        "expected": "這袋比較重我來拿",
+        "bytes": 38245,
+        "durationMs": 4786,
+        "transcriptTraditional": "這袋比較重我來拿",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker pronounced '較' in the fourth tone and '重' in the fourth tone correctly. The phrase flow matched the expected sequence with natural prosody.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L496/audio/L496-S04.m4a",
+        "expected": "爸爸去超商影印文件",
+        "bytes": 45177,
+        "durationMs": 4423,
+        "transcriptTraditional": "爸爸去超商影印文件",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker clearly articulated each word. The tones and syllable endings were accurate, with no extra or missing syllables.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L496/audio/L496-S05.m4a",
+        "expected": "這個袋子裝得下兩顆球嗎",
+        "bytes": 40781,
+        "durationMs": 3848,
+        "transcriptTraditional": "這個袋子裝得下兩顆球嗎",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker pronounced '裝得下' with a short, unstressed '得' and correctly said '兩顆球'. The overall pronunciation was clear and accurate.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L496/audio/L496-G02-prefix.m4a",
+        "expected": "這兩件外套我比",
+        "bytes": 29398,
+        "durationMs": 2610,
+        "transcriptTraditional": "這兩件外套我比",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker pronounced each syllable clearly and matched the expected sequence without extra or missing syllables.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L496/audio/L496-G02-suffix.m4a",
+        "expected": "喜歡紅的",
+        "bytes": 28147,
+        "durationMs": 2540,
+        "transcriptTraditional": "喜歡紅的",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker clearly said '喜歡紅的' with standard pronunciation.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L496/audio/L496-G05-wrong-one.m4a",
+        "expected": "這個袋子裝得下三顆球嗎",
+        "bytes": 51427,
+        "durationMs": 4506,
+        "transcriptTraditional": "這個袋子裝得下三顆球嗎",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker clearly articulated each syllable. The '得' in '裝得下' was short and unstressed, and the number of balls was correctly pronounced as '三顆球'. Overall pronunciation was accurate with no notable deviations.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L496/audio/L496-G05-wrong-two.m4a",
+        "expected": "這個袋子裝得下一顆球嗎",
+        "bytes": 45184,
+        "durationMs": 3634,
+        "transcriptTraditional": "這個袋子裝得下一顆球嗎",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The phrase was spoken clearly. The '得' in '裝得下' was short and unstressed as expected. The quantity '一顆球' was correctly pronounced with the correct measure word, and the rest of the sentence was accurate.",
+        "defects": []
+      }
+    ]
+  },
+  "totalAssetBytes": 1241728,
+  "browserQA": "本機課程確認五圖載入、S05 首字隨播放高亮、G02 畫面及 G05 三個選項可觸發。實機手機錄音與重播尚未驗證。十段最終 AAC 均完整解碼及技術聽辨。",
+  "rejectedImageDrafts": []
+}
