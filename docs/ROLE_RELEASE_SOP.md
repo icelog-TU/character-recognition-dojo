@@ -86,13 +86,12 @@ git diff --stat
 git diff --name-only
 ```
 
-For asset-heavy releases, also run:
+### Media checks for routine releases
 
-```bash
-npm run assets:audit
-```
+- For every normal lesson and review module in this batch, use the strict package intake below on its exact pushed SHA. It already runs the strict media audit for that unit. Block on failures. Verify the integrated media and references match the checked snapshot. If they change, revalidate only the affected unit on the corrected snapshot before pushing.
+- Do **not** run full-library `npm run assets:audit`, `npm run assets:audit -- --strict` or equivalent media scans for routine releases. Batch size, review pairs, routine JSON/planner updates and publishing to main are not triggers. Keep `npm run verify` on the integrated candidate, diff checks and deployment confirmation.
+- Reserve full-library media scans for a separate explicit teacher/Supervisor assignment. If evidence suggests damage beyond the batch, pause the affected release, report the evidence and request scope approval before expanding. Report checked unit IDs and results; a skipped full-library scan is not a missing release gate.
 
-`assets:audit` default findings should be reported. Strict mode is only required when the task is to enforce all asset findings.
 
 ## Production Package Intake
 

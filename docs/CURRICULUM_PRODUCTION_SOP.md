@@ -323,7 +323,9 @@ For review modules, use `public/assets/reviews/R###` in the same commands.
 
 Report the strict unit audit result and checked SHA.
 
-For whole-repo asset diagnostics, run:
+Routine Release (any batch size): use strict package intake for each incoming unit, then integrated `npm run verify`. Do not run either whole-library command below as a release step. Only an explicit teacher/Supervisor assignment authorizes a separate whole-library media scan for Release. See `docs/ROLE_RELEASE_SOP.md`.
+
+For separately authorized whole-repo asset diagnostics, run:
 
 ```bash
 npm run assets:audit
