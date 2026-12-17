@@ -4,7 +4,7 @@ Status: asset-complete-package
 
 Production started from L487. Current source main 253581637698efcb007acdda33bb46d0242f220f (L489 / R060, 493 learned Han). Allowed list remains 494, including 糖. L488 and L489 are integrated. Claim 8d6c1d26.
 
-Allowed characters, exact display lines, coverage 糖3 零2 品2 食2 聞2 甜1, game indices and order, nine audio alignments, ten AAC decodes, and five square WebP sizes checked. Assets 1475004 bytes. G05 option mean volume spread 0.6 dB.
+Allowed characters, exact display lines, coverage 糖3 零2 品2 食2 聞2 甜1, game indices and order, nine audio alignments, ten AAC decodes, and five square WebP sizes checked. Assets 1465926 bytes. G05 option mean volume spread 0.6 dB.
 
 ## Images
 
@@ -23,3 +23,7 @@ Shared main curriculum and tooling restored. Release owns integrated validation.
 ## S04 seating revision
 
 Teacher approved using a living-room sofa. Both children now sit on a home sofa facing the television and share popcorn. Final exported WebP passes L058 style and fixed sibling cast checks. Sentence and audio references stay aligned with the previously checked audio.
+
+### S04 pose and gaze refinement
+
+The popcorn bowl sits on the sofa between the siblings. The girl rests her left hand on her own thigh and uses her right hand to eat popcorn. The brother rests both hands on his thighs. Both look toward the television screen. Final WebP passes style and cast checks.
