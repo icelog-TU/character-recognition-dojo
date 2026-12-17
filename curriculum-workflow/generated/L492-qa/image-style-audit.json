@@ -29,7 +29,12 @@
       "styleLock": "PASS",
       "cast": "PASS",
       "semantic": "PASS",
-      "notes": "Fixed girl is puzzled by wrapped candy mixed with coins in her purse."
+      "notes": "Fixed girl examines a palm-sized coin purse with natural hands and forearms. A distinct round inset shows the same pouch lining, coins and one wrapped candy.",
+      "repair": {
+        "baselineRef": "4fa1aa3cb75926ee8ed4f700de7c403d38fd95f8",
+        "reason": "Purse, hands and forearms were oversized.",
+        "review": "Final WebP compared with prior version, refined cast anchors and L058 style. Natural proportions and distinct circle close-up checked."
+      }
     },
     {
       "id": "L492-S05",
