@@ -1,0 +1,105 @@
+{
+  "method": "Independent AI listening of final processed files",
+  "rows": [
+    {
+      "id": "char-u54c1",
+      "expected": "品",
+      "src": "/assets/lessons/L488/audio/char-u54c1.m4a",
+      "sha256": "ea3553ea83c2b74d16d58eaa8e43ae1e5a7d30b959e11ca60a4683bd7ada9675",
+      "model": "gpt-audio-1.5",
+      "observation": "<|im_sep|>Transcription (verbatim): 品\n\nSyllable details:\n- The syllable is “品” pronounced as pǐn.\n- Zhuyin: ㄆㄧㄣˇ\n- Tone: 3rd tone (falling-rising).\n\nNo clipping, missing, added, or mispronounced elements are detected. The syllable is clear and complete."
+    },
+    {
+      "id": "L488-S01",
+      "expected": "過期的食品不能吃",
+      "src": "/assets/lessons/L488/audio/L488-S01.m4a",
+      "sha256": "c05142702b62e706984a0217fdbf4f15ba625a91d23e679a13cf52d45a2d4445",
+      "model": "gpt-audio-1.5",
+      "observation": "{\"text\": \"過期的食品不能吃。\"}"
+    },
+    {
+      "id": "L488-S03",
+      "expected": "小月的作品真美",
+      "src": "/assets/lessons/L488/audio/L488-S03.m4a",
+      "sha256": "44904d7b37f9ea9707f3bfb5d517bf81a052be79245ea2d6d295ce3b296a5093",
+      "model": "gpt-audio-1.5",
+      "observation": "{\"transcription\":\"小月的作品真美\",\"notes\":\"All syllables are clear and properly pronounced, with no clipping, missing, or added parts.\"}"
+    },
+    {
+      "id": "L488-S04",
+      "expected": "小狗左聞右聞香味哪來的",
+      "src": "/assets/lessons/L488/audio/L488-S04.m4a",
+      "sha256": "086fe97c1208333e77bd59d8cac21ac771a950e5e0ca7e1b4904b70ae60fe953",
+      "model": "gpt-audio-1.5",
+      "observation": "{\"text\": \"小狗左聞右聞，香味哪來的？\"}"
+    },
+    {
+      "id": "L488-S05",
+      "expected": "睡前不要吃甜食",
+      "src": "/assets/lessons/L488/audio/L488-S05.m4a",
+      "sha256": "f5def9a873b7c1c7fd42331e40548aadb7bb4601fb52e04e515db5c0defe7db0",
+      "model": "gpt-audio-1.5",
+      "observation": "Transcription: 睡前不要吃甜食。\n\nAll syllables are clear and well-pronounced, with none clipped, missing, added, or mispronounced."
+    },
+    {
+      "id": "L488-G02-prefix",
+      "expected": "這個",
+      "src": "/assets/lessons/L488/audio/L488-G02-prefix.m4a",
+      "sha256": "a07aed7f65810124ac0795a6b19498fce31112448afb0266cc1d46f12f7cc6fe",
+      "model": "gpt-audio-1.5",
+      "observation": "{\"transcription\": \"這個\", \"notes\": \"This is the phrase \\\"這個\\\" pronounced clearly with no clipped, missing, added, or mispronounced syllables.\"}"
+    },
+    {
+      "id": "L488-G02-suffix",
+      "expected": "種的水果特別甜",
+      "src": "/assets/lessons/L488/audio/L488-G02-suffix.m4a",
+      "sha256": "c6adb6daab5db5d3748e0048cee8082ee6c95aaed8fc4e255690f7b0921027cc",
+      "model": "gpt-audio-1.5",
+      "observation": ""
+    },
+    {
+      "id": "L488-G05-O2",
+      "expected": "睡前不要吃甜點",
+      "src": "/assets/lessons/L488/audio/L488-G05-wrong-one.m4a",
+      "sha256": "0ac208f65af0def277431a19fe96424ca8245cae408c12ad623eb9c839c093a4",
+      "model": "gpt-audio-1.5",
+      "observation": "{\"result\": \"睡前不要吃甜點。\"}"
+    },
+    {
+      "id": "L488-G05-O3",
+      "expected": "睡前不要吃水果",
+      "src": "/assets/lessons/L488/audio/L488-G05-wrong-two.m4a",
+      "sha256": "845b79ab2888018dc4d4ff31b9349dd4c2250b711d5a3fe87eb224556aaa6fd5",
+      "model": "gpt-audio-1.5",
+      "observation": "{\"response\": \"睡前不要吃水果。 No syllables are clipped, missing, added, or mispronounced. The phrase is clear and accurate.\"}"
+    },
+    {
+      "id": "L488-S04",
+      "expected": "小狗左聞右聞香味哪來的",
+      "src": "/assets/lessons/L488/audio/L488-S04.m4a",
+      "sha256": "086fe97c1208333e77bd59d8cac21ac771a950e5e0ca7e1b4904b70ae60fe953",
+      "model": "gpt-audio-1.5",
+      "observation": "小狗左聞右聞，香味哪來的。\n\n整句發音完整清晰，無缺音、添音或明顯錯音。  \n聲調觀察：  \n左為第三聲，右為第四聲，哪為第三聲，句末的「的」為輕聲。"
+    },
+    {
+      "id": "L488-G02-suffix",
+      "expected": "種的水果特別甜",
+      "src": "/assets/lessons/L488/audio/L488-G02-suffix.m4a",
+      "sha256": "c6adb6daab5db5d3748e0048cee8082ee6c95aaed8fc4e255690f7b0921027cc",
+      "model": "gpt-audio-1.5",
+      "observation": "{\"text\": \"種的水果特別甜。\", \"phonetic_observations\": \"「種」念第三聲，ㄓㄨㄥˇ，整句發音清楚，沒有音節缺失或多餘，也沒有明顯的發音錯誤。\"}"
+    },
+    {
+      "id": "L488-S02",
+      "expected": "這個品種的水果特別甜",
+      "src": "/assets/lessons/L488/audio/L488-S02.m4a",
+      "sha256": "854fc0d7a18df36d5f89c4be9ea9017cbb5b19f2ec402a64c138ff505b97df1b",
+      "model": "gpt-audio-1.5 + whisper-1",
+      "observation": "S02 re-recorded in one take after teacher found 這 sounded like 遮. Independent listening confirmed initial 這 ㄓㄜˋ with falling fourth tone and 種 ㄓㄨㄥˇ. Final-file transcription matched all ten characters. The independent G02 prefix was checked separately and retains its original recording.",
+      "candidateListening": "Sure, let me listen to the phrase first. \n\n[Listening closely...]\n\nThe first syllable sounds like \"這\" with a falling tone, so I'd identify the vowel as similar to \"e\" in English, Zhuyin ㄓㄜˋ (fourth tone). I'm fairly confident about that.\n\nFor the character 種 in this context, it’s read as \"zhǒng\" (third tone), referring to \"kind\" or \"type.\" \n\nAs for the whole phrase \"這個品種的水果特別甜,\" it sounds natural and commonly used, meaning \"This variety of fruit is especially sweet.\" Everything seems natural and fluent.",
+      "finalListening": [
+        "{\"text\": \"這個品種的水果特別甜。\"}"
+      ]
+    }
+  ]
+}
