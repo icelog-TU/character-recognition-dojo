@@ -30,3 +30,4 @@ Coverage 食3、聞3、甜2、美2、香1、味1。
 - L487-S04 style-lock PASS, cast PASS. 室內小狗走離滿碗飼料
 - L487-S05 style-lock PASS, cast PASS. 小月在花園雙手捧花
 - Playback evidence: final AAC decoding and AI acoustic checks documented in L487-qa-evidence.json. Human playback and microphone interaction were not run.
+- Browser QA: local Chrome media harness at 390 px decoded five square WebP files. All ten final AAC files played to ended. Child app highlight and microphone interaction were not exercised.

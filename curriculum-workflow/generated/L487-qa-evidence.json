@@ -204,5 +204,93 @@
       "interpretation": "Whole-clip AI transcript omitted the isolated first syllable; focused review and measured pitch establish rounded /u/ and falling tone. The rest of the fragment matches."
     }
   },
-  "playback": "All final assets decoded for AI acoustic review. No human playback, physical microphone run, or teacher approval claimed."
+  "playback": "All final assets decoded for AI acoustic review. No human playback, physical microphone run, or teacher approval claimed.",
+  "browserQA": {
+    "scope": "Local Chrome media harness at 390 px. Browser decoded five square WebP files and all ten final AAC files played to ended. Child application highlighting, human listening, and microphone interaction were not exercised.",
+    "viewport": 390,
+    "img": [
+      {
+        "src": "images/L487-S01.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L487-S02.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L487-S03.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L487-S04.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L487-S05.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      }
+    ],
+    "clips": [
+      {
+        "src": "audio/char-u98df.m4a",
+        "duration": 1.631995,
+        "ended": true
+      },
+      {
+        "src": "audio/L487-G02-prefix.m4a",
+        "duration": 2.438005,
+        "ended": true
+      },
+      {
+        "src": "audio/L487-G02-suffix.m4a",
+        "duration": 2.722993,
+        "ended": true
+      },
+      {
+        "src": "audio/L487-G05-wrong-one.m4a",
+        "duration": 4.077007,
+        "ended": true
+      },
+      {
+        "src": "audio/L487-G05-wrong-two.m4a",
+        "duration": 4.093991,
+        "ended": true
+      },
+      {
+        "src": "audio/L487-S01.m4a",
+        "duration": 4.823991,
+        "ended": true
+      },
+      {
+        "src": "audio/L487-S02.m4a",
+        "duration": 3.345011,
+        "ended": true
+      },
+      {
+        "src": "audio/L487-S03.m4a",
+        "duration": 4.007007,
+        "ended": true
+      },
+      {
+        "src": "audio/L487-S04.m4a",
+        "duration": 4.628005,
+        "ended": true
+      },
+      {
+        "src": "audio/L487-S05.m4a",
+        "duration": 3.725011,
+        "ended": true
+      }
+    ]
+  }
 }
