@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L490 | 糖 | claimed | Production D | codex/l490-complete-package | L488, L489 | 品、零 | curriculum-workflow/lesson-requests/L490.json; curriculum-workflow/generated/L490-generation-packet.md; curriculum-workflow/drafts/L490-draft.json | public/assets/lessons/L490/ | Teacher-approved handoff; source main 8e80477e. |
+| L490 | 糖 | dependency-blocked-asset-complete | Production D | codex/l490-complete-package | L488, L489 | 品、零 | curriculum-workflow/lesson-requests/L490.json; curriculum-workflow/generated/L490-generation-packet.md; curriculum-workflow/drafts/L490-draft.json | public/assets/lessons/L490/ | Teacher-approved handoff; source main 8e80477e; package complete for pre-merge review. |
 
 ## Status Values
 

@@ -1,0 +1,45 @@
+{
+  "unit": "L490",
+  "method": "AI auditory analysis of decoded final M4A; not human listening; no expected transcript supplied",
+  "documentation": "https://developers.openai.com/api/docs/guides/audio-chat-completions",
+  "results": [
+    {
+      "id": "char-u7cd6",
+      "sha256": "548cb16247786da03b0202659018ed686bd2736aa153793f933087e9217de36c",
+      "model": "gpt-audio-1.5",
+      "review": "",
+      "followup": {
+        "id": "char-u7cd6",
+        "analysisExcerptOnly": {
+          "startSeconds": 0,
+          "durationSeconds": 2.5
+        },
+        "review": "{\"syllables\": [{\"pinyin\": \"tang\", \"zhuyin\": \"ㄊㄤˊ\", \"tone\": \"rising\"}]}"
+      }
+    },
+    {
+      "id": "L490-S01",
+      "sha256": "a6caccf9f0d436d2d2b0a91cf21fa464cc0a5a7d9e0c3050669749378f93282c",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\": \"wo zui ai de tian shi shi bang bang tang\", \"heardPronunciation\": \"wo3 zui4 ai4 de5 tian2 shi2 shi4 bang4 bang4 tang2\", \"uncertainty\": 0.11}"
+    },
+    {
+      "id": "L490-S05",
+      "sha256": "0e99443926716a5aaac69d1cd9ac55713fb83af2a6232210a17af862f2427b8d",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\":\"这是新品，要闻闻看味道吗？\",\"heardPronunciation\":\"zhe4 shi4 xin1 pin3 yao4 wen2 wen2 kan4 wei4 dao4 ma1\",\"uncertainty\":\"low\"}"
+    },
+    {
+      "id": "L490-G02-prefix",
+      "sha256": "49a73183783fb21259915b64af520dab4be90b59c13c50fb6d118291032fb50d",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\": \"zhe ge zuo pin shi yong\", \"heardPronunciation\": [\"zhe4\", \"ge\", \"zuo4\", \"pin3\", \"shi4\", \"yong4\"], \"uncertainty\": \"low\"}"
+    },
+    {
+      "id": "L490-G02-suffix",
+      "sha256": "3c41c5fbe7cfe22788c2bb492e55b47a04bae5f37d88d33562968c69cd57ad12",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\":\"zuò de\",\"heardPronunciation\":\"zuò4 de (zuò has falling tone, 4th tone)\",\"uncertainty\":\"low\"}"
+    }
+  ]
+}
