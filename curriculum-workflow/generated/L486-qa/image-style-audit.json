@@ -22,11 +22,11 @@
       "styleLock": "PASS",
       "cast": "PASS",
       "semantic": "PASS",
-      "notes": "Same girl on sofa and on television. Fixed mother sits cross-legged with both feet on the sofa cushion while embracing her. Screen shows a trophy, artwork and interview microphone.",
+      "notes": "Fixed mother sits with exactly two trouser legs ending in two cream-socked feet on the floor, separate from the girl’s legs and pink shoes. Mother embraces the girl. TV shows the same girl receiving the trophy and being interviewed beside her drawing.",
       "repair": {
-        "baselineRef": "4ec6c49cdca06f2d788cb851de57ad60cae7c6a5",
-        "reason": "Mother’s lower leg appeared to intersect the sofa.",
-        "review": "Exported WebP checked against the previous version, all L058 style anchors, refined examples and fixed family references. The crossed legs rest visibly on the cushion.",
+        "baselineRef": "0b6cfe3def18ade05c49c485be249c2e1f345856",
+        "reason": "The crossed posture read as three feet.",
+        "review": "Export inspected at full size and compared with the previous image and style and cast references. Two distinct feet per seated person.",
         "teacherReview": "Awaiting review of the revised image."
       }
     },
