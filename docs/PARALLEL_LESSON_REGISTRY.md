@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L484 | 美 | claimed | Production D | codex/l484-complete-package | L481, L482, L483 | 興、味、香 | curriculum-workflow/lesson-requests/L484.json; curriculum-workflow/generated/L484-generation-packet.md; curriculum-workflow/drafts/L484-draft.json | public/assets/lessons/L484/ | Teacher-approved handoff; source main 7c230ca2. |
+| L484 | 美 | dependency-blocked-asset-complete | Production D | codex/l484-complete-package | L481, L482, L483 | 興、味、香 | curriculum-workflow/lesson-requests/L484.json; curriculum-workflow/generated/L484-generation-packet.md; curriculum-workflow/drafts/L484-draft.json | public/assets/lessons/L484/ | Teacher-approved handoff; source main 7c230ca2; package complete for pre-merge review. |
 
 ## Status Values
 
