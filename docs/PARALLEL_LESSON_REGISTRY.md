@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L481 | 興 | claimed | Production A / parallel-a | codex/l481-complete-package | — | — | curriculum-workflow/lesson-requests/L481.json; curriculum-workflow/generated/L481-generation-packet.md; curriculum-workflow/drafts/L481-draft.json | public/assets/lessons/L481/ | Formal Editor handoff received; normal lesson package production started from origin/main f03e3bc8. |
+| L481 | 興 | merge-ready | Production A / parallel-a | codex/l481-complete-package | — | — | curriculum-workflow/lesson-requests/L481.json; curriculum-workflow/generated/L481-generation-packet.md; curriculum-workflow/drafts/L481-draft.json | public/assets/lessons/L481/ | asset-complete-package; 5 WebP, 10 M4A, 9 timing records; scoped strict asset audit and isolated production validation PASS. No Release dependencies. |
 
 ## Status Values
 
