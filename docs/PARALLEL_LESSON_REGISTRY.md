@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L495 | 顆 | claimed | Production C / parallel-c | codex/l495-complete-package | L493, L494 before Release | 袋、件 | curriculum-workflow/lesson-requests/L495.json; curriculum-workflow/generated/L495-generation-packet.md; curriculum-workflow/drafts/L495-draft.json | public/assets/lessons/L495/ | Teacher-approved handoff; base origin/main 805bd8e6 through L492. |
 
 ## Status Values
 
