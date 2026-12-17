@@ -1205,47 +1205,47 @@
       "imageSrc": "/assets/lessons/L496/images/L496-S03.webp",
       "audio": {
         "src": "/assets/lessons/L496/audio/L496-S03.m4a",
-        "durationMs": 4786,
+        "durationMs": 2926,
         "charTimings": [
           {
             "charIndex": 0,
             "startMs": 0,
-            "endMs": 320
+            "endMs": 240
           },
           {
             "charIndex": 1,
-            "startMs": 320,
-            "endMs": 560
+            "startMs": 240,
+            "endMs": 460
           },
           {
             "charIndex": 2,
-            "startMs": 560,
-            "endMs": 820
+            "startMs": 460,
+            "endMs": 700
           },
           {
             "charIndex": 3,
-            "startMs": 820,
-            "endMs": 1080
+            "startMs": 700,
+            "endMs": 940
           },
           {
             "charIndex": 4,
-            "startMs": 1080,
-            "endMs": 1460
+            "startMs": 940,
+            "endMs": 1200
           },
           {
             "charIndex": 5,
-            "startMs": 1980,
-            "endMs": 2180
+            "startMs": 1660,
+            "endMs": 2060
           },
           {
             "charIndex": 6,
-            "startMs": 2180,
-            "endMs": 2440
+            "startMs": 2060,
+            "endMs": 2300
           },
           {
             "charIndex": 7,
-            "startMs": 2440,
-            "endMs": 2660
+            "startMs": 2300,
+            "endMs": 2480
           }
         ]
       }
@@ -2042,6 +2042,7 @@
     "audio": "Ten complete TTS units independently generated and processed; full Han transcripts and context pronunciations passed technical audio review.",
     "timings": "Nine exact-text Whisper word-timestamp tracks, including G02 and G05; G05 correct reuses S05.",
     "browserQA": "本機課程確認五圖載入、S05 首字隨播放高亮、G02 畫面及 G05 三個選項可觸發。實機手機錄音與重播尚未驗證。十段最終 AAC 均完整解碼及技術聽辨。",
-    "packageIntake": "See final handoff for intake at pushed branch tip."
+    "packageIntake": "See final handoff for intake at pushed branch tip.",
+    "s03Repair": "針對審查版 60fdec7f3fd7f69d87a84c2c76f1a17509079aa5 回報「我」聽成高平聲，S03 重新生成整句，並重做 8 字逐字時間。舊版「我」發聲段約 195→181→205 Hz，新版 約 193 Hz 降至 146 Hz，末段維持低位，呈現第三聲的低降，接著「來、拿」各自上揚。成品經技術聽辨與逐字對齊，人工複聽尚未進行。G03 沿用同一段 S03 句音資產。"
   }
 }

@@ -113,12 +113,12 @@
       {
         "src": "/assets/lessons/L496/audio/L496-S03.m4a",
         "expected": "這袋比較重我來拿",
-        "bytes": 38245,
-        "durationMs": 4786,
+        "bytes": 34985,
+        "durationMs": 2926,
         "transcriptTraditional": "這袋比較重我來拿",
         "exactMatch": true,
         "pronunciationPASS": true,
-        "observation": "The speaker pronounced '較' in the fourth tone and '重' in the fourth tone correctly. The phrase flow matched the expected sequence with natural prosody.",
+        "observation": "All syllables were present and in correct order. The tone for 重 was a clear falling fourth tone. The syllable 我 sounded like a low falling third tone, and both 來 and 拿 had rising second tones as expected.",
         "defects": []
       },
       {
@@ -189,7 +189,13 @@
       }
     ]
   },
-  "totalAssetBytes": 1241728,
+  "totalAssetBytes": 1238468,
   "browserQA": "本機課程確認五圖載入、S05 首字隨播放高亮、G02 畫面及 G05 三個選項可觸發。實機手機錄音與重播尚未驗證。十段最終 AAC 均完整解碼及技術聽辨。",
-  "rejectedImageDrafts": []
+  "rejectedImageDrafts": [],
+  "s03Repair": {
+    "sourceReviewRef": "60fdec7f3fd7f69d87a84c2c76f1a17509079aa5",
+    "priorF0": "195→181→205 Hz",
+    "newF0": "約 193 Hz 降至 146 Hz，末段維持低位",
+    "manualRecheck": "pending"
+  }
 }
