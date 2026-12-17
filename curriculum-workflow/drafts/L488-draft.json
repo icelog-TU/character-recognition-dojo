@@ -1313,7 +1313,7 @@
     "audioPipeline": "Ten independently synthesized OpenAI TTS originals, processed to AAC/M4A. Full sentences and wrong choices remain whole takes; only quiet leading/trailing padding and volume were adjusted.",
     "pronunciation": "Whisper alignment matched all nine timed tracks. Independent AI listening checked exact phrases and standalone 品 ㄆㄧㄣˇ. Focused checks confirmed 種 ㄓㄨㄥˇ in S02 and G02 suffix, and 左／右／哪 and neutral-tone 的 in S04. L488-audio-qa.json includes raw model outputs and SHA-256 hashes.",
     "timingReview": "Five sentences and four Stage 4 tracks have Han-only timelines. The short S04 ASR spans were redistributed at audible boundaries. Timed clips have at most 300 ms trailing pad.",
-    "browserQA": "Runtime browser smoke test is tracked separately. Playback evidence in L488-audio-qa.json uses independent final-file decode and listening. This is a production QA record.",
+    "browserQA": "Browser QA at media commit 3c1a44a9f2464ccdeb2c9e183bd8bd7fe48aba6c: five 1024-square preview images decoded, all 11 rendered audio controls loaded without errors (ten unique files), and S04 played to its 4.51 s end. This smoke test covers the asset review page. In-app word highlights and microphone recording were not exercised.",
     "assets": {
       "images": 5,
       "audio": 10,

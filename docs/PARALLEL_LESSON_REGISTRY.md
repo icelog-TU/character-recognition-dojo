@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L488 | 品 | ready-blocked-by-dependency | Production B | `codex/l488-complete-package` | L484, L485, L486, L487 | 美、甜、聞、食 | `curriculum-workflow/lesson-requests/L488.json`; `curriculum-workflow/generated/L488-generation-packet.md`; `curriculum-workflow/drafts/L488-draft.json` | `public/assets/lessons/L488/`; audio inbox `curriculum-workflow/audio-inbox/L488/` | Complete lesson-local package. Curriculum checked through L483 at `87612f07`; Release waits for L484–L487. |
+| L488 | 品 | ready-blocked-by-dependency | Production B | `codex/l488-complete-package` (media `3c1a44a9`) | L484, L485, L486, L487 | 美、甜、聞、食 | `curriculum-workflow/lesson-requests/L488.json`; `curriculum-workflow/generated/L488-generation-packet.md`; `curriculum-workflow/drafts/L488-draft.json` | `public/assets/lessons/L488/`; audio inbox `curriculum-workflow/audio-inbox/L488/` | Pushed lesson package with preview playback checked. Curriculum verified through L483 at `87612f07`; Release waits for L484–L487. |
 
 ## Status Values
 
