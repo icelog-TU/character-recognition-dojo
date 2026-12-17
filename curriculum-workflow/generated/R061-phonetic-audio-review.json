@@ -40,12 +40,6 @@
       "review": "{\"transcript\":\"這題的答案\",\"heardPronunciation\":\"ㄓㄜˋ ㄊㄧˊ ㄉㄜ˙ ㄉㄚˊ ㄢˋ\",\"uncertainty\":\"certain\"}"
     },
     {
-      "id": "R061-G02-suffix",
-      "sha256": "cbe59ad018a86bc414a5283b1165cde8dc45cd8268ef6b96897ff003902301f7",
-      "model": "gpt-audio-1.5",
-      "review": "{\"transcript\": \"應該在下頁\", \"heardPronunciation\": \"ㄧㄥˋ ㄍㄞ ㄗㄞˋ ㄒㄧㄚˋ ㄧㄝˋ\", \"uncertainty\": 0.15}"
-    },
-    {
       "id": "R061-G05-wrong-one",
       "sha256": "88e7a5183aabc6ee8942c64008379b06114d80c02f2ba8382f1b0402ba478da1",
       "model": "gpt-audio-1.5",
@@ -56,6 +50,12 @@
       "sha256": "8b8acb23253d1fe60654efca64d426656394c7609118f4b6fbcfc9b0ac02bcf2",
       "model": "gpt-audio-1.5",
       "review": "{\"transcript\":\"這個故事又長又好笑\",\"heardPronunciation\":\"ㄓㄜˋ ㄍㄜ˙ ㄍㄨˋ ㄕˋ ㄧㄡˋ ㄔㄤˊ ㄧㄡˋ ㄏㄠˇ ㄒㄧㄠˋ\",\"uncertainty\":\"no omissions or repetitions detected\"}"
+    },
+    {
+      "id": "R061-G02-suffix",
+      "sha256": "545a267f2fbdf8d4ce9833a63ad64c0cfeaa1bfef798b202045d23755e28914f",
+      "model": "gpt-audio-1.5",
+      "review": "{\"syllables\": [\n  {\"pinyin\": \"ying\", \"zhuyin\": \"ㄧㄥ\", \"tone\": 1}, \n  {\"pinyin\": \"gai\", \"zhuyin\": \"ㄍㄞ\", \"tone\": 1},\n  {\"pinyin\": \"zai\", \"zhuyin\": \"ㄗㄞˋ\", \"tone\": 4},\n  {\"pinyin\": \"xia\", \"zhuyin\": \"ㄒㄧㄚˋ\", \"tone\": 4},\n  {\"pinyin\": \"yi\", \"zhuyin\": \"ㄧˊ\", \"tone\": 2},\n  {\"pinyin\": \"ye\", \"zhuyin\": \"ㄧㄝˋ\", \"tone\": 4}\n]}"
     }
   ]
 }

@@ -10,7 +10,7 @@ Built-in ImageGen. The prompt set is saved in R061-R062-image-prompts.json. Fina
 
 ## Audio and checks
 
-Nine independently generated M4A audio files. All nine transcriptions and timings were checked against the approved speech after script normalization. Five AAC sentence recordings, two independent G02 segments and two independently generated whole-sentence G05 distractors. Asset folder 1392250 bytes, G05 mean volume spread 1.2 dB.
+Nine independently generated M4A audio files. All nine transcriptions and timings were checked against the approved speech after script normalization. Five AAC sentence recordings, two independent G02 segments and two independently generated whole-sentence G05 distractors. Asset folder 1429984 bytes, G05 mean volume spread 1.2 dB.
 TTS defaults to coral. S03 and G02 suffix were re-rendered in nova. For S02 and the G02 suffix the TTS input uses phonetic cues 達案英該 and 英該, respectively; approved text remains 答案應該 and 應該. No speech splice. Corrected the supplied 長 override from index 4 to Han index 5 in S05 and all G05 options (approved reading ㄔㄤˊ).
 Whisper alignment and AI phonetic spot checks are recorded separately. AI phonetic outputs can vary, especially on short excerpts.
 
@@ -113,8 +113,8 @@ Whisper alignment and AI phonetic spot checks are recorded separately. AI phonet
       "下一頁。"
     ],
     "focusChar": "案",
-    "imageNotes": "主角女孩做練習，手指著題目，另一手正掀起右頁一角往後找答案。以圖形題與翻頁動作呈現，答案仍待確認。",
-    "imagePrompt": "One square 1:1 illustration for a Taiwanese preschool literacy book. Match supplied montage exactly: first two rows for pencil-and-layered-watercolor treatment, warm practical light, lifelike rounded preschool proportions, tactile paper, clear edges and legible at phone size. Bottom middle family anchor shows fixed father in blue overshirt, fixed older brother in long-sleeved blue stripes, and protagonist girl in pink cardigan, pink clip, short dark bob, cream blouse, navy skirt and pink shoes. Bottom fourth and fifth are fixed Xiaoyue and Xiaoguang ONLY when named. No unrelated duplicate cast, no legible letters, numbers, logos or labels. At a home study table the protagonist girl touches an abstract visual exercise made of simple circles and triangles on the open workbook with one index finger while her other hand pinches and lifts just the upper outer corner of the right-hand page, actually curling paper toward the left. The far side or next page stays hidden, no answer visible. Looking into the turning page, warm afternoon, only one girl, hands natural.",
+    "imageNotes": "主角女孩在桌前指著線圈練習冊左頁的圖形題目，另一手掀起右頁一角。中央線圈裝訂與底下未翻的同尺寸紙頁清楚可見，答案仍未揭曉。",
+    "imagePrompt": "Edit this precise square colored-pencil and watercolor illustration, preserving the exact girl, pink cardigan and hair clip, face, warm afternoon, room, wood desktop, and left pointing finger (her right hand stays pointing to a simple geometry exercise). Replace the impossible paper geometry with a physically correct real OPEN RING-BOUND workbook. Use an easy-to-read low oblique/top view: two clearly separate matching landscape rectangular pages lie flat side by side, each ends at the CENTER BINDING. A short row of small dark wire loops visibly runs along the central fold, front to back in perspective. Each page has clean separate edges and small punched holes by the loops. The child points at a pattern confined entirely to the left page; no border or pattern spans across the gutter. Her other hand pinches only the outer corner of the TOP RIGHT page, lifting it part-way in a gentle bow hinged solely at that center binding. The top right sheet's lower outer corner lifts as part of that same leaf; the unturned pages underneath remain clearly distinct and flat, slightly offset at the fore edge. Prefer a modest small lift, not a tall triangular sail or a page fused to the tabletop. The next answer remains hidden under the leaf. Strongly prioritize coherent book construction, four corners, central seam and separate paper layers. Keep style, character, one pointed finger and one two-finger pinch. No text or numbers.",
     "approved": true,
     "imageSrc": "/assets/reviews/R061/images/R061-S02.webp",
     "audio": {
@@ -262,8 +262,8 @@ Whisper alignment and AI phonetic spot checks are recorded separately. AI phonet
       "又是同一組！"
     ],
     "focusChar": "緣",
-    "imageNotes": "學校分組活動，主角女孩和固定小月發現彼此拿著同色同形的分組卡，開心擊掌；旁邊同學持其他顏色。",
-    "imagePrompt": "One square 1:1 illustration for a Taiwanese preschool literacy book. Match supplied montage exactly: first two rows for pencil-and-layered-watercolor treatment, warm practical light, lifelike rounded preschool proportions, tactile paper, clear edges and legible at phone size. Bottom middle family anchor shows fixed father in blue overshirt, fixed older brother in long-sleeved blue stripes, and protagonist girl in pink cardigan, pink clip, short dark bob, cream blouse, navy skirt and pink shoes. Bottom fourth and fifth are fixed Xiaoyue and Xiaoguang ONLY when named. No unrelated duplicate cast, no legible letters, numbers, logos or labels. Two fixed girls in a classroom group activity: protagonist pink cardigan and short bob, Xiaoyue long wavy chestnut hair crescent gold clip, lavender cardigan and teal skirt. Their inside hands cheerfully high-five, each girl's free hand clearly holds ONE identical plain GREEN CIRCLE grouping card, matching exactly in color and shape, while two distinct generic classmates behind them hold either an orange triangle or a blue square. Clearly only one hand pair in contact, readable fingers, no lettering anywhere.",
+    "imageNotes": "學校分組活動。四位孩子在教室空地全身入鏡。主角女孩與固定小月拿相同綠色圓卡開心擊掌，兩側同學手持紅色三角形與藍色正方形分組卡。",
+    "imagePrompt": "Redraw composition of the exact four children in the source with a wider, square, full-length viewpoint. Same preschool identities, hairstyles and clothing, same detailed warm watercolor and pencil style, sunny classroom. All FOUR children stand naturally and separately on one CLEAR visible open classroom floor; camera shows all four from top of heads to soles of shoes, with generous breathing space and no cropping feet. Remove all tables and chairs from foreground and middle-ground. Place the two lead girls close to center, protagonist pink bob on center-left, Xiaoyue lavender and long curly hair crescent clip on center-right, high-five with their inside hands and hold identical green circle cards with their outside hands. At FAR LEFT with her complete silhouette and both legs visible stand the yellow sweater pigtail girl holding one RED triangular card, and at FAR RIGHT with his complete silhouette and both legs visible stand the blue sweater boy holding one BLUE square. Children stand on nearly the same baseline with small gaps between bodies; no person obscures another child's legs, all eight children's shoes visible. Clear classroom shelves and windows only in far background, no intervening furniture. No text or numerical marks, exactly these four children and their four colored shapes.",
     "approved": true,
     "imageSrc": "/assets/reviews/R061/images/R061-S04.webp",
     "audio": {
@@ -332,8 +332,8 @@ Whisper alignment and AI phonetic spot checks are recorded separately. AI phonet
       "又長又無聊。"
     ],
     "focusChar": "聊",
-    "imageNotes": "固定爸爸拿著厚故事書讀故事，主角女孩托腮打呵欠，面前還有厚厚一疊待翻的書頁。",
-    "imagePrompt": "One square 1:1 illustration for a Taiwanese preschool literacy book. Match supplied montage exactly: first two rows for pencil-and-layered-watercolor treatment, warm practical light, lifelike rounded preschool proportions, tactile paper, clear edges and legible at phone size. Bottom middle family anchor shows fixed father in blue overshirt, fixed older brother in long-sleeved blue stripes, and protagonist girl in pink cardigan, pink clip, short dark bob, cream blouse, navy skirt and pink shoes. Bottom fourth and fifth are fixed Xiaoyue and Xiaoguang ONLY when named. No unrelated duplicate cast, no legible letters, numbers, logos or labels. Fixed dad from the family reference, short black hair navy or medium blue overshirt, holds open a comically thick storybook at a warm home table and reads aloud. Most of the block of thick unturned sheets is on the right of the binding, clear many remaining layers without any legible print. The fixed pink-cardigan girl props one cheek on a hand and gives a sleepy yawn, bored rather than crying. Only father and daughter. Warm lamp light.",
+    "imageNotes": "固定爸爸拿著封面和紙頁尺寸相同的厚故事書讀故事，未讀部分的紙疊稍厚。主角女孩托腮打呵欠。",
+    "imagePrompt": "Edit the attached image preserving the exact dad and little daughter, their face identities/clothing, dad reading with eyes on the book and girl resting cheek on a hand while yawning, warm watercolor and colored pencil in same cozy room. Replace the impossible asymmetric book with one ordinary sturdy blue hardcover of physically correct geometry, oriented directly front-on toward the viewer with the father's arms symmetrically supporting the bottom outer edges. Both blue cover boards are IDENTICAL RECTANGLES of exactly the SAME physical width AND height, align top and bottom nearly perfectly in this front view, with a small vertical central spine/gutter precisely midway. Two page blocks on top have identical individual page size and edge length, exactly fit inside the covers. Only NUMBER OF LEAVES differs: modestly thicker stack of unread pages on reader's right (for example about 1.5x the thickness) shown by a few more horizontal paper edge lines; front view total width equal. Do not stretch one cover, widen any pages, or fan one half into a tall wedge. A thick ordinary book overall, not a gigantic prop, both halves could close flush together. Keep book supported naturally and look down at it. A hint of picture-book illustration is fine if visible, no legible letters or numbers.",
     "approved": true,
     "imageSrc": "/assets/reviews/R061/images/R061-S05.webp",
     "audio": {
@@ -444,37 +444,37 @@ Whisper alignment and AI phonetic spot checks are recorded separately. AI phonet
       },
       "suffixAudio": {
         "src": "/assets/reviews/R061/audio/R061-G02-suffix.m4a",
-        "durationMs": 1735,
+        "durationMs": 2934,
         "charTimings": [
           {
             "charIndex": 0,
             "startMs": 0,
-            "endMs": 270
+            "endMs": 340
           },
           {
             "charIndex": 1,
-            "startMs": 270,
-            "endMs": 540
+            "startMs": 340,
+            "endMs": 680
           },
           {
             "charIndex": 2,
-            "startMs": 540,
-            "endMs": 980
+            "startMs": 680,
+            "endMs": 1660
           },
           {
             "charIndex": 3,
-            "startMs": 980,
-            "endMs": 1150
+            "startMs": 1660,
+            "endMs": 1930
           },
           {
             "charIndex": 4,
-            "startMs": 1150,
-            "endMs": 1320
+            "startMs": 1930,
+            "endMs": 2200
           },
           {
             "charIndex": 5,
-            "startMs": 1320,
-            "endMs": 1540
+            "startMs": 2200,
+            "endMs": 2560
           }
         ]
       }
@@ -580,3 +580,11 @@ Whisper alignment and AI phonetic spot checks are recorded separately. AI phonet
   }
 ]
 ```
+
+## Teacher review revisions
+
+S02 uses a physically joined workbook with a single page turning. S04 shows all four children standing with their complete silhouettes and colored cards visible. S05 uses a symmetrical hardcover with matching page dimensions. All three final exports passed side-by-side comparison with L058 and the relevant cast references. Current R061 asset folder size 1429984 bytes.
+
+## G02 suffix audio repair
+
+Teacher reported the final 頁 was inaudible. Re-rendered the whole suffix 應該在下一頁 in coral with the phonetic cue 英該 for the first two syllables. Six Han alignments match the approved text. An independent AI review of the whole recording and a separate review of the ending both identify the final ㄧㄝˋ. The final word is aligned at 2200–2560 ms and the M4A retains its natural tail. No speech splicing. Current R061 folder size 1429984 bytes.
