@@ -1,0 +1,280 @@
+{
+  "unit": "L498",
+  "packageStatus": "asset-complete-package",
+  "images": [
+    {
+      "id": "L498-S01",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "抱起有三個指孔的保齡球",
+      "bytes": 138816
+    },
+    {
+      "id": "L498-S02",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "版本 B，媽媽在門外、女孩輕關門、爸爸午睡",
+      "bytes": 115526
+    },
+    {
+      "id": "L498-S03",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "相簿照片中可見年輕媽媽跳舞",
+      "bytes": 172580
+    },
+    {
+      "id": "L498-S04",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "長雨衣完整蓋住書包",
+      "bytes": 143216
+    },
+    {
+      "id": "L498-S05",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "小月開口邀請主角挑一顆糖",
+      "bytes": 155910
+    }
+  ],
+  "rejectedImages": [
+    "S02 initial hinges were on the wrong jamb; S04 and S05 initial scenes introduced extra adults."
+  ],
+  "audio": {
+    "metrics": [
+      {
+        "file": "char-u8f15.m4a",
+        "durationMs": 1021,
+        "loudness": {
+          "max": -11.9,
+          "mean": -24.5
+        },
+        "listening": {
+          "file": "char-u8f15.m4a",
+          "sha256": "bbfa2a865db35a43fa96f2d81d8fb2f099bcf93ed8bd25fddd0b729476922815",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\": \"青\", \"pinyin\": \"qīng\", \"omitted_repeated\": null, \"beginning_complete\": true, \"ending_complete\": true}"
+        }
+      },
+      {
+        "file": "L498-G02-prefix.m4a",
+        "durationMs": 3181,
+        "loudness": {
+          "max": -2,
+          "mean": -18
+        },
+        "listening": {
+          "file": "L498-G02-prefix.m4a",
+          "sha256": "0af96be36ee1a216689b337207e1fdf06ec5858611361bd88c7fda25c1062a5e",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\": \"爸爸在午睡，關門\", \"pinyin\": \"bà ba zài wǔ shuì, guān mén\", \"omitted_repeated_syllables\": null, \"beginning_complete\": true, \"ending_complete\": true}"
+        }
+      },
+      {
+        "file": "L498-G02-suffix.m4a",
+        "durationMs": 975,
+        "loudness": {
+          "max": -5.6,
+          "mean": -18.1
+        },
+        "listening": {
+          "file": "L498-G02-suffix.m4a",
+          "sha256": "0784ef1cf349a8c18d70670f6acb7e9ad7c13fa15743980503284b43326bdece",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"一點\",\"pinyin\":\"yī3 diǎn3\",\"omissions\":[],\"repetitions\":[],\"beginning_complete\":true,\"ending_complete\":true}"
+        }
+      },
+      {
+        "file": "L498-G05-wrong-one.m4a",
+        "durationMs": 3506,
+        "loudness": {
+          "max": -2,
+          "mean": -18.2
+        },
+        "listening": {
+          "file": "L498-G05-wrong-one.m4a",
+          "sha256": "0a47e7d3cb6ab4c9dded63681946a30b3586245f64b39c219da0f10f27e78796",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"袋子裡的糖，你挑兩顆吧\",\"pinyin\":\"dài zi lǐ de táng, nǐ tiāo liǎng kē ba\",\"omitted_or_repeated_syllables\":\"none\",\"beginning_complete\":true,\"ending_complete\":true}"
+        }
+      },
+      {
+        "file": "L498-G05-wrong-two.m4a",
+        "durationMs": 3134,
+        "loudness": {
+          "max": -3.2,
+          "mean": -18
+        },
+        "listening": {
+          "file": "L498-G05-wrong-two.m4a",
+          "sha256": "820ebbf7d417057df64b823d79bae3a9b151bb0c0ee87c95d4f347aa45788878",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"袋子裡的糖，你挑三顆吧\",\"pinyin\":\"dài zi lǐ de táng, nǐ tiāo sān kē ba\",\"omissions_repetitions\":\"none\",\"beginning_complete\":true,\"ending_complete\":true}"
+        }
+      },
+      {
+        "file": "L498-S01.m4a",
+        "durationMs": 3552,
+        "loudness": {
+          "max": -3.5,
+          "mean": -18.2
+        },
+        "listening": {
+          "file": "L498-S01.m4a",
+          "sha256": "1d38cfb21efef1cdcb6a72f6bcc96ab7b16ec3f04d28e2519330ede7a0dd15be",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\": \"我挑了一顆比較輕的球\", \"pinyin\": \"wǒ tiāo le yī kē bǐ jiào qīng de qiú\", \"omissions_repetitions\": null, \"beginning_complete\": true, \"ending_complete\": true}"
+        }
+      },
+      {
+        "file": "L498-S02.m4a",
+        "durationMs": 3785,
+        "loudness": {
+          "max": -2,
+          "mean": -18.5
+        },
+        "listening": {
+          "file": "L498-S02.m4a",
+          "sha256": "b2e22325f37284d2392b1f586a46a9ced63e4d5bf367ab612532c595ddc8eade",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"爸爸在午睡，關門輕一點。\",\"pinyin_tone\":\"bàba zài wǔ shuì, guān mén qīng yī diǎn.\",\"omissions_repetitions\":\"none\",\"completeness\":{\"beginning\":\"complete\",\"ending\":\"complete\"}}"
+        }
+      },
+      {
+        "file": "L498-S03.m4a",
+        "durationMs": 4620,
+        "loudness": {
+          "max": -1.9,
+          "mean": -17.3
+        },
+        "listening": {
+          "file": "L498-S03.m4a",
+          "sha256": "2186b0a6bdc4e636ce1d9c3f2aa8ff3be66b4a1b437819141b6365afe2978a59",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\": \"媽媽年輕時很會跳舞\", \"pinyin\": \"mā ma nián qīng shí hěn huì tiào wǔ\", \"omissions_repetitions\": \"none\", \"completeness\": \"complete at beginning and ending\"}"
+        }
+      },
+      {
+        "file": "L498-S04.m4a",
+        "durationMs": 4551,
+        "loudness": {
+          "max": -2,
+          "mean": -16.9
+        },
+        "listening": {
+          "file": "L498-S04.m4a",
+          "sha256": "a2cf9e50698fb6d6e5a253d7e4dc439e4601b32497a16706444870d53d7ca03e",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"這件雨衣比較長能蓋住書包\",\"pinyin\":\"zhè jiàn yǔ yī bǐ jiào cháng néng gài zhù shū bāo\",\"omissions_repetitions\":\"none\",\"audio_range\":\"complete\"}"
+        }
+      },
+      {
+        "file": "L498-S05.m4a",
+        "durationMs": 3436,
+        "loudness": {
+          "max": -2,
+          "mean": -18.1
+        },
+        "listening": {
+          "file": "L498-S05.m4a",
+          "sha256": "3e30fb88426d76ce7012bc1134e63e203f80ddb373ac6ffe35f173fe7a750c00",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\": \"袋子裡的糖你挑一顆吧\", \"pinyin\": \"dài zi lǐ de táng nǐ tiāo yī kē ba\", \"omissions_repetitions\": null, \"beginning_complete\": true, \"ending_complete\": true}"
+        }
+      }
+    ],
+    "g05MeanSpreadDb": 0.2,
+    "method": "Independent AI acoustic QA on final decoded audio. Human listening not claimed.",
+    "s02PauseMs": 522,
+    "teachPrefixPauseMs": 560
+  },
+  "browserQA": {
+    "scope": "Local Chrome media harness at 390 px. All five images decoded, and all ten audio files played to ended. Child app highlighting, human listening and microphone interaction were not exercised.",
+    "viewport": 390,
+    "img": [
+      {
+        "src": "images/L498-S01.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L498-S02.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L498-S03.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L498-S04.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L498-S05.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      }
+    ],
+    "clips": [
+      {
+        "src": "audio/char-u8f15.m4a",
+        "duration": 1.020998,
+        "ended": true
+      },
+      {
+        "src": "audio/L498-G02-prefix.m4a",
+        "duration": 3.180998,
+        "ended": true
+      },
+      {
+        "src": "audio/L498-G02-suffix.m4a",
+        "duration": 0.975011,
+        "ended": true
+      },
+      {
+        "src": "audio/L498-G05-wrong-one.m4a",
+        "duration": 3.506009,
+        "ended": true
+      },
+      {
+        "src": "audio/L498-G05-wrong-two.m4a",
+        "duration": 3.133991,
+        "ended": true
+      },
+      {
+        "src": "audio/L498-S01.m4a",
+        "duration": 3.551995,
+        "ended": true
+      },
+      {
+        "src": "audio/L498-S02.m4a",
+        "duration": 3.785011,
+        "ended": true
+      },
+      {
+        "src": "audio/L498-S03.m4a",
+        "duration": 4.62,
+        "ended": true
+      },
+      {
+        "src": "audio/L498-S04.m4a",
+        "duration": 4.550998,
+        "ended": true
+      },
+      {
+        "src": "audio/L498-S05.m4a",
+        "duration": 3.436009,
+        "ended": true
+      }
+    ]
+  }
+}

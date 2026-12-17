@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L498 | 輕 | claimed | Production A / parallel-a | codex/l498-complete-package | R061/R062; L496–L497 | 較、挑 | curriculum-workflow/lesson-requests/L498.json; curriculum-workflow/generated/L498-generation-packet.md; curriculum-workflow/drafts/L498-draft.json | public/assets/lessons/L498/ | Approved Editor handoff with S02 version B. Base 3b2117d4. |
+| L498 | 輕 | asset-complete-package | Production A / parallel-a | codex/l498-complete-package | — | — | curriculum-workflow/lesson-requests/L498.json; curriculum-workflow/generated/L498-generation-packet.md; curriculum-workflow/drafts/L498-draft.json | public/assets/lessons/L498/ | asset-complete-package. 5 WebP, 10 M4A, 9 timing records. Prerequisites R061, R062, L496, L497; all verified with 65e18797 / L497. |
 
 ## Status Values
 
