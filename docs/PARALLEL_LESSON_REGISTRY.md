@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L500 | 覺 | claimed | Production C / parallel-c | codex/l500-complete-package | L498, L499 before Release | 輕、另 | curriculum-workflow/lesson-requests/L500.json; curriculum-workflow/generated/L500-generation-packet.md; curriculum-workflow/drafts/L500-draft.json | public/assets/lessons/L500/ | Teacher-approved handoff; source 65e18797 through L497 and R062. |
+| L500 | 覺 | asset-complete-package | Production C / parallel-c | codex/l500-complete-package | — | — | curriculum-workflow/lesson-requests/L500.json; curriculum-workflow/generated/L500-generation-packet.md; curriculum-workflow/drafts/L500-draft.json | public/assets/lessons/L500/ | Asset-complete package. Five WebPs, ten M4As, nine timed tracks. Dependencies L498 and L499 are merged at 74d6bb90. |
 
 ## Status Values
 

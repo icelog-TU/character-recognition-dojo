@@ -1,0 +1,82 @@
+[
+  {
+    "file": "char-u89ba.m4a",
+    "sha256": "dee474187b5ed0f449b9eb05b6270cd9c1d092fab66bdccf492a2971e3fef5b7",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Identify the single audible Mandarin syllable, zhuyin and tone. Report clipping or added sounds. Use concise JSON.",
+    "result": "{\n  \"pinyin\": \"jue\",\n  \"zhuyin\": \"ㄐㄩㄝˊ\",\n  \"tone\": 2,\n  \"notes\": \"No clipping or added sounds detected.\"\n}"
+  },
+  {
+    "file": "L500-G02-prefix.m4a",
+    "sha256": "8cd0b7df83f989df5ac32a08312ed0883a12bffecef00d35835bde15ef40f3ac",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Identify the single audible Mandarin syllable, zhuyin and tone. Report clipping or added sounds. Use concise JSON.",
+    "result": "{\n  \"syllable\": \"shuì\",\n  \"zhuyin\": \"ㄕㄨㄟˋ\",\n  \"tone\": 4,\n  \"audio_quality\": \"clear, no clipping or added sounds\"\n}"
+  },
+  {
+    "file": "L500-G02-suffix.m4a",
+    "sha256": "69f64c7bde879847d04ca34734118cb4e5855f6a92a1f4730aa15bc53d6e10e1",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Write every audible Mandarin syllable in pinyin with tone. Pay special attention to how many syllables come before māma, and how the consonants sound. Also return a Traditional Chinese transcript. Do not add context.",
+    "result": "{\"TraditionalTranscript\": \"前，媽媽輕輕親了我一下。\", \"Pinyin\": \"qián, māma qīng qīng qīn le wǒ yí xià.\"}"
+  },
+  {
+    "file": "L500-G05-wrong-one.m4a",
+    "sha256": "e1857e9f1f8af49c0da521e34fc6b89a22f9ef4d77c31dcfbe0bbc2ea0e7516f",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Transcribe the complete recording. In bu zhi bu jue, report the actual audible pinyin and tone of jue. State if you hear any other reading.",
+    "result": "{\"transcription\": \"Bian zou bian liao, bu zhi bu jue jiu dao xiao le.\", \"pinyin_jue\": {\"pinyin\": \"ju\\u00e9\", \"tone\": 2, \"other_reading\": false}}"
+  },
+  {
+    "file": "L500-G05-wrong-two.m4a",
+    "sha256": "844f6143ef2ae7882b6525f5466a71e48ff935b002f615fde85789d69658f8db",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Transcribe the complete recording. In bu zhi bu jue, report the actual audible pinyin and tone of jue. State if you hear any other reading.",
+    "result": "{\"transcription\": \"bian zou bian pao, bu zhi bu jue, jiu dao jia le.\"}"
+  },
+  {
+    "file": "L500-S01.m4a",
+    "sha256": "68103d401e0e68e7a12c6919884bfae49c8cc194a55c3ff9712e2cef4a41abaf",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Transcribe the Traditional Chinese audio exactly. Report audible omissions, added sounds, clipping, unnatural pauses and naturalness of Taiwan Mandarin. If present identify actual audible pinyin and tone of 覺 and 挑 from the sound alone. Return concise JSON.",
+    "result": "{\"transcription\": \"我覺得另一個書包比較輕\", \"audible_issues\": \"No omissions, added sounds, clipping, or unnatural pauses detected.\", \"naturalness\": \"Sounds natural in Taiwan Mandarin.\", \"pinyin_tones\": {\"覺\": \"jué2\", \"挑\": null}}"
+  },
+  {
+    "file": "L500-S02.m4a",
+    "sha256": "0e8c54dd6450296f25ba300f71dbaccbb2f2fa7031eac91cd4603c02e4d66768",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Transcribe the Traditional Chinese audio exactly. Report audible omissions, added sounds, clipping, unnatural pauses and naturalness of Taiwan Mandarin. If present identify actual audible pinyin and tone of 覺 and 挑 from the sound alone. Return concise JSON.",
+    "result": "{\"transcription\": \"這顆球破了，挑另一顆吧。\", \"omissions\": \"none audible\", \"added_sounds\": \"none\", \"clipping\": \"none\", \"unnatural_pauses\": \"none\", \"naturalness\": \"Sounds natural in Taiwan Mandarin\", \"pinyin_tones\": {\"覺\": \"not present\", \"挑\": \"tiāo, first tone\"}}"
+  },
+  {
+    "file": "L500-S03.m4a",
+    "sha256": "dd6459aff582bf48121a2128b4613683f109d3e2b8505dae27d79a7ccbd42a40",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Transcribe the Traditional Chinese audio exactly. Report audible omissions, added sounds, clipping, unnatural pauses and naturalness of Taiwan Mandarin. If present identify actual audible pinyin and tone of 覺 and 挑 from the sound alone. Return concise JSON.",
+    "result": "{\n  \"transcription\": \"睡覺前，媽媽輕輕親了我一下。\",\n  \"audible_issues\": \"No omissions, added sounds, or clipping. Pauses sound natural.\",\n  \"naturalness\": \"The speech sounds natural in Taiwan Mandarin.\",\n  \"pronunciations\": {\n    \"覺\": {\n      \"pinyin\": \"jiao4\",\n      \"tone\": \"4\"\n    },\n    \"挑\": null\n  }\n}"
+  },
+  {
+    "file": "L500-S04.m4a",
+    "sha256": "7e4ef2a53d0afda62d4ab6e885f8c8dcc0e6ea40e1566716bb17fa512fa1eb38",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Transcribe the Traditional Chinese audio exactly. Report audible omissions, added sounds, clipping, unnatural pauses and naturalness of Taiwan Mandarin. If present identify actual audible pinyin and tone of 覺 and 挑 from the sound alone. Return concise JSON.",
+    "result": "{\"transcription\": \"我覺得都好，不知道怎麼挑。\", \"omissions\": false, \"added_sounds\": false, \"clipping\": false, \"unnatural_pauses\": false, \"naturalness\": \"The speech sounds natural in Taiwan Mandarin.\", \"pronunciation\": {\"覺\": {\"pinyin\": \"jué\", \"tone\": 2}, \"挑\": {\"pinyin\": \"tiāo\", \"tone\": 1}}}"
+  },
+  {
+    "file": "L500-S05.m4a",
+    "sha256": "85fc38bb657ce45f22a43f99887fdd9eeab8727029579b77ac2fe8c8452013be",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Transcribe the Traditional Chinese audio exactly. Report audible omissions, added sounds, clipping, unnatural pauses and naturalness of Taiwan Mandarin. If present identify actual audible pinyin and tone of 覺 and 挑 from the sound alone. Return concise JSON.",
+    "result": "{\"transcription\": \"邊走邊聊，不知不覺就到家了\", \"omissions\": null, \"added_sounds\": null, \"clipping\": null, \"unnatural_pauses\": null, \"naturalness\": \"Sounds natural for Taiwan Mandarin\", \"pinyin_tones\": {\"覺\": \"jue2 (if present)\", \"挑\": \"No instance of '挑' in the audio\"}}"
+  }
+]
