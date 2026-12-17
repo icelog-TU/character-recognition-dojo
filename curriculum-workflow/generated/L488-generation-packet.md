@@ -2627,6 +2627,8 @@ Square 1:1 illustrated card for a Taiwanese children's picture book. References 
 - imagePrompt: In a warm Taiwanese home near bedtime the recurring bob-haired preschool girl with pink clip wears pajamas and holds a small unbranded chocolate square in her hand without eating it. Her recurring mother gently points toward the nearby bathroom where a sink and toothbrush can be seen, reminding her to brush her teeth and get ready for bed. Cozy warm lamplight, legible faces and natural distinct hands.
 Square 1:1 illustrated card for a Taiwanese children's picture book. References 1–5 (L058) inform style only; references 6–10 are practical refined style and family identity anchors where applicable. Fine textured colored-pencil contours, layered transparent watercolor pigment, refined visible paper grain, warm natural lighting, bright detailed yet uncluttered surroundings, expressive naturally proportioned preschoolers, gentle palette, mobile-readable silhouette and safe margins. Treat every surface and hand with the same illustrated watercolor finish; no photographic areas, anime, flat cartoon, simple wash or 3D. No readable letters, numbers, logos, labels, dialogue or watermarks.
 
-五張精緻水彩 WebP、十個獨立音檔、九組字級對齊。單圖小於等於 250 KiB，單元資產合計 1400398 bytes。
+五張精緻水彩 WebP、十個獨立音檔、九組字級對齊。單圖小於等於 250 KiB，單元資產合計 1408388 bytes。
+
+S02 依老師回饋獨立重錄完整句，核對「這」ㄓㄜˋ和「種」ㄓㄨㄥˇ，重做十字對齊。G02 獨立前段已另行核對。
 
 QA 證據：L488-production-qa.json、L488-audio-qa.json。

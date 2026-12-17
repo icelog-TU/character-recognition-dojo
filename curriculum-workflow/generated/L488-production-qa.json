@@ -76,9 +76,9 @@
     {
       "id": "L488-S02",
       "src": "/assets/lessons/L488/audio/L488-S02.m4a",
-      "bytes": 40768,
-      "sha256": "aac6efdb7bed72f4979e5ea4ea3b4923f3f27f84611fbd318a4b9c77847b4a44",
-      "durationMs": 3190,
+      "bytes": 48758,
+      "sha256": "854fc0d7a18df36d5f89c4be9ea9017cbb5b19f2ec402a64c138ff505b97df1b",
+      "durationMs": 3900,
       "timingCount": 10,
       "tailMs": 230
     },
@@ -152,7 +152,7 @@
       "sha256": "ea3553ea83c2b74d16d58eaa8e43ae1e5a7d30b959e11ca60a4683bd7ada9675"
     }
   ],
-  "totalBytes": 1400398,
+  "totalBytes": 1408388,
   "tools": {
     "image": "built-in image_gen",
     "audio": "OpenAI gpt-4o-mini-tts",
@@ -160,7 +160,8 @@
   },
   "timingCorrections": [
     "S04 左聞及香味依音訊邊界重分",
-    "用 FFmpeg 靜音偵測與對齊結果調整尾音邊界"
+    "用 FFmpeg 靜音偵測與對齊結果調整尾音邊界",
+    "S02 full re-recording aligned again; punctuation-free spokenText retained. Refined the pause before 特 and final 甜 boundary using silence detection."
   ],
   "audioListenEvidence": "L488-audio-qa.json"
 }
