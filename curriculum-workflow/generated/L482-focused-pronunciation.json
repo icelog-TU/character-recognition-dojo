@@ -1,0 +1,16 @@
+[
+  {
+    "file": "L482-S03.m4a",
+    "sha256": "8a2c1f7a557970cfabc34bedb82be4a3e8f34d16478295ff8087592465804793",
+    "model": "gpt-audio-1.5",
+    "prompt": "This is a Taiwan Mandarin lesson recording containing the Han character 興. Listen to the actually heard syllable for 興. Report its zhuyin and tone as heard, and distinguish ㄒㄧㄥˋ (fourth tone) from ㄒㄧㄥ (first tone). Do not infer from the expected word or meaning. Also report clipping or unnatural pauses. Return concise JSON.",
+    "result": "{\"zhuyin\": \"ㄒㄧㄥˋ\", \"tone\": 4, \"audio_issues\": \"none\"}"
+  },
+  {
+    "file": "L482-S04.m4a",
+    "sha256": "7d8b45f9ac9ba387daa4ff2ab82a86daa7f9a519f9017f4c3af85dcad58e11a8",
+    "model": "gpt-audio-1.5",
+    "prompt": "This is a Taiwan Mandarin lesson recording containing the Han character 興. Listen to the actually heard syllable for 興. Report its zhuyin and tone as heard, and distinguish ㄒㄧㄥˋ (fourth tone) from ㄒㄧㄥ (first tone). Do not infer from the expected word or meaning. Also report clipping or unnatural pauses. Return concise JSON.",
+    "result": "{\"zhuyin\": \"ㄒㄧㄥˋ\", \"tone\": 4, \"notes\": \"No clipping or unnatural pauses detected.\"}"
+  }
+]

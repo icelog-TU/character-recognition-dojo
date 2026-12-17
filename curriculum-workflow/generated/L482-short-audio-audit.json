@@ -1,0 +1,143 @@
+[
+  {
+    "file": "public/assets/lessons/L482/audio/char-u5473.m4a",
+    "sha256": "caa26b41336604e130ed21a9097cdedb162a03bed47006205272172d21df83d9",
+    "model": "gpt-4o-transcribe",
+    "prompt": "這是臺灣華語單一漢字音。課程候選字是「味」，讀音是ㄨㄟˋ；請只轉寫實際聽到的漢字。",
+    "trials": [
+      {
+        "text": "味",
+        "usage": {
+          "type": "tokens",
+          "total_tokens": 54,
+          "input_tokens": 51,
+          "input_token_details": {
+            "text_tokens": 43,
+            "audio_tokens": 8
+          },
+          "output_tokens": 3
+        }
+      },
+      {
+        "text": "味",
+        "usage": {
+          "type": "tokens",
+          "total_tokens": 54,
+          "input_tokens": 51,
+          "input_token_details": {
+            "text_tokens": 43,
+            "audio_tokens": 8
+          },
+          "output_tokens": 3
+        }
+      },
+      {
+        "text": "味",
+        "usage": {
+          "type": "tokens",
+          "total_tokens": 54,
+          "input_tokens": 51,
+          "input_token_details": {
+            "text_tokens": 43,
+            "audio_tokens": 8
+          },
+          "output_tokens": 3
+        }
+      }
+    ]
+  },
+  {
+    "file": "public/assets/lessons/L482/audio/L482-G02-prefix.m4a",
+    "sha256": "be97cd73ff7d1a95b46789c49e74a9b14f3b97cb7026b973d82f4aa8630fdfa0",
+    "model": "gpt-4o-transcribe",
+    "prompt": "這是獨立句首片段，候選內容是「這兩種水果的」；請轉寫實際聽到的內容。",
+    "trials": [
+      {
+        "text": "這兩種水果的",
+        "usage": {
+          "type": "tokens",
+          "total_tokens": 57,
+          "input_tokens": 50,
+          "input_token_details": {
+            "text_tokens": 32,
+            "audio_tokens": 18
+          },
+          "output_tokens": 7
+        }
+      },
+      {
+        "text": "這兩種水果的",
+        "usage": {
+          "type": "tokens",
+          "total_tokens": 57,
+          "input_tokens": 50,
+          "input_token_details": {
+            "text_tokens": 32,
+            "audio_tokens": 18
+          },
+          "output_tokens": 7
+        }
+      },
+      {
+        "text": "這兩種水果的",
+        "usage": {
+          "type": "tokens",
+          "total_tokens": 57,
+          "input_tokens": 50,
+          "input_token_details": {
+            "text_tokens": 32,
+            "audio_tokens": 18
+          },
+          "output_tokens": 7
+        }
+      }
+    ]
+  },
+  {
+    "file": "public/assets/lessons/L482/audio/L482-G02-suffix.m4a",
+    "sha256": "97359b755f11934b5f7242b2d935ebdd4f141d0279b1abcf650e19f43569d709",
+    "model": "gpt-4o-transcribe",
+    "prompt": "這是獨立句尾片段，候選內容是「道很像」；請轉寫實際聽到的內容。",
+    "trials": [
+      {
+        "text": "道很像",
+        "usage": {
+          "type": "tokens",
+          "total_tokens": 45,
+          "input_tokens": 40,
+          "input_token_details": {
+            "text_tokens": 30,
+            "audio_tokens": 10
+          },
+          "output_tokens": 5
+        }
+      },
+      {
+        "text": "道很像",
+        "usage": {
+          "type": "tokens",
+          "total_tokens": 45,
+          "input_tokens": 40,
+          "input_token_details": {
+            "text_tokens": 30,
+            "audio_tokens": 10
+          },
+          "output_tokens": 5
+        }
+      },
+      {
+        "text": "道很像",
+        "usage": {
+          "type": "tokens",
+          "total_tokens": 45,
+          "input_tokens": 40,
+          "input_token_details": {
+            "text_tokens": 30,
+            "audio_tokens": 10
+          },
+          "output_tokens": 5
+        }
+      }
+    ]
+  }
+]

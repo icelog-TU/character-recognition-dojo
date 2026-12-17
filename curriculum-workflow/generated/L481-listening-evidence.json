@@ -1,0 +1,72 @@
+[
+  {
+    "file": "L481-G02-prefix.m4a",
+    "sha256": "a7d21fd211f9d91cc4e21ebd17b21f7cc00a1936db5d4cdc51bf3893e2b9c437",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "result": "{\"transcript\": \"小光對機器人很有\", \"pinyin\": \"xiǎo guāng duì jī qì rén hěn yǒu\", \"omissions_or_clipping\": \"句子未完成，後續內容缺失\", \"pauses\": \"無明顯停頓\", \"final_syllable_complete\": true, \"extra_syllable_after_final\": false}"
+  },
+  {
+    "file": "L481-G02-suffix.m4a",
+    "sha256": "e06be3755b9a0944007027904f071fe373c172bfb7c814c751e19c066199ba62",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "result": "{\"syllable\": \"qù\", \"pinyin\": \"qu4\", \"zhuyin\": \"ㄑㄩˋ\", \"tone\": 4}"
+  },
+  {
+    "file": "L481-G05-wrong-one.m4a",
+    "sha256": "3ae8455be26f390b7c8ec8f1bcdbd730fca66acf6fb114db80659d63c0233bb8",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "result": "{\"transcript\": \"無聊時，我會找媽媽下棋。\", \"pinyin\": \"wu2 liao2 shi2, wo3 hui4 zhao3 ma1 ma1 xia4 qi2.\", \"issues\": {\"omitted\": [], \"clipped\": [], \"repeated\": [], \"substituted\": []}, \"awkward_pauses\": false, \"natural_taiwan_mandarin\": true}"
+  },
+  {
+    "file": "L481-G05-wrong-two.m4a",
+    "sha256": "c88358220138c61d6def4bbd8db5ed577492016cb541930409cedeca8464475b",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "result": "{\"transcript\": \"無聊時，我會找爸爸打球\", \"pinyin\": \"wu2 liao2 shi2, wo3 hui4 zhao3 ba4 ba5 da3 qiu2\", \"issues\": {\"omitted\": [], \"clipped\": [], \"repeated\": [], \"substituted\": []}, \"awkward_pauses\": false, \"natural_Taiwan_Mandarin\": true}"
+  },
+  {
+    "file": "L481-S01.m4a",
+    "sha256": "9531142eedf38951cbd6b1390ceeb69239a39a3b6634bac5ebcd3b267d127d43",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "result": "{\"transcript\":\"小光對機器人很有興趣。\",\"pinyin\":[\"xiao3\",\"guang1\",\"dui4\",\"ji1\",\"qi4\",\"ren2\",\"hen3\",\"you3\",\"xing4\",\"qu4\"],\"issues\":{\"omissions\":false,\"clipped\":false,\"repetitions\":false,\"substitutions\":false,\"awkward_pauses\":false},\"natural_Taiwan_Mandarin\":true}"
+  },
+  {
+    "file": "L481-S02.m4a",
+    "sha256": "0460b700c385831b47d8b965388e20fb1857c260b66b61932341b79880c5a0f8",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "result": "{\"transcript\": \"我和小月聊起了各自的興趣\", \"pinyin\": \"wǒ hé xiǎo yuè liáo qǐ le gè zì de xìng4 qù4\", \"issues\": {\"omitted_clipped_repeated_substituted_syllables\": \"None detected\", \"awkward_pauses\": \"None detected\"}, \"natural_taiwan_mandarin\": true}"
+  },
+  {
+    "file": "L481-S03.m4a",
+    "sha256": "c1763311cd238ad21992181b2e905b20bf8398bc5e00cae0f4d5d9a92b3148bd",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "result": "{\"transcript\": \"無聊時，我會找爸爸下棋。\", \"pinyin\": \"wu2 liao2 shi2, wo3 hui4 zhao3 ba4 ba5 xia4 qi2.\", \"issues\": {\"omitted_clipped_repeated_substituted_syllables\": \"None detected.\", \"awkward_pauses\": \"None detected.\"}, \"natural_taiwan_mandarin\": \"Yes\"}"
+  },
+  {
+    "file": "L481-S04.m4a",
+    "sha256": "1bee299dff10bb9f76291486a86e2d01c26a3c3b65e960fda9761531f32695db",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "result": "{\"transcript\": \"因為大雨的緣故，無法開賽。\", \"pinyin\": \"yin1 wei4 da4 yu3 de5 yuan2 gu4, wu2 fa3 kai1 sai4.\", \"notes\": {\"omitted_clipped_repeated_substituted_syllables\": \"None detected.\", \"awkward_pauses\": \"No awkward pauses detected.\", \"final_syllable_completeness\": \"All final syllables sound complete.\"}, \"natural_taiwan_mandarin\": \"Yes, the delivery sounds natural Taiwan Mandarin.\"}"
+  },
+  {
+    "file": "L481-S05.m4a",
+    "sha256": "372b60595258a946738b6e4b3e9ea3574e9ebdddc927738e3adfe9af536ef60f",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "result": "{\"transcript\": \"小狗看到我高興地直跳\", \"pinyin\": \"xiǎo gǒu kàn dào wǒ gāo xìng de zhí tiào\", \"issues\": {\"omitted\": [], \"clipped\": [], \"repeated\": [], \"substituted\": []}, \"awkward_pauses\": false, \"natural_taiwan_mandarin\": true}"
+  },
+  {
+    "file": "char-u8208.m4a",
+    "sha256": "da778c4061637668362bb7583b27f63d0654317b9a4395dfdc9dee14aa5d468f",
+    "model": "gpt-audio-1.5",
+    "method": "Blind AI listening, not human QA",
+    "result": "{\"pinyin\": \"xìng\", \"zhuyin\": \"ㄒㄧㄥˋ\", \"tone\": \"fourth tone (falling)\", \"final\": \"ng\", \"clarity\": \"clear and complete\"}"
+  }
+]

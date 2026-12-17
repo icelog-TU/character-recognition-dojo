@@ -1,0 +1,225 @@
+{
+  "unit": "L481",
+  "packageStatus": "asset-complete-package",
+  "baseMain": "f03e3bc8",
+  "productionBoundary": "L480 趣; 484 formally learned Han",
+  "allowedCharCount": 485,
+  "imageChecks": [
+    {
+      "sentenceId": "L481-S01",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "Fixed Xiaoguang with exact round glasses and uniform studies a friendly waving exhibition robot; no arrows, text or symbols.",
+      "castEvidence": "xiaoguang.webp identity anchor; final accepted version omits backpack and preserves the fixed child identity."
+    },
+    {
+      "sentenceId": "L481-S02",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "Protagonist and fixed Xiaoyue chat face to face; separate wordless bubbles correctly show protagonist painting and Xiaoyue dancing.",
+      "castEvidence": "xiaoyue.webp plus current protagonist family anchors; hair, clips, colors and identities remain distinct."
+    },
+    {
+      "sentenceId": "L481-S03",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "Protagonist carries a coherent board with black and white pieces toward seated father, who welcomes the invitation.",
+      "castEvidence": "Current protagonist and father family anchors; each person has exactly two natural arms and hands."
+    },
+    {
+      "sentenceId": "L481-S04",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "Five generic youth players wait under a dugout while heavy rain and puddles cover the empty baseball field; no game action or readable uniform text.",
+      "castEvidence": "Generic players remain distinct from the recurring cast; anatomy and equipment inspected."
+    },
+    {
+      "sentenceId": "L481-S05",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "Protagonist safely welcomes the family dog in a coherent four-paw mid-jump at the ground-floor home entrance.",
+      "castEvidence": "Current protagonist anchor; girl has two arms/hands and dog has exactly four natural legs/paws."
+    }
+  ],
+  "audio": {
+    "format": "mono AAC M4A, 44100 Hz, 96 kbps target",
+    "metrics": [
+      {
+        "name": "L481-G02-prefix.m4a",
+        "durationMs": 3516,
+        "maxDb": -2,
+        "meanDb": -18.9
+      },
+      {
+        "name": "L481-G02-suffix.m4a",
+        "durationMs": 1648,
+        "maxDb": -2,
+        "meanDb": -20
+      },
+      {
+        "name": "L481-G05-wrong-one.m4a",
+        "durationMs": 3725,
+        "maxDb": -2.5,
+        "meanDb": -18.7
+      },
+      {
+        "name": "L481-G05-wrong-two.m4a",
+        "durationMs": 4085,
+        "maxDb": -2,
+        "meanDb": -19
+      },
+      {
+        "name": "L481-S01.m4a",
+        "durationMs": 5145,
+        "maxDb": -2,
+        "meanDb": -19.5
+      },
+      {
+        "name": "L481-S02.m4a",
+        "durationMs": 5403,
+        "maxDb": -1.9,
+        "meanDb": -19.1
+      },
+      {
+        "name": "L481-S03.m4a",
+        "durationMs": 5224,
+        "maxDb": -2,
+        "meanDb": -19.6
+      },
+      {
+        "name": "L481-S04.m4a",
+        "durationMs": 4550,
+        "maxDb": -3.4,
+        "meanDb": -19.3
+      },
+      {
+        "name": "L481-S05.m4a",
+        "durationMs": 4430,
+        "maxDb": -2.2,
+        "meanDb": -18.4
+      },
+      {
+        "name": "char-u8208.m4a",
+        "durationMs": 2786,
+        "maxDb": -1.9,
+        "meanDb": -19.5
+      }
+    ],
+    "g05MeanVolumeSpreadDb": 0.9,
+    "hearingMethod": "Final M4A decoded to PCM WAV and submitted as input_audio to OpenAI gpt-audio-1.5; AI acoustic analysis, not human listening.",
+    "listening": [
+      {
+        "file": "L481-G02-prefix.m4a",
+        "sha256": "a7d21fd211f9d91cc4e21ebd17b21f7cc00a1936db5d4cdc51bf3893e2b9c437",
+        "model": "gpt-audio-1.5",
+        "method": "AI listening, not human QA",
+        "result": "{\"transcript\": \"小光對機器人很有\", \"pinyin\": \"xiǎo guāng duì jī qì rén hěn yǒu\", \"omissions_or_clipping\": \"句子未完成，後續內容缺失\", \"pauses\": \"無明顯停頓\", \"final_syllable_complete\": true, \"extra_syllable_after_final\": false}"
+      },
+      {
+        "file": "L481-G02-suffix.m4a",
+        "sha256": "e06be3755b9a0944007027904f071fe373c172bfb7c814c751e19c066199ba62",
+        "model": "gpt-audio-1.5",
+        "method": "AI listening, not human QA",
+        "result": "{\"syllable\": \"qù\", \"pinyin\": \"qu4\", \"zhuyin\": \"ㄑㄩˋ\", \"tone\": 4}"
+      },
+      {
+        "file": "L481-G05-wrong-one.m4a",
+        "sha256": "3ae8455be26f390b7c8ec8f1bcdbd730fca66acf6fb114db80659d63c0233bb8",
+        "model": "gpt-audio-1.5",
+        "method": "AI listening, not human QA",
+        "result": "{\"transcript\": \"無聊時，我會找媽媽下棋。\", \"pinyin\": \"wu2 liao2 shi2, wo3 hui4 zhao3 ma1 ma1 xia4 qi2.\", \"issues\": {\"omitted\": [], \"clipped\": [], \"repeated\": [], \"substituted\": []}, \"awkward_pauses\": false, \"natural_taiwan_mandarin\": true}"
+      },
+      {
+        "file": "L481-G05-wrong-two.m4a",
+        "sha256": "c88358220138c61d6def4bbd8db5ed577492016cb541930409cedeca8464475b",
+        "model": "gpt-audio-1.5",
+        "method": "AI listening, not human QA",
+        "result": "{\"transcript\": \"無聊時，我會找爸爸打球\", \"pinyin\": \"wu2 liao2 shi2, wo3 hui4 zhao3 ba4 ba5 da3 qiu2\", \"issues\": {\"omitted\": [], \"clipped\": [], \"repeated\": [], \"substituted\": []}, \"awkward_pauses\": false, \"natural_Taiwan_Mandarin\": true}"
+      },
+      {
+        "file": "L481-S01.m4a",
+        "sha256": "9531142eedf38951cbd6b1390ceeb69239a39a3b6634bac5ebcd3b267d127d43",
+        "model": "gpt-audio-1.5",
+        "method": "AI listening, not human QA",
+        "result": "{\"transcript\":\"小光對機器人很有興趣。\",\"pinyin\":[\"xiao3\",\"guang1\",\"dui4\",\"ji1\",\"qi4\",\"ren2\",\"hen3\",\"you3\",\"xing4\",\"qu4\"],\"issues\":{\"omissions\":false,\"clipped\":false,\"repetitions\":false,\"substitutions\":false,\"awkward_pauses\":false},\"natural_Taiwan_Mandarin\":true}"
+      },
+      {
+        "file": "L481-S02.m4a",
+        "sha256": "0460b700c385831b47d8b965388e20fb1857c260b66b61932341b79880c5a0f8",
+        "model": "gpt-audio-1.5",
+        "method": "AI listening, not human QA",
+        "result": "{\"transcript\": \"我和小月聊起了各自的興趣\", \"pinyin\": \"wǒ hé xiǎo yuè liáo qǐ le gè zì de xìng4 qù4\", \"issues\": {\"omitted_clipped_repeated_substituted_syllables\": \"None detected\", \"awkward_pauses\": \"None detected\"}, \"natural_taiwan_mandarin\": true}"
+      },
+      {
+        "file": "L481-S03.m4a",
+        "sha256": "c1763311cd238ad21992181b2e905b20bf8398bc5e00cae0f4d5d9a92b3148bd",
+        "model": "gpt-audio-1.5",
+        "method": "AI listening, not human QA",
+        "result": "{\"transcript\": \"無聊時，我會找爸爸下棋。\", \"pinyin\": \"wu2 liao2 shi2, wo3 hui4 zhao3 ba4 ba5 xia4 qi2.\", \"issues\": {\"omitted_clipped_repeated_substituted_syllables\": \"None detected.\", \"awkward_pauses\": \"None detected.\"}, \"natural_taiwan_mandarin\": \"Yes\"}"
+      },
+      {
+        "file": "L481-S04.m4a",
+        "sha256": "1bee299dff10bb9f76291486a86e2d01c26a3c3b65e960fda9761531f32695db",
+        "model": "gpt-audio-1.5",
+        "method": "AI listening, not human QA",
+        "result": "{\"transcript\": \"因為大雨的緣故，無法開賽。\", \"pinyin\": \"yin1 wei4 da4 yu3 de5 yuan2 gu4, wu2 fa3 kai1 sai4.\", \"notes\": {\"omitted_clipped_repeated_substituted_syllables\": \"None detected.\", \"awkward_pauses\": \"No awkward pauses detected.\", \"final_syllable_completeness\": \"All final syllables sound complete.\"}, \"natural_taiwan_mandarin\": \"Yes, the delivery sounds natural Taiwan Mandarin.\"}"
+      },
+      {
+        "file": "L481-S05.m4a",
+        "sha256": "372b60595258a946738b6e4b3e9ea3574e9ebdddc927738e3adfe9af536ef60f",
+        "model": "gpt-audio-1.5",
+        "method": "AI listening, not human QA",
+        "result": "{\"transcript\": \"小狗看到我高興地直跳\", \"pinyin\": \"xiǎo gǒu kàn dào wǒ gāo xìng de zhí tiào\", \"issues\": {\"omitted\": [], \"clipped\": [], \"repeated\": [], \"substituted\": []}, \"awkward_pauses\": false, \"natural_taiwan_mandarin\": true}"
+      },
+      {
+        "file": "char-u8208.m4a",
+        "sha256": "da778c4061637668362bb7583b27f63d0654317b9a4395dfdc9dee14aa5d468f",
+        "model": "gpt-audio-1.5",
+        "method": "Blind AI listening, not human QA",
+        "result": "{\"pinyin\": \"xìng\", \"zhuyin\": \"ㄒㄧㄥˋ\", \"tone\": \"fourth tone (falling)\", \"final\": \"ng\", \"clarity\": \"clear and complete\"}"
+      }
+    ],
+    "pronunciationChecks": {
+      "char 興": "xing4 ㄒㄧㄥˋ",
+      "S01 興趣": "xing4 qu4",
+      "S02 興趣": "xing4 qu4",
+      "S05 高興": "gao1 xing4",
+      "G02 suffix 趣": "qu4 ㄑㄩˋ",
+      "S04 開賽": "kai1 sai4"
+    },
+    "regenerations": "Rejected S01 candidate with diagram arrows and S05 candidate with motion lines were not committed. G02 suffix 趣 was independently regenerated after the first TTS output was transcribed as 氣; final audio is independently heard as qù ㄑㄩˋ.",
+    "charAudioRepair": {
+      "reason": "Teacher identified first tone in the prior standalone 興.",
+      "oldSha256": "0059e26acfa69495e1c8a9b1d0994033c598f62eb2ee9970dff8741efe01f76e",
+      "previousBlindListening": "{\"pinyin\":\"xīng\",\"tone\":1,\"zhuyin\":\"ㄒㄧㄥ\",\"pitch_contour\":\"flat\",\"syllable_count\":1,\"completeness\":\"complete\",\"uncertainty\":\"low\"}",
+      "input": "「興」",
+      "voice": "coral",
+      "pitchMedianHzByVoicedQuintile": {
+        "old": [
+          267,
+          258,
+          258,
+          262,
+          254
+        ],
+        "replacement": [
+          286,
+          238,
+          168,
+          134,
+          114
+        ]
+      },
+      "assessment": "Standalone regeneration and standard normalization. Blind acoustic review identified xìng (ㄒㄧㄥˋ), complete falling fourth tone and ng final."
+    }
+  },
+  "validation": {
+    "allowedCharacterAudit": "PASS; 485 unique allowed Han and zero unlearned Han in five sentences or Stage 4 options.",
+    "sentenceStructure": "PASS; displayLines join exactly, each line <=6 visible characters, Han counts 10/12/10/11/10.",
+    "stage4": "PASS; canonical five types, each sentence used once, all target indexes/missing indexes/correctOrder mechanically verified.",
+    "timing": "PASS; five sentence records plus four Stage 4 records match exact Han counts.",
+    "images": "PASS; five 1024x1024 WebP under 256000 bytes.",
+    "fullVerify": "Skipped until Release integration because Production package intentionally does not modify shared production JSON.",
+    "packageIntake": "PASS on pushed origin/codex/l481-complete-package."
+  }
+}
