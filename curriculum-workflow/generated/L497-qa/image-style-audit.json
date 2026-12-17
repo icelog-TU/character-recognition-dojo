@@ -36,7 +36,12 @@
       "styleLock": "PASS",
       "cast": "PASS",
       "semantic": "PASS",
-      "notes": "Fixed girl and father at the fork. One path goes directly to the house and one curves around the park."
+      "notes": "Fixed girl and father compare two routes on a paper map at a park table. The house appears as one little map icon, with no house in the real setting.",
+      "repair": {
+        "baselineRef": "3511c7562dc505381adbfabed600217ea9d96a89",
+        "reason": "The visible house and obvious shortcut gave away the comparison.",
+        "review": "Final WebP compared with prior version, refined cast anchors and L058 style. Map composition and the two routes to one destination checked."
+      }
     }
   ]
 }
