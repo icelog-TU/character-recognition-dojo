@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L491 | 商 | claimed | Production E | codex/l491-complete-package | L488, L489, L490 | 品 零 糖 | curriculum-workflow/lesson-requests/L491.json; curriculum-workflow/generated/L491-generation-packet.md; curriculum-workflow/drafts/L491-draft.json | public/assets/lessons/L491/ | Teacher-approved normal five-sentence handoff. |
 
 ## Status Values
 
