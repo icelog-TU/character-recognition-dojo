@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L485 | 甜 | ready-blocked-by-dependency | Production E | codex/l485-complete-package | L481, L482, L483, L484 | 興 味 香 美 | curriculum-workflow/lesson-requests/L485.json; curriculum-workflow/generated/L485-generation-packet.md; curriculum-workflow/drafts/L485-draft.json | public/assets/lessons/L485/ | dependency-blocked-asset-complete. 5 images, 10 audio tracks, sentence and Stage 4 timing complete. Release dependencies L481–L484. |
+| L485 | 甜 | ready-blocked-by-dependency | Package Rescue | codex/l485-package-rescue | L481, L482, L483, L484 | 興 味 香 美 | curriculum-workflow/lesson-requests/L485.json; curriculum-workflow/generated/L485-generation-packet.md; curriculum-workflow/drafts/L485-draft.json | public/assets/lessons/L485/ | dependency-blocked-asset-complete. Restored request approvedSentences from the verified final records. 5 images, 10 audio tracks, sentence and Stage 4 timing complete. Release dependencies L481–L484. |
 
 ## Status Values
 

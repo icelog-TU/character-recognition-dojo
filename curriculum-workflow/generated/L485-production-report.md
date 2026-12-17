@@ -15,3 +15,7 @@ Package status: dependency-blocked-asset-complete
 Browser QA: 已在本機課程入口開啟 L485，五張圖載入成功，S03 播放時觀察到逐字高亮，並核對 G02 畫面及 G05 三個播放選項。實機手機錄音與重播尚未驗證。
 
 Startup、單課範圍驗證、媒體格式、實際解碼與差異檢查依交包紀錄。全課 verify 留待 Release 整合。
+
+## Package Rescue
+
+Source 5a47fccd72e161688599cc74909662fd05389007. Renamed the request sentences array to approvedSentences after matching all five records, including imagePrompt, against the teacher-approved packet and draft. Release should use the rescue SHA after L484.
