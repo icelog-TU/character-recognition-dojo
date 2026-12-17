@@ -2662,6 +2662,6 @@ L494「件」ㄐㄧㄢˋ。dependency-blocked-asset-complete。正式邊界 L492
 - imageNotes: 主角女孩打開原本裝糖果的空袋子，神情疑惑。固定哥哥坐在旁邊，身邊散落好幾張糖果包裝紙。
 - imagePrompt: 主角女孩打開原本裝糖果的空袋子，神情疑惑。固定哥哥坐在旁邊，身邊散落好幾張糖果包裝紙。 Square 1:1. Refined transparent layered watercolor and fine colored-pencil linework. Complete L058 style-reference set and L115/L118/L119/L128 refined examples. Warm natural illumination, detailed coherent paper texture, clean compositions, anatomically clear hands. Family identity follows L154/L162/L163; S02 uses xiaoguang.webp; S05 also uses L467 brother scenes. No readable text, numerals or logos.
 
-五張精緻水彩 WebP、十個獨立 M4A、九組 Han-only 字級對齊。全課資產 1333974 bytes。
+五張精緻水彩 WebP、十個獨立 M4A、九組 Han-only 字級對齊。全課資產 1334050 bytes。
 
-文件與播放查核證據另見 L494-production-qa.json。
+Browser QA scope: final-file decode and transcription are recorded in L494-production-qa.json; the browser sample check is reported in the handoff.

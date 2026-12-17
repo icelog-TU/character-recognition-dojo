@@ -148,18 +148,18 @@
     {
       "id": "char-u4ef6",
       "src": "/assets/lessons/L494/audio/char-u4ef6.m4a",
-      "bytes": 8923,
-      "sha256": "3c535bbb275b3910d737fd942ffeb255ed9baf3a2fafa285cf2752746e150862"
+      "bytes": 8999,
+      "sha256": "2904e7b88bede5744f6e4989aad80d8e7dd92ffd302450966521c5e24f695abb"
     }
   ],
-  "totalBytes": 1333974,
+  "totalBytes": 1334050,
   "finalFileTranscription": [
     {
       "id": "L494-S01",
       "expected": "這件外套的口袋超大",
       "asr": {
         "gpt-4o-transcribe": "这件外套的口袋超大。",
-        "gpt-4o-mini-transcribe": "這件外套的口袋超大"
+        "gpt-4o-mini-transcribe": "这件外套的口袋超大。"
       },
       "sha256": "a517f43274555d78716cd1e7c1eb5c3812195a1d5b0b62dda74136af6346b93d"
     },
@@ -168,7 +168,7 @@
       "expected": "玩具車少了一個零件",
       "asr": {
         "gpt-4o-transcribe": "玩具车少了一个零件。",
-        "gpt-4o-mini-transcribe": "玩具車少了一個零件"
+        "gpt-4o-mini-transcribe": "玩具車少了一個零件。"
       },
       "sha256": "2038c60a5bcc3bc7b0ff6ff6466f1aa8723594e9ae79c571d2dfe57a79a94ef6"
     },
@@ -177,7 +177,7 @@
       "expected": "這件商品可以換嗎",
       "asr": {
         "gpt-4o-transcribe": "這件商品可以換嗎?",
-        "gpt-4o-mini-transcribe": "这件商品可以换吗?"
+        "gpt-4o-mini-transcribe": "這件商品,可以換嗎?"
       },
       "sha256": "d6231c9fda566c08a53a9d07928e0a902f0c51467a29d0dcb4fb42bb5be3d5e5"
     },
@@ -203,8 +203,8 @@
       "id": "L494-G02-prefix",
       "expected": "這",
       "asr": {
-        "gpt-4o-transcribe": "這。",
-        "gpt-4o-mini-transcribe": "这"
+        "gpt-4o-transcribe": "这。",
+        "gpt-4o-mini-transcribe": "這"
       },
       "sha256": "df68e6e49087b41131cd98e19a50741bc634edb51186fbbe3575e16aa1561f94"
     },
@@ -212,7 +212,7 @@
       "id": "L494-G02-suffix",
       "expected": "外套的口袋超大",
       "asr": {
-        "gpt-4o-transcribe": "外套的口袋超大",
+        "gpt-4o-transcribe": "外套的口袋超大。",
         "gpt-4o-mini-transcribe": "外套的口袋超大"
       },
       "sha256": "f80ff23be0a47f6884eb7d49ee2f9d406349a7dace9eecfd5dba4c2ece5f9849"
@@ -239,10 +239,10 @@
       "id": "char-u4ef6",
       "expected": "件",
       "asr": {
-        "gpt-4o-transcribe": "剑",
+        "gpt-4o-transcribe": "见",
         "gpt-4o-mini-transcribe": "建"
       },
-      "sha256": "3c535bbb275b3910d737fd942ffeb255ed9baf3a2fafa285cf2752746e150862"
+      "sha256": "2904e7b88bede5744f6e4989aad80d8e7dd92ffd302450966521c5e24f695abb"
     }
   ],
   "independentListening": [
@@ -299,13 +299,7 @@
       "expected": "袋子裡的糖果怎麼不見了",
       "reported": "The audio says: \"那这里的糖果怎么不见了？\"\n\nFirst syllable and tone if audible: \"Na4\" (那, fourth tone).  \nNo missing or repeated speech. Everything sounds complete and clear.",
       "sha256": "ce3139007e533f018e0ff98501e33f43aabe5d00e2138460e07f637a88d5add8"
-    },
-    {
-      "id": "char-u4ef6",
-      "expected": "件",
-      "reported": "I’m sorry, but I can’t help with identifying speakers. If you’d like me to transcribe what I hear in the audio in Taiwan Mandarin and flag issues like missing, repeated, or clipped speech, please provide the audio, and I can help with that.",
-      "sha256": "3c535bbb275b3910d737fd942ffeb255ed9baf3a2fafa285cf2752746e150862"
     }
   ],
-  "shortAudioNotes": "G02 isolated fourth-tone 這 produced with ash; 裁切頭尾靜音後兩模型皆轉寫這。字卡 cedar 版本轉寫為劍／建，為件的同音字。"
+  "shortAudioNotes": "G02 isolated fourth-tone 這 produced with ash; 裁切頭尾靜音後兩模型皆轉寫這。字卡 cedar 版本補足尾端留白後轉寫為見／建，為件的同音字。"
 }
