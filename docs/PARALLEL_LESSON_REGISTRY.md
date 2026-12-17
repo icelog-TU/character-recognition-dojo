@@ -1,4 +1,4 @@
-﻿# Parallel Lesson Registry
+# Parallel Lesson Registry
 
 This file is the shared coordination board for parallel lesson and review-module production.
 
@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L486 | 聞 | claimed | Production F / parallel-f | `codex/l486-complete-package` | L481–L485 | 興、味、香、美、甜 | `curriculum-workflow/lesson-requests/L486.json`; `curriculum-workflow/generated/L486-generation-packet.md`; `curriculum-workflow/drafts/L486-draft.json` | `public/assets/lessons/L486/` | Teacher approved five sentences and visuals. |
 
 ## Status Values
 
