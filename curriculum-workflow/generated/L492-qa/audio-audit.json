@@ -1,0 +1,763 @@
+{
+  "decoder": "FFmpeg",
+  "alignment": "Repository word-to-character alignment algorithm using whisper-1",
+  "manualListeningClaimed": false,
+  "rows": [
+    {
+      "fileName": "L492-S01.m4a",
+      "expected": "媽媽叫我去超商買白糖",
+      "transcript": "妈妈叫我去超商买白糖",
+      "actual": "媽媽叫我去超商買白糖",
+      "durationMs": 4397,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "妈",
+          "start": 0,
+          "end": 0.36000001430511475
+        },
+        {
+          "word": "妈",
+          "start": 0.36000001430511475,
+          "end": 0.699999988079071
+        },
+        {
+          "word": "叫",
+          "start": 0.699999988079071,
+          "end": 1.059999942779541
+        },
+        {
+          "word": "我",
+          "start": 1.059999942779541,
+          "end": 1.399999976158142
+        },
+        {
+          "word": "去",
+          "start": 1.399999976158142,
+          "end": 1.7000000476837158
+        },
+        {
+          "word": "超",
+          "start": 1.7000000476837158,
+          "end": 2.0799999237060547
+        },
+        {
+          "word": "商",
+          "start": 2.0799999237060547,
+          "end": 2.2799999713897705
+        },
+        {
+          "word": "买",
+          "start": 2.2799999713897705,
+          "end": 2.5999999046325684
+        },
+        {
+          "word": "白",
+          "start": 2.5999999046325684,
+          "end": 2.940000057220459
+        },
+        {
+          "word": "糖",
+          "start": 2.940000057220459,
+          "end": 3.1600000858306885
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 360
+        },
+        {
+          "charIndex": 1,
+          "startMs": 360,
+          "endMs": 700
+        },
+        {
+          "charIndex": 2,
+          "startMs": 700,
+          "endMs": 1060
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1060,
+          "endMs": 1400
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1400,
+          "endMs": 1700
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1700,
+          "endMs": 2080
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2080,
+          "endMs": 2280
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2280,
+          "endMs": 2600
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2600,
+          "endMs": 2940
+        },
+        {
+          "charIndex": 9,
+          "startMs": 2940,
+          "endMs": 3160
+        }
+      ]
+    },
+    {
+      "fileName": "L492-S02.m4a",
+      "expected": "超市裡的商品多得數不完",
+      "transcript": "超市裡的商品多得數不完",
+      "actual": "超市裡的商品多得數不完",
+      "durationMs": 3981,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "超",
+          "start": 0,
+          "end": 0.4399999976158142
+        },
+        {
+          "word": "市",
+          "start": 0.4399999976158142,
+          "end": 0.699999988079071
+        },
+        {
+          "word": "裡",
+          "start": 0.699999988079071,
+          "end": 0.8799999952316284
+        },
+        {
+          "word": "的",
+          "start": 0.8799999952316284,
+          "end": 1.1200000047683716
+        },
+        {
+          "word": "商",
+          "start": 1.1200000047683716,
+          "end": 1.340000033378601
+        },
+        {
+          "word": "品",
+          "start": 1.340000033378601,
+          "end": 1.600000023841858
+        },
+        {
+          "word": "多",
+          "start": 1.600000023841858,
+          "end": 2.0799999237060547
+        },
+        {
+          "word": "得",
+          "start": 2.0799999237060547,
+          "end": 2.359999895095825
+        },
+        {
+          "word": "數",
+          "start": 2.359999895095825,
+          "end": 2.5399999618530273
+        },
+        {
+          "word": "不",
+          "start": 2.5399999618530273,
+          "end": 2.7799999713897705
+        },
+        {
+          "word": "完",
+          "start": 2.7799999713897705,
+          "end": 2.9800000190734863
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 440
+        },
+        {
+          "charIndex": 1,
+          "startMs": 440,
+          "endMs": 700
+        },
+        {
+          "charIndex": 2,
+          "startMs": 700,
+          "endMs": 880
+        },
+        {
+          "charIndex": 3,
+          "startMs": 880,
+          "endMs": 1120
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1120,
+          "endMs": 1340
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1340,
+          "endMs": 1600
+        },
+        {
+          "charIndex": 6,
+          "startMs": 1600,
+          "endMs": 2080
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2080,
+          "endMs": 2360
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2360,
+          "endMs": 2540
+        },
+        {
+          "charIndex": 9,
+          "startMs": 2540,
+          "endMs": 2780
+        },
+        {
+          "charIndex": 10,
+          "startMs": 2780,
+          "endMs": 2980
+        }
+      ]
+    },
+    {
+      "fileName": "L492-S03.m4a",
+      "expected": "跑到一半我被小月超過了",
+      "transcript": "跑到一半,我被小月超過了。",
+      "actual": "跑到一半我被小月超過了",
+      "durationMs": 5522,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "跑",
+          "start": 0,
+          "end": 0.3400000035762787
+        },
+        {
+          "word": "到",
+          "start": 0.3400000035762787,
+          "end": 0.6399999856948853
+        },
+        {
+          "word": "一",
+          "start": 0.6399999856948853,
+          "end": 0.8799999952316284
+        },
+        {
+          "word": "半",
+          "start": 0.8799999952316284,
+          "end": 1.059999942779541
+        },
+        {
+          "word": "我",
+          "start": 1.4800000190734863,
+          "end": 1.6399999856948853
+        },
+        {
+          "word": "被",
+          "start": 1.6399999856948853,
+          "end": 1.8600000143051147
+        },
+        {
+          "word": "小",
+          "start": 1.8600000143051147,
+          "end": 2.319999933242798
+        },
+        {
+          "word": "月",
+          "start": 2.319999933242798,
+          "end": 2.4600000381469727
+        },
+        {
+          "word": "超",
+          "start": 2.4600000381469727,
+          "end": 3.2200000286102295
+        },
+        {
+          "word": "過",
+          "start": 3.2200000286102295,
+          "end": 3.440000057220459
+        },
+        {
+          "word": "了。",
+          "start": 3.440000057220459,
+          "end": 3.6600000858306885
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 340
+        },
+        {
+          "charIndex": 1,
+          "startMs": 340,
+          "endMs": 640
+        },
+        {
+          "charIndex": 2,
+          "startMs": 640,
+          "endMs": 880
+        },
+        {
+          "charIndex": 3,
+          "startMs": 880,
+          "endMs": 1060
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1480,
+          "endMs": 1640
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1640,
+          "endMs": 1860
+        },
+        {
+          "charIndex": 6,
+          "startMs": 1860,
+          "endMs": 2320
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2320,
+          "endMs": 2460
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2460,
+          "endMs": 3220
+        },
+        {
+          "charIndex": 9,
+          "startMs": 3220,
+          "endMs": 3440
+        },
+        {
+          "charIndex": 10,
+          "startMs": 3440,
+          "endMs": 3660
+        }
+      ]
+    },
+    {
+      "fileName": "L492-S04.m4a",
+      "expected": "零錢包裡怎麼有糖果",
+      "transcript": "零錢包裡,怎麼有糖果?",
+      "actual": "零錢包裡怎麼有糖果",
+      "durationMs": 4970,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "零",
+          "start": 0,
+          "end": 0.5199999809265137
+        },
+        {
+          "word": "錢",
+          "start": 0.5199999809265137,
+          "end": 0.9200000166893005
+        },
+        {
+          "word": "包",
+          "start": 0.9200000166893005,
+          "end": 1.2200000286102295
+        },
+        {
+          "word": "裡",
+          "start": 1.2200000286102295,
+          "end": 1.5199999809265137
+        },
+        {
+          "word": "怎麼",
+          "start": 2.140000104904175,
+          "end": 2.299999952316284
+        },
+        {
+          "word": "有",
+          "start": 2.299999952316284,
+          "end": 2.700000047683716
+        },
+        {
+          "word": "糖",
+          "start": 2.700000047683716,
+          "end": 3.140000104904175
+        },
+        {
+          "word": "果",
+          "start": 3.140000104904175,
+          "end": 3.4600000381469727
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 520
+        },
+        {
+          "charIndex": 1,
+          "startMs": 520,
+          "endMs": 920
+        },
+        {
+          "charIndex": 2,
+          "startMs": 920,
+          "endMs": 1220
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1220,
+          "endMs": 1520
+        },
+        {
+          "charIndex": 4,
+          "startMs": 2140,
+          "endMs": 2220
+        },
+        {
+          "charIndex": 5,
+          "startMs": 2220,
+          "endMs": 2300
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2300,
+          "endMs": 2700
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2700,
+          "endMs": 3140
+        },
+        {
+          "charIndex": 8,
+          "startMs": 3140,
+          "endMs": 3460
+        }
+      ]
+    },
+    {
+      "fileName": "L492-S05.m4a",
+      "expected": "別在床上吃零食",
+      "transcript": "別在床上吃零食!",
+      "actual": "別在床上吃零食",
+      "durationMs": 3550,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "別",
+          "start": 0,
+          "end": 0.3199999928474426
+        },
+        {
+          "word": "在",
+          "start": 0.3199999928474426,
+          "end": 0.6399999856948853
+        },
+        {
+          "word": "床",
+          "start": 0.6399999856948853,
+          "end": 0.8999999761581421
+        },
+        {
+          "word": "上",
+          "start": 0.8999999761581421,
+          "end": 1.2999999523162842
+        },
+        {
+          "word": "吃",
+          "start": 1.2999999523162842,
+          "end": 1.9800000190734863
+        },
+        {
+          "word": "零",
+          "start": 1.9800000190734863,
+          "end": 2.299999952316284
+        },
+        {
+          "word": "食",
+          "start": 2.299999952316284,
+          "end": 2.5
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 320
+        },
+        {
+          "charIndex": 1,
+          "startMs": 320,
+          "endMs": 640
+        },
+        {
+          "charIndex": 2,
+          "startMs": 640,
+          "endMs": 900
+        },
+        {
+          "charIndex": 3,
+          "startMs": 900,
+          "endMs": 1300
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1300,
+          "endMs": 1980
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1980,
+          "endMs": 2300
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2300,
+          "endMs": 2500
+        }
+      ]
+    },
+    {
+      "fileName": "L492-G02-prefix.m4a",
+      "expected": "媽媽叫我去",
+      "transcript": "媽媽叫我去",
+      "actual": "媽媽叫我去",
+      "durationMs": 2382,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "媽",
+          "start": 0,
+          "end": 0.5
+        },
+        {
+          "word": "媽",
+          "start": 0.5,
+          "end": 0.8799999952316284
+        },
+        {
+          "word": "叫",
+          "start": 0.8799999952316284,
+          "end": 1.2999999523162842
+        },
+        {
+          "word": "我",
+          "start": 1.2999999523162842,
+          "end": 1.6200000047683716
+        },
+        {
+          "word": "去",
+          "start": 1.6200000047683716,
+          "end": 1.899999976158142
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 500
+        },
+        {
+          "charIndex": 1,
+          "startMs": 500,
+          "endMs": 880
+        },
+        {
+          "charIndex": 2,
+          "startMs": 880,
+          "endMs": 1300
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1300,
+          "endMs": 1620
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1620,
+          "endMs": 1900
+        }
+      ]
+    },
+    {
+      "fileName": "L492-G02-suffix.m4a",
+      "expected": "商買白糖",
+      "transcript": "商買白糖",
+      "actual": "商買白糖",
+      "durationMs": 2716,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "商",
+          "start": 0,
+          "end": 0.6800000071525574
+        },
+        {
+          "word": "買",
+          "start": 0.6800000071525574,
+          "end": 0.8999999761581421
+        },
+        {
+          "word": "白",
+          "start": 0.8999999761581421,
+          "end": 1.2599999904632568
+        },
+        {
+          "word": "糖",
+          "start": 1.2599999904632568,
+          "end": 1.5399999618530273
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 680
+        },
+        {
+          "charIndex": 1,
+          "startMs": 680,
+          "endMs": 900
+        },
+        {
+          "charIndex": 2,
+          "startMs": 900,
+          "endMs": 1260
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1260,
+          "endMs": 1540
+        }
+      ]
+    },
+    {
+      "fileName": "L492-G05-wrong-one.m4a",
+      "expected": "別在車上吃零食",
+      "transcript": "别在车上吃零食。",
+      "actual": "別在車上吃零食",
+      "durationMs": 3845,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "别",
+          "start": 0,
+          "end": 0.3199999928474426
+        },
+        {
+          "word": "在",
+          "start": 0.3199999928474426,
+          "end": 0.8199999928474426
+        },
+        {
+          "word": "车",
+          "start": 0.8199999928474426,
+          "end": 1.1200000047683716
+        },
+        {
+          "word": "上",
+          "start": 1.1200000047683716,
+          "end": 1.600000023841858
+        },
+        {
+          "word": "吃",
+          "start": 1.600000023841858,
+          "end": 2.299999952316284
+        },
+        {
+          "word": "零",
+          "start": 2.299999952316284,
+          "end": 2.740000009536743
+        },
+        {
+          "word": "食。",
+          "start": 2.740000009536743,
+          "end": 2.9800000190734863
+        }
+      ]
+    },
+    {
+      "fileName": "L492-G05-wrong-two.m4a",
+      "expected": "別在床上吃糖果",
+      "transcript": "別在床上吃糖果!",
+      "actual": "別在床上吃糖果",
+      "durationMs": 3623,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "別",
+          "start": 0,
+          "end": 0.41999998688697815
+        },
+        {
+          "word": "在",
+          "start": 0.41999998688697815,
+          "end": 0.8399999737739563
+        },
+        {
+          "word": "床",
+          "start": 0.8399999737739563,
+          "end": 1.100000023841858
+        },
+        {
+          "word": "上",
+          "start": 1.100000023841858,
+          "end": 1.5800000429153442
+        },
+        {
+          "word": "吃",
+          "start": 1.5800000429153442,
+          "end": 2.240000009536743
+        },
+        {
+          "word": "糖",
+          "start": 2.240000009536743,
+          "end": 2.5799999237060547
+        },
+        {
+          "word": "果",
+          "start": 2.5799999237060547,
+          "end": 2.859999895095825
+        }
+      ]
+    },
+    {
+      "fileName": "char-u8d85.m4a",
+      "expected": "超",
+      "transcript": "抄",
+      "actual": "抄",
+      "durationMs": 2461,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "抄",
+          "start": 0,
+          "end": 1
+        }
+      ],
+      "phoneticCheck": "Whisper returned one syllable as 超 or its exact Taiwan Mandarin homophone 抄 (ㄔㄠ). Silence detection found one voiced region. The supplied TTS input was 超."
+    }
+  ],
+  "result": "PASS"
+}
