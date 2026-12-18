@@ -1,0 +1,82 @@
+[
+  {
+    "file": "char-u9664.m4a",
+    "sha256": "81f413adcdce41631249995260cecb643b8c264a292d2eb5109d7047e6a1330b",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Write the pinyin, tone, and Traditional character of the one audible Mandarin syllable. Mention if there is clipping or more than one syllable.",
+    "result": "The syllable you provided sounds like \"chú\", which is pronounced with the second (rising) tone in Mandarin. The Traditional character for \"chú\" could be \"廚\" (as in kitchen) or \"除\" (as in to remove), depending on context. From what I can hear, there doesn't seem to be any clipping, and it appears to be just one syllable."
+  },
+  {
+    "file": "L517-G02-prefix.m4a",
+    "sha256": "0791282f857cf1cf9f71bfbb935f57e539e2d445940e0abd163d6b2c2d9f478d",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Write the exact Traditional Chinese transcript. Note missing or extra syllables, clipping, awkward pauses, and Taiwan Mandarin delivery. Give concise JSON.",
+    "result": "{\"transcript\": \"這題要用乘法還是…\", \"notes\": {\"missing_syllables\": \"…句尾未完\", \"awkward_pauses\": \"句尾延長\", \"delivery\": \"臺灣國語口音\"}}"
+  },
+  {
+    "file": "L517-G02-suffix.m4a",
+    "sha256": "e7df59d5f14831273895fd3d18fb2b603b99dfa57197db8135a9b31d4fd71832",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Write the pinyin, tone, and Traditional character of the one audible Mandarin syllable. Mention if there is clipping or more than one syllable.",
+    "result": "Based on the single syllable \"faˇ\" that you've provided, it corresponds to the pinyin \"fǎ\", which is pronounced with the third (falling-rising) tone. The Traditional character for \"fǎ\" in many common usages is \"法\".\n\nIt sounds like a single, clear syllable without any noticeable clipping."
+  },
+  {
+    "file": "L517-G05-wrong-one.m4a",
+    "sha256": "29d193b861c4441889d31ae4a0c9f3913c8491490a8cf4a7873f3e31773be342",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Write the exact Traditional Chinese transcript. Note missing or extra syllables, clipping, awkward pauses, and Taiwan Mandarin delivery. Give concise JSON.",
+    "result": "{\"transcript\": \"放學鈴一響，我趕緊拿書包。\", \"notes\": \"No missing or extra syllables, no clipping, slight awkward pause after '響', typical Taiwan Mandarin delivery.\"}"
+  },
+  {
+    "file": "L517-G05-wrong-two.m4a",
+    "sha256": "dc60490647fcbc475379c5e1ad56c9eb6849a29c82f903559616f876397d1297",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Write the exact Traditional Chinese transcript. Note missing or extra syllables, clipping, awkward pauses, and Taiwan Mandarin delivery. Give concise JSON.",
+    "result": "{\"transcript\": \"放學鈴一響，我趕緊找書包。\", \"notes\": \"Clear Taiwan Mandarin delivery, no missing or extra syllables, no clipping, natural pacing without awkward pauses.\"}"
+  },
+  {
+    "file": "L517-S01.m4a",
+    "sha256": "b79a23beffc4d2fc57a8eee328624dd3f5745fbaf87d99a64ea05dd5a89bf752",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Write the exact Traditional Chinese transcript. Note missing or extra syllables, clipping, awkward pauses, and Taiwan Mandarin delivery. Give concise JSON.",
+    "result": "{\"transcript\": \"除了搭船，還可以搭飛機嗎？\", \"notes\": \"Clear Taiwan Mandarin delivery. No missing or extra syllables. No clipping or awkward pauses.\"}"
+  },
+  {
+    "file": "L517-S02.m4a",
+    "sha256": "bf7dfbd1a40b53cead4214e767136d7c95a4d0fd337b4b28d526467c0589d7b5",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Write the exact Traditional Chinese transcript. Note missing or extra syllables, clipping, awkward pauses, and Taiwan Mandarin delivery. Give concise JSON.",
+    "result": "{\"transcript\": \"這題要用乘法還是除法\", \"notes\": \"No missing or extra syllables. Slight Taiwan Mandarin accent in the pronunciation of '還'. No clipping, no awkward pauses.\"}"
+  },
+  {
+    "file": "L517-S03.m4a",
+    "sha256": "dbfcc6faa4deb2a61eeeacbd70b8f12bb9e94c734274d25d8db1970bef76dcb6",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Write the exact Traditional Chinese transcript. Note missing or extra syllables, clipping, awkward pauses, and Taiwan Mandarin delivery. Give concise JSON.",
+    "result": "{\"transcript\":\"請各位乘客拿出車票。\",\"notes\":\"清晰無缺字，無額外音節，沒有明顯停頓或剪切，標準台灣普通話發音。\"}"
+  },
+  {
+    "file": "L517-S04.m4a",
+    "sha256": "85f4fc7d57f813d1677251904e63b4f4c5a0ae9c4214ed4e88a576a1a232caab",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Write the exact Traditional Chinese transcript. Note missing or extra syllables, clipping, awkward pauses, and Taiwan Mandarin delivery. Give concise JSON.",
+    "result": "{\"transcript\": \"放學鈴一響，我趕緊收書包。\", \"notes\": \"No missing or extra syllables, no clipping or awkward pauses noted. Delivery consistent with Taiwan Mandarin.\"}"
+  },
+  {
+    "file": "L517-S05.m4a",
+    "sha256": "668742affae92ce7e05239d7b9849e42a4a52b7ba130231edb652e0b8a78778a",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Transcribe in Traditional Chinese and report the actual heard tone of sao in the audio. Check whether the final syllable is complete.",
+    "result": "{\"transcription\":\"大掃除時，我找到一張舊發票。\",\"tone_of_sao\":\"third tone\",\"final_syllable_complete\":true}"
+  }
+]
