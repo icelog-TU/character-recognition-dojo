@@ -1,0 +1,282 @@
+{
+  "unit": "L515",
+  "packageStatus": "dependency-blocked-asset-complete",
+  "images": [
+    {
+      "id": "L515-S01",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "女孩緊握機艙座位扶手；媽媽在鄰座安慰",
+      "bytes": 177548
+    },
+    {
+      "id": "L515-S02",
+      "styleLock": "PASS",
+      "cast": "PASS, generic adult passenger",
+      "scene": "成人乘客按亮下車鈴，回頭看滑過的站牌",
+      "bytes": 187536
+    },
+    {
+      "id": "L515-S03",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "固定媽媽快步伸手接座機，聽筒仍在底座",
+      "bytes": 162712
+    },
+    {
+      "id": "L515-S04",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "火車已離站，媽媽指向公車，女孩提袋跟上",
+      "bytes": 228862
+    },
+    {
+      "id": "L515-S05",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "固定小光示範三排等量積木，主角女孩一起算",
+      "bytes": 174678
+    }
+  ],
+  "assetBytes": 1368220,
+  "imageGeneration": "Built-in imagegen; exported WebPs compared with the five L058 style examples and relevant refined, family and Xiao Guang cast references.",
+  "audio": {
+    "metrics": [
+      {
+        "file": "char-u4e58.m4a",
+        "durationMs": 990,
+        "loudness": {
+          "max": -6.6,
+          "mean": -22.9
+        },
+        "listening": {
+          "file": "char-u4e58-final.m4a",
+          "sha256": "75386013f646707377d0ade867d4e926658debe798d49368eb502c1ee2e280fa",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"成\",\"pinyin\":\"chéng2\",\"omissions\":null,\"repetitions\":null,\"beginning_complete\":true,\"ending_complete\":true,\"notes\":\"The syllable has a rising tone contour, consistent with second tone. No vowel or tone errors were audible.\"}"
+        }
+      },
+      {
+        "file": "L515-G02-prefix.m4a",
+        "durationMs": 1460,
+        "loudness": {
+          "max": -4.8,
+          "mean": -21.1
+        },
+        "listening": {
+          "file": "L515-G02-prefix-final.m4a",
+          "sha256": "151c5fce894de6419661bfb1780c5499a11c34acda34aa2b1dea6780b1851599",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"我第一次搭\",\"pinyin_tone\":\"wǒ dì yī cì dā\",\"omissions_repetitions\":\"none\",\"beginning_complete\":true,\"ending_complete\":true}"
+        }
+      },
+      {
+        "file": "L515-G02-suffix.m4a",
+        "durationMs": 3530,
+        "loudness": {
+          "max": -7.2,
+          "mean": -22.6
+        },
+        "listening": {
+          "file": "L515-G02-suffix-final.m4a",
+          "sha256": "7edd382b11dbcfb8eb14b8d4b8016254e37e42abcf0899ea2bd25d61e13c189d",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"飛機好緊張\",\"pinyin\":\"fēi jī hǎo jǐn zhāng\",\"omissions_repetitions\":\"none\",\"beginning_complete\":true,\"ending_complete\":true}"
+        }
+      },
+      {
+        "file": "L515-G05-wrong-one.m4a",
+        "durationMs": 3870,
+        "loudness": {
+          "max": -7,
+          "mean": -21.5
+        },
+        "listening": {
+          "file": "L515-G05-wrong-one-final.m4a",
+          "sha256": "b96961910f878b6b2ad395265cd3fbd7fd9244141842cfb8c1f78fdafbee00cd",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\": \"沒趕上火車，只好改搭飛機。\", \"pinyin\": \"méi gǎn shàng huǒchē, zhǐhǎo gǎi dā fēijī.\", \"omissions_repetitions\": \"No omissions or repetitions detected.\", \"completeness\": \"The beginning and ending sound complete.\"}"
+        }
+      },
+      {
+        "file": "L515-G05-wrong-two.m4a",
+        "durationMs": 3900,
+        "loudness": {
+          "max": -7,
+          "mean": -21.9
+        },
+        "listening": {
+          "file": "L515-G05-wrong-two-final.m4a",
+          "sha256": "550089ce26142ab876c2ddca17066a15c392b0b499a13989b7b456c4a1102877",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\": \"沒趕上火車，只好改搭快車。\", \"pinyin\": \"méi gǎn shàng huǒ chē, zhǐ hǎo gǎi dā kuài chē.\", \"omissions_repetitions\": \"none\", \"completeness\": {\"beginning\": \"complete\", \"ending\": \"complete\"}}"
+        }
+      },
+      {
+        "file": "L515-S01.m4a",
+        "durationMs": 3910,
+        "loudness": {
+          "max": -5.5,
+          "mean": -20.7
+        },
+        "listening": {
+          "file": "L515-S01-final.m4a",
+          "sha256": "05351b04cf1a5e0678ef7cba1929470b57f0382caddf973df0ee6ef5be2ce903",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"我第一次搭乘飛機，好緊張\",\"pinyin\":\"wǒ dì yī cì dā chéng fēijī, hǎo jǐn zhāng\",\"omissions_repetitions\":\"none\",\"beginning_complete\":true,\"ending_complete\":true}"
+        }
+      },
+      {
+        "file": "L515-S02.m4a",
+        "durationMs": 3960,
+        "loudness": {
+          "max": -7.1,
+          "mean": -21.4
+        },
+        "listening": {
+          "file": "L515-S02-final.m4a",
+          "sha256": "71f05b6dbaac1a87721010dd08e5d6b87160faa7abd58444cc8a32d58462a942",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\": \"乘客按了鈴公車卻沒停\", \"pinyin\": \"chéng kè àn le líng gōng chē què méi tíng\", \"omissions\": [], \"repetitions\": [], \"beginning_complete\": true, \"ending_complete\": true}"
+        }
+      },
+      {
+        "file": "L515-S03.m4a",
+        "durationMs": 3690,
+        "loudness": {
+          "max": -8.3,
+          "mean": -22.3
+        },
+        "listening": {
+          "file": "L515-S03-final.m4a",
+          "sha256": "dfd19feca5dc1e57f23da034b0c54880722cc00c7bdcf58671badd2e547532d9",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\": \"電話鈴響了，媽媽趕緊去接。\", \"pinyin\": \"diàn huà líng xiǎng le, mā ma gǎn jǐn qù jiē.\", \"omissions_repetitions\": \"No omissions or repetitions detected.\", \"complete_beginning\": true, \"complete_ending\": true}"
+        }
+      },
+      {
+        "file": "L515-S04.m4a",
+        "durationMs": 3740,
+        "loudness": {
+          "max": -7.3,
+          "mean": -22
+        },
+        "listening": {
+          "file": "L515-S04-final.m4a",
+          "sha256": "396f9676226f91e190b5945196d543a00cc0e616e13bcabeec0cb47dba5d3294",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\": \"沒趕上火車，只好改搭公車。\", \"pinyin\": \"méi gǎn shàng huǒchē, zhǐ hǎo gǎi dā gōngchē.\", \"omissions_repetitions\": \"none\", \"completeness\": {\"beginning\": \"complete\", \"ending\": \"complete\"}}"
+        }
+      },
+      {
+        "file": "L515-S05.m4a",
+        "durationMs": 2790,
+        "loudness": {
+          "max": -4.9,
+          "mean": -21.7
+        },
+        "listening": {
+          "file": "L515-S05-final.m4a",
+          "sha256": "a8ecf14ffb537279eff395f89587c20785a84c4b171e7aa2b9a8b6dd063294a7",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"這題用乘法算比較快。\",\"pinyin\":\"zhè tí yòng chéng fǎ suàn bǐ jiào kuài\",\"omissions_repetitions\":\"none\",\"beginning_complete\":true,\"ending_complete\":true}"
+        }
+      }
+    ],
+    "g05MeanSpreadDb": 0.5,
+    "method": "AI acoustic review and Whisper. For S04 and G05 O3 Whisper sometimes transcribes 趕 as the true homophone 敢; isolated alignment normalized the spelling after exact text and acoustics review. Each G02 fragment and each G05 foil was independently recorded.",
+    "pitchNotes": [
+      {
+        "file": "char-u4e58.m4a",
+        "evidence": "Acoustic listener identified chéng. The sustained voiced end rises from about 148 Hz to 198 Hz, confirming the second tone."
+      }
+    ]
+  },
+  "browser": {
+    "viewport": 390,
+    "img": [
+      {
+        "src": "images/L515-S01.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L515-S02.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L515-S03.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L515-S04.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L515-S05.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      }
+    ],
+    "clips": [
+      {
+        "src": "audio/char-u4e58.m4a",
+        "duration": 0.99,
+        "ended": true
+      },
+      {
+        "src": "audio/L515-G02-prefix.m4a",
+        "duration": 1.46,
+        "ended": true
+      },
+      {
+        "src": "audio/L515-G02-suffix.m4a",
+        "duration": 3.53,
+        "ended": true
+      },
+      {
+        "src": "audio/L515-G05-wrong-one.m4a",
+        "duration": 3.87,
+        "ended": true
+      },
+      {
+        "src": "audio/L515-G05-wrong-two.m4a",
+        "duration": 3.9,
+        "ended": true
+      },
+      {
+        "src": "audio/L515-S01.m4a",
+        "duration": 3.91,
+        "ended": true
+      },
+      {
+        "src": "audio/L515-S02.m4a",
+        "duration": 3.96,
+        "ended": true
+      },
+      {
+        "src": "audio/L515-S03.m4a",
+        "duration": 3.69,
+        "ended": true
+      },
+      {
+        "src": "audio/L515-S04.m4a",
+        "duration": 3.74,
+        "ended": true
+      },
+      {
+        "src": "audio/L515-S05.m4a",
+        "duration": 2.79,
+        "ended": true
+      }
+    ]
+  }
+}
