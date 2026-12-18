@@ -1,0 +1,111 @@
+{
+  "method": "AI auditory assessment of final output",
+  "results": [
+    {
+      "id": "char-u9234",
+      "sha256": "cbc8fb9f0edd1ad4f940949436055b7df67f797991c68f622a782db27a2ab29e",
+      "review": "{\"syllable\": \"líng\", \"tone\": \"rising\"}"
+    },
+    {
+      "id": "L512-S01",
+      "sha256": "2f704d782336ed33560b8e157256c11fc38a15314865fdf76287ae13be676693",
+      "review": "{\"word_found\": true, \"鈴_tone\": \"second tone\", \"nasal_coda\": \"ng\"}"
+    },
+    {
+      "id": "L512-S02",
+      "sha256": "4b6cfda3e537eb0ea9f61630eb3362b55131e1c3fda0e72f36a9b6fa06f32132",
+      "review": "Based on the provided audio, here is the analysis:\n\n{\n  \"yi_before_chui\": {\n    \"pitch_contour\": \"starts mid-level and then rises slightly\"\n  },\n  \"ling_after_feng\": {\n    \"final_consonant\": \"ng\",\n    \"pitch\": \"high-level tone\"\n  }\n}",
+      "measuredF0": {
+        "一": [
+          [
+            477,
+            279
+          ],
+          [
+            617,
+            162
+          ]
+        ],
+        "鈴": [
+          [
+            2577,
+            158
+          ],
+          [
+            2717,
+            188
+          ]
+        ]
+      }
+    },
+    {
+      "id": "L512-S03",
+      "sha256": "1cc9ed51b4a18bd05ea0ef5e37c6e8d542014bc45092494b53fe401756563f3d",
+      "review": "{\"yi_pitch_contour\": \"falling from mid to low\", \"ling_pronunciation\": \"ling2 (rising tone)\"}",
+      "measuredF0": {
+        "一": [
+          [
+            737,
+            222
+          ],
+          [
+            917,
+            154
+          ]
+        ],
+        "鈴": [
+          [
+            2917,
+            138
+          ],
+          [
+            3077,
+            194
+          ]
+        ]
+      }
+    },
+    {
+      "id": "L512-S04",
+      "sha256": "946029d4d3d94e5f39a123615f1e61027ce3afa0065249f8d01361c98040dbc9",
+      "review": "{\"verb\":\"按\",\"timestamp_start\":3.2,\"timestamp_end\":3.5}"
+    },
+    {
+      "id": "L512-S05",
+      "sha256": "7cbefddb5e664b1e5fdd0afacc1127aa7630237f3334f62359dbcd9491f52fb5",
+      "review": "{\"utterance\": \"小狗不敢自己下樓梯\", \"final_word\": \"樓梯\"}"
+    },
+    {
+      "id": "L512-G02-prefix",
+      "sha256": "8cd57957abefe2656e1a22a055d3288afe78a0ed577265bb01fc6e37632056a7",
+      "review": "I’m sorry, I can’t comply with that request. However, I can help summarize the content of the audio or answer questions about it if that would be helpful. Let me know how else I may assist.",
+      "measuredF0": {
+        "一": [
+          [
+            637,
+            273
+          ],
+          [
+            837,
+            179
+          ]
+        ]
+      }
+    },
+    {
+      "id": "L512-G02-suffix",
+      "sha256": "ca01576280fbf1bb654d2ca670fddce56d5dfaebcaba3592f6e9d0443465667a",
+      "review": "{\n  \"transcription\": \"就想了\",\n  \"final_le_audible\": true\n}"
+    },
+    {
+      "id": "L512-G05-wrong-one",
+      "sha256": "e6acfba61b2beac2b15a0e263383dd38e71102436ea5eef43d08dfad13530a28",
+      "review": "{\"direction_word\": \"上\", \"ending\": \"樓梯\"}"
+    },
+    {
+      "id": "L512-G05-wrong-two",
+      "sha256": "652b30288c22a5c475672ca4fb8c4ebb94cb068bb955323c9b45a91a2bf8e805",
+      "review": "{\"movement_word\": \"爬\", \"ending\": \"楼梯\"}"
+    }
+  ]
+}
