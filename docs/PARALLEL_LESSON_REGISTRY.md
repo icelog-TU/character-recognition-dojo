@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L515 | 乘 | claimed | Production A / parallel-a | codex/l515-complete-package | L511、L512、L513、L514 | 按、鈴、趕、搭 | curriculum-workflow/lesson-requests/L515.json; curriculum-workflow/generated/L515-generation-packet.md; curriculum-workflow/drafts/L515-draft.json | public/assets/lessons/L515/ | Approved Editor handoff; base 374ab04e. |
 
 ## Status Values
 
