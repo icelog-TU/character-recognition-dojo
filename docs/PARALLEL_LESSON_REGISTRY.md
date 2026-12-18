@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L506 | 鬧 | claimed | Production C / parallel-c | codex/l506-complete-package | — | — | curriculum-workflow/lesson-requests/L506.json; curriculum-workflow/generated/L506-generation-packet.md; curriculum-workflow/drafts/L506-draft.json | public/assets/lessons/L506/ | Teacher-approved handoff; source 5a43ff2a through L505 and R062. |
+| L506 | 鬧 | asset-complete-package | Production C / parallel-c | codex/l506-complete-package | — | — | curriculum-workflow/lesson-requests/L506.json; curriculum-workflow/generated/L506-generation-packet.md; curriculum-workflow/drafts/L506-draft.json | public/assets/lessons/L506/ | Asset-complete package from 5a43ff2a through L505/R062. Five WebPs, ten M4As, nine timed tracks. No Release dependencies. |
 
 ## Status Values
 
