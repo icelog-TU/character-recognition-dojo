@@ -1,0 +1,197 @@
+{
+  "unit": "L519",
+  "status": "dependency-blocked-asset-complete",
+  "productionBase": {
+    "ref": "dc28cd9613f04e4bf2ebebe38e8c7d0b7d1d0830",
+    "latestLesson": "L515",
+    "latestReview": "R064",
+    "learnedCharCount": 519
+  },
+  "allowedCount": 523,
+  "coverage": {
+    "遊": 4,
+    "旅": 2,
+    "除": 2,
+    "票": 2,
+    "乘": 1,
+    "搭": 1
+  },
+  "images": [
+    {
+      "id": "L519-S01",
+      "path": "public/assets/lessons/L519/images/L519-S01.webp",
+      "width": 864,
+      "height": 864,
+      "bytes": 233832,
+      "sha256": "d04efadf4b67861b3edca9a511042edd8c17b27f55a64e61f8c209fa20ea0264",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "固定一家四口整理行李，爸爸舉起富士山與櫻花照片。"
+    },
+    {
+      "id": "L519-S02",
+      "path": "public/assets/lessons/L519/images/L519-S02.webp",
+      "width": 864,
+      "height": 864,
+      "bytes": 169208,
+      "sha256": "dfc4c01110f4352df1c04337e55d155c924e00ab00d6e9e05a4751c8d43fb7dd",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "教師與同齡學生身份分明，只有主角手放在桌上，泡泡中是遊樂設施。"
+    },
+    {
+      "id": "L519-S03",
+      "path": "public/assets/lessons/L519/images/L519-S03.webp",
+      "width": 896,
+      "height": 896,
+      "bytes": 236158,
+      "sha256": "241fedfca6ec914b85e0d8394264a6ffe11f3b0a99d858b4ddd3b6e5b602a6bb",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "主角女孩與固定媽媽站在安全月台，女孩問工作人員，小火車在旁。"
+    },
+    {
+      "id": "L519-S04",
+      "path": "public/assets/lessons/L519/images/L519-S04.webp",
+      "width": 864,
+      "height": 864,
+      "bytes": 229582,
+      "sha256": "3c4af7372b883b18db7dacd7d83623dd722e881023e1c73898b335534f21bd7c",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "旅店入口可見行李與門簾，主角女孩在門口望向花車和表演隊，家人陪同。"
+    },
+    {
+      "id": "L519-S05",
+      "path": "public/assets/lessons/L519/images/L519-S05.webp",
+      "width": 896,
+      "height": 896,
+      "bytes": 228726,
+      "sha256": "02c422c2ee0ddaceb7ba3530c21d4f2c198e35e13abdb491458879afeadffcbf",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "女孩一手舉票、一手展開園區地圖，地圖有三種設施圖示。"
+    }
+  ],
+  "audio": {
+    "model": "gpt-audio-1.5",
+    "method": "Final AAC M4A FFmpeg decode, FFprobe format and independent auditory review",
+    "results": [
+      {
+        "src": "/assets/lessons/L519/audio/char-u904a.m4a",
+        "expected": "遊",
+        "bytes": 15078,
+        "durationMs": 1091,
+        "transcriptTraditional": "遊",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The syllable was correctly pronounced with a clear rising second tone, and the vowel and final consonant sounded accurate.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L519/audio/L519-S01.m4a",
+        "expected": "今年全家要去日本旅遊",
+        "bytes": 39224,
+        "durationMs": 3180,
+        "transcriptTraditional": "今年全家要去日本旅遊",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker accurately matched the expected sequence with clear pronunciation and proper syllable endings.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L519/audio/L519-S02.m4a",
+        "expected": "除了我全班都去過遊樂園",
+        "bytes": 43956,
+        "durationMs": 3550,
+        "transcriptTraditional": "除了我全班都去過遊樂園",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The pronunciation was clear. 樂 was correctly pronounced in the fourth tone (lè) and 園 was fully audible.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L519/audio/L519-S03.m4a",
+        "expected": "搭乘遊園車要另外買票嗎",
+        "bytes": 47460,
+        "durationMs": 3770,
+        "transcriptTraditional": "搭乘遊園車要另外買票嗎",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker pronounced each syllable clearly and matched the expected sentence accurately.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L519/audio/L519-S04.m4a",
+        "expected": "我在旅店門口看花車遊行",
+        "bytes": 48449,
+        "durationMs": 3910,
+        "transcriptTraditional": "我在旅店門口看花車遊行",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The recording matches the expected sequence. The pronunciation of '行' was in the second tone, 'xíng'. Overall pronunciation was accurate.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L519/audio/L519-S05.m4a",
+        "expected": "除了門票我還拿到一張地圖",
+        "bytes": 48807,
+        "durationMs": 3830,
+        "transcriptTraditional": "除了門票我還拿到一張地圖",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker delivered the sentence at a natural pace with correct syllable endings and no additional or missing words.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L519/audio/L519-G02-prefix.m4a",
+        "expected": "除了我全班都去過",
+        "bytes": 35282,
+        "durationMs": 2840,
+        "transcriptTraditional": "除了我全班都去過",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker pronounced each syllable clearly and matched the expected sentence exactly.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L519/audio/L519-G02-suffix.m4a",
+        "expected": "樂園",
+        "bytes": 15027,
+        "durationMs": 1207,
+        "transcriptTraditional": "樂園",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker pronounced 樂 as lè with a clear fourth tone and 園 was fully audible with accurate tonality.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L519/audio/L519-G05-wrong-one.m4a",
+        "expected": "除了車票我還拿到一張地圖",
+        "bytes": 60147,
+        "durationMs": 4810,
+        "transcriptTraditional": "除了車票 我還拿到一張地圖",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker delivered the sentence at a natural pace with correct tones and clear articulation. The exact words and syllables match the expected sentence, including the correct ticket type and final two syllables.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L519/audio/L519-G05-wrong-two.m4a",
+        "expected": "除了門票我還拿到一張畫紙",
+        "bytes": 60318,
+        "durationMs": 4810,
+        "transcriptTraditional": "除了門票我還拿到一張畫紙",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker delivered the sentence clearly, with accurate pronunciation of each syllable. Natural pace and correct final syllables were maintained.",
+        "defects": []
+      }
+    ]
+  },
+  "totalAssetBytes": 1511254,
+  "browserQA": "本機確認五張圖載入，第二句由首字高亮推進到「樂」。手機寬度預覽已操作 G05 的三個朗讀按鈕。手機實機錄音及每句完整高亮同步尚未驗證。",
+  "rejectedImageDrafts": [
+    "S02 初稿有同學看起來像大人，改為都是同齡孩子再交付。"
+  ]
+}
