@@ -1,0 +1,81 @@
+[
+  {
+    "file": "char-u6309.m4a",
+    "sha256": "921abff172712594f69747d162a3cc84bdbc8907c4d96b00e52965bbc4a91215",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "What is the pinyin and tone of the single Mandarin syllable?",
+    "result": "{\"syllable\": \"an\"}"
+  },
+  {
+    "file": "L511-G02-prefix.m4a",
+    "sha256": "7f65b4d3a7f39327b7f2eaeeb0351077a4c07e9230375bbc1eca9bf34f21981a",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Write the exact Traditional Chinese transcript. Note missing or extra syllables, clipping, awkward pauses, and Taiwan Mandarin delivery. Give concise JSON.",
+    "result": "{\"transcript\": \"我在畫紙上\", \"notes\": \"No missing or extra syllables. Clear articulation, no clipping. Speech was smooth with a natural Taiwan Mandarin delivery and slight rising intonation at the end.\"}"
+  },
+  {
+    "file": "L511-G02-suffix.m4a",
+    "sha256": "305a291769875428d2d8d1ed5e9aa5694d852a1d63c3baf231fc1c9eda22adc3",
+    "model": "gpt-4o-transcribe",
+    "method": "Unprompted ASR on independently generated short suffix",
+    "result": "了个红手印。"
+  },
+  {
+    "file": "L511-G05-wrong-one.m4a",
+    "sha256": "5a37fb3eebdc6a6fdd23db0b3b54d95fa6d790d34a62875565573afac63288e0",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Write the exact Traditional Chinese transcript. Note missing or extra syllables, clipping, awkward pauses, and Taiwan Mandarin delivery. Give concise JSON.",
+    "result": "{\"transcript\": \"小光每天按時寫功課。\", \"notes\": \"No missing or extra syllables, clear delivery, no clipping, minimal pauses, standard Taiwan Mandarin pronunciation.\"}"
+  },
+  {
+    "file": "L511-G05-wrong-two.m4a",
+    "sha256": "ecf38b97a874fe94c4e576ab5418b20f02dd3b353fba5ab1b0390f06d3eb4e0f",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Write the exact Traditional Chinese transcript. Note missing or extra syllables, clipping, awkward pauses, and Taiwan Mandarin delivery. Give concise JSON.",
+    "result": "{\"transcript\":\"小光每天按時做功課\",\"notes\":\"No missing or extra syllables; clear articulation; no clipping or awkward pauses; standard Taiwan Mandarin delivery.\"}"
+  },
+  {
+    "file": "L511-S01.m4a",
+    "sha256": "08d3d0a65f94cee7a751a3966e5577da70a4fa61be7522d65883f69cd2b2e04c",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Write the exact Traditional Chinese transcript. Note missing or extra syllables, clipping, awkward pauses, and Taiwan Mandarin delivery. Give concise JSON.",
+    "result": "{\"transcript\": \"進了電梯，我按了三樓。\", \"notes\": \"Clear delivery in Taiwan Mandarin, no missing or extra syllables, no clipping, natural pauses.\"}"
+  },
+  {
+    "file": "L511-S02.m4a",
+    "sha256": "f74bef0c1e2ba5424039650a4315fbbff1ec21f76a910cdd9aac321c153cf96a",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Write the exact Traditional Chinese transcript. Note missing or extra syllables, clipping, awkward pauses, and Taiwan Mandarin delivery. Give concise JSON.",
+    "result": "{\"transcript\": \"鬧鐘一直響，快按掉。\", \"notes\": \"Clear Taiwan Mandarin delivery, no missing or extra syllables, no clipping, no awkward pauses.\"}"
+  },
+  {
+    "file": "L511-S03.m4a",
+    "sha256": "aa77184cd5e8c59ab225fc4106f0798011055aeb153f71e35a17a59de8e38d10",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Write the exact Traditional Chinese transcript. Note missing or extra syllables, clipping, awkward pauses, and Taiwan Mandarin delivery. Give concise JSON.",
+    "result": "{\"transcript\": \"我在畫紙上按了個紅手印\", \"notes\": \"No missing or extra syllables. Minor natural pause after '上' common in Taiwan Mandarin. Delivery steady, no clipping.\"}"
+  },
+  {
+    "file": "L511-S04.m4a",
+    "sha256": "89613e3848d310204fd7a7bb32058c8ba2aaadeaf16051f40cdf9a85b1be40d0",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Write the exact Traditional Chinese transcript. Note missing or extra syllables, clipping, awkward pauses, and Taiwan Mandarin delivery. Give concise JSON.",
+    "result": "{\"transcript\": \"走在木頭樓梯上，腳步聲很響。\", \"notes\": {\"missing_syllables\": false, \"extra_syllables\": false, \"clipping\": false, \"awkward_pauses\": false, \"taiwan_mandarin_delivery\": true}}"
+  },
+  {
+    "file": "L511-S05.m4a",
+    "sha256": "76c0efcf0b0041f35db4d635a58094084b9a60a593f31dc8a35144ec64198217",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Write the exact Traditional Chinese transcript. Note missing or extra syllables, clipping, awkward pauses, and Taiwan Mandarin delivery. Give concise JSON.",
+    "result": "{\"transcript\": \"小光每天按時交功課。\", \"notes\": {\"missing_syllables\": false, \"extra_syllables\": false, \"clipping\": false, \"awkward_pauses\": false, \"taiwan_mandarin_delivery\": true}}"
+  }
+]
