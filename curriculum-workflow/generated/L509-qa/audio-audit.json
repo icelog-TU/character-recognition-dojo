@@ -1,0 +1,871 @@
+{
+  "decoder": "FFmpeg",
+  "alignment": "Repository word-to-character alignment algorithm using whisper-1",
+  "manualListeningClaimed": false,
+  "rows": [
+    {
+      "fileName": "L509-S01.m4a",
+      "expected": "電梯壞了只好爬樓梯",
+      "transcript": "电梯坏了,只好爬楼梯。",
+      "actual": "電梯壞了只好爬樓梯",
+      "durationMs": 3735,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "电",
+          "start": 0,
+          "end": 0.30000001192092896
+        },
+        {
+          "word": "梯",
+          "start": 0.30000001192092896,
+          "end": 0.5199999809265137
+        },
+        {
+          "word": "坏",
+          "start": 0.5199999809265137,
+          "end": 0.8999999761581421
+        },
+        {
+          "word": "了",
+          "start": 0.8999999761581421,
+          "end": 1.4600000381469727
+        },
+        {
+          "word": "只",
+          "start": 1.6399999856948853,
+          "end": 1.8799999952316284
+        },
+        {
+          "word": "好",
+          "start": 1.8799999952316284,
+          "end": 2.180000066757202
+        },
+        {
+          "word": "爬",
+          "start": 2.180000066757202,
+          "end": 2.4600000381469727
+        },
+        {
+          "word": "楼",
+          "start": 2.4600000381469727,
+          "end": 2.7200000286102295
+        },
+        {
+          "word": "梯。",
+          "start": 2.7200000286102295,
+          "end": 2.9000000953674316
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 300
+        },
+        {
+          "charIndex": 1,
+          "startMs": 300,
+          "endMs": 520
+        },
+        {
+          "charIndex": 2,
+          "startMs": 520,
+          "endMs": 900
+        },
+        {
+          "charIndex": 3,
+          "startMs": 900,
+          "endMs": 1460
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1640,
+          "endMs": 1880
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1880,
+          "endMs": 2180
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2180,
+          "endMs": 2460
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2460,
+          "endMs": 2720
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2720,
+          "endMs": 2900
+        }
+      ]
+    },
+    {
+      "fileName": "L509-S02.m4a",
+      "expected": "別在樓梯上打鬧",
+      "transcript": "别在楼梯上打闹",
+      "actual": "別在樓梯上打鬧",
+      "durationMs": 2902,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "别",
+          "start": 0,
+          "end": 0.3400000035762787
+        },
+        {
+          "word": "在",
+          "start": 0.3400000035762787,
+          "end": 0.7200000286102295
+        },
+        {
+          "word": "楼",
+          "start": 0.7200000286102295,
+          "end": 1.059999942779541
+        },
+        {
+          "word": "梯",
+          "start": 1.059999942779541,
+          "end": 1.2000000476837158
+        },
+        {
+          "word": "上",
+          "start": 1.2000000476837158,
+          "end": 1.6200000047683716
+        },
+        {
+          "word": "打",
+          "start": 1.6200000047683716,
+          "end": 1.9600000381469727
+        },
+        {
+          "word": "闹",
+          "start": 1.9600000381469727,
+          "end": 2.0799999237060547
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 340
+        },
+        {
+          "charIndex": 1,
+          "startMs": 340,
+          "endMs": 720
+        },
+        {
+          "charIndex": 2,
+          "startMs": 720,
+          "endMs": 1060
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1060,
+          "endMs": 1200
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1200,
+          "endMs": 1620
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1620,
+          "endMs": 1960
+        },
+        {
+          "charIndex": 6,
+          "startMs": 1960,
+          "endMs": 2080
+        }
+      ]
+    },
+    {
+      "fileName": "L509-S03.m4a",
+      "expected": "爸爸爬上梯子把球拿下來",
+      "transcript": "爸爸爬上梯子,把球拿下来。",
+      "actual": "爸爸爬上梯子把球拿下來",
+      "durationMs": 4591,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "爸爸",
+          "start": 0,
+          "end": 0.5
+        },
+        {
+          "word": "爬",
+          "start": 0.5,
+          "end": 0.9399999976158142
+        },
+        {
+          "word": "上",
+          "start": 0.9399999976158142,
+          "end": 1.3200000524520874
+        },
+        {
+          "word": "梯",
+          "start": 1.3200000524520874,
+          "end": 1.5
+        },
+        {
+          "word": "子",
+          "start": 1.5,
+          "end": 2
+        },
+        {
+          "word": "把",
+          "start": 2.2200000286102295,
+          "end": 2.4600000381469727
+        },
+        {
+          "word": "球",
+          "start": 2.4600000381469727,
+          "end": 2.759999990463257
+        },
+        {
+          "word": "拿",
+          "start": 2.759999990463257,
+          "end": 3.0799999237060547
+        },
+        {
+          "word": "下",
+          "start": 3.0799999237060547,
+          "end": 3.299999952316284
+        },
+        {
+          "word": "来。",
+          "start": 3.299999952316284,
+          "end": 3.5199999809265137
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 250
+        },
+        {
+          "charIndex": 1,
+          "startMs": 250,
+          "endMs": 500
+        },
+        {
+          "charIndex": 2,
+          "startMs": 500,
+          "endMs": 940
+        },
+        {
+          "charIndex": 3,
+          "startMs": 940,
+          "endMs": 1320
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1320,
+          "endMs": 1500
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1500,
+          "endMs": 2000
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2220,
+          "endMs": 2460
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2460,
+          "endMs": 2760
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2760,
+          "endMs": 3080
+        },
+        {
+          "charIndex": 9,
+          "startMs": 3080,
+          "endMs": 3300
+        },
+        {
+          "charIndex": 10,
+          "startMs": 3300,
+          "endMs": 3520
+        }
+      ]
+    },
+    {
+      "fileName": "L509-S04.m4a",
+      "expected": "清早的鳥叫聲比鬧鐘還吵",
+      "transcript": "清早的鳥叫聲比鬧鐘還吵",
+      "actual": "清早的鳥叫聲比鬧鐘還吵",
+      "durationMs": 4707,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "清",
+          "start": 0,
+          "end": 0.47999998927116394
+        },
+        {
+          "word": "早",
+          "start": 0.47999998927116394,
+          "end": 0.7599999904632568
+        },
+        {
+          "word": "的",
+          "start": 0.7599999904632568,
+          "end": 1.0399999618530273
+        },
+        {
+          "word": "鳥",
+          "start": 1.0399999618530273,
+          "end": 1.340000033378601
+        },
+        {
+          "word": "叫",
+          "start": 1.340000033378601,
+          "end": 1.659999966621399
+        },
+        {
+          "word": "聲",
+          "start": 1.659999966621399,
+          "end": 1.9800000190734863
+        },
+        {
+          "word": "比",
+          "start": 1.9800000190734863,
+          "end": 2.559999942779541
+        },
+        {
+          "word": "鬧",
+          "start": 2.559999942779541,
+          "end": 2.9600000381469727
+        },
+        {
+          "word": "鐘",
+          "start": 2.9600000381469727,
+          "end": 3.259999990463257
+        },
+        {
+          "word": "還",
+          "start": 3.259999990463257,
+          "end": 3.6600000858306885
+        },
+        {
+          "word": "吵",
+          "start": 3.6600000858306885,
+          "end": 3.940000057220459
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 480
+        },
+        {
+          "charIndex": 1,
+          "startMs": 480,
+          "endMs": 760
+        },
+        {
+          "charIndex": 2,
+          "startMs": 760,
+          "endMs": 1040
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1040,
+          "endMs": 1340
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1340,
+          "endMs": 1660
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1660,
+          "endMs": 1980
+        },
+        {
+          "charIndex": 6,
+          "startMs": 1980,
+          "endMs": 2560
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2560,
+          "endMs": 2960
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2960,
+          "endMs": 3260
+        },
+        {
+          "charIndex": 9,
+          "startMs": 3260,
+          "endMs": 3660
+        },
+        {
+          "charIndex": 10,
+          "startMs": 3660,
+          "endMs": 3940
+        }
+      ]
+    },
+    {
+      "fileName": "L509-S05.m4a",
+      "expected": "你能單腳站一分鐘嗎",
+      "transcript": "你能单脚站一分钟吗?",
+      "actual": "你能單腳站一分鐘嗎",
+      "durationMs": 2856,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "你",
+          "start": 0,
+          "end": 0.25999999046325684
+        },
+        {
+          "word": "能",
+          "start": 0.25999999046325684,
+          "end": 0.5199999809265137
+        },
+        {
+          "word": "单",
+          "start": 0.5199999809265137,
+          "end": 0.8399999737739563
+        },
+        {
+          "word": "脚",
+          "start": 0.8399999737739563,
+          "end": 1.100000023841858
+        },
+        {
+          "word": "站",
+          "start": 1.100000023841858,
+          "end": 1.4199999570846558
+        },
+        {
+          "word": "一",
+          "start": 1.4199999570846558,
+          "end": 1.7200000286102295
+        },
+        {
+          "word": "分",
+          "start": 1.7200000286102295,
+          "end": 1.940000057220459
+        },
+        {
+          "word": "钟",
+          "start": 1.940000057220459,
+          "end": 2.119999885559082
+        },
+        {
+          "word": "吗",
+          "start": 2.119999885559082,
+          "end": 2.3399999141693115
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 260
+        },
+        {
+          "charIndex": 1,
+          "startMs": 260,
+          "endMs": 520
+        },
+        {
+          "charIndex": 2,
+          "startMs": 520,
+          "endMs": 840
+        },
+        {
+          "charIndex": 3,
+          "startMs": 840,
+          "endMs": 1100
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1100,
+          "endMs": 1420
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1420,
+          "endMs": 1720
+        },
+        {
+          "charIndex": 6,
+          "startMs": 1720,
+          "endMs": 1940
+        },
+        {
+          "charIndex": 7,
+          "startMs": 1940,
+          "endMs": 2120
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2120,
+          "endMs": 2340
+        }
+      ]
+    },
+    {
+      "fileName": "L509-G02-prefix.m4a",
+      "expected": "電",
+      "transcript": "電",
+      "actual": "電",
+      "durationMs": 1254,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "電",
+          "start": 0,
+          "end": 0.4000000059604645
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 400
+        }
+      ],
+      "transcriptionEvidence": [
+        {
+          "model": "whisper-1",
+          "text": "電",
+          "words": [
+            {
+              "word": "電",
+              "start": 0,
+              "end": 0.4000000059604645
+            }
+          ]
+        },
+        {
+          "model": "gpt-4o-transcribe",
+          "text": "电。"
+        },
+        {
+          "model": "contextual",
+          "text": "電。"
+        }
+      ],
+      "phoneticCheck": {
+        "status": "PASS",
+        "method": "Microsoft Hanhan Desktop zh-TW isolated text 電. Three transcription passes recognized 電. Voiced frames descend from 276 Hz near onset to 165 Hz at the end, and the clip has silence after the voiced portion.",
+        "voicedIntervalMs": [
+          155,
+          320
+        ]
+      }
+    },
+    {
+      "fileName": "L509-G02-suffix.m4a",
+      "expected": "壞了只好爬樓梯",
+      "transcript": "壞了,只好爬樓梯。",
+      "actual": "壞了只好爬樓梯",
+      "durationMs": 3147,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "壞",
+          "start": 0,
+          "end": 0.5400000214576721
+        },
+        {
+          "word": "了",
+          "start": 0.5400000214576721,
+          "end": 1
+        },
+        {
+          "word": "只",
+          "start": 1.5,
+          "end": 1.7599999904632568
+        },
+        {
+          "word": "好",
+          "start": 1.7599999904632568,
+          "end": 2.059999942779541
+        },
+        {
+          "word": "爬",
+          "start": 2.059999942779541,
+          "end": 2.3399999141693115
+        },
+        {
+          "word": "樓",
+          "start": 2.3399999141693115,
+          "end": 2.619999885559082
+        },
+        {
+          "word": "梯。",
+          "start": 2.619999885559082,
+          "end": 2.819999933242798
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 540
+        },
+        {
+          "charIndex": 1,
+          "startMs": 540,
+          "endMs": 1000
+        },
+        {
+          "charIndex": 2,
+          "startMs": 1500,
+          "endMs": 1760
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1760,
+          "endMs": 2060
+        },
+        {
+          "charIndex": 4,
+          "startMs": 2060,
+          "endMs": 2340
+        },
+        {
+          "charIndex": 5,
+          "startMs": 2340,
+          "endMs": 2620
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2620,
+          "endMs": 2820
+        }
+      ],
+      "transcriptionEvidence": [
+        {
+          "model": "whisper-1",
+          "text": "壞了,只好爬樓梯。",
+          "words": [
+            {
+              "word": "壞",
+              "start": 0,
+              "end": 0.5400000214576721
+            },
+            {
+              "word": "了",
+              "start": 0.5400000214576721,
+              "end": 1
+            },
+            {
+              "word": "只",
+              "start": 1.5,
+              "end": 1.7599999904632568
+            },
+            {
+              "word": "好",
+              "start": 1.7599999904632568,
+              "end": 2.059999942779541
+            },
+            {
+              "word": "爬",
+              "start": 2.059999942779541,
+              "end": 2.3399999141693115
+            },
+            {
+              "word": "樓",
+              "start": 2.3399999141693115,
+              "end": 2.619999885559082
+            },
+            {
+              "word": "梯。",
+              "start": 2.619999885559082,
+              "end": 2.819999933242798
+            }
+          ]
+        },
+        {
+          "model": "gpt-4o-transcribe",
+          "text": "壞了，只好爬樓梯。"
+        }
+      ]
+    },
+    {
+      "fileName": "L509-G05-wrong-one.m4a",
+      "expected": "你能單腳站三分鐘嗎",
+      "transcript": "你能单脚站三分钟吗?",
+      "actual": "你能單腳站三分鐘嗎",
+      "durationMs": 3947,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "你",
+          "start": 0,
+          "end": 0.41999998688697815
+        },
+        {
+          "word": "能",
+          "start": 0.41999998688697815,
+          "end": 0.7200000286102295
+        },
+        {
+          "word": "单",
+          "start": 0.7200000286102295,
+          "end": 1.1399999856948853
+        },
+        {
+          "word": "脚",
+          "start": 1.1399999856948853,
+          "end": 1.399999976158142
+        },
+        {
+          "word": "站",
+          "start": 1.399999976158142,
+          "end": 1.6399999856948853
+        },
+        {
+          "word": "三",
+          "start": 1.6399999856948853,
+          "end": 2.0999999046325684
+        },
+        {
+          "word": "分",
+          "start": 2.0999999046325684,
+          "end": 2.3399999141693115
+        },
+        {
+          "word": "钟",
+          "start": 2.3399999141693115,
+          "end": 2.5399999618530273
+        },
+        {
+          "word": "吗",
+          "start": 2.5399999618530273,
+          "end": 2.7799999713897705
+        }
+      ]
+    },
+    {
+      "fileName": "L509-G05-wrong-two.m4a",
+      "expected": "你能單腳站兩分鐘嗎",
+      "transcript": "你能单脚站两分钟吗?",
+      "actual": "你能單腳站兩分鐘嗎",
+      "durationMs": 3320,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "你",
+          "start": 0,
+          "end": 0.3199999928474426
+        },
+        {
+          "word": "能",
+          "start": 0.3199999928474426,
+          "end": 0.6000000238418579
+        },
+        {
+          "word": "单",
+          "start": 0.6000000238418579,
+          "end": 1.0399999618530273
+        },
+        {
+          "word": "脚",
+          "start": 1.0399999618530273,
+          "end": 1.340000033378601
+        },
+        {
+          "word": "站",
+          "start": 1.340000033378601,
+          "end": 1.600000023841858
+        },
+        {
+          "word": "两",
+          "start": 1.600000023841858,
+          "end": 2
+        },
+        {
+          "word": "分",
+          "start": 2,
+          "end": 2.259999990463257
+        },
+        {
+          "word": "钟",
+          "start": 2.259999990463257,
+          "end": 2.4600000381469727
+        },
+        {
+          "word": "吗",
+          "start": 2.4600000381469727,
+          "end": 2.700000047683716
+        }
+      ]
+    },
+    {
+      "fileName": "char-u68af.m4a",
+      "expected": "梯",
+      "transcript": "T.",
+      "actual": "",
+      "durationMs": 1249,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "T",
+          "start": 0,
+          "end": 0.3799999952316284
+        }
+      ],
+      "transcriptionEvidence": [
+        {
+          "model": "whisper-1",
+          "text": "T.",
+          "words": [
+            {
+              "word": "T",
+              "start": 0,
+              "end": 0.3799999952316284
+            }
+          ]
+        },
+        {
+          "model": "gpt-4o-transcribe",
+          "text": "Ti"
+        },
+        {
+          "model": "contextual",
+          "text": "提"
+        }
+      ],
+      "phoneticCheck": {
+        "status": "PASS",
+        "method": "Microsoft Hanhan Desktop zh-TW isolated text 梯, independent phonetic transcription and autocorrelation on voiced frames. Contextual transcription 提 has the same segmental sounds with a different tone. The measured level contour supports ㄊㄧ.",
+        "pitchHzRange": [
+          200,
+          206
+        ],
+        "voicedIntervalMs": [
+          215,
+          425
+        ]
+      }
+    }
+  ],
+  "result": "PASS"
+}

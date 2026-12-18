@@ -1,0 +1,84 @@
+[
+  {
+    "file": "char-u9b27.m4a",
+    "sha256": "e489984c9407ba2f99df79246a862e92dc482e117bc99edda85ea1ed2a0f3ac0",
+    "model": "gpt-4o-transcribe",
+    "method": "ASR and acoustic pitch check",
+    "prompt": "這是臺灣華語識字教學錄音。繁體中文逐字聽寫，不補字。 單一音節，可能是鬧、惱、怒或拿。",
+    "result": "鬧",
+    "additionalEvidence": "Praat pitch on final M4A: peaked about 213 Hz at 0.34 s, fell to about 82 Hz at 0.51 s."
+  },
+  {
+    "file": "L506-G02-prefix.m4a",
+    "sha256": "fec737c638892276902711711d402d9178a998699c093c0935bcb7c3dd1fe139",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Write the exact Traditional Chinese transcript. Note missing or extra syllables, clipping, awkward pauses, and Taiwan Mandarin delivery. Give concise JSON.",
+    "result": "{\"transcript\": \"別在病房吵。\", \"notes\": \"Clear Taiwan Mandarin delivery, no missing or extra syllables, no clipping, normal pacing.\"}"
+  },
+  {
+    "file": "L506-G02-suffix.m4a",
+    "sha256": "2d86a088bf87b304fa4c34558602c1975943f3a1fd37299f0ed63d81e549b876",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Write the exact Traditional Chinese transcript. Note missing or extra syllables, clipping, awkward pauses, and Taiwan Mandarin delivery. Give concise JSON.",
+    "result": "{\"transcript\": \"會吵醒病人。\", \"notes\": \"No missing or extra syllables, clear pronunciation, no clipping, natural delivery in Taiwan Mandarin.\"}"
+  },
+  {
+    "file": "L506-G05-wrong-one.m4a",
+    "sha256": "5e4447a92c76a01cce3ac0b32e172438c688c61c55fd5307c20bf82cc9e5f54c",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Write the exact Traditional Chinese transcript. Note missing or extra syllables, clipping, awkward pauses, and Taiwan Mandarin delivery. Give concise JSON.",
+    "result": "{\"transcript\": \"我夢見自己 輕鬆打倒了 勇者\", \"notes\": \"短暫停頓在“自己”後；語速平穩，略有臺灣腔調；無明顯缺字或多字，沒有明顯破音\"}"
+  },
+  {
+    "file": "L506-G05-wrong-two.m4a",
+    "sha256": "1362046fe57fe8cf7b0d3de68b821b39c4cfe6cecc2662b941b11e2fec8cdfd7",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Write the exact Traditional Chinese transcript. Note missing or extra syllables, clipping, awkward pauses, and Taiwan Mandarin delivery. Give concise JSON.",
+    "result": "{\"transcript\": \"我夢見自己輕鬆打倒了大樹。\", \"notes\": \"No missing or extra syllables, smooth delivery, minor Taiwan Mandarin intonation on '倒' but clear overall.\"}"
+  },
+  {
+    "file": "L506-S01.m4a",
+    "sha256": "3d918eb9444b80b6eb58c748d11ff52885db904bcf76927c8f862ee31508b375",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Write the exact Traditional Chinese transcript. Note missing or extra syllables, clipping, awkward pauses, and Taiwan Mandarin delivery. Give concise JSON.",
+    "result": "{\"transcript\": \"菜市場一大清早就很熱鬧。\", \"notes\": \"Standard Taiwan Mandarin delivery, smooth with no missing or extra syllables, no clipping or awkward pauses heard.\"}"
+  },
+  {
+    "file": "L506-S02.m4a",
+    "sha256": "a4704894e87728c98b8f5fdaeb86559f26ee5d3bdcf8523857ede247fdd91633",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Write the exact Traditional Chinese transcript. Note missing or extra syllables, clipping, awkward pauses, and Taiwan Mandarin delivery. Give concise JSON.",
+    "result": "{\"transcript\": \"別在病房吵鬧，會吵醒病人。\", \"notes\": \"No missing or extra syllables, no clipping. Delivery is standard Taiwan Mandarin with natural pauses.\"}"
+  },
+  {
+    "file": "L506-S03.m4a",
+    "sha256": "9fc56aaa79a668c9c3850d65e2a89cbd86cf5271b0995a159eb8842b5517a6ca",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Transcribe the full line and separately report the heard pinyin and tone of the two sao syllables, especially the one after 拿. Describe the actual pitch direction of the second sao. Is the ending clear? Do not substitute a dictionary reading.",
+    "result": "{\"transcription\":\"清扫教室时，别拿扫把打闹。\"}",
+    "additionalEvidence": "Final M4A, Praat: second sao within its word span falls from 308 Hz at 2.641 s to 158 Hz at 2.821 s. First sao settles near 143–146 Hz around 0.51–0.57 s. Independent whole-take ASR and alignment both transcribed the approved sentence."
+  },
+  {
+    "file": "L506-S04.m4a",
+    "sha256": "5c092d61f0852e8d3de0034ef9c9ecb55146aae14bfe8087649d28963822c4e7",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Write the exact Traditional Chinese transcript. Note missing or extra syllables, clipping, awkward pauses, and Taiwan Mandarin delivery. Give concise JSON.",
+    "result": "{\"transcript\": \"夢醒了，手裡的糖也不見了。\", \"notes\": \"No missing or extra syllables, no clipping. Delivery is smooth with a natural Taiwan Mandarin intonation, slight softening of final consonants.\"}"
+  },
+  {
+    "file": "L506-S05.m4a",
+    "sha256": "085409be495b83833dc9b1aa039040d538b5328774066739fe6cc061ba96b330",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Write the exact Traditional Chinese transcript. Note missing or extra syllables, clipping, awkward pauses, and Taiwan Mandarin delivery. Give concise JSON.",
+    "result": "{\"transcript\": \"我夢見自己輕鬆打倒了怪物。\", \"notes\": \"No missing or extra syllables, no clipping, natural pacing with clear Taiwan Mandarin intonation.\"}"
+  }
+]

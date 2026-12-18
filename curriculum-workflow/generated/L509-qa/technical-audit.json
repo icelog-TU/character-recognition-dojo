@@ -1,0 +1,39 @@
+{
+  "unit": "L509",
+  "packageStatus": "dependency-blocked-asset-complete",
+  "productionBase": {
+    "ref": "5a43ff2a39e3ec341216b0279e1b4491250f9881",
+    "latestLesson": "L505",
+    "learnedCharCount": 509,
+    "latestReview": "R062"
+  },
+  "assetCount": {
+    "images": 5,
+    "audio": 10
+  },
+  "mediaBytes": 1584971,
+  "allowedCharacters": 513,
+  "coverage": {
+    "梯": 4,
+    "樓": 2,
+    "鐘": 2,
+    "鬧": 2,
+    "吵": 1,
+    "清": 1
+  },
+  "stage4": "PASS",
+  "timings": "PASS",
+  "ffmpegDecode": "PASS",
+  "releaseBlockers": [
+    "L506",
+    "L507",
+    "L508"
+  ],
+  "playbackQA": {
+    "status": "PASS",
+    "previewRef": "53999b900242e17e1264a10b718aef750447003f",
+    "scope": "Fixed GitHub Pages review preview",
+    "result": "All 11 playback controls completed and 5 images loaded at 1024×1024 in the initial preview. The only changed media, G02 prefix, completed playback again at the recorded ref.",
+    "limitations": "Preview playback and file-level charTimings verified. In-app live highlighting, G02 microphone and subjective listening were not exercised."
+  }
+}

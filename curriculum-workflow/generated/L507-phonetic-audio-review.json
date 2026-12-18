@@ -1,0 +1,116 @@
+{
+  "method": "AI auditory assessment of final output",
+  "results": [
+    {
+      "id": "char-u9418",
+      "sha256": "e45b087a6ca73a0ffd6d00087e68cd273120981d50063dd56e7d24283038bcae",
+      "review": "{\"syllable\": \"zhong\", \"tone\": 1}"
+    },
+    {
+      "id": "L507-S01",
+      "sha256": "340873bce85be06d9a19d97c8c0cd35344d4fc77d0833f7d554f7bde882720c7",
+      "review": "{\"word\": \"鬧鐘\", \"pinyin\": \"nào zhōng\"}"
+    },
+    {
+      "id": "L507-S02",
+      "sha256": "4c13bff966104d9b82405df8094ee567c31d48b6daa53aeeef40ef3b62eff408",
+      "review": "{\"heard_pinyin\": \"néng yìn\", \"confidence\": \"high\", \"tone_before_fen\": \"first tone\"}",
+      "measuredF0": [
+        {
+          "ms": 1277,
+          "hz": 273
+        },
+        {
+          "ms": 1417,
+          "hz": 200
+        }
+      ],
+      "assessment": "Final M4A auditory check identified yìn ㄧㄣˋ. Waveform-derived F0 shows falling contours on 一 and 印."
+    },
+    {
+      "id": "L507-S03",
+      "sha256": "dd5e0c5b818260272193d9c9ecb589dcd323474d6d346f0190605d100d43a8a2",
+      "review": "{\"syllables\": [\"他\", \"一\", \"聽\", \"要\", \"洗\", \"頭\", \"就\", \"大\", \"吵\", \"大\", \"鬧\"], \"pitch_of_一\": \"neutral\", \"missing_syllables\": []}",
+      "measuredF0": [
+        {
+          "ms": 477,
+          "hz": 261
+        },
+        {
+          "ms": 637,
+          "hz": 188
+        }
+      ],
+      "assessment": "Clear falling fourth-tone contour in final M4A."
+    },
+    {
+      "id": "L507-S05",
+      "sha256": "8759a42046d5d989766858755f325188dc4827865fe7a04d36349db6149861ad",
+      "review": "{\"final_two_syllables\": \"shù zì\", \"tones\": [\"falling\", \"falling\"]}",
+      "measuredF0": [
+        {
+          "ms": 4417,
+          "hz": 250
+        },
+        {
+          "ms": 4597,
+          "hz": 132
+        }
+      ],
+      "assessment": "Clear falling fourth-tone contour in final M4A."
+    },
+    {
+      "id": "L507-G02-prefix",
+      "sha256": "c42dd9ff81b5d0df8d18ffd5c2b78dee3e6cab741aca352153a1fbd33d50cf46",
+      "review": "{\"final_two_syllables\": [\"yì\", \"fēn\"], \"penultimate_syllable_tone\": \"falling (4th tone)\"}",
+      "measuredF0": [
+        {
+          "ms": 1837,
+          "hz": 308
+        },
+        {
+          "ms": 2117,
+          "hz": 130
+        }
+      ],
+      "assessment": "Clear falling fourth-tone contour in final M4A."
+    },
+    {
+      "id": "L507-G02-suffix",
+      "sha256": "a6801ed8df3175862ec8e7384c62ba0587b2036a46110c03c3d99d353df6ccd9",
+      "review": "Independent speech transcription: 能印几张纸? All five syllables present. Final phonetic detail assessed by waveform tail."
+    },
+    {
+      "id": "L507-G05-wrong-one",
+      "sha256": "8f661cef4a5c2c55e38f80f1287832ff103c8c0264ea346792f4fbe727b06a70",
+      "review": "{\"second_syllable_tone\":\"fourth\",\"words_after_要\":\"洗手\"}",
+      "measuredF0": [
+        {
+          "ms": 857,
+          "hz": 267
+        },
+        {
+          "ms": 1017,
+          "hz": 179
+        }
+      ],
+      "assessment": "Clear falling fourth-tone contour in final M4A."
+    },
+    {
+      "id": "L507-G05-wrong-two",
+      "sha256": "4ae60edf2eedf97d7e9dee8fd4f8bb0cfb9297589292067d735fc5cc0eb72767",
+      "review": "{\"second_syllable_tone\": \"fourth tone\", \"words_after_yao\": \"洗脸 就 大吵大闹\"}",
+      "measuredF0": [
+        {
+          "ms": 437,
+          "hz": 286
+        },
+        {
+          "ms": 617,
+          "hz": 162
+        }
+      ],
+      "assessment": "Clear falling fourth-tone contour in final M4A."
+    }
+  ]
+}
