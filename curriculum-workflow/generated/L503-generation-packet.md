@@ -2880,3 +2880,8 @@ AI 必須把這份課程序列視為鎖定邊界。
   }
 }
 ```
+
+## Browser QA
+
+- PASS at `ada58294e28e3985cc70b8f52763bdff47b5b840`. 11/11 playback controls reached ended without media errors and 5/5 WebPs loaded at 1024×1024.
+- App 內逐字高亮、G02 錄音與主觀聽音未實測。
