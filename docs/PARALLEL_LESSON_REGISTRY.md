@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L513 | 趕 | claimed | Production E | codex/l513-complete-package | L511, L512 | 按 鈴 | curriculum-workflow/lesson-requests/L513.json; curriculum-workflow/generated/L513-generation-packet.md; curriculum-workflow/drafts/L513-draft.json | public/assets/lessons/L513/ | Teacher-approved normal five-sentence lesson. |
+| L513 | 趕 | ready-blocked-by-dependency | Production E | codex/l513-complete-package | L511, L512 | 按 鈴 | curriculum-workflow/lesson-requests/L513.json; curriculum-workflow/generated/L513-generation-packet.md; curriculum-workflow/drafts/L513-draft.json | public/assets/lessons/L513/ | dependency-blocked-asset-complete. 5 images, 10 audio tracks, sentence and Stage 4 timing complete. Release dependencies L511、L512. |
 
 ## Status Values
 
