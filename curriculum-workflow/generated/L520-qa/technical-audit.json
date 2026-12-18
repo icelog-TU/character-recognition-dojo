@@ -29,5 +29,12 @@
     "L517",
     "L518",
     "L519"
-  ]
+  ],
+  "playbackQA": {
+    "status": "PASS",
+    "previewRef": "24a4374bde0401e3e5db4f171c4f70b6fac9a0e2",
+    "scope": "Fixed GitHub Pages review preview",
+    "result": "All 11 playback controls completed and 5 images loaded at 1024×1024 in the initial preview. The only changed media, G02 prefix, completed playback again at the recorded ref.",
+    "limitations": "Preview playback and file-level charTimings verified. In-app live highlighting, G02 microphone and subjective listening were not exercised."
+  }
 }
