@@ -1,0 +1,274 @@
+{
+  "unit": "L504",
+  "packageStatus": "asset-complete-package",
+  "images": [
+    {
+      "id": "L504-S01",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "洗臉後水珠與照鏡",
+      "bytes": 174480
+    },
+    {
+      "id": "L504-S02",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "鄉下清晨、公雞啼叫、女孩在床上醒來",
+      "bytes": 178102
+    },
+    {
+      "id": "L504-S03",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "夢裡女孩躍過山峰",
+      "bytes": 170390
+    },
+    {
+      "id": "L504-S04",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "女孩在床上鬆口氣，怪物僅在夢泡泡中",
+      "bytes": 158450
+    },
+    {
+      "id": "L504-S05",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "兩道水流交會，清水看得見河床、泥水混濁",
+      "bytes": 225422
+    }
+  ],
+  "audio": {
+    "metrics": [
+      {
+        "file": "char-u6e05.m4a",
+        "durationMs": 1200,
+        "loudness": {
+          "max": -10.3,
+          "mean": -25.7
+        },
+        "listening": {
+          "file": "char-u6e05.m4a",
+          "sha256": "33dfcfe72b6ef9f0de3a3d7649227e97385893100c40ce300a9db38f54beab69",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\": \"青\", \"pinyin\": \"qīng1\", \"omissions\": null, \"repetitions\": null, \"beginning_complete\": true, \"ending_complete\": true}"
+        }
+      },
+      {
+        "file": "L504-G02-prefix.m4a",
+        "durationMs": 3259,
+        "loudness": {
+          "max": -2,
+          "mean": -19.1
+        },
+        "listening": {
+          "file": "L504-G02-prefix.m4a",
+          "sha256": "44dc901351f56b37eadc01f095255b33b5c5bb29f1f72b6a79d56fb26b844668",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"洗了臉，我覺得\",\"pinyin\":[\"xǐ\",\"le\",\"liǎn\",\"wǒ\",\"jué\",\"de\"],\"omissions\":\"none\",\"repetitions\":\"none\",\"beginning_complete\":true,\"ending_complete\":true,\"de_complete\":true}"
+        }
+      },
+      {
+        "file": "L504-G02-suffix.m4a",
+        "durationMs": 2904,
+        "loudness": {
+          "max": -5.6,
+          "mean": -23.7
+        },
+        "listening": {
+          "file": "L504-G02-suffix.m4a",
+          "sha256": "bf900fd6591cc05aef00a00d63bd246adeb7c2e51ca0ba9a16a61c46e648ad14",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"醒多了\",\"pinyin\":\"xǐng duō le\",\"omissions_repetitions\":null,\"beginning_complete\":true,\"ending_complete\":true}"
+        }
+      },
+      {
+        "file": "L504-G05-wrong-one.m4a",
+        "durationMs": 4551,
+        "loudness": {
+          "max": -2.1,
+          "mean": -17.8
+        },
+        "listening": {
+          "file": "L504-G05-wrong-one.m4a",
+          "sha256": "c104103b833aef5231175a5d95e06d7a136137fae9bf52965488247e57ba03f8",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"這邊水很冷，另一邊卻很清。\",\"pinyin\":\"zhè1 biān1 shuǐ3 hěn3 lěng3, lìng4 yī1 biān1 què4 hěn3 qīng1.\",\"omissions\":\"none\",\"repetitions\":\"none\",\"beginning_complete\":true,\"ending_complete\":true}"
+        }
+      },
+      {
+        "file": "L504-G05-wrong-two.m4a",
+        "durationMs": 4365,
+        "loudness": {
+          "max": -2.9,
+          "mean": -17.7
+        },
+        "listening": {
+          "file": "L504-G05-wrong-two.m4a",
+          "sha256": "3437721fda954392139711ca63353356eb2f6e9ee03244691dc674002169bdc1",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"這邊水很髒，另一邊卻很熱。\",\"pinyin\":\"zhè biān shuǐ hěn zāng, lìng yī biān què hěn rè.\",\"omissions_repetitions\":\"No omissions or repetitions.\",\"complete_beginning\":true,\"complete_ending\":true}"
+        }
+      },
+      {
+        "file": "L504-S01.m4a",
+        "durationMs": 3970,
+        "loudness": {
+          "max": -2.4,
+          "mean": -18.1
+        },
+        "listening": {
+          "file": "L504-S01.m4a",
+          "sha256": "bea270484d251d8046199a050aa2ae7b6cb9b4a2175e9440414123aefd4e6047",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"洗了臉，我覺得清醒多了\",\"pinyin\":\"xǐ le liǎn, wǒ jué de qīng xǐng duō le\",\"omissions_or_repetitions\":\"None\",\"beginning_complete\":true,\"ending_complete\":true}"
+        }
+      },
+      {
+        "file": "L504-S02.m4a",
+        "durationMs": 5015,
+        "loudness": {
+          "max": -2,
+          "mean": -18.9
+        },
+        "listening": {
+          "file": "L504-S02.m4a",
+          "sha256": "1bcb9415a5ae1f614d8f96ec61f2139c84f8a72bed6a5167bde58341a06b69e2",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"一大清早公雞就把我叫醒了\",\"pinyin\":\"yí dà qīng zǎo gōng jī jiù bǎ wǒ jiào xǐng le\",\"omissions_repetitions\":\"no omissions or repetitions\",\"beginning_complete\":true,\"ending_complete\":true}"
+        }
+      },
+      {
+        "file": "L504-S03.m4a",
+        "durationMs": 5294,
+        "loudness": {
+          "max": -2.7,
+          "mean": -18.8
+        },
+        "listening": {
+          "file": "L504-S03.m4a",
+          "sha256": "dcd952200dfb5cf27e321e06e67dc53cf2dc5a035026b0858104784bb6b37f46",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"我夢見自己輕鬆跳過一座山\",\"pinyin\":\"wǒ mèng jiàn zì jǐ qīng sōng tiào guò yī zuò shān\",\"omissions_repetitions\":null,\"completeness\":{\"beginning\":\"complete\",\"ending\":\"complete\"}}"
+        }
+      },
+      {
+        "file": "L504-S04.m4a",
+        "durationMs": 5448,
+        "loudness": {
+          "max": -5.9,
+          "mean": -22
+        },
+        "listening": {
+          "file": "L504-S04.m4a",
+          "sha256": "fd16d64d0ad97c2bb87d5e7c88645d4aab242d16fa3712f49d28a8d133802341",
+          "model": "gpt-audio-1.5",
+          "result": "{\n  \"transcript\": \"原來是場夢，我鬆了口氣。\",\n  \"pinyin\": \"yuán2 lái2 shì4 chǎng3 mèng4, wǒ3 sōng1 le5 kǒu3 qì4.\",\n  \"omissions_repetitions\": \"No omissions or repetitions detected.\",\n  \"beginning_complete\": true,\n  \"ending_complete\": true,\n  \"syllable_count_before_first_pause\": {\n    \"count\": 5,\n    \"syllables\": [\"yuán2\", \"lái2\", \"shì4\", \"chǎng3\", \"mèng4\"],\n    \"separate_yi_present_between_shi_and_chang\": false\n  }\n}"
+        }
+      },
+      {
+        "file": "L504-S05.m4a",
+        "durationMs": 4446,
+        "loudness": {
+          "max": -2.5,
+          "mean": -18.1
+        },
+        "listening": {
+          "file": "L504-S05.m4a",
+          "sha256": "f6dde71b08764c292dbfd9ea5113572fb8e78538c152224594905034b33353f7",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"這邊水很髒，另一邊卻很清。\",\"pinyin\":\"zhè biān shuǐ hěn zāng, lìng yī biān què hěn qīng.\",\"omissions_or_repetitions\":\"No omitted or repeated syllables detected.\",\"beginning_complete\":true,\"ending_complete\":true}"
+        }
+      }
+    ],
+    "g05MeanSpreadDb": 0.4,
+    "method": "AI acoustic QA, Whisper transcript, waveform-based timing boundary adjustments. G02 and G05 alternatives use independent recordings."
+  },
+  "browser": {
+    "viewport": 390,
+    "img": [
+      {
+        "src": "images/L504-S01.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L504-S02.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L504-S03.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L504-S04.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L504-S05.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      }
+    ],
+    "clips": [
+      {
+        "src": "audio/char-u6e05.m4a",
+        "duration": 1.2,
+        "ended": true
+      },
+      {
+        "src": "audio/L504-G02-prefix.m4a",
+        "duration": 3.259002,
+        "ended": true
+      },
+      {
+        "src": "audio/L504-G02-suffix.m4a",
+        "duration": 2.903991,
+        "ended": true
+      },
+      {
+        "src": "audio/L504-G05-wrong-one.m4a",
+        "duration": 4.550998,
+        "ended": true
+      },
+      {
+        "src": "audio/L504-G05-wrong-two.m4a",
+        "duration": 4.365011,
+        "ended": true
+      },
+      {
+        "src": "audio/L504-S01.m4a",
+        "duration": 3.97,
+        "ended": true
+      },
+      {
+        "src": "audio/L504-S02.m4a",
+        "duration": 5.015011,
+        "ended": true
+      },
+      {
+        "src": "audio/L504-S03.m4a",
+        "duration": 5.293991,
+        "ended": true
+      },
+      {
+        "src": "audio/L504-S04.m4a",
+        "duration": 5.448005,
+        "ended": true
+      },
+      {
+        "src": "audio/L504-S05.m4a",
+        "duration": 4.446009,
+        "ended": true
+      }
+    ]
+  }
+}
