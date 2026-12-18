@@ -1,0 +1,61 @@
+{
+  "unit": "L501",
+  "method": "AI auditory analysis of decoded final M4A; not human listening; no expected transcript supplied",
+  "documentation": "https://developers.openai.com/api/docs/guides/audio-chat-completions",
+  "results": [
+    {
+      "id": "char-u9b06",
+      "sha256": "4b4f6237b754fb73c710eb326ac4a1222cf07f7127eb638e610a02a31c432dae",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\":\"sōng\",\"heardPronunciation\":\"song1\",\"uncertainty\":\"low\"}"
+    },
+    {
+      "id": "L501-S01",
+      "sha256": "2bd69e5ecc6f899bb0c4ca1fc0063db5743f0f8e949139eb714b486efb3b2246",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\":\"这条裤子太松了，换另一条吧\",\"heardPronunciation\":\"zhe4 tiao2 ku4 zi tai4 song1 le, huan4 ling4 yi4 tiao2 ba\",\"uncertainty\":\"low\"}"
+    },
+    {
+      "id": "L501-S02",
+      "sha256": "2546ac8684bca1cce7bb9e4ca1ea2509dbf6102f99a988db715bd46729de61e2",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\":\"功课写完了，我觉得好轻松。\",\"heardPronunciation\":\"gong1 ke4 xie3 wan2 le, wo3 jue2 de hao3 qing1 song1\",\"uncertainty\":\"low\"}"
+    },
+    {
+      "id": "L501-S03",
+      "sha256": "ffafcd909d6afa2cbe51395e949cace1e77071650c2e6e8f3d0df18e32a81306",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\":\"这棵有虫，挑另一个比较好。\",\"heardPronunciation\":\"zhe4 ke1 you3 chong2, tiao1 ling4 yi1 ge4 bi3 jiao4 hao3\",\"uncertainty\":\"low\"}"
+    },
+    {
+      "id": "L501-S05",
+      "sha256": "246e4524ec7f84a4e2caba830f481fe706b94f59d0613fd1d44b93d2a6f2e438",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\":\"睡觉前听点轻音乐，放松一下。\",\"heardPronunciation\":\"shui4 jiao4 qian2 ting1 dian3 qing1 yin1 yue4 fang4 song1 yi2 xia4\",\"uncertainty\":0.05}"
+    },
+    {
+      "id": "L501-G05-wrong-one",
+      "sha256": "a5e8346db04a47996b773bc461bd5f2a7f2fad4d82fb9099fb1a0fdfecdadcc7",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\":\"上课前,听点轻音乐,放松一下。\",\"heardPronunciation\":\"shang4 ke4 qian2, ting1 dian3 qing1 yin1 yue4, fang4 song1 yi2 xia4\",\"uncertainty\":\"clear, no omissions or repetitions detected\"}"
+    },
+    {
+      "id": "L501-G05-wrong-two",
+      "sha256": "6fd618b1da9f46a5c4429581101a5be24d966922a3fad28fad182dd7fe1a0a45",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\":\"睡觉前 听 点 轻 音乐 休息 一下\",\"heardPronunciation\":\"shui4 jiao4 qian2 ting1 dian3 qing1 yin1 yue4 xiu1 xi2 yi1 xia4\",\"uncertainty\":\"no omissions or repetitions detected\"}"
+    },
+    {
+      "id": "L501-G02-prefix",
+      "sha256": "98b11a2994a47c81361cdfa68c41182f38ed07cc97972ae808677317f316e2b3",
+      "model": "gpt-audio-1.5",
+      "review": "{\"transcript\":\"找到小狗，我才\",\"heardPronunciation\":\"zhao3 dao4 xiao3 gou3, wo3 cai2\",\"uncertainty\":\"No omissions or repetitions detected.\"}"
+    },
+    {
+      "id": "L501-G02-suffix",
+      "sha256": "fddc24da8079b93ece39144ce5e356646249d4c3ffbf56c15c0cb7d130aa1f9b",
+      "model": "gpt-audio-1.5",
+      "review": "{\"pinyin_syllables\": [\"le5\", \"yi4\", \"kou3\", \"qi1\"], \"bopomofo\": [\"ㄌㄜ˙\", \"ㄧˋ\", \"ㄎㄡˇ\", \"ㄑㄧ\"], \"second_syllable_pitch\": \"falling from high to low\"}"
+    }
+  ]
+}
