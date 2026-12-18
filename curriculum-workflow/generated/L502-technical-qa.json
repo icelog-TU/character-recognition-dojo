@@ -113,12 +113,12 @@
       {
         "src": "/assets/lessons/L502/audio/L502-S03.m4a",
         "expected": "覺得緊張時數數字放輕鬆",
-        "bytes": 54656,
-        "durationMs": 5251,
+        "bytes": 53385,
+        "durationMs": 4373,
         "transcriptTraditional": "覺得緊張時 數數字 放輕鬆",
         "exactMatch": true,
         "pronunciationPASS": true,
-        "observation": "All expected syllables were present and clearly enunciated. The repetition in 數數字 was distinct and accurate. Pronunciation sounded natural and correct for Taiwan Mandarin.",
+        "observation": "{\"transcription\": \"觉得紧张时，数数字，放轻松。\", \"tone_analysis\": {\"first_shu\": \"shu3 (rising tone)\", \"second_shu\": \"shu4 (falling tone)\", \"uncertainty\": \"The second 'shu' sounds quite clearly like shu4, the first is more clearly shu3, minimal uncertainty.\"}}",
         "defects": []
       },
       {
@@ -179,17 +179,29 @@
       {
         "src": "/assets/lessons/L502/audio/L502-G05-wrong-two.m4a",
         "expected": "我夢想中的家有挑高的房間",
-        "bytes": 56960,
-        "durationMs": 4755,
+        "bytes": 54469,
+        "durationMs": 4320,
         "transcriptTraditional": "我夢想中的家有挑高的房間",
         "exactMatch": true,
         "pronunciationPASS": true,
-        "observation": "The speaker matched the expected sentence. The pronunciation of 挑高 kept both syllables in the first tone, and 房間 was articulated clearly.",
+        "observation": "{\"transcription\": \"我梦想中的家有挑高的房间。\", \"syllables\": [{\"syllable\": \"tiao\", \"tonesound\": \"tiāo (high steady, first tone)\"}, {\"syllable\": \"gao\", \"tonesound\": \"gāo (high steady, first tone)\"}], \"judgment\": \"The syllable 挑 here is pronounced with a high steady tone, not a low dipping tone.\"}",
         "defects": []
       }
     ]
   },
-  "totalAssetBytes": 1279830,
+  "totalAssetBytes": 1276068,
   "browserQA": "本機課程五圖載入；S05 播放首字高亮；G02 畫面可進入，G05 三個選項逐一觸發。十段音訊完整解碼與技術聽辨。實機手機錄音、重播及完整高亮同步尚未驗證。",
-  "rejectedImageDrafts": []
+  "rejectedImageDrafts": [],
+  "targetedRepair": {
+    "sourceReviewRef": "34b1c0277c1dde006383d0366c1f8961dcd107cf",
+    "scope": [
+      "S03",
+      "G05 wrong-two"
+    ],
+    "pitch": [
+      "First shu drops into lower register (~181 to 138 Hz); second starts distinctly higher (~311 Hz) and falls to ~174 Hz. Qualitative technical review identifies shǔ then shù.",
+      "Voiced tiao stays relatively high (~230–258 Hz) and the following gao remains high; technical listening identifies both as first tone."
+    ],
+    "humanRecheck": "pending"
+  }
 }
