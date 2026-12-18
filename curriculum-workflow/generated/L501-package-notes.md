@@ -23,3 +23,7 @@ Ten gpt-4o-mini-tts AAC files. Coral by default. Sage on S01, S03, S05, G02 pref
 ## Browser QA
 
 390×844 local lesson fixture. Stage 1 鬆 ㄙㄨㄥ playback control exercised. All five Stage 3 sentence controls and all three G05 listening controls entered and left the playing state. G01, G03 and G04 accepted the approved answers. G02 showed the correct sentence and target. G02 press-and-hold microphone recording, cue and stitched playback remain unverified. Standalone prefix and suffix verified through file decoding and alignment.
+
+## G02 suffix pronunciation correction
+
+The teacher heard 一 as ㄧˊ in the original pre-merge version. The complete approved suffix 了一口氣 was generated again as a single take with 一 read ㄧˋ. The final waveform shows the falling pitch on 一. An independent transcription recovered all four Han characters. Updated the suffix audio timing and sound-level evidence. The new recording has not yet been reviewed by the teacher.

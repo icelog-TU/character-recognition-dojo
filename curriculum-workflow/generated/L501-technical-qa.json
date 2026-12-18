@@ -27,11 +27,11 @@
     },
     {
       "filename": "L501-G02-suffix.m4a",
-      "sha256": "41adc1c6655a242f5325c47891729157b6a9b8eaa9b2491ffe88952fd6d43bde",
-      "bytes": 26629,
-      "durationMs": 2088,
-      "meanDb": -19.8,
-      "maxDb": -2.2,
+      "sha256": "fddc24da8079b93ece39144ce5e356646249d4c3ffbf56c15c0cb7d130aa1f9b",
+      "bytes": 20739,
+      "durationMs": 1600,
+      "meanDb": -23.2,
+      "maxDb": -4.6,
       "codec": "aac",
       "sampleRate": "44100",
       "channels": 1,
@@ -170,10 +170,18 @@
     }
   ],
   "optionMeanVolumeSpreadDb": 1.8,
-  "totalBytes": 1562814,
+  "totalBytes": 1556924,
   "sentenceTimingBounds": "PASS",
   "allowedCharacterAndStage4Audit": "PASS",
   "browserQA": {
     "status": "see package notes"
-  }
+  },
+  "repairs": [
+    {
+      "asset": "L501-G02-suffix.m4a",
+      "sourceReviewRef": "76a98cd2370497ae9c6091baf55ddcba2a24e9c9",
+      "sha256": "fddc24da8079b93ece39144ce5e356646249d4c3ffbf56c15c0cb7d130aa1f9b",
+      "report": "L501-G02-suffix-repair.json"
+    }
+  ]
 }

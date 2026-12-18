@@ -492,27 +492,27 @@ Ten gpt-4o-mini-tts AAC files. Coral by default. Sage on S01, S03, S05, G02 pref
       },
       "suffixAudio": {
         "src": "/assets/lessons/L501/audio/L501-G02-suffix.m4a",
-        "durationMs": 2088,
+        "durationMs": 1600,
         "charTimings": [
           {
             "charIndex": 0,
             "startMs": 0,
-            "endMs": 420
+            "endMs": 335
           },
           {
             "charIndex": 1,
-            "startMs": 420,
-            "endMs": 940
+            "startMs": 335,
+            "endMs": 675
           },
           {
             "charIndex": 2,
-            "startMs": 940,
-            "endMs": 1320
+            "startMs": 715,
+            "endMs": 1000
           },
           {
             "charIndex": 3,
-            "startMs": 1320,
-            "endMs": 1780
+            "startMs": 1045,
+            "endMs": 1460
           }
         ]
       }
@@ -627,3 +627,7 @@ Ten gpt-4o-mini-tts AAC files. Coral by default. Sage on S01, S03, S05, G02 pref
   }
 ]
 ```
+
+## G02 suffix pronunciation correction
+
+The teacher heard 一 as ㄧˊ in the original pre-merge version. The complete approved suffix 了一口氣 was generated again as a single take with 一 read ㄧˋ. The final waveform shows the falling pitch on 一. An independent transcription recovered all four Han characters. Updated the suffix audio timing and sound-level evidence. The new recording has not yet been reviewed by the teacher.

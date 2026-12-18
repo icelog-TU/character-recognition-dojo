@@ -1,0 +1,77 @@
+{
+  "sourceReviewRef": "76a98cd2370497ae9c6091baf55ddcba2a24e9c9",
+  "reportedIssue": "The teacher heard 一 as ㄧˊ in 一口氣. Expected ㄧˋ.",
+  "spokenText": "了一口氣",
+  "generation": {
+    "model": "gpt-4o-mini-tts",
+    "voice": "sage",
+    "input": "了一口氣",
+    "instructions": "Taiwan Mandarin tutor, warm clear pronunciation. Read exactly four syllables: le (neutral), yì (fourth), kǒu (third), qì (fourth). In 一口氣, the low-going transition must be preceded by a clear high-to-low falling yì, ㄧˋ, like 義. The vowel i starts HIGH and pitch drops sharply on that vowel before kǒu; no rising yí. Speak once with nothing added. Keep the final syllable complete.",
+    "speed": 0.9,
+    "response_format": "mp3"
+  },
+  "previousSha256": "41adc1c6655a242f5325c47891729157b6a9b8eaa9b2491ffe88952fd6d43bde",
+  "sha256": "fddc24da8079b93ece39144ce5e356646249d4c3ffbf56c15c0cb7d130aa1f9b",
+  "transcript": "了一口氣。",
+  "auditory": {
+    "pinyin_syllables": [
+      "le5",
+      "yi4",
+      "kou3",
+      "qi1"
+    ],
+    "bopomofo": [
+      "ㄌㄜ˙",
+      "ㄧˋ",
+      "ㄎㄡˇ",
+      "ㄑㄧ"
+    ],
+    "second_syllable_pitch": "falling from high to low"
+  },
+  "pitchHz": [
+    {
+      "atMs": 517,
+      "hz": 235
+    },
+    {
+      "atMs": 657,
+      "hz": 154
+    },
+    {
+      "atMs": 1257,
+      "hz": 240
+    },
+    {
+      "atMs": 1397,
+      "hz": 138
+    }
+  ],
+  "pitchAssessment": "一 falls from approximately 235 Hz to 154 Hz. Final 氣 also falls, from approximately 240 Hz to 138 Hz, despite the automatic phonetic label for 氣.",
+  "timingMethod": "Syllable boundaries estimated from voicing, amplitude and pauses in the final M4A. Keep the tail after the final decay.",
+  "audio": {
+    "src": "/assets/lessons/L501/audio/L501-G02-suffix.m4a",
+    "durationMs": 1600,
+    "charTimings": [
+      {
+        "charIndex": 0,
+        "startMs": 0,
+        "endMs": 335
+      },
+      {
+        "charIndex": 1,
+        "startMs": 335,
+        "endMs": 675
+      },
+      {
+        "charIndex": 2,
+        "startMs": 715,
+        "endMs": 1000
+      },
+      {
+        "charIndex": 3,
+        "startMs": 1045,
+        "endMs": 1460
+      }
+    ]
+  }
+}
