@@ -75,11 +75,11 @@
     },
     {
       "filename": "L507-S02.m4a",
-      "sha256": "78f586c5c59147155ba29a38e64fba7c544323fc6978ff1e5f964f3b77e0d318",
-      "bytes": 55204,
-      "durationMs": 4421,
-      "meanDb": -18.5,
-      "maxDb": -4.4,
+      "sha256": "4c13bff966104d9b82405df8094ee567c31d48b6daa53aeeef40ef3b62eff408",
+      "bytes": 47274,
+      "durationMs": 3760,
+      "meanDb": -18.3,
+      "maxDb": -2,
       "codec": "aac",
       "sampleRate": "44100",
       "channels": 1,
@@ -170,10 +170,17 @@
     }
   ],
   "optionMeanVolumeSpreadDb": 1.3,
-  "totalBytes": 1658101,
+  "totalBytes": 1650171,
   "sentenceTimingBounds": "PASS",
   "allowedCharacterAndStage4Audit": "PASS",
   "browserQA": {
     "observed": "Browser QA against local L507 fixture: all five images rendered and all five sentence controls entered and left the playing state. G01, G03 and G04 accepted the approved answers. G02 showed 鐘 and was skipped; hold-to-record, cue and stitched playback were not exercised. All three G05 options played to ended. Manual listening was not performed."
-  }
+  },
+  "repairs": [
+    {
+      "asset": "L507-S02.m4a",
+      "sha256": "4c13bff966104d9b82405df8094ee567c31d48b6daa53aeeef40ef3b62eff408",
+      "report": "L507-S02-pronunciation-repair.json"
+    }
+  ]
 }
