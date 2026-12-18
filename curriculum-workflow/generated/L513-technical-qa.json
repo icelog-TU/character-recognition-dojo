@@ -102,23 +102,23 @@
       {
         "src": "/assets/lessons/L513/audio/L513-S02.m4a",
         "expected": "我按了三次電鈴都沒響",
-        "bytes": 44985,
-        "durationMs": 3926,
+        "bytes": 50689,
+        "durationMs": 4002,
         "transcriptTraditional": "我按了三次電鈴都沒響",
         "exactMatch": true,
         "pronunciationPASS": true,
-        "observation": "The speaker clearly articulated each syllable without extra or missing sounds. Accent and syllable endings were accurate.",
+        "observation": "The first five syllables 'wǒ àn le sān cì' had consistent cadence with no extra or missing sounds.",
         "defects": []
       },
       {
         "src": "/assets/lessons/L513/audio/L513-S03.m4a",
         "expected": "電話一響爸爸就跑下樓",
-        "bytes": 40761,
-        "durationMs": 4203,
+        "bytes": 53306,
+        "durationMs": 4372,
         "transcriptTraditional": "電話一響爸爸就跑下樓",
         "exactMatch": true,
         "pronunciationPASS": true,
-        "observation": "The speaker clearly articulated each syllable, correctly using '爸爸' and '樓' with a rising tone at the end.",
+        "observation": "The fourth syllable '響' was pronounced with a low dipping tone (third tone) consistent with 'xiang3'. The overall pronunciation matched the expected tones and syllables.",
         "defects": []
       },
       {
@@ -168,12 +168,12 @@
       {
         "src": "/assets/lessons/L513/audio/L513-G05-wrong-one.m4a",
         "expected": "電話一響媽媽就跑下樓",
-        "bytes": 42555,
-        "durationMs": 4601,
+        "bytes": 41811,
+        "durationMs": 3802,
         "transcriptTraditional": "電話一響媽媽就跑下樓",
         "exactMatch": true,
         "pronunciationPASS": true,
-        "observation": "The speaker delivered the sentence clearly with correct tones, including the final rising tone on 樓.",
+        "observation": "The fourth syllable '響' was pronounced with a low dipping tone (third tone xiang3), which is correct.",
         "defects": []
       },
       {
@@ -184,14 +184,28 @@
         "transcriptTraditional": "電話一響爸爸就跑上樓",
         "exactMatch": true,
         "pronunciationPASS": true,
-        "observation": "The speaker delivered the sentence with clear enunciation, correct tone, and the final rising tone on 樓 was accurate.",
+        "observation": "The fourth syllable 響 was pronounced with a low dipping tone xiang3 as expected, matching the low dipping tone direction.",
         "defects": []
       }
     ]
   },
-  "totalAssetBytes": 1292802,
+  "totalAssetBytes": 1310307,
   "browserQA": "本機課程確認 S05 播放首字高亮、G02 畫面與 G05 三個選項均可觸發。十段音訊經完整解碼與技術聽辨。手機實機錄音、重播與全句高亮同步尚未驗證。",
   "rejectedImageDrafts": [
     "S03 與 S05 初稿多出家人，改採聚焦主要動作的版本。"
-  ]
+  ],
+  "targetedRepair": {
+    "sourceReviewRef": "eeec160adcacb462570de8f4aff666e0af776b61",
+    "rerecorded": [
+      "L513-S02",
+      "L513-S03",
+      "L513-G05-wrong-one"
+    ],
+    "retainedAfterToneCheck": [
+      "L513-G05-wrong-two"
+    ],
+    "g05MeanVolumeSpreadDb": 0.8,
+    "verification": "final M4A auditory review, exact text alignment and short-window pitch inspection",
+    "manualRecheck": "pending"
+  }
 }
