@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L516 | 票 | claimed | Production B | `codex/l516-complete-package` | L515 | 乘 | `curriculum-workflow/lesson-requests/L516.json`; `curriculum-workflow/generated/L516-generation-packet.md`; `curriculum-workflow/drafts/L516-draft.json` | `public/assets/lessons/L516/` | Teacher-approved lesson. Production base `9d1dc6fb`. |
+| L516 | 票 | asset-complete-package | Production B | `codex/l516-complete-package` | — | — | `curriculum-workflow/lesson-requests/L516.json`; `curriculum-workflow/generated/L516-generation-packet.md`; `curriculum-workflow/drafts/L516-draft.json` | `public/assets/lessons/L516/` | L515 integrated in production base `dc28cd96`. Scoped QA evidence is in `curriculum-workflow/generated/L516-production-qa.json`. |
 
 ## Status Values
 
