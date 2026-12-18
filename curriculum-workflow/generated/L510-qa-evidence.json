@@ -1,0 +1,290 @@
+{
+  "unit": "L510",
+  "packageStatus": "dependency-blocked-asset-complete",
+  "images": [
+    {
+      "id": "L510-S01",
+      "styleLock": "PASS",
+      "cast": "PASS, approved historical role exception",
+      "scene": "古代中式客棧；書生攏耳、木階無人",
+      "bytes": 220606
+    },
+    {
+      "id": "L510-S02",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "主角女孩從床上跳起，暖色鬧鐘振鈴",
+      "bytes": 182048
+    },
+    {
+      "id": "L510-S03",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "哥哥在音響旁，媽媽指向樓下",
+      "bytes": 194150
+    },
+    {
+      "id": "L510-S04",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "爸爸看錶，女孩提購物袋，電梯門已打開",
+      "bytes": 165806
+    },
+    {
+      "id": "L510-S05",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "女孩穿棒球衣持手套，望向窗外球場大雨",
+      "bytes": 228812
+    }
+  ],
+  "assetBytes": 1383116,
+  "imageGeneration": "Built-in imagegen. Side-by-side comparison against all five L058 examples, five refined examples, and family identity anchors.",
+  "audio": {
+    "metrics": [
+      {
+        "file": "char-u97ff.m4a",
+        "durationMs": 1560,
+        "loudness": {
+          "max": -4.1,
+          "mean": -25.2
+        },
+        "listening": {
+          "file": "char-u97ff-level.m4a",
+          "sha256": "99488b265bcec618128e3fa32ec0607d77504a0055c9073563296cd660d923b6",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\": \"想\", \"pinyin\": \"xiǎng\", \"omissions\": null, \"repetitions\": null, \"beginning_complete\": true, \"ending_complete\": true, \"notes\": \"Third tone contour on 'xiang' is accurate.\"}"
+        }
+      },
+      {
+        "file": "L510-G02-prefix.m4a",
+        "durationMs": 1512,
+        "loudness": {
+          "max": -6.4,
+          "mean": -21.7
+        },
+        "listening": {
+          "file": "L510-G02-prefix-tone2.m4a",
+          "sha256": "2831fe63625575645f6cb67143e481ac1cd7f5f1492b0e4ef50f052676f9224f",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"鬧鐘噫\",\"pinyin\":\"nào zhōng yì\",\"omissions_repetitions\":\"No omitted or repeated syllables.\",\"completeness\":\"Both the beginning and the ending appear complete.\",\"notes\":\"The final syllable '噫' is pronounced with a falling tone, likely fourth tone, and the vowel is a close front unrounded vowel 'i' which is standard for this character.\"}"
+        }
+      },
+      {
+        "file": "L510-G02-suffix.m4a",
+        "durationMs": 2184,
+        "loudness": {
+          "max": -5.2,
+          "mean": -20.7
+        },
+        "listening": {
+          "file": "L510-G02-suffix-v1.m4a",
+          "sha256": "9361f7b61099b63c3bf060d124098a1e93877f3e7e42046f006a7e42f3777cc6",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"我就跳了起來。\",\"pinyin\":\"wǒ jiù tiào le qǐ lái\",\"omissions_repetitions\":\"none\",\"completeness\":\"complete\"}"
+        }
+      },
+      {
+        "file": "L510-G05-wrong-one.m4a",
+        "durationMs": 4104,
+        "loudness": {
+          "max": -7.2,
+          "mean": -22.6
+        },
+        "listening": {
+          "file": "L510-G05-wrong-one-v2.m4a",
+          "sha256": "6ad8960a5d94e51dbf9dda36d9f4010676fa3c9ce998ba63416f043dfe73fea5",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\": \"下雨會影響今天的球賽嗎？\", \"pinyin\": \"xià yǔ huì yǐng xiǎng jīn tiān de qiú sài ma\", \"omissions_or_repetitions\": \"none\", \"completeness\": \"complete\"}"
+        }
+      },
+      {
+        "file": "L510-G05-wrong-two.m4a",
+        "durationMs": 3192,
+        "loudness": {
+          "max": -9.9,
+          "mean": -23.4
+        },
+        "listening": {
+          "file": "L510-G05-wrong-two-v2.m4a",
+          "sha256": "1ce01d8a110a98083fa4298ba16c746d6578dc4586fd9e33edffba46638c6f98",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\": \"下雨會影響明天的比賽嗎？\", \"pinyin\": \"xià yǔ huì yǐng xiǎng míng tiān de bǐ sài ma\", \"omissions_repetitions\": \"none\", \"completeness\": \"complete\"}"
+        }
+      },
+      {
+        "file": "L510-S01.m4a",
+        "durationMs": 4656,
+        "loudness": {
+          "max": -4.6,
+          "mean": -20.8
+        },
+        "listening": {
+          "file": "L510-S01-v1.m4a",
+          "sha256": "0fd211bcb058fd009a1e96c3201d893e38a78790ef36aff31487f2bd3521a81b",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"只聞樓梯響，不見人下來。\",\"pinyin\":\"zhǐ wén lóutī xiǎng, bú jiàn rén xiàlái.\",\"omissions_repetitions\":\"none\",\"complete_beginning\":true,\"complete_ending\":true}"
+        }
+      },
+      {
+        "file": "L510-S02.m4a",
+        "durationMs": 4320,
+        "loudness": {
+          "max": -3.3,
+          "mean": -19.4
+        },
+        "listening": {
+          "file": "L510-S02-v1.m4a",
+          "sha256": "e8642dba262af4ed84383fbcd4bd8a905a1ee4ca004a6404d84b68a0d833281d",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\": \"鬧鐘一響，我就跳了起來\", \"pinyin\": \"nào zhōng yī xiǎng, wǒ jiù tiào le qǐ lái\", \"omissions_repetitions\": null, \"beginning_complete\": true, \"ending_complete\": true}"
+        }
+      },
+      {
+        "file": "L510-S03.m4a",
+        "durationMs": 4056,
+        "loudness": {
+          "max": -5.3,
+          "mean": -21
+        },
+        "listening": {
+          "file": "L510-S03-v1.m4a",
+          "sha256": "ccdf3dc15c07605c01fb3a576ad838d60db141ce3f9697cb4b843f8a5be7b499",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"音響太大聲會吵到樓下\",\"pinyin_tone\":\"yīn xiǎng tài dà shēng huì chǎo dào lóu xià\",\"omissions_repetitions\":\"none\",\"complete_beginning\":true,\"complete_ending\":true}"
+        }
+      },
+      {
+        "file": "L510-S04.m4a",
+        "durationMs": 2736,
+        "loudness": {
+          "max": -2.4,
+          "mean": -19.3
+        },
+        "listening": {
+          "file": "L510-S04-v1.m4a",
+          "sha256": "ce9a65dd244c25c91e25988f6352fe13e471ba322aa8d69d01dd813c215baa82",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"等了三分鐘，電梯才來。\",\"pinyin\":\"děng le sān fēn zhōng, diàn tī cái lái.\",\"omissions_or_repetitions\":\"None\",\"completeness\":\"The beginning and ending of the audio seem complete.\"}"
+        }
+      },
+      {
+        "file": "L510-S05.m4a",
+        "durationMs": 3816,
+        "loudness": {
+          "max": -7.9,
+          "mean": -22.4
+        },
+        "listening": {
+          "file": "L510-S05-v2.m4a",
+          "sha256": "db4a5c0cea1b753efd48ab5e0412b54a32bad551a66fa91f5fd94d9a30f31a0b",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\": \"下雨會影響明天的球賽嗎\", \"pinyin\": \"xià yǔ huì yǐng xiǎng míng tiān de qiú sài ma\", \"omissions_repetitions\": \"none\", \"beginning_complete\": true, \"ending_complete\": true}"
+        }
+      }
+    ],
+    "g05MeanSpreadDb": 1,
+    "method": "AI acoustic analysis and Whisper. G02 fragments and wrong options were generated independently.",
+    "pitchNotes": [
+      {
+        "file": "char-u97ff.m4a",
+        "evidence": "Voiced contour dips to about 105 Hz and rises to 154 Hz, supporting xiǎng."
+      },
+      {
+        "file": "L510-G02-prefix.m4a",
+        "evidence": "Final i falls from about 267 to 128 Hz, supporting yì. The acoustic transcription can render there as a homophonous interjection."
+      },
+      {
+        "file": "L510-S02.m4a",
+        "evidence": "The third syllable i falls from about 211 to 145 Hz before the low portion of xiǎng. Broad transcription rendered dictionary yī."
+      }
+    ]
+  },
+  "browser": {
+    "viewport": 390,
+    "img": [
+      {
+        "src": "images/L510-S01.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L510-S02.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L510-S03.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L510-S04.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L510-S05.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      }
+    ],
+    "clips": [
+      {
+        "src": "audio/char-u97ff.m4a",
+        "duration": 1.56,
+        "ended": true
+      },
+      {
+        "src": "audio/L510-G02-prefix.m4a",
+        "duration": 1.511995,
+        "ended": true
+      },
+      {
+        "src": "audio/L510-G02-suffix.m4a",
+        "duration": 2.183991,
+        "ended": true
+      },
+      {
+        "src": "audio/L510-G05-wrong-one.m4a",
+        "duration": 4.103991,
+        "ended": true
+      },
+      {
+        "src": "audio/L510-G05-wrong-two.m4a",
+        "duration": 3.191995,
+        "ended": true
+      },
+      {
+        "src": "audio/L510-S01.m4a",
+        "duration": 4.656009,
+        "ended": true
+      },
+      {
+        "src": "audio/L510-S02.m4a",
+        "duration": 4.32,
+        "ended": true
+      },
+      {
+        "src": "audio/L510-S03.m4a",
+        "duration": 4.056009,
+        "ended": true
+      },
+      {
+        "src": "audio/L510-S04.m4a",
+        "duration": 2.736009,
+        "ended": true
+      },
+      {
+        "src": "audio/L510-S05.m4a",
+        "duration": 3.816009,
+        "ended": true
+      }
+    ]
+  }
+}
