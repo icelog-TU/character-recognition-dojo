@@ -1,0 +1,207 @@
+{
+  "unit": "L502",
+  "status": "asset-complete-package",
+  "productionBase": {
+    "ref": "e378f7e7a63a1bc0a080f986bffca78418302e1c",
+    "latestLesson": "L500",
+    "latestReview": "R062",
+    "learnedCharCount": 504
+  },
+  "allowedCount": 506,
+  "coverage": {
+    "夢": 3,
+    "鬆": 2,
+    "覺": 2,
+    "另": 2,
+    "輕": 1,
+    "挑": 1
+  },
+  "images": [
+    {
+      "id": "L502-S01",
+      "path": "public/assets/lessons/L502/images/L502-S01.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 187716,
+      "sha256": "2efefd2d3c77c10ad9cec3ce4dcc1e68d53d51f53569698e1baf7de1a43f8935",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "透明面罩可辨認主角，地球在遠方，陌生星球在女孩前方。"
+    },
+    {
+      "id": "L502-S02",
+      "path": "public/assets/lessons/L502/images/L502-S02.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 191656,
+      "sha256": "c9c65f63b13cf17ba85c01e4ac2d2bc7f09e2edf1c405ac8179092823aa0c2e9",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "主角與小月交談，泡泡中的小月保留月形髮夾，少量聲音線。"
+    },
+    {
+      "id": "L502-S03",
+      "path": "public/assets/lessons/L502/images/L502-S03.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 163876,
+      "sha256": "8a459439c13714e0241a87e9169304108bbe9cb91971d738b441b496f536fdbe",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "老師在舞台側蹲身陪伴，女孩低頭用手指數數。"
+    },
+    {
+      "id": "L502-S04",
+      "path": "public/assets/lessons/L502/images/L502-S04.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 168902,
+      "sha256": "0530aebdbf9cf10cf589b69a55f25d528f63518273fd87d2f03eeff8d07f7fad",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "俯視兩條平放鬆緊帶，左端對齊，右端長度差清楚。"
+    },
+    {
+      "id": "L502-S05",
+      "path": "public/assets/lessons/L502/images/L502-S05.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 165608,
+      "sha256": "e6043237786bba137c763c9d4c4e4a8474fc05a4aa401af516459f4328c8429d",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "室內二樓走廊與欄杆在前景，一樓客廳可俯視，樓梯、通高窗與吊燈交代高度。"
+    }
+  ],
+  "audio": {
+    "model": "gpt-audio-1.5",
+    "method": "Final AAC M4A FFmpeg decode, FFprobe format and independent auditory review",
+    "results": [
+      {
+        "src": "/assets/lessons/L502/audio/char-u5922.m4a",
+        "expected": "夢",
+        "bytes": 16094,
+        "durationMs": 1392,
+        "transcriptTraditional": "夢",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker pronounced '夢' clearly with a proper falling fourth tone and no extra or missing syllables. The syllable endings were accurate.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L502/audio/L502-S01.m4a",
+        "expected": "我夢見自己飛到另一個星球",
+        "bytes": 42610,
+        "durationMs": 3523,
+        "transcriptTraditional": "我夢見自己飛到另一個星球。",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker pronounced each word clearly with standard Taiwan Mandarin intonation and ended the sentence with a clear '球'. No extra or missing syllables were detected.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L502/audio/L502-S02.m4a",
+        "expected": "你睡覺時會說夢話嗎",
+        "bytes": 36982,
+        "durationMs": 3033,
+        "transcriptTraditional": "你睡覺時會說夢話嗎",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The audio pronunciation for '睡覺' sounded clear with correct tones, no extra or missing syllables.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L502/audio/L502-S03.m4a",
+        "expected": "覺得緊張時數數字放輕鬆",
+        "bytes": 53385,
+        "durationMs": 4373,
+        "transcriptTraditional": "覺得緊張時 數數字 放輕鬆",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "{\"transcription\": \"觉得紧张时，数数字，放轻松。\", \"tone_analysis\": {\"first_shu\": \"shu3 (rising tone)\", \"second_shu\": \"shu4 (falling tone)\", \"uncertainty\": \"The second 'shu' sounds quite clearly like shu4, the first is more clearly shu3, minimal uncertainty.\"}}",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L502/audio/L502-S04.m4a",
+        "expected": "這條鬆緊帶比另一條長",
+        "bytes": 42399,
+        "durationMs": 3489,
+        "transcriptTraditional": "這條鬆緊帶比另一條長",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker pronounced each syllable clearly and ended the final 長 with the correct rising tone, indicating 'length'. No extra or missing syllables.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L502/audio/L502-S05.m4a",
+        "expected": "我夢想中的家有挑高的客廳",
+        "bytes": 46797,
+        "durationMs": 3828,
+        "transcriptTraditional": "我夢想中的家有挑高的客廳",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker delivered the sentence accurately with proper tones, including the correct first tone for both characters in 挑高 and ending with 客廳.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L502/audio/L502-G02-prefix.m4a",
+        "expected": "你睡覺時會說",
+        "bytes": 31407,
+        "durationMs": 2735,
+        "transcriptTraditional": "你睡覺時會說",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker pronounced '睡覺' clearly with correct tones and syllable endings. No extra or missing syllables detected.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L502/audio/L502-G02-suffix.m4a",
+        "expected": "話嗎",
+        "bytes": 16406,
+        "durationMs": 1491,
+        "transcriptTraditional": "話嗎",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker clearly pronounced both syllables with correct tones and syllable endings.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L502/audio/L502-G05-wrong-one.m4a",
+        "expected": "我夢想中的家有挑高的飯廳",
+        "bytes": 57761,
+        "durationMs": 4813,
+        "transcriptTraditional": "我夢想中的家有挑高的飯廳",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker matched the expected sentence. '挑高' was pronounced with even first tones, and '飯廳' was clear.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L502/audio/L502-G05-wrong-two.m4a",
+        "expected": "我夢想中的家有挑高的房間",
+        "bytes": 54469,
+        "durationMs": 4320,
+        "transcriptTraditional": "我夢想中的家有挑高的房間",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "{\"transcription\": \"我梦想中的家有挑高的房间。\", \"syllables\": [{\"syllable\": \"tiao\", \"tonesound\": \"tiāo (high steady, first tone)\"}, {\"syllable\": \"gao\", \"tonesound\": \"gāo (high steady, first tone)\"}], \"judgment\": \"The syllable 挑 here is pronounced with a high steady tone, not a low dipping tone.\"}",
+        "defects": []
+      }
+    ]
+  },
+  "totalAssetBytes": 1276068,
+  "browserQA": "本機課程五圖載入；S05 播放首字高亮；G02 畫面可進入，G05 三個選項逐一觸發。十段音訊完整解碼與技術聽辨。實機手機錄音、重播及完整高亮同步尚未驗證。",
+  "rejectedImageDrafts": [],
+  "targetedRepair": {
+    "sourceReviewRef": "34b1c0277c1dde006383d0366c1f8961dcd107cf",
+    "scope": [
+      "S03",
+      "G05 wrong-two"
+    ],
+    "pitch": [
+      "First shu drops into lower register (~181 to 138 Hz); second starts distinctly higher (~311 Hz) and falls to ~174 Hz. Qualitative technical review identifies shǔ then shù.",
+      "Voiced tiao stays relatively high (~230–258 Hz) and the following gao remains high; technical listening identifies both as first tone."
+    ],
+    "humanRecheck": "pending"
+  }
+}
