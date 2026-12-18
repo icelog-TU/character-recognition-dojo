@@ -2674,7 +2674,7 @@ AI 必須把這份課程序列視為鎖定邊界。
 - 正式邊界 L501、505 字、R062。依賴 L502，暫列夢，共 507 字。
 - 五張 WebP、十個獨立生成 M4A。五句與 G02 前後段含最終逐字時間。
 - 完整用字、coverage、Stage 4 選項與索引檢查通過。
-- 資產大小 1348443 bytes。
+- 資產大小 1348166 bytes。
 
 ```json
 {
@@ -2880,8 +2880,3 @@ AI 必須把這份課程序列視為鎖定邊界。
   }
 }
 ```
-
-## Browser QA
-
-- PASS at `ada58294e28e3985cc70b8f52763bdff47b5b840`. 11/11 playback controls reached ended without media errors and 5/5 WebPs loaded at 1024×1024.
-- App 內逐字高亮、G02 錄音與主觀聽音未實測。

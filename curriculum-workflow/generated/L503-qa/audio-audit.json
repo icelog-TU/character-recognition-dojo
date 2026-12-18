@@ -581,42 +581,42 @@
     {
       "fileName": "L503-G02-prefix.m4a",
       "expected": "一覺",
-      "transcript": "宜教",
-      "actual": "宜教",
-      "durationMs": 1015,
+      "transcript": "移轎",
+      "actual": "移轎",
+      "durationMs": 983,
       "decode": "PASS",
       "words": [
         {
-          "word": "宜",
+          "word": "移",
           "start": 0,
-          "end": 0.5199999809265137
+          "end": 0.41999998688697815
         },
         {
-          "word": "教",
-          "start": 0.5199999809265137,
-          "end": 0.7400000095367432
+          "word": "轎",
+          "start": 0.41999998688697815,
+          "end": 0.7200000286102295
         }
       ],
       "charTimings": [
         {
           "charIndex": 0,
           "startMs": 0,
-          "endMs": 520
+          "endMs": 420
         },
         {
           "charIndex": 1,
-          "startMs": 520,
-          "endMs": 740
+          "startMs": 420,
+          "endMs": 720
         }
       ],
       "phoneticCheck": {
         "status": "PASS",
         "expected": "ㄧˊ ㄐㄧㄠˋ",
-        "evidence": "Two unprompted ASR results of the final M4A agree with the expected syllables. 宜教 is an exact phonetic match; 一叫 matches with 一 tone sandhi.",
+        "evidence": "Two unprompted ASR results of the final M4A agree with the expected syllables. 移轎 is an exact phonetic match; 一叫 matches with 一 tone sandhi.",
         "transcripts": [
           {
             "model": "whisper-1",
-            "text": "宜教"
+            "text": "移轎"
           },
           {
             "model": "gpt-4o-transcribe",
