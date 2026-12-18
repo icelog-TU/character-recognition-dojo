@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L517 | 除 | claimed | Production C / parallel-c | codex/l517-complete-package | L516 | 票 | curriculum-workflow/lesson-requests/L517.json; curriculum-workflow/generated/L517-generation-packet.md; curriculum-workflow/drafts/L517-draft.json | public/assets/lessons/L517/ | Teacher-approved handoff; source dc28cd96 through L515 and R064. |
 
 ## Status Values
 
