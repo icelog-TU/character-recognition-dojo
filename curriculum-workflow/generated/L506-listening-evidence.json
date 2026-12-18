@@ -58,12 +58,12 @@
   },
   {
     "file": "L506-S03.m4a",
-    "sha256": "55a0e44ac91039e27342055f150eb6e2abe1c27ada3a8bce4a412d156575631b",
-    "model": "gpt-4o-transcribe",
-    "method": "ASR and acoustic pitch check",
-    "prompt": "這是臺灣華語識字教學錄音。繁體中文逐字聽寫，不補字。",
-    "result": "清掃教室時，別拿掃把打鬧。",
-    "additionalEvidence": "Whole raw take AI listening found first sao third tone and second sao fourth tone; final aligned M4A acoustic measurements show low first sao and a fall to low pitch on the second sao."
+    "sha256": "9fc56aaa79a668c9c3850d65e2a89cbd86cf5271b0995a159eb8842b5517a6ca",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Transcribe the full line and separately report the heard pinyin and tone of the two sao syllables, especially the one after 拿. Describe the actual pitch direction of the second sao. Is the ending clear? Do not substitute a dictionary reading.",
+    "result": "{\"transcription\":\"清扫教室时，别拿扫把打闹。\"}",
+    "additionalEvidence": "Final M4A, Praat: second sao within its word span falls from 308 Hz at 2.641 s to 158 Hz at 2.821 s. First sao settles near 143–146 Hz around 0.51–0.57 s. Independent whole-take ASR and alignment both transcribed the approved sentence."
   },
   {
     "file": "L506-S04.m4a",

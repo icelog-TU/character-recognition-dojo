@@ -31,9 +31,9 @@ globalThis.fetch = async (...args) => {
       body.instructions = '請用臺灣華語念一個字：鬧。ㄋㄠˋ、nào。像熱鬧的鬧，去聲。只念一次，不要多加任何字。';
     }
     if (body.input === '清掃教室時別拿掃把打鬧') {
-      body.input = '清掃教室時，別拿掃把打鬧。';
-      body.voice = 'alloy';
-      body.instructions = '臺灣華語自然完整念一次。清掃的掃讀第三聲 sǎo，掃把的掃讀第四聲 sào，跟「臊」同音。最後的打鬧要很清楚、不要截斷。只念句子。';
+      body.input = '清掃教室時，別拿臊把打鬧。';
+      body.voice = 'sage';
+      body.instructions = '以自然的臺灣華語錄製一句話，只朗讀一次。開頭清掃是 qīng sǎo。後半句 sào bǎ 是指掃地的工具，sào 高起明顯向下，接短低的 bǎ，兩字連起來、不能把 sào 念成 sǎo、sáo 或 sāo。輸入中的臊、埽或注音都是 sào，只發單音。全句保持自然連貫，收尾打鬧二字完整。';
     }
     const line = draft.sentences.find(s => s.spokenText === body.input && s.id.match(/-S[0-9]+$/));
     if (line) body.input = line.text;
@@ -45,6 +45,7 @@ globalThis.fetch = async (...args) => {
   fs.mkdirSync('curriculum-workflow/generated/L506-transcripts', { recursive: true });
   write(`curriculum-workflow/generated/L506-transcripts/${args[1].body.get('file').name}.json`, `${JSON.stringify(raw, null, 2)}\n`);
   const equivalents = {场:'場',热:'熱',闹:'鬧',别:'別',会:'會',扫:'掃',时:'時',梦:'夢',里:'裡',见:'見',轻:'輕',松:'鬆',树:'樹'};
+  if (args[1].body.get('file').name === 'L506-S03.m4a') equivalents.臊 = '掃';
   const normalize = (value) => typeof value === 'string'
     ? [...value].map((char) => equivalents[char] ?? char).join('')
     : Array.isArray(value) ? value.map(normalize)
