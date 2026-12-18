@@ -1,0 +1,199 @@
+{
+  "unit": "L508",
+  "status": "dependency-blocked-asset-complete",
+  "productionBase": {
+    "ref": "5a43ff2a39e3ec341216b0279e1b4491250f9881",
+    "latestLesson": "L505",
+    "latestReview": "R062",
+    "learnedCharCount": 509
+  },
+  "allowedCount": 512,
+  "coverage": {
+    "樓": 4,
+    "鐘": 2,
+    "鬧": 2,
+    "吵": 2,
+    "清": 1,
+    "醒": 1
+  },
+  "images": [
+    {
+      "id": "L508-S01",
+      "path": "public/assets/lessons/L508/images/L508-S01.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 214822,
+      "sha256": "97706a1b96279bcc5cc82e00f75e32939e54f963c099de2032a5888995c02792",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "固定爸爸和主角走在橋上，朝鐘樓指去，鐘面只用指針和刻度。"
+    },
+    {
+      "id": "L508-S02",
+      "path": "public/assets/lessons/L508/images/L508-S02.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 197526,
+      "sha256": "eb8e2892572ccee8b42c6c1adcdb6b3d24edc1fb7741e09df4ca731bf2298285",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "上下兩戶清楚分開，樓上兩個孩子打鬧，樓下主角被吵醒。"
+    },
+    {
+      "id": "L508-S03",
+      "path": "public/assets/lessons/L508/images/L508-S03.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 172732,
+      "sha256": "0aba18c6fb45469d03dd6558230599c3fa3f40c24d07252a85646a7fd33e66b6",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "固定媽媽拿著取出的電池，鬧鐘電池槽與卸下的背蓋都看得見。"
+    },
+    {
+      "id": "L508-S04",
+      "path": "public/assets/lessons/L508/images/L508-S04.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 157728,
+      "sha256": "0c800d73d99354fda8cc4176c43d1f022646ec73d9bcd03a4cb95d75e85ce63c",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "主角在交談的乘客之間側耳聽公車喇叭。"
+    },
+    {
+      "id": "L508-S05",
+      "path": "public/assets/lessons/L508/images/L508-S05.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 240306,
+      "sha256": "ff0522133a1b529c572f44aca6cfbbb1a143a786abd13580751dded117841f00",
+      "styleLock": "PASS",
+      "cast": "不適用（無固定角色）",
+      "observation": "同一家店的一樓是書架，二樓以鉛筆、橡皮擦與筆盒區分。"
+    }
+  ],
+  "audio": {
+    "model": "gpt-audio-1.5",
+    "method": "Final AAC M4A FFmpeg decode, FFprobe format and independent auditory review",
+    "results": [
+      {
+        "src": "/assets/lessons/L508/audio/char-u6a13.m4a",
+        "expected": "樓",
+        "bytes": 36943,
+        "durationMs": 3000,
+        "transcriptTraditional": "樓",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker pronounced '樓' with a clear rising second-tone contour and no extra syllables.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L508/audio/L508-S01.m4a",
+        "expected": "走過這座橋就能看見鐘樓",
+        "bytes": 49884,
+        "durationMs": 4047,
+        "transcriptTraditional": "走過這座橋就能看見鐘樓",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker produced all words as expected with clear articulation. Tones were consistent with Taiwan Mandarin standards, and the sentence ended naturally.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L508/audio/L508-S02.m4a",
+        "expected": "樓上的人在打鬧把我吵醒了",
+        "bytes": 48081,
+        "durationMs": 3925,
+        "transcriptTraditional": "樓上的人在打鬧把我吵醒了",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The recording matches the expected sentence exactly. Pronunciation is consistent with Taiwan Mandarin, tones and endings are correct.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L508/audio/L508-S03.m4a",
+        "expected": "鬧鐘沒電我睡過頭了",
+        "bytes": 52908,
+        "durationMs": 4322,
+        "transcriptTraditional": "鬧鐘沒電我睡過頭了",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker delivered the expected sentence clearly with standard Taiwan Mandarin pronunciation and correct tones.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L508/audio/L508-S04.m4a",
+        "expected": "車上太吵我沒聽清站名",
+        "bytes": 39307,
+        "durationMs": 3378,
+        "transcriptTraditional": "車上太吵我沒聽清站名",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The recording matches the expected sentence exactly. The final two syllables '站名' were clear and pronounced with correct tones. No extra words or unnatural pauses detected.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L508/audio/L508-S05.m4a",
+        "expected": "一樓賣書二樓賣文具",
+        "bytes": 53314,
+        "durationMs": 4364,
+        "transcriptTraditional": "一樓賣書 二樓賣文具",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker articulated each syllable clearly in Taiwan Mandarin. Tones were accurate: '一(yi1)' with a high level tone, '樓(lou2)' with a rising tone, '賣(mai4)' with a falling tone, and so forth. Natural ending, no extra or missing syllables.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L508/audio/L508-G02-prefix.m4a",
+        "expected": "一樓賣書二",
+        "bytes": 28421,
+        "durationMs": 2409,
+        "transcriptTraditional": "一樓賣書二",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "Clear pronunciation of five syllables with correct tone sandhi for '一' and a falling tone on '二'. No extra or missing syllables.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L508/audio/L508-G02-suffix.m4a",
+        "expected": "賣文具",
+        "bytes": 16095,
+        "durationMs": 1811,
+        "transcriptTraditional": "賣文具",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "All syllables were clearly articulated with correct tones in Taiwan Mandarin. The ending was complete with no extra or missing sounds.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L508/audio/L508-G05-wrong-one.m4a",
+        "expected": "車上太吵我沒聽清人名",
+        "bytes": 54621,
+        "durationMs": 4465,
+        "transcriptTraditional": "車上太吵我沒聽清人名",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker produced the sentence clearly with accurate tones and no unnatural pauses.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L508/audio/L508-G05-wrong-two.m4a",
+        "expected": "車上太吵我沒聽清地名",
+        "bytes": 43990,
+        "durationMs": 3843,
+        "transcriptTraditional": "車上太吵我沒聽清地名",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker pronounced each syllable clearly with accurate tones. The final two syllables '地名' were clear without extra sounds. No added words or unusual pauses.",
+        "defects": []
+      }
+    ]
+  },
+  "totalAssetBytes": 1406678,
+  "browserQA": "本機已確認 S04 播放首字高亮、G02 畫面、G05 三個播放按鈕可觸發。十段成品已完整解碼及技術聽辨。手機實機錄音、重播及全句高亮同步尚未驗證。",
+  "rejectedImageDrafts": [
+    "S01 初稿多一位家長",
+    "S04 初稿帶問號",
+    "S05 初稿樓層商品區別不足"
+  ]
+}
