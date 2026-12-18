@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L520 | 戲 | claimed | Production F | codex/l520-complete-package | L516, L517, L518, L519 | 票、除、旅、遊 | curriculum-workflow/lesson-requests/L520.json; curriculum-workflow/generated/L520-generation-packet.md; curriculum-workflow/drafts/L520-draft.json | public/assets/lessons/L520/ | Teacher approved five sentences and visuals. |
+| L520 | 戲 | ready-blocked-by-dependency | Production F | codex/l520-complete-package | L516, L517, L518, L519 | 票、除、旅、遊 | curriculum-workflow/lesson-requests/L520.json; curriculum-workflow/generated/L520-generation-packet.md; curriculum-workflow/drafts/L520-draft.json | public/assets/lessons/L520/ | Asset-complete. Five images and ten audio files, sentence and G02 alignments, lesson-local QA. Release awaits L516–L519. |
 
 ## Status Values
 
