@@ -1,0 +1,211 @@
+{
+  "unit": "L513",
+  "status": "dependency-blocked-asset-complete",
+  "productionBase": {
+    "ref": "374ab04ed97fb19c0e61a747dbd725b72db1dee5",
+    "latestLesson": "L510",
+    "latestReview": "R064",
+    "learnedCharCount": 514
+  },
+  "allowedCount": 517,
+  "coverage": {
+    "趕": 3,
+    "鈴": 2,
+    "按": 2,
+    "響": 2,
+    "梯": 1,
+    "樓": 1
+  },
+  "images": [
+    {
+      "id": "L513-S01",
+      "path": "public/assets/lessons/L513/images/L513-S01.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 172804,
+      "sha256": "79cabdf47f02afc148bd92fc234deb1dedd1af5dfa374a617425f3f046d90cd6",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "固定媽媽提醒，主角手指碰到車內紅色下車鈴，窗外有站牌輪廓。"
+    },
+    {
+      "id": "L513-S02",
+      "path": "public/assets/lessons/L513/images/L513-S02.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 195682,
+      "sha256": "86c5bc04f706c4e18b37144a7cec5eb2cad508ab24b3dca42372b4df61957611",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "主角按門旁按鈕，神情疑惑，按鈕沒有響鈴提示。"
+    },
+    {
+      "id": "L513-S03",
+      "path": "public/assets/lessons/L513/images/L513-S03.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 178898,
+      "sha256": "0a0fa51eedc0236bd0b307f5431507d3af096673fc7ceebd4f88d7b9cab4263c",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "固定爸爸由上方書房跑下樓，一樓桌上的家用座機正在響。"
+    },
+    {
+      "id": "L513-S04",
+      "path": "public/assets/lessons/L513/images/L513-S04.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 118238,
+      "sha256": "354334bfb264102fc0ba01ba072115113c811a848f97a0c4fb5ef8fa259681f0",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "主角停在關起的電梯門前，雙手沒有擋門。"
+    },
+    {
+      "id": "L513-S05",
+      "path": "public/assets/lessons/L513/images/L513-S05.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 239044,
+      "sha256": "ed144c661baf55091a34347c291992fcc6b7fef24a7bd2287ba2be335b0137bc",
+      "styleLock": "PASS",
+      "cast": "不適用（無固定人類角色）",
+      "observation": "小狗跑入菜園，幾隻鳥向外飛離。"
+    }
+  ],
+  "audio": {
+    "model": "gpt-audio-1.5",
+    "method": "Final AAC M4A FFmpeg decode, FFprobe format and independent auditory review",
+    "results": [
+      {
+        "src": "/assets/lessons/L513/audio/char-u8d95.m4a",
+        "expected": "趕",
+        "bytes": 16810,
+        "durationMs": 1104,
+        "transcriptTraditional": "趕",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker pronounced 趕 with a proper low dipping third tone. The vowel and consonant sounds were clear and accurate.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L513/audio/L513-S01.m4a",
+        "expected": "快到站了趕快按鈴",
+        "bytes": 34792,
+        "durationMs": 2947,
+        "transcriptTraditional": "快到站了趕快按鈴",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The recording matches the expected sentence precisely with natural tone sandhi on 趕快 and clear syllable endings.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L513/audio/L513-S02.m4a",
+        "expected": "我按了三次電鈴都沒響",
+        "bytes": 50689,
+        "durationMs": 4002,
+        "transcriptTraditional": "我按了三次電鈴都沒響",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The first five syllables 'wǒ àn le sān cì' had consistent cadence with no extra or missing sounds.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L513/audio/L513-S03.m4a",
+        "expected": "電話一響爸爸就跑下樓",
+        "bytes": 53306,
+        "durationMs": 4372,
+        "transcriptTraditional": "電話一響爸爸就跑下樓",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The fourth syllable '響' was pronounced with a low dipping tone (third tone) consistent with 'xiang3'. The overall pronunciation matched the expected tones and syllables.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L513/audio/L513-S04.m4a",
+        "expected": "我趕到時電梯門剛好關上",
+        "bytes": 54157,
+        "durationMs": 4354,
+        "transcriptTraditional": "我趕到時 電梯門剛好關上",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The sentence was clear with correct tones, including the third tone for 趕 sounded natural.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L513/audio/L513-S05.m4a",
+        "expected": "小狗把菜園裡的鳥趕走了",
+        "bytes": 56578,
+        "durationMs": 4653,
+        "transcriptTraditional": "小狗把菜園裡的鳥趕走了",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The recording matches the expected sentence, with accurate pronunciation and natural tones.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L513/audio/L513-G02-prefix.m4a",
+        "expected": "小狗把菜園裡的鳥",
+        "bytes": 45394,
+        "durationMs": 3988,
+        "transcriptTraditional": "小狗把菜園裡的鳥",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker pronounced each syllable clearly with accurate tones and natural phrasing.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L513/audio/L513-G02-suffix.m4a",
+        "expected": "走了",
+        "bytes": 10972,
+        "durationMs": 1082,
+        "transcriptTraditional": "走了",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker pronounced both syllables clearly with correct tones and proper Mandarin pronunciation.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L513/audio/L513-G05-wrong-one.m4a",
+        "expected": "電話一響媽媽就跑下樓",
+        "bytes": 41811,
+        "durationMs": 3802,
+        "transcriptTraditional": "電話一響媽媽就跑下樓",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The fourth syllable '響' was pronounced with a low dipping tone (third tone xiang3), which is correct.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L513/audio/L513-G05-wrong-two.m4a",
+        "expected": "電話一響爸爸就跑上樓",
+        "bytes": 41132,
+        "durationMs": 3386,
+        "transcriptTraditional": "電話一響爸爸就跑上樓",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The fourth syllable 響 was pronounced with a low dipping tone xiang3 as expected, matching the low dipping tone direction.",
+        "defects": []
+      }
+    ]
+  },
+  "totalAssetBytes": 1310307,
+  "browserQA": "本機課程確認 S05 播放首字高亮、G02 畫面與 G05 三個選項均可觸發。十段音訊經完整解碼與技術聽辨。手機實機錄音、重播與全句高亮同步尚未驗證。",
+  "rejectedImageDrafts": [
+    "S03 與 S05 初稿多出家人，改採聚焦主要動作的版本。"
+  ],
+  "targetedRepair": {
+    "sourceReviewRef": "eeec160adcacb462570de8f4aff666e0af776b61",
+    "rerecorded": [
+      "L513-S02",
+      "L513-S03",
+      "L513-G05-wrong-one"
+    ],
+    "retainedAfterToneCheck": [
+      "L513-G05-wrong-two"
+    ],
+    "g05MeanVolumeSpreadDb": 0.8,
+    "verification": "final M4A auditory review, exact text alignment and short-window pitch inspection",
+    "manualRecheck": "pending"
+  }
+}

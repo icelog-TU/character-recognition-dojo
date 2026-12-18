@@ -1,0 +1,788 @@
+{
+  "decoder": "FFmpeg",
+  "alignment": "Repository word-to-character alignment algorithm using whisper-1",
+  "manualListeningClaimed": false,
+  "rows": [
+    {
+      "fileName": "L514-S01.m4a",
+      "expected": "我們趕著搭最後一班船",
+      "transcript": "我们赶着搭最后一班船!",
+      "actual": "我們趕著搭最後一班船",
+      "durationMs": 4173,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "我们",
+          "start": 0,
+          "end": 0.4399999976158142
+        },
+        {
+          "word": "赶",
+          "start": 0.4399999976158142,
+          "end": 0.9399999976158142
+        },
+        {
+          "word": "着",
+          "start": 0.9399999976158142,
+          "end": 1.2200000286102295
+        },
+        {
+          "word": "搭",
+          "start": 1.2200000286102295,
+          "end": 1.5399999618530273
+        },
+        {
+          "word": "最",
+          "start": 1.5399999618530273,
+          "end": 1.9600000381469727
+        },
+        {
+          "word": "后",
+          "start": 1.9600000381469727,
+          "end": 2.140000104904175
+        },
+        {
+          "word": "一",
+          "start": 2.140000104904175,
+          "end": 2.3399999141693115
+        },
+        {
+          "word": "班",
+          "start": 2.3399999141693115,
+          "end": 2.5199999809265137
+        },
+        {
+          "word": "船",
+          "start": 2.5199999809265137,
+          "end": 2.819999933242798
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 220
+        },
+        {
+          "charIndex": 1,
+          "startMs": 220,
+          "endMs": 440
+        },
+        {
+          "charIndex": 2,
+          "startMs": 440,
+          "endMs": 940
+        },
+        {
+          "charIndex": 3,
+          "startMs": 940,
+          "endMs": 1220
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1220,
+          "endMs": 1540
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1540,
+          "endMs": 1960
+        },
+        {
+          "charIndex": 6,
+          "startMs": 1960,
+          "endMs": 2140
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2140,
+          "endMs": 2340
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2340,
+          "endMs": 2520
+        },
+        {
+          "charIndex": 9,
+          "startMs": 2520,
+          "endMs": 2820
+        }
+      ]
+    },
+    {
+      "fileName": "L514-S02.m4a",
+      "expected": "上課鈴響了趕快回教室",
+      "transcript": "上課鈴響了,趕快回教室。",
+      "actual": "上課鈴響了趕快回教室",
+      "durationMs": 4412,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "上",
+          "start": 0,
+          "end": 0.5600000023841858
+        },
+        {
+          "word": "課",
+          "start": 0.5600000023841858,
+          "end": 0.8799999952316284
+        },
+        {
+          "word": "鈴",
+          "start": 0.8799999952316284,
+          "end": 1.3600000143051147
+        },
+        {
+          "word": "響",
+          "start": 1.3600000143051147,
+          "end": 1.559999942779541
+        },
+        {
+          "word": "了",
+          "start": 1.559999942779541,
+          "end": 1.9600000381469727
+        },
+        {
+          "word": "趕",
+          "start": 2.4000000953674316,
+          "end": 2.5799999237060547
+        },
+        {
+          "word": "快",
+          "start": 2.5799999237060547,
+          "end": 2.880000114440918
+        },
+        {
+          "word": "回",
+          "start": 2.880000114440918,
+          "end": 3.259999990463257
+        },
+        {
+          "word": "教",
+          "start": 3.259999990463257,
+          "end": 3.5199999809265137
+        },
+        {
+          "word": "室。",
+          "start": 3.5199999809265137,
+          "end": 3.680000066757202
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 560
+        },
+        {
+          "charIndex": 1,
+          "startMs": 560,
+          "endMs": 880
+        },
+        {
+          "charIndex": 2,
+          "startMs": 880,
+          "endMs": 1360
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1360,
+          "endMs": 1560
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1560,
+          "endMs": 1960
+        },
+        {
+          "charIndex": 5,
+          "startMs": 2400,
+          "endMs": 2580
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2580,
+          "endMs": 2880
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2880,
+          "endMs": 3260
+        },
+        {
+          "charIndex": 8,
+          "startMs": 3260,
+          "endMs": 3520
+        },
+        {
+          "charIndex": 9,
+          "startMs": 3520,
+          "endMs": 3680
+        }
+      ]
+    },
+    {
+      "fileName": "L514-S03.m4a",
+      "expected": "搭電梯時別亂按",
+      "transcript": "搭電梯時,別亂按。",
+      "actual": "搭電梯時別亂按",
+      "durationMs": 2876,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "搭",
+          "start": 0,
+          "end": 0.5
+        },
+        {
+          "word": "電",
+          "start": 0.5,
+          "end": 0.8199999928474426
+        },
+        {
+          "word": "梯",
+          "start": 0.8199999928474426,
+          "end": 0.9800000190734863
+        },
+        {
+          "word": "時",
+          "start": 0.9800000190734863,
+          "end": 1.4600000381469727
+        },
+        {
+          "word": "別",
+          "start": 1.8799999952316284,
+          "end": 2.0999999046325684
+        },
+        {
+          "word": "亂",
+          "start": 2.0999999046325684,
+          "end": 2.4000000953674316
+        },
+        {
+          "word": "按。",
+          "start": 2.4000000953674316,
+          "end": 2.5999999046325684
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 500
+        },
+        {
+          "charIndex": 1,
+          "startMs": 500,
+          "endMs": 820
+        },
+        {
+          "charIndex": 2,
+          "startMs": 820,
+          "endMs": 980
+        },
+        {
+          "charIndex": 3,
+          "startMs": 980,
+          "endMs": 1460
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1880,
+          "endMs": 2100
+        },
+        {
+          "charIndex": 5,
+          "startMs": 2100,
+          "endMs": 2400
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2400,
+          "endMs": 2600
+        }
+      ]
+    },
+    {
+      "fileName": "L514-S04.m4a",
+      "expected": "門鈴太高了我按不到",
+      "transcript": "門鈴太高了,我按不到。",
+      "actual": "門鈴太高了我按不到",
+      "durationMs": 4308,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "門",
+          "start": 0,
+          "end": 0.4000000059604645
+        },
+        {
+          "word": "鈴",
+          "start": 0.4000000059604645,
+          "end": 0.6200000047683716
+        },
+        {
+          "word": "太",
+          "start": 0.6200000047683716,
+          "end": 1.059999942779541
+        },
+        {
+          "word": "高",
+          "start": 1.059999942779541,
+          "end": 1.3600000143051147
+        },
+        {
+          "word": "了",
+          "start": 1.3600000143051147,
+          "end": 1.7400000095367432
+        },
+        {
+          "word": "我",
+          "start": 1.9600000381469727,
+          "end": 2.200000047683716
+        },
+        {
+          "word": "按",
+          "start": 2.200000047683716,
+          "end": 2.319999933242798
+        },
+        {
+          "word": "不到。",
+          "start": 2.319999933242798,
+          "end": 2.740000009536743
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 400
+        },
+        {
+          "charIndex": 1,
+          "startMs": 400,
+          "endMs": 620
+        },
+        {
+          "charIndex": 2,
+          "startMs": 620,
+          "endMs": 1060
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1060,
+          "endMs": 1360
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1360,
+          "endMs": 1740
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1960,
+          "endMs": 2200
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2200,
+          "endMs": 2320
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2320,
+          "endMs": 2530
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2530,
+          "endMs": 2740
+        }
+      ]
+    },
+    {
+      "fileName": "L514-S05.m4a",
+      "expected": "我和小光用積木搭了一座橋",
+      "transcript": "我和小光用積木搭了一座橋。",
+      "actual": "我和小光用積木搭了一座橋",
+      "durationMs": 4576,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "我",
+          "start": 0,
+          "end": 0.30000001192092896
+        },
+        {
+          "word": "和",
+          "start": 0.30000001192092896,
+          "end": 0.6600000262260437
+        },
+        {
+          "word": "小",
+          "start": 0.6600000262260437,
+          "end": 0.9399999976158142
+        },
+        {
+          "word": "光",
+          "start": 0.9399999976158142,
+          "end": 1.159999966621399
+        },
+        {
+          "word": "用",
+          "start": 1.159999966621399,
+          "end": 1.7799999713897705
+        },
+        {
+          "word": "積",
+          "start": 1.7799999713897705,
+          "end": 2.0799999237060547
+        },
+        {
+          "word": "木",
+          "start": 2.0799999237060547,
+          "end": 2.299999952316284
+        },
+        {
+          "word": "搭",
+          "start": 2.299999952316284,
+          "end": 2.799999952316284
+        },
+        {
+          "word": "了",
+          "start": 2.799999952316284,
+          "end": 3.0799999237060547
+        },
+        {
+          "word": "一",
+          "start": 3.0799999237060547,
+          "end": 3.359999895095825
+        },
+        {
+          "word": "座",
+          "start": 3.359999895095825,
+          "end": 3.559999942779541
+        },
+        {
+          "word": "橋。",
+          "start": 3.559999942779541,
+          "end": 3.8399999141693115
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 300
+        },
+        {
+          "charIndex": 1,
+          "startMs": 300,
+          "endMs": 660
+        },
+        {
+          "charIndex": 2,
+          "startMs": 660,
+          "endMs": 940
+        },
+        {
+          "charIndex": 3,
+          "startMs": 940,
+          "endMs": 1160
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1160,
+          "endMs": 1780
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1780,
+          "endMs": 2080
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2080,
+          "endMs": 2300
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2300,
+          "endMs": 2800
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2800,
+          "endMs": 3080
+        },
+        {
+          "charIndex": 9,
+          "startMs": 3080,
+          "endMs": 3360
+        },
+        {
+          "charIndex": 10,
+          "startMs": 3360,
+          "endMs": 3560
+        },
+        {
+          "charIndex": 11,
+          "startMs": 3560,
+          "endMs": 3840
+        }
+      ],
+      "normalization": "Exact Mandarin homophone 坐 for 座 in this context; approved text and TTS input use 座."
+    },
+    {
+      "fileName": "L514-G02-prefix.m4a",
+      "expected": "我們趕著",
+      "transcript": "我們趕著",
+      "actual": "我們趕著",
+      "durationMs": 1857,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "我們",
+          "start": 0,
+          "end": 0.5799999833106995
+        },
+        {
+          "word": "趕",
+          "start": 0.5799999833106995,
+          "end": 1.2599999904632568
+        },
+        {
+          "word": "著",
+          "start": 1.2599999904632568,
+          "end": 1.340000033378601
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 290
+        },
+        {
+          "charIndex": 1,
+          "startMs": 290,
+          "endMs": 580
+        },
+        {
+          "charIndex": 2,
+          "startMs": 580,
+          "endMs": 1260
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1260,
+          "endMs": 1340
+        }
+      ]
+    },
+    {
+      "fileName": "L514-G02-suffix.m4a",
+      "expected": "最後一班船",
+      "transcript": "最后一班船",
+      "actual": "最後一班船",
+      "durationMs": 3917,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "最",
+          "start": 0,
+          "end": 0.46000000834465027
+        },
+        {
+          "word": "后",
+          "start": 0.46000000834465027,
+          "end": 0.7799999713897705
+        },
+        {
+          "word": "一",
+          "start": 0.7799999713897705,
+          "end": 1.159999966621399
+        },
+        {
+          "word": "班",
+          "start": 1.159999966621399,
+          "end": 1.399999976158142
+        },
+        {
+          "word": "船",
+          "start": 1.399999976158142,
+          "end": 1.7200000286102295
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 460
+        },
+        {
+          "charIndex": 1,
+          "startMs": 460,
+          "endMs": 780
+        },
+        {
+          "charIndex": 2,
+          "startMs": 780,
+          "endMs": 1160
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1160,
+          "endMs": 1400
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1400,
+          "endMs": 1720
+        }
+      ]
+    },
+    {
+      "fileName": "L514-G05-wrong-one.m4a",
+      "expected": "門鈴太高了我看不到",
+      "transcript": "門鈴太高了,我看不到。",
+      "actual": "門鈴太高了我看不到",
+      "durationMs": 3830,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "門",
+          "start": 0,
+          "end": 0.46000000834465027
+        },
+        {
+          "word": "鈴",
+          "start": 0.46000000834465027,
+          "end": 0.6800000071525574
+        },
+        {
+          "word": "太",
+          "start": 0.6800000071525574,
+          "end": 1.2000000476837158
+        },
+        {
+          "word": "高",
+          "start": 1.2000000476837158,
+          "end": 1.5
+        },
+        {
+          "word": "了",
+          "start": 1.5,
+          "end": 1.9800000190734863
+        },
+        {
+          "word": "我",
+          "start": 2.3399999141693115,
+          "end": 2.5199999809265137
+        },
+        {
+          "word": "看",
+          "start": 2.5199999809265137,
+          "end": 2.7799999713897705
+        },
+        {
+          "word": "不到。",
+          "start": 2.7799999713897705,
+          "end": 3.0999999046325684
+        }
+      ]
+    },
+    {
+      "fileName": "L514-G05-wrong-two.m4a",
+      "expected": "門鈴太高了我拿不到",
+      "transcript": "門鈴太高了,我拿不到。",
+      "actual": "門鈴太高了我拿不到",
+      "durationMs": 4764,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "門",
+          "start": 0,
+          "end": 0.46000000834465027
+        },
+        {
+          "word": "鈴",
+          "start": 0.46000000834465027,
+          "end": 0.6399999856948853
+        },
+        {
+          "word": "太",
+          "start": 0.6399999856948853,
+          "end": 1.0800000429153442
+        },
+        {
+          "word": "高",
+          "start": 1.0800000429153442,
+          "end": 1.3799999952316284
+        },
+        {
+          "word": "了",
+          "start": 1.3799999952316284,
+          "end": 1.7400000095367432
+        },
+        {
+          "word": "我",
+          "start": 1.9600000381469727,
+          "end": 2.180000066757202
+        },
+        {
+          "word": "拿",
+          "start": 2.180000066757202,
+          "end": 2.3399999141693115
+        },
+        {
+          "word": "不到。",
+          "start": 2.3399999141693115,
+          "end": 2.740000009536743
+        }
+      ]
+    },
+    {
+      "fileName": "char-u642d.m4a",
+      "expected": "搭",
+      "transcript": "搭",
+      "actual": "搭",
+      "durationMs": 1309,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "搭",
+          "start": 0,
+          "end": 0.47999998927116394
+        }
+      ],
+      "transcriptionEvidence": [
+        {
+          "model": "whisper-1",
+          "text": "搭",
+          "words": [
+            {
+              "word": "搭",
+              "start": 0,
+              "end": 0.47999998927116394
+            }
+          ]
+        },
+        {
+          "model": "gpt-4o-transcribe",
+          "text": "다."
+        },
+        {
+          "model": "contextual",
+          "text": "答"
+        }
+      ],
+      "phoneticCheck": {
+        "status": "PASS",
+        "notes": "Microsoft Hanhan Desktop zh-TW, isolated approved input 搭, normalized to final M4A. Whisper returned exact text; two secondary transcriptions preserve the da syllable but differ on spelling."
+      }
+    }
+  ],
+  "result": "PASS"
+}
