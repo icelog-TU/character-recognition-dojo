@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L508 | 樓 | claimed | Production E | codex/l508-complete-package | L506, L507 | 鬧 鐘 | curriculum-workflow/lesson-requests/L508.json; curriculum-workflow/generated/L508-generation-packet.md; curriculum-workflow/drafts/L508-draft.json | public/assets/lessons/L508/ | Teacher-approved normal five-sentence lesson. |
 
 ## Status Values
 
