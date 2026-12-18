@@ -1,0 +1,505 @@
+{
+  "unit": "L505",
+  "productionBase": {
+    "ref": "ed098f43",
+    "latestLesson": "L503",
+    "learnedCharCount": 507,
+    "latestReview": "R062"
+  },
+  "images": [
+    {
+      "id": "L505-S01",
+      "src": "/assets/lessons/L505/images/L505-S01.webp",
+      "bytes": 237616,
+      "sha256": "d6d0cac029569983091d49cbbb7781829c55fac9d713c216191de70503991d02",
+      "width": 1024,
+      "height": 1024,
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "日光午睡與窗外工程車，女孩抬頭望向車。"
+    },
+    {
+      "id": "L505-S02",
+      "src": "/assets/lessons/L505/images/L505-S02.webp",
+      "bytes": 230118,
+      "sha256": "a41ae0b5c45ea68bf340adfe14465bf0a6acff91ea042bbe854f497b45d8da89",
+      "width": 1024,
+      "height": 1024,
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "小月著月亮髮夾、紫色外套、青綠裙，朝攏耳的主角女孩說話。"
+    },
+    {
+      "id": "L505-S03",
+      "src": "/assets/lessons/L505/images/L505-S03.webp",
+      "bytes": 229868,
+      "sha256": "5d5460a8a61a7b023e302ed6940cffa64373c1010c146d97289b763b6c0ae114",
+      "width": 1024,
+      "height": 1024,
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "非固定角色的男孩拉住媽媽衣角，指向架上的機器人。"
+    },
+    {
+      "id": "L505-S04",
+      "src": "/assets/lessons/L505/images/L505-S04.webp",
+      "bytes": 232708,
+      "sha256": "518c3febd2a670caf16ae790264d2b9e1f87be909ede30de0946b0168af986a4",
+      "width": 1024,
+      "height": 1024,
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "睡衣女孩在清晨畫飛行城堡，紙頁完整，夢境泡泡呈現同一座城堡。"
+    },
+    {
+      "id": "L505-S05",
+      "src": "/assets/lessons/L505/images/L505-S05.webp",
+      "bytes": 243528,
+      "sha256": "abae421640099d4cdc06e5e994f809fbe58d86081d7435917d00ff867d4da18d",
+      "width": 1024,
+      "height": 1024,
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "奇幻背景、女孩一手舉起大卡車，輪胎全離地。"
+    }
+  ],
+  "audio": [
+    {
+      "id": "L505-S01",
+      "src": "/assets/lessons/L505/audio/L505-S01.m4a",
+      "bytes": 52166,
+      "sha256": "73b83649933578153d46f6ad0531060288d59bc3c135dc2e2a576f9626609675",
+      "durationMs": 4133,
+      "chars": 11,
+      "tailMs": 253
+    },
+    {
+      "id": "L505-S02",
+      "src": "/assets/lessons/L505/audio/L505-S02.m4a",
+      "bytes": 47264,
+      "sha256": "246b05db4abc8549461f176d44c9072560f9fc9fb0bc4e89c74a34087eb14d44",
+      "durationMs": 3785,
+      "chars": 12,
+      "tailMs": 256
+    },
+    {
+      "id": "L505-S03",
+      "src": "/assets/lessons/L505/audio/L505-S03.m4a",
+      "bytes": 43216,
+      "sha256": "d07d9c1e06e49be88490a74b35e58ddac090236086a3665e209d5a5bc9a6b5d5",
+      "durationMs": 3506,
+      "chars": 10,
+      "tailMs": 252
+    },
+    {
+      "id": "L505-S04",
+      "src": "/assets/lessons/L505/audio/L505-S04.m4a",
+      "bytes": 42042,
+      "sha256": "94eb0d0cc33b8f7f14fb55a8cd0778f17a0d1106f38a9d8ec677f0f17c9b0343",
+      "durationMs": 3390,
+      "chars": 11,
+      "tailMs": 250
+    },
+    {
+      "id": "L505-S05",
+      "src": "/assets/lessons/L505/audio/L505-S05.m4a",
+      "bytes": 49483,
+      "sha256": "02c11d54403ff76c100ef62960b48718bcc6bed1bfa421bc99c333cca534dd70",
+      "durationMs": 3971,
+      "chars": 11,
+      "tailMs": 243
+    },
+    {
+      "id": "L505-G02-prefix",
+      "src": "/assets/lessons/L505/audio/L505-G02-prefix.m4a",
+      "bytes": 14600,
+      "sha256": "e34858dcd812cf53e812c641cdd2ac78b0a81a60c2e81c558cc2b7cdaf22027d",
+      "durationMs": 1277,
+      "chars": 3,
+      "tailMs": 253
+    },
+    {
+      "id": "L505-G02-suffix",
+      "src": "/assets/lessons/L505/audio/L505-G02-suffix.m4a",
+      "bytes": 39379,
+      "sha256": "34b759b178b7a8ac3b33b804352c620524a26929cd1e51212acbec915e7fb5e0",
+      "durationMs": 3204,
+      "chars": 8,
+      "tailMs": 253
+    },
+    {
+      "id": "L505-G05-O2",
+      "src": "/assets/lessons/L505/audio/L505-G05-wrong-one.m4a",
+      "bytes": 43962,
+      "sha256": "02a1042b2db615515cbc27c67a7ec96ebab81732f3eae85910c231c14cb44e8a",
+      "durationMs": 3599,
+      "chars": 11,
+      "tailMs": 237
+    },
+    {
+      "id": "L505-G05-O3",
+      "src": "/assets/lessons/L505/audio/L505-G05-wrong-two.m4a",
+      "bytes": 53948,
+      "sha256": "268d7956e203598cc0a30e368d4de3537bec3ff3108e57f6fa2029fffdc019cf",
+      "durationMs": 4342,
+      "chars": 11,
+      "tailMs": 236
+    },
+    {
+      "id": "char-u5435",
+      "src": "/assets/lessons/L505/audio/char-u5435.m4a",
+      "bytes": 13472,
+      "sha256": "3caa7c8fb7336370da5042cc7ab4f432ce0fbb6790f652cd703c29789e7d7bb8",
+      "durationMs": 1011
+    }
+  ],
+  "totalBytes": 1573370,
+  "finalFileAudioChecks": [
+    {
+      "id": "L505-S01",
+      "expected": "睡午覺時我被車聲吵醒了",
+      "src": "/assets/lessons/L505/audio/L505-S01.m4a",
+      "sha256": "73b83649933578153d46f6ad0531060288d59bc3c135dc2e2a576f9626609675",
+      "durationMs": 4133,
+      "events": [
+        [
+          "start",
+          1415
+        ],
+        [
+          "end",
+          1676
+        ],
+        [
+          "start",
+          3863
+        ],
+        [
+          "end",
+          4133
+        ]
+      ],
+      "mean": -18.5,
+      "peak": -3.2,
+      "asr": {
+        "gpt-4o-transcribe": "睡午觉时，我被车声吵醒了。",
+        "gpt-4o-mini-transcribe": "睡午觉时,我被车声吵醒了。"
+      },
+      "listening": [
+        "I hear the sentence: \"睡午覺時，我被車聲吵醒了。\" The syllable \"午覺\" sounds like wǔ-jiào, and \"吵醒\" sounds like chǎo-xǐng.",
+        "睡 wㄨˋ 覺 jiㄠˋ 時 shˊ ，我 wǒ 被 bㄟˋ 車 chē 聲 shēng 吵 chǎo 醒 xǐng 了 lㄜ˙ 。"
+      ]
+    },
+    {
+      "id": "L505-S02",
+      "expected": "這裡太吵我聽不清你說什麼",
+      "src": "/assets/lessons/L505/audio/L505-S02.m4a",
+      "sha256": "246b05db4abc8549461f176d44c9072560f9fc9fb0bc4e89c74a34087eb14d44",
+      "durationMs": 3785,
+      "events": [
+        [
+          "start",
+          1421
+        ],
+        [
+          "end",
+          1583
+        ],
+        [
+          "start",
+          3529
+        ],
+        [
+          "end",
+          3785
+        ]
+      ],
+      "mean": -17.7,
+      "peak": -2,
+      "asr": {
+        "gpt-4o-transcribe": "这里太吵，我听不清你说什么。",
+        "gpt-4o-mini-transcribe": "这里太吵,我听不清你说什么。"
+      },
+      "listening": [
+        "Here’s what was said:\n\n\"這裡太吵，我聽不清你說什麼.\"\n\nThis translates to: \"It’s too noisy here, I can’t hear what you’re saying clearly.\"",
+        "1. 這裡太吵，我聽不清你說什麼。  \n2. 注音與聲調：  \n   - 這 (ㄓㄜˋ, fourth tone)  \n   - 裡 (ㄌㄧˇ, third tone)  \n   - 太 (ㄊㄞˋ, fourth tone)  \n   - 吵 (ㄔㄠˇ, third tone)  \n   - 我 (ㄨㄛˇ, third tone)  \n   - 聽 (ㄊㄧㄥ, first tone)  \n   - 不 (ㄅㄨˋ, fourth tone)  \n   - 清 (ㄑㄧㄥ, first tone)  \n   - 你 (ㄋㄧˇ, third tone)  \n   - 說 (ㄕㄨㄛ, first tone)  \n   - 什 (ㄕˊ, second tone)  \n   - 麼 (ㄇㄜ˙, neutral tone)"
+      ]
+    },
+    {
+      "id": "L505-S03",
+      "expected": "小男孩吵著要買機器人",
+      "src": "/assets/lessons/L505/audio/L505-S03.m4a",
+      "sha256": "d07d9c1e06e49be88490a74b35e58ddac090236086a3665e209d5a5bc9a6b5d5",
+      "durationMs": 3506,
+      "events": [
+        [
+          "start",
+          1098
+        ],
+        [
+          "end",
+          1182
+        ],
+        [
+          "start",
+          3254
+        ],
+        [
+          "end",
+          3506
+        ]
+      ],
+      "mean": -19.1,
+      "peak": -2.2,
+      "asr": {
+        "gpt-4o-transcribe": "小男孩吵着要买机器人。",
+        "gpt-4o-mini-transcribe": "小男孩吵着要买机器人。"
+      },
+      "listening": [
+        "Between \"吵\" and \"要,\" the syllable you’re asking about is “着” (zhe), which here is pronounced in a neutral tone. It is softly spoken but still clearly audible. The phrase in context is “吵着要,” meaning causing a fuss insisting on something.",
+        "{\"text\": \"小男孩吵著要買機器人。\", \"bopomofo\": \"ㄒㄧㄠˇ ㄋㄢˊ ㄏㄞˊ ㄔㄠˇ ㄓㄜ˙ ㄧㄠˋ ㄇㄞˇ ㄐㄧ ㄑㄧˋ ㄖㄣˊ\"}"
+      ]
+    },
+    {
+      "id": "L505-S04",
+      "expected": "清早醒來我把夢畫了下來",
+      "src": "/assets/lessons/L505/audio/L505-S04.m4a",
+      "sha256": "94eb0d0cc33b8f7f14fb55a8cd0778f17a0d1106f38a9d8ec677f0f17c9b0343",
+      "durationMs": 3390,
+      "events": [
+        [
+          "start",
+          1241
+        ],
+        [
+          "end",
+          1474
+        ],
+        [
+          "start",
+          3139
+        ],
+        [
+          "end",
+          3390
+        ]
+      ],
+      "mean": -17.9,
+      "peak": -3.5,
+      "asr": {
+        "gpt-4o-transcribe": "清早醒來，我把夢畫了下來。",
+        "gpt-4o-mini-transcribe": "清早醒來,我把夢畫了下來。"
+      }
+    },
+    {
+      "id": "L505-S05",
+      "expected": "夢裡我能輕鬆搬起大卡車",
+      "src": "/assets/lessons/L505/audio/L505-S05.m4a",
+      "sha256": "02c11d54403ff76c100ef62960b48718bcc6bed1bfa421bc99c333cca534dd70",
+      "durationMs": 3971,
+      "events": [
+        [
+          "start",
+          564
+        ],
+        [
+          "end",
+          1089
+        ],
+        [
+          "start",
+          2216
+        ],
+        [
+          "end",
+          2301
+        ],
+        [
+          "start",
+          3728
+        ],
+        [
+          "end",
+          3971
+        ]
+      ],
+      "mean": -18.1,
+      "peak": -3.1,
+      "asr": {
+        "gpt-4o-transcribe": "夢裡，我能輕鬆扳起大卡車。",
+        "gpt-4o-mini-transcribe": "梦里,我能轻松搬起大卡车。"
+      }
+    },
+    {
+      "id": "L505-G02-prefix",
+      "expected": "這裡太",
+      "src": "/assets/lessons/L505/audio/L505-G02-prefix.m4a",
+      "sha256": "e34858dcd812cf53e812c641cdd2ac78b0a81a60c2e81c558cc2b7cdaf22027d",
+      "durationMs": 1277,
+      "events": [
+        [
+          "start",
+          1024
+        ],
+        [
+          "end",
+          1277
+        ]
+      ],
+      "mean": -22.4,
+      "peak": -8.7,
+      "asr": {
+        "gpt-4o-transcribe": "这里太",
+        "gpt-4o-mini-transcribe": "這裡太"
+      },
+      "listening": [
+        "The first syllable \"这\" (zhè) is pronounced in the fourth (falling) tone.",
+        "I’m sorry, but I don’t have an audio clip to transcribe. If you provide the audio, I can then help with a transcription."
+      ]
+    },
+    {
+      "id": "L505-G02-suffix",
+      "expected": "我聽不清你說什麼",
+      "src": "/assets/lessons/L505/audio/L505-G02-suffix.m4a",
+      "sha256": "34b759b178b7a8ac3b33b804352c620524a26929cd1e51212acbec915e7fb5e0",
+      "durationMs": 3204,
+      "events": [
+        [
+          "start",
+          1287
+        ],
+        [
+          "end",
+          1635
+        ],
+        [
+          "start",
+          2951
+        ],
+        [
+          "end",
+          3204
+        ]
+      ],
+      "mean": -18.3,
+      "peak": -2.1,
+      "asr": {
+        "gpt-4o-transcribe": "我听不清你说什么。",
+        "gpt-4o-mini-transcribe": "我听不清你说什么。"
+      }
+    },
+    {
+      "id": "L505-G05-O2",
+      "expected": "夢裡我能輕鬆搬起大木頭",
+      "src": "/assets/lessons/L505/audio/L505-G05-wrong-one.m4a",
+      "sha256": "02a1042b2db615515cbc27c67a7ec96ebab81732f3eae85910c231c14cb44e8a",
+      "durationMs": 3599,
+      "events": [
+        [
+          "start",
+          577
+        ],
+        [
+          "end",
+          978
+        ],
+        [
+          "start",
+          2486
+        ],
+        [
+          "end",
+          2573
+        ],
+        [
+          "start",
+          3362
+        ],
+        [
+          "end",
+          3599
+        ]
+      ],
+      "mean": -18.5,
+      "peak": -2,
+      "asr": {
+        "gpt-4o-transcribe": "梦里我能轻松搬起大木头。",
+        "gpt-4o-mini-transcribe": "夢裡,我能輕鬆搬起大木頭"
+      }
+    },
+    {
+      "id": "L505-G05-O3",
+      "expected": "夢裡我能輕鬆搬起大書桌",
+      "src": "/assets/lessons/L505/audio/L505-G05-wrong-two.m4a",
+      "sha256": "268d7956e203598cc0a30e368d4de3537bec3ff3108e57f6fa2029fffdc019cf",
+      "durationMs": 4342,
+      "events": [
+        [
+          "start",
+          737
+        ],
+        [
+          "end",
+          1041
+        ],
+        [
+          "start",
+          2397
+        ],
+        [
+          "end",
+          2480
+        ],
+        [
+          "start",
+          3023
+        ],
+        [
+          "end",
+          3140
+        ],
+        [
+          "start",
+          4106
+        ],
+        [
+          "end",
+          4342
+        ]
+      ],
+      "mean": -17.9,
+      "peak": -2.6,
+      "asr": {
+        "gpt-4o-transcribe": "梦里，我能轻松搬起大书桌。",
+        "gpt-4o-mini-transcribe": "梦里,我能轻松搬起大书桌。"
+      }
+    },
+    {
+      "id": "char-u5435",
+      "expected": "吵",
+      "src": "/assets/lessons/L505/audio/char-u5435.m4a",
+      "sha256": "3caa7c8fb7336370da5042cc7ab4f432ce0fbb6790f652cd703c29789e7d7bb8",
+      "durationMs": 1011,
+      "events": [
+        [
+          "start",
+          798
+        ],
+        [
+          "end",
+          1022
+        ]
+      ],
+      "mean": -18.1,
+      "peak": -3.1,
+      "asr": {
+        "gpt-4o-transcribe": "吵。",
+        "gpt-4o-mini-transcribe": "吵"
+      },
+      "listening": [
+        "{\"syllable\": \"chǎo\", \"tone\": 3, \"zhuyin\": \"ㄔㄠˇ\"}",
+        "{\"syllable_pinyin\": \"chao3\", \"syllable_zhuyin\": \"ㄔㄠˇ\"}"
+      ]
+    }
+  ]
+}
