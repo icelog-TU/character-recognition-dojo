@@ -429,9 +429,9 @@
     {
       "fileName": "L509-S05.m4a",
       "expected": "你能單腳站一分鐘嗎",
-      "transcript": "你能單腳站一分鐘嗎?",
+      "transcript": "你能单脚站一分钟吗?",
       "actual": "你能單腳站一分鐘嗎",
-      "durationMs": 2835,
+      "durationMs": 2856,
       "decode": "PASS",
       "words": [
         {
@@ -445,33 +445,38 @@
           "end": 0.5199999809265137
         },
         {
-          "word": "單",
+          "word": "单",
           "start": 0.5199999809265137,
-          "end": 0.8600000143051147
+          "end": 0.8399999737739563
         },
         {
-          "word": "腳",
-          "start": 0.8600000143051147,
-          "end": 1.0800000429153442
+          "word": "脚",
+          "start": 0.8399999737739563,
+          "end": 1.100000023841858
         },
         {
           "word": "站",
-          "start": 1.0800000429153442,
-          "end": 1.440000057220459
+          "start": 1.100000023841858,
+          "end": 1.4199999570846558
         },
         {
           "word": "一",
-          "start": 1.440000057220459,
+          "start": 1.4199999570846558,
           "end": 1.7200000286102295
         },
         {
-          "word": "分鐘",
+          "word": "分",
           "start": 1.7200000286102295,
-          "end": 2.059999942779541
+          "end": 1.940000057220459
         },
         {
-          "word": "嗎",
-          "start": 2.059999942779541,
+          "word": "钟",
+          "start": 1.940000057220459,
+          "end": 2.119999885559082
+        },
+        {
+          "word": "吗",
+          "start": 2.119999885559082,
           "end": 2.3399999141693115
         }
       ],
@@ -489,36 +494,36 @@
         {
           "charIndex": 2,
           "startMs": 520,
-          "endMs": 860
+          "endMs": 840
         },
         {
           "charIndex": 3,
-          "startMs": 860,
-          "endMs": 1080
+          "startMs": 840,
+          "endMs": 1100
         },
         {
           "charIndex": 4,
-          "startMs": 1080,
-          "endMs": 1440
+          "startMs": 1100,
+          "endMs": 1420
         },
         {
           "charIndex": 5,
-          "startMs": 1440,
+          "startMs": 1420,
           "endMs": 1720
         },
         {
           "charIndex": 6,
           "startMs": 1720,
-          "endMs": 1890
+          "endMs": 1940
         },
         {
           "charIndex": 7,
-          "startMs": 1890,
-          "endMs": 2060
+          "startMs": 1940,
+          "endMs": 2120
         },
         {
           "charIndex": 8,
-          "startMs": 2060,
+          "startMs": 2120,
           "endMs": 2340
         }
       ]
@@ -535,6 +540,13 @@
           "word": "電",
           "start": 0,
           "end": 0.4000000059604645
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 400
         }
       ],
       "transcriptionEvidence": [
@@ -556,13 +568,6 @@
         {
           "model": "contextual",
           "text": "電。"
-        }
-      ],
-      "charTimings": [
-        {
-          "charIndex": 0,
-          "startMs": 0,
-          "endMs": 400
         }
       ],
       "phoneticCheck": {
@@ -618,6 +623,43 @@
           "end": 2.819999933242798
         }
       ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 540
+        },
+        {
+          "charIndex": 1,
+          "startMs": 540,
+          "endMs": 1000
+        },
+        {
+          "charIndex": 2,
+          "startMs": 1500,
+          "endMs": 1760
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1760,
+          "endMs": 2060
+        },
+        {
+          "charIndex": 4,
+          "startMs": 2060,
+          "endMs": 2340
+        },
+        {
+          "charIndex": 5,
+          "startMs": 2340,
+          "endMs": 2620
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2620,
+          "endMs": 2820
+        }
+      ],
       "transcriptionEvidence": [
         {
           "model": "whisper-1",
@@ -664,43 +706,6 @@
           "model": "gpt-4o-transcribe",
           "text": "壞了，只好爬樓梯。"
         }
-      ],
-      "charTimings": [
-        {
-          "charIndex": 0,
-          "startMs": 0,
-          "endMs": 540
-        },
-        {
-          "charIndex": 1,
-          "startMs": 540,
-          "endMs": 1000
-        },
-        {
-          "charIndex": 2,
-          "startMs": 1500,
-          "endMs": 1760
-        },
-        {
-          "charIndex": 3,
-          "startMs": 1760,
-          "endMs": 2060
-        },
-        {
-          "charIndex": 4,
-          "startMs": 2060,
-          "endMs": 2340
-        },
-        {
-          "charIndex": 5,
-          "startMs": 2340,
-          "endMs": 2620
-        },
-        {
-          "charIndex": 6,
-          "startMs": 2620,
-          "endMs": 2820
-        }
       ]
     },
     {
@@ -708,7 +713,7 @@
       "expected": "你能單腳站三分鐘嗎",
       "transcript": "你能单脚站三分钟吗?",
       "actual": "你能單腳站三分鐘嗎",
-      "durationMs": 3942,
+      "durationMs": 3947,
       "decode": "PASS",
       "words": [
         {
@@ -719,16 +724,16 @@
         {
           "word": "能",
           "start": 0.41999998688697815,
-          "end": 0.699999988079071
+          "end": 0.7200000286102295
         },
         {
           "word": "单",
-          "start": 0.699999988079071,
-          "end": 1.1200000047683716
+          "start": 0.7200000286102295,
+          "end": 1.1399999856948853
         },
         {
           "word": "脚",
-          "start": 1.1200000047683716,
+          "start": 1.1399999856948853,
           "end": 1.399999976158142
         },
         {
@@ -754,7 +759,7 @@
         {
           "word": "吗",
           "start": 2.5399999618530273,
-          "end": 2.759999990463257
+          "end": 2.7799999713897705
         }
       ]
     },
@@ -763,7 +768,7 @@
       "expected": "你能單腳站兩分鐘嗎",
       "transcript": "你能单脚站两分钟吗?",
       "actual": "你能單腳站兩分鐘嗎",
-      "durationMs": 3315,
+      "durationMs": 3320,
       "decode": "PASS",
       "words": [
         {
