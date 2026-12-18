@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L504 | 清 | claimed | Production A / parallel-a | codex/l504-complete-package | L502、L503 | 夢、醒 | curriculum-workflow/lesson-requests/L504.json; curriculum-workflow/generated/L504-generation-packet.md; curriculum-workflow/drafts/L504-draft.json | public/assets/lessons/L504/ | Approved Editor handoff; base 861ada85. |
 
 ## Status Values
 
