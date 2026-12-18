@@ -6,8 +6,8 @@
       "id": "L510-S01",
       "styleLock": "PASS",
       "cast": "PASS, approved historical role exception",
-      "scene": "古代中式客棧；書生攏耳、木階無人",
-      "bytes": 220606
+      "scene": "古代客棧的側面只露出底階，隔牆遮住上段與平台，書生靠牆聽見腳步。",
+      "bytes": 163256
     },
     {
       "id": "L510-S02",
@@ -38,7 +38,7 @@
       "bytes": 228812
     }
   ],
-  "assetBytes": 1383116,
+  "assetBytes": 1326258,
   "imageGeneration": "Built-in imagegen. Side-by-side comparison against all five L058 examples, five refined examples, and family identity anchors.",
   "audio": {
     "metrics": [
@@ -86,16 +86,16 @@
       },
       {
         "file": "L510-G05-wrong-one.m4a",
-        "durationMs": 4104,
+        "durationMs": 4056,
         "loudness": {
-          "max": -7.2,
-          "mean": -22.6
+          "max": -4.6,
+          "mean": -23.5
         },
         "listening": {
-          "file": "L510-G05-wrong-one-v2.m4a",
-          "sha256": "6ad8960a5d94e51dbf9dda36d9f4010676fa3c9ce998ba63416f043dfe73fea5",
+          "file": "L510-G05-wrong-one-finalrepair.m4a",
+          "sha256": "cde712b81ed825b0544be40e177ded49e2d2befbf3dc9ab90c89852f24b22ee4",
           "model": "gpt-audio-1.5",
-          "result": "{\"transcript\": \"下雨會影響今天的球賽嗎？\", \"pinyin\": \"xià yǔ huì yǐng xiǎng jīn tiān de qiú sài ma\", \"omissions_or_repetitions\": \"none\", \"completeness\": \"complete\"}"
+          "result": "{\"transcript\": \"下雨會影響今天的球賽嗎？\", \"pinyin\": \"xià yǔ huì yǐng xiǎng jīn tiān de qiú sài ma\", \"omissions_repetitions\": \"none\", \"beginning_complete\": true, \"ending_complete\": true, \"syllables_analysis\": {\"4th\": {\"syllable\": \"yǐng\", \"initial\": \"y\", \"final\": \"ing\", \"tone_contour\": \"falling-rising (3rd tone)\", \"articulation\": \"clear\"}, \"5th\": {\"syllable\": \"xiǎng\", \"initial\": \"x\", \"final\": \"iang\", \"tone_contour\": \"falling-rising (3rd tone)\", \"articulation\": \"clear\"}}}"
         }
       },
       {
@@ -183,7 +183,7 @@
         }
       }
     ],
-    "g05MeanSpreadDb": 1,
+    "g05MeanSpreadDb": 1.1,
     "method": "AI acoustic analysis and Whisper. G02 fragments and wrong options were generated independently.",
     "pitchNotes": [
       {
@@ -197,6 +197,10 @@
       {
         "file": "L510-S02.m4a",
         "evidence": "The third syllable i falls from about 211 to 145 Hz before the low portion of xiǎng. Broad transcription rendered dictionary yī."
+      },
+      {
+        "file": "L510-G05-wrong-one.m4a",
+        "evidence": "Fresh full take. Whisper recognized all 11 syllables. F0 on the last voiced part of 影 rises from about 180 to 286 Hz; 響 settles near 120–135 Hz. The pitch evidence supports third-tone sandhi on 影."
       }
     ]
   },
@@ -252,7 +256,7 @@
       },
       {
         "src": "audio/L510-G05-wrong-one.m4a",
-        "duration": 4.103991,
+        "duration": 4.056009,
         "ended": true
       },
       {

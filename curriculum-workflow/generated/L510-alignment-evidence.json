@@ -1,7 +1,8 @@
 {
   "source": "Whisper words on final AAC clips. Han-only timing indices.",
   "notes": [
-    "Used decoded audio energy to bound clause pauses and the end of the final syllable."
+    "Used decoded audio energy to bound clause pauses and the end of the final syllable.",
+    "G05 O2 re-recorded and aligned from Whisper words and audio energy; 11 ordered Han intervals."
   ],
   "records": [
     {
@@ -358,65 +359,65 @@
     {
       "id": "L510-G05-O2",
       "src": "/assets/lessons/L510/audio/L510-G05-wrong-one.m4a",
-      "durationMs": 4104,
+      "durationMs": 4056,
+      "spokenText": "下雨會影響今天的球賽嗎",
       "charTimings": [
         {
           "charIndex": 0,
-          "startMs": 0,
-          "endMs": 540
+          "startMs": 190,
+          "endMs": 560
         },
         {
           "charIndex": 1,
-          "startMs": 540,
-          "endMs": 760
+          "startMs": 560,
+          "endMs": 780
         },
         {
           "charIndex": 2,
-          "startMs": 760,
+          "startMs": 780,
           "endMs": 1240
         },
         {
           "charIndex": 3,
           "startMs": 1240,
-          "endMs": 1540
+          "endMs": 1535
         },
         {
           "charIndex": 4,
-          "startMs": 1540,
-          "endMs": 1780
+          "startMs": 1620,
+          "endMs": 1925
         },
         {
           "charIndex": 5,
-          "startMs": 1780,
-          "endMs": 2000
+          "startMs": 2040,
+          "endMs": 2320
         },
         {
           "charIndex": 6,
-          "startMs": 2000,
-          "endMs": 2220
+          "startMs": 2320,
+          "endMs": 2560
         },
         {
           "charIndex": 7,
-          "startMs": 2220,
-          "endMs": 2440
+          "startMs": 2560,
+          "endMs": 2700
         },
         {
           "charIndex": 8,
-          "startMs": 2440,
-          "endMs": 2740
+          "startMs": 2700,
+          "endMs": 3100
         },
         {
           "charIndex": 9,
-          "startMs": 2740,
-          "endMs": 2920
+          "startMs": 3100,
+          "endMs": 3280
         },
         {
           "charIndex": 10,
-          "startMs": 2920,
-          "endMs": 3212
+          "startMs": 3280,
+          "endMs": 3540
         }
-      ],
-      "spokenText": "下雨會影響今天的球賽嗎"
+      ]
     },
     {
       "id": "L510-G05-O3",
