@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L518 | 旅 | claimed | Production D | codex/l518-complete-package | L516, L517 | 票、除 | curriculum-workflow/lesson-requests/L518.json; curriculum-workflow/generated/L518-generation-packet.md; curriculum-workflow/drafts/L518-draft.json | public/assets/lessons/L518/ | Teacher-approved handoff; source main dc28cd96. |
+| L518 | 旅 | dependency-blocked-asset-complete | Production D | codex/l518-complete-package | L516, L517 | 票、除 | curriculum-workflow/lesson-requests/L518.json; curriculum-workflow/generated/L518-generation-packet.md; curriculum-workflow/drafts/L518-draft.json | public/assets/lessons/L518/ | Teacher-approved handoff; source main dc28cd96; asset package complete; awaits L516 and L517 integration. |
 
 ## Status Values
 

@@ -1,0 +1,114 @@
+{
+  "method": "AI auditory assessment of final output",
+  "results": [
+    {
+      "id": "char-u65c5",
+      "sha256": "2707b15f18c82f49d5405ba71ad5b84372457b23ac89ca8560b085aac9751a65",
+      "review": "{\"syllable\": \"lǚ\", \"tone\": 3}"
+    },
+    {
+      "id": "L518-S01",
+      "sha256": "41d727fe6241bc0cea6abc15f75c0f17882c1edf3767d811bd7937d6f6fabffe",
+      "review": "{\"lu_xing\":\"lü(3rd tone) xíng(2nd tone)\",\"dai_ending_present\":true}",
+      "measuredF0": {
+        "行": [
+          [
+            3057,
+            143
+          ],
+          [
+            3177,
+            167
+          ]
+        ]
+      }
+    },
+    {
+      "id": "L518-S02",
+      "sha256": "3128a419cdedb96351132e34940a8778ea6d565fb680cbc7262e750fe8eada97",
+      "review": "{\"words\": [\"除了\", \"门票\", \"还要\", \"带什么\"], \"questionEnding\": true}"
+    },
+    {
+      "id": "L518-S03",
+      "sha256": "a350ec1a122131c8ee457f13c8b648c95b6eccf499e6448cec0d90e69e9ffa1f",
+      "review": "{\"endingPhrase\": \"最后一班飞机\", \"soundOn一\": \"fourth tone\"}",
+      "measuredF0": {
+        "一": [
+          [
+            3337,
+            185
+          ],
+          [
+            3437,
+            158
+          ]
+        ]
+      }
+    },
+    {
+      "id": "L518-S04",
+      "sha256": "6465b124820178d45ed5be107f3da489412156c4be24d7bff4d669c0c4b559a6",
+      "review": "{\"operations\": [\"multiplication\", \"division\"]}"
+    },
+    {
+      "id": "L518-S05",
+      "sha256": "84ccbb00cff494a9d374f631c3e99998a0ad801bb43d9f4d270489d6790261b2",
+      "review": "{\"旅店\": true, \"一_pitch\": \"high_level\"}",
+      "measuredF0": {
+        "一": [
+          [
+            1457,
+            300
+          ],
+          [
+            1617,
+            179
+          ]
+        ]
+      }
+    },
+    {
+      "id": "L518-G02-prefix",
+      "sha256": "f49b7b7151ce4e4cef28fa418856499db8b9fc833f4afeff91587639036fe128",
+      "review": "{\n  \"transcription\": \"我把车票收紧\",\n  \"final_syllable\": \"jin\"\n}",
+      "processing": "Gain-only normalization after review; audio timing and text unchanged."
+    },
+    {
+      "id": "L518-G02-suffix",
+      "sha256": "1781ed214f169cbe9f1c7f81d2636f057cd5d7f38cdb87f4eb772c9d37106430",
+      "review": "{\"syllables\": [\"xíng4\", \"dài4\"]}",
+      "measuredF0": {
+        "行": [
+          [
+            397,
+            185
+          ],
+          [
+            597,
+            235
+          ]
+        ],
+        "袋": [
+          [
+            757,
+            300
+          ],
+          [
+            1037,
+            114
+          ]
+        ]
+      }
+    },
+    {
+      "id": "L518-G05-wrong-one",
+      "sha256": "375d2797ced13717cd1e38d3dd3c27d733d92273a6e778d3e6734780f156df7d",
+      "review": "{\"operations\": [\"addition\", \"division (not yet learned)\"]}"
+    },
+    {
+      "id": "L518-G05-wrong-two",
+      "sha256": "16e659e55da75184b9bca1e295b3371d6d9fd4b43d7fd5c8e8f3cfdc0014d3fc",
+      "review": "{\"operations\":[\"multiplication\", \"subtraction\"]}"
+    }
+  ]
+}
