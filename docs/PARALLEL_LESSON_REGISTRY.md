@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L509 | 梯 | claimed | Production F | codex/l509-complete-package | L506, L507, L508 | 鬧、鐘、樓 | curriculum-workflow/lesson-requests/L509.json; curriculum-workflow/generated/L509-generation-packet.md; curriculum-workflow/drafts/L509-draft.json | public/assets/lessons/L509/ | Teacher approved five sentences and visuals. |
+| L509 | 梯 | ready-blocked-by-dependency | Production F | codex/l509-complete-package | L506, L507, L508 | 鬧、鐘、樓 | curriculum-workflow/lesson-requests/L509.json; curriculum-workflow/generated/L509-generation-packet.md; curriculum-workflow/drafts/L509-draft.json | public/assets/lessons/L509/ | Asset-complete. Five images and ten audio files, sentence and G02 alignments, lesson-local QA. Release awaits L506–L508. |
 
 ## Status Values
 
