@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L505 | 吵 | claimed | Production B | `codex/l505-complete-package` | L502, L503, L504 | 夢、醒、清 | `curriculum-workflow/lesson-requests/L505.json`; `curriculum-workflow/generated/L505-generation-packet.md`; `curriculum-workflow/drafts/L505-draft.json` | `public/assets/lessons/L505/` | Teacher-approved normal lesson. Production base `861ada85`. |
+| L505 | 吵 | ready-blocked-by-dependency | Production B | `codex/l505-complete-package` | L504 | 清 | `curriculum-workflow/lesson-requests/L505.json`; `curriculum-workflow/generated/L505-generation-packet.md`; `curriculum-workflow/drafts/L505-draft.json` | `public/assets/lessons/L505/` | Complete lesson package with QA evidence. Curriculum checked through L503 at `ed098f43`; L504 awaits Release integration. |
 
 ## Status Values
 
