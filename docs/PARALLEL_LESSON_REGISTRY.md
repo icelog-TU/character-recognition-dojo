@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L519 | 遊 | claimed | Production E | codex/l519-complete-package | L516, L517, L518 | 票 除 旅 | curriculum-workflow/lesson-requests/L519.json; curriculum-workflow/generated/L519-generation-packet.md; curriculum-workflow/drafts/L519-draft.json | public/assets/lessons/L519/ | Teacher-approved normal lesson. |
 
 ## Status Values
 
