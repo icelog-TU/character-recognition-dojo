@@ -16,8 +16,8 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| R063 | 複習六十三 | claimed | Production B | `codex/r063-r064-complete-package` | L506, L507, L508, L509, L510 | 鬧、鐘、樓、梯、響 | `curriculum-workflow/review-requests/R063.json`; `curriculum-workflow/generated/R063-generation-packet.md`; `curriculum-workflow/drafts/R063-draft.json` | `public/assets/reviews/R063/` | Teacher-approved post-L510 review pair; base `5a43ff2a`. |
-| R064 | 複習六十四 | claimed | Production B | `codex/r063-r064-complete-package` | L506, L507, L508, L509, L510 | 鬧、鐘、樓、梯、響 | `curriculum-workflow/review-requests/R064.json`; `curriculum-workflow/generated/R064-generation-packet.md`; `curriculum-workflow/drafts/R064-draft.json` | `public/assets/reviews/R064/` | Teacher-approved post-L510 review pair; base `5a43ff2a`. |
+| R063 | 複習六十三 | ready-blocked-by-dependency | Production B | `codex/r063-r064-complete-package` | L506, L507, L508, L509, L510 | 鬧、鐘、樓、梯、響 | `curriculum-workflow/review-requests/R063.json`; `curriculum-workflow/generated/R063-generation-packet.md`; `curriculum-workflow/drafts/R063-draft.json` | `public/assets/reviews/R063/` | Complete post-L510 review pair. Pair covers all 30 target characters; awaits L506-L510 integration. |
+| R064 | 複習六十四 | ready-blocked-by-dependency | Production B | `codex/r063-r064-complete-package` | L506, L507, L508, L509, L510 | 鬧、鐘、樓、梯、響 | `curriculum-workflow/review-requests/R064.json`; `curriculum-workflow/generated/R064-generation-packet.md`; `curriculum-workflow/drafts/R064-draft.json` | `public/assets/reviews/R064/` | Complete post-L510 review pair. Pair covers all 30 target characters; awaits L506-L510 integration. |
 
 ## Status Values
 
