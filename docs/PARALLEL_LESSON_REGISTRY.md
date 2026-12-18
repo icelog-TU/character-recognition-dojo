@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L514 | 搭 | claimed | Production F | codex/l514-complete-package | L511, L512, L513 | 按、鈴、趕 | curriculum-workflow/lesson-requests/L514.json; curriculum-workflow/generated/L514-generation-packet.md; curriculum-workflow/drafts/L514-draft.json | public/assets/lessons/L514/ | Teacher approved five sentences and visuals. |
+| L514 | 搭 | ready-blocked-by-dependency | Production F | codex/l514-complete-package | L511, L512, L513 | 按、鈴、趕 | curriculum-workflow/lesson-requests/L514.json; curriculum-workflow/generated/L514-generation-packet.md; curriculum-workflow/drafts/L514-draft.json | public/assets/lessons/L514/ | Asset-complete. Five images and ten audio files, sentence and G02 alignments, lesson-local QA. Release awaits L511–L513. |
 
 ## Status Values
 
