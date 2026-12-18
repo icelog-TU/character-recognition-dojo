@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L502 | 夢 | claimed | Production E | codex/l502-complete-package | L501 | 鬆 | curriculum-workflow/lesson-requests/L502.json; curriculum-workflow/generated/L502-generation-packet.md; curriculum-workflow/drafts/L502-draft.json | public/assets/lessons/L502/ | Teacher-approved normal five-sentence lesson. |
+| L502 | 夢 | asset-complete-package | Production E | codex/l502-complete-package | — | — | curriculum-workflow/lesson-requests/L502.json; curriculum-workflow/generated/L502-generation-packet.md; curriculum-workflow/drafts/L502-draft.json | public/assets/lessons/L502/ | asset-complete-package. 5 images, 10 audio tracks, sentence and Stage 4 timing complete. L501 integrated before handoff. |
 
 ## Status Values
 
