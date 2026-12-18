@@ -619,8 +619,8 @@ Package status: asset-complete-package
         "快按掉！"
       ],
       "focusChar": "按",
-      "imageNotes": "固定哥哥還賴在床上，床頭鬧鐘仍在響。主角女孩站在房門口摀耳朵，催哥哥按掉。",
-      "imagePrompt": "Square L058 pencil-watercolor picture-book style, fixed characters as specified, no readable text or numerals. 固定哥哥還賴在床上，床頭鬧鐘仍在響。主角女孩站在房門口摀耳朵，催哥哥按掉。",
+      "imageNotes": "固定哥哥還賴在床上，床頭鬧鐘仍在響。主角女孩站在房門口摀耳朵，催哥哥按掉。 鬧鐘的圓形鐘面有清楚可見的長短指針與刻度，無可讀數字。",
+      "imagePrompt": "Square L058 pencil-watercolor picture-book style, fixed characters as specified, no readable text or numerals. 固定哥哥還賴在床上，床頭鬧鐘仍在響。主角女孩站在房門口摀耳朵，催哥哥按掉。 The alarm clock face has two clearly visible hands and simple tick marks with no numerals.",
       "approved": true,
       "imageSrc": "/assets/lessons/L511/images/L511-S02.webp",
       "audio": {
@@ -1245,7 +1245,7 @@ Package status: asset-complete-package
   },
   "productionQA": {
     "curriculum": "515 locked Han; approved text, coverage, line breaks, and canonical Stage 4 checked.",
-    "images": "S01 style-lock PASS, cast PASS: protagonist presses the sole illuminated middle button in a single five-button row, third from the bottom, with no numbers. S02 style-lock PASS, cast PASS: older brother in bed and protagonist covering her ears, alarm still ringing. S03 style-lock PASS, cast PASS: red paint on open palm and one complete handprint. S04 style-lock PASS, cast PASS: visible wood steps and father below. S05 style-lock PASS, cast PASS: fixed Xiaoguang submits homework to teacher. Compared final WebPs against L058 and cast references.",
+    "images": "S01 style-lock PASS, cast PASS: protagonist presses the sole illuminated middle button in a single five-button row, third from the bottom, with no numbers. S02 style-lock PASS, cast PASS: older brother in bed and protagonist covering her ears, alarm still ringing; face repaired with two analog hands and simple tick marks. S03 style-lock PASS, cast PASS: red paint on open palm and one complete handprint. S04 style-lock PASS, cast PASS: visible wood steps and father below. S05 style-lock PASS, cast PASS: fixed Xiaoguang submits homework to teacher. Compared final WebPs against L058 and cast references.",
     "audio": "Standalone an identified in the final audio, with a falling pitch from 196 to 88 Hz. Five exact sentences; independent G02 halves and two complete G05 alternatives. G02 suffix uses a light-tone pronunciation cue in synthesis, and two ASR checks recovered the exact five syllables. G05 mean-volume spread: 1.1 dB.",
     "timing": "Nine tracks AI-aligned. Reviewed the short S03 and S04 spans near pauses against the audio envelope.",
     "browser": "390×844 Chrome media smoke: five WebPs decoded and ten M4As played to completion. Live Stage 4 interaction and physical microphone recording/replay not covered.",
@@ -1257,7 +1257,7 @@ Package status: asset-complete-package
 ## Production QA
 
 - 515 locked Han; approved text, coverage, line breaks, and canonical Stage 4 checked.
-- S01 style-lock PASS, cast PASS: protagonist presses the sole illuminated middle button in a single five-button row, third from the bottom, with no numbers. S02 style-lock PASS, cast PASS: older brother in bed and protagonist covering her ears, alarm still ringing. S03 style-lock PASS, cast PASS: red paint on open palm and one complete handprint. S04 style-lock PASS, cast PASS: visible wood steps and father below. S05 style-lock PASS, cast PASS: fixed Xiaoguang submits homework to teacher. Compared final WebPs against L058 and cast references.
+- S01 style-lock PASS, cast PASS: protagonist presses the sole illuminated middle button in a single five-button row, third from the bottom, with no numbers. S02 style-lock PASS, cast PASS: older brother in bed and protagonist covering her ears, alarm still ringing; face repaired with two analog hands and simple tick marks. S03 style-lock PASS, cast PASS: red paint on open palm and one complete handprint. S04 style-lock PASS, cast PASS: visible wood steps and father below. S05 style-lock PASS, cast PASS: fixed Xiaoguang submits homework to teacher. Compared final WebPs against L058 and cast references.
 - Standalone an identified in the final audio, with a falling pitch from 196 to 88 Hz. Five exact sentences; independent G02 halves and two complete G05 alternatives. G02 suffix uses a light-tone pronunciation cue in synthesis, and two ASR checks recovered the exact five syllables. G05 mean-volume spread: 1.1 dB.
 - Nine tracks AI-aligned. Reviewed the short S03 and S04 spans near pauses against the audio envelope.
 - 390×844 Chrome media smoke: five WebPs decoded and ten M4As played to completion. Live Stage 4 interaction and physical microphone recording/replay not covered.
