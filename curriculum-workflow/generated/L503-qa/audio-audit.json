@@ -1,0 +1,833 @@
+{
+  "decoder": "FFmpeg",
+  "alignment": "Repository word-to-character alignment algorithm using whisper-1",
+  "manualListeningClaimed": false,
+  "rows": [
+    {
+      "fileName": "L503-S01.m4a",
+      "expected": "一覺醒來夢裡的事全忘了",
+      "transcript": "一覺醒來,夢裡的事全忘了。",
+      "actual": "一覺醒來夢裡的事全忘了",
+      "durationMs": 4581,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "一",
+          "start": 0,
+          "end": 0.3199999928474426
+        },
+        {
+          "word": "覺",
+          "start": 0.3199999928474426,
+          "end": 0.6399999856948853
+        },
+        {
+          "word": "醒",
+          "start": 0.6399999856948853,
+          "end": 0.8999999761581421
+        },
+        {
+          "word": "來",
+          "start": 0.8999999761581421,
+          "end": 1.3799999952316284
+        },
+        {
+          "word": "夢",
+          "start": 1.5800000429153442,
+          "end": 1.8200000524520874
+        },
+        {
+          "word": "裡",
+          "start": 1.8200000524520874,
+          "end": 1.9800000190734863
+        },
+        {
+          "word": "的",
+          "start": 1.9800000190734863,
+          "end": 2.200000047683716
+        },
+        {
+          "word": "事",
+          "start": 2.200000047683716,
+          "end": 2.4600000381469727
+        },
+        {
+          "word": "全",
+          "start": 2.4600000381469727,
+          "end": 3.0399999618530273
+        },
+        {
+          "word": "忘",
+          "start": 3.0399999618530273,
+          "end": 3.299999952316284
+        },
+        {
+          "word": "了。",
+          "start": 3.299999952316284,
+          "end": 3.5399999618530273
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 320
+        },
+        {
+          "charIndex": 1,
+          "startMs": 320,
+          "endMs": 640
+        },
+        {
+          "charIndex": 2,
+          "startMs": 640,
+          "endMs": 900
+        },
+        {
+          "charIndex": 3,
+          "startMs": 900,
+          "endMs": 1380
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1580,
+          "endMs": 1820
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1820,
+          "endMs": 1980
+        },
+        {
+          "charIndex": 6,
+          "startMs": 1980,
+          "endMs": 2200
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2200,
+          "endMs": 2460
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2460,
+          "endMs": 3040
+        },
+        {
+          "charIndex": 9,
+          "startMs": 3040,
+          "endMs": 3300
+        },
+        {
+          "charIndex": 10,
+          "startMs": 3300,
+          "endMs": 3540
+        }
+      ]
+    },
+    {
+      "fileName": "L503-S02.m4a",
+      "expected": "火車到站了爸爸輕輕叫醒我",
+      "transcript": "火车到站了,爸爸轻轻叫醒我。",
+      "actual": "火車到站了爸爸輕輕叫醒我",
+      "durationMs": 5172,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "火",
+          "start": 0,
+          "end": 0.3199999928474426
+        },
+        {
+          "word": "车",
+          "start": 0.3199999928474426,
+          "end": 0.6399999856948853
+        },
+        {
+          "word": "到",
+          "start": 0.6399999856948853,
+          "end": 1.1399999856948853
+        },
+        {
+          "word": "站",
+          "start": 1.1399999856948853,
+          "end": 1.2799999713897705
+        },
+        {
+          "word": "了",
+          "start": 1.2799999713897705,
+          "end": 2.0399999618530273
+        },
+        {
+          "word": "爸爸",
+          "start": 2.6600000858306885,
+          "end": 3
+        },
+        {
+          "word": "轻",
+          "start": 3,
+          "end": 3.5799999237060547
+        },
+        {
+          "word": "轻",
+          "start": 3.5799999237060547,
+          "end": 3.8399999141693115
+        },
+        {
+          "word": "叫",
+          "start": 3.8399999141693115,
+          "end": 4.21999979019165
+        },
+        {
+          "word": "醒",
+          "start": 4.21999979019165,
+          "end": 4.320000171661377
+        },
+        {
+          "word": "我。",
+          "start": 4.320000171661377,
+          "end": 4.699999809265137
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 320
+        },
+        {
+          "charIndex": 1,
+          "startMs": 320,
+          "endMs": 640
+        },
+        {
+          "charIndex": 2,
+          "startMs": 640,
+          "endMs": 1140
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1140,
+          "endMs": 1280
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1280,
+          "endMs": 2040
+        },
+        {
+          "charIndex": 5,
+          "startMs": 2660,
+          "endMs": 2830
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2830,
+          "endMs": 3000
+        },
+        {
+          "charIndex": 7,
+          "startMs": 3000,
+          "endMs": 3580
+        },
+        {
+          "charIndex": 8,
+          "startMs": 3580,
+          "endMs": 3840
+        },
+        {
+          "charIndex": 9,
+          "startMs": 3840,
+          "endMs": 4220
+        },
+        {
+          "charIndex": 10,
+          "startMs": 4220,
+          "endMs": 4320
+        },
+        {
+          "charIndex": 11,
+          "startMs": 4320,
+          "endMs": 4700
+        }
+      ]
+    },
+    {
+      "fileName": "L503-S03.m4a",
+      "expected": "我一鬆手氣球就飛走了",
+      "transcript": "我一鬆手,氣球就飛走了。",
+      "actual": "我一鬆手氣球就飛走了",
+      "durationMs": 3303,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "我",
+          "start": 0,
+          "end": 0.2800000011920929
+        },
+        {
+          "word": "一",
+          "start": 0.2800000011920929,
+          "end": 0.6000000238418579
+        },
+        {
+          "word": "鬆",
+          "start": 0.6000000238418579,
+          "end": 0.8799999952316284
+        },
+        {
+          "word": "手",
+          "start": 0.8799999952316284,
+          "end": 1.2400000095367432
+        },
+        {
+          "word": "氣",
+          "start": 1.659999966621399,
+          "end": 1.7400000095367432
+        },
+        {
+          "word": "球",
+          "start": 1.7400000095367432,
+          "end": 1.9199999570846558
+        },
+        {
+          "word": "就",
+          "start": 1.9199999570846558,
+          "end": 2.259999990463257
+        },
+        {
+          "word": "飛",
+          "start": 2.259999990463257,
+          "end": 2.4600000381469727
+        },
+        {
+          "word": "走了。",
+          "start": 2.4600000381469727,
+          "end": 2.819999933242798
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 280
+        },
+        {
+          "charIndex": 1,
+          "startMs": 280,
+          "endMs": 600
+        },
+        {
+          "charIndex": 2,
+          "startMs": 600,
+          "endMs": 880
+        },
+        {
+          "charIndex": 3,
+          "startMs": 880,
+          "endMs": 1240
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1660,
+          "endMs": 1740
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1740,
+          "endMs": 1920
+        },
+        {
+          "charIndex": 6,
+          "startMs": 1920,
+          "endMs": 2260
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2260,
+          "endMs": 2460
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2460,
+          "endMs": 2640
+        },
+        {
+          "charIndex": 9,
+          "startMs": 2640,
+          "endMs": 2820
+        }
+      ]
+    },
+    {
+      "fileName": "L503-S04.m4a",
+      "expected": "我覺得另外一組比較輕鬆",
+      "transcript": "我覺得另外一組比較輕鬆",
+      "actual": "我覺得另外一組比較輕鬆",
+      "durationMs": 3730,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "我覺得",
+          "start": 0,
+          "end": 0.6200000047683716
+        },
+        {
+          "word": "另外",
+          "start": 0.6200000047683716,
+          "end": 1.4600000381469727
+        },
+        {
+          "word": "一",
+          "start": 1.4600000381469727,
+          "end": 1.8200000524520874
+        },
+        {
+          "word": "組",
+          "start": 1.8200000524520874,
+          "end": 2
+        },
+        {
+          "word": "比較",
+          "start": 2,
+          "end": 2.700000047683716
+        },
+        {
+          "word": "輕",
+          "start": 2.700000047683716,
+          "end": 3.119999885559082
+        },
+        {
+          "word": "鬆",
+          "start": 3.119999885559082,
+          "end": 3.299999952316284
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 207
+        },
+        {
+          "charIndex": 1,
+          "startMs": 207,
+          "endMs": 413
+        },
+        {
+          "charIndex": 2,
+          "startMs": 413,
+          "endMs": 620
+        },
+        {
+          "charIndex": 3,
+          "startMs": 620,
+          "endMs": 1040
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1040,
+          "endMs": 1460
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1460,
+          "endMs": 1820
+        },
+        {
+          "charIndex": 6,
+          "startMs": 1820,
+          "endMs": 2000
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2000,
+          "endMs": 2350
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2350,
+          "endMs": 2700
+        },
+        {
+          "charIndex": 9,
+          "startMs": 2700,
+          "endMs": 3120
+        },
+        {
+          "charIndex": 10,
+          "startMs": 3120,
+          "endMs": 3300
+        }
+      ]
+    },
+    {
+      "fileName": "L503-S05.m4a",
+      "expected": "我做了一個美夢不想醒來",
+      "transcript": "我做了一个美梦,不想醒来。",
+      "actual": "我做了一個美夢不想醒來",
+      "durationMs": 5139,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "我",
+          "start": 0,
+          "end": 0.47999998927116394
+        },
+        {
+          "word": "做",
+          "start": 0.47999998927116394,
+          "end": 0.9599999785423279
+        },
+        {
+          "word": "了",
+          "start": 0.9599999785423279,
+          "end": 1.559999942779541
+        },
+        {
+          "word": "一个",
+          "start": 1.559999942779541,
+          "end": 2
+        },
+        {
+          "word": "美",
+          "start": 2,
+          "end": 2.559999942779541
+        },
+        {
+          "word": "梦",
+          "start": 2.559999942779541,
+          "end": 2.759999990463257
+        },
+        {
+          "word": "不",
+          "start": 3.0199999809265137,
+          "end": 3.8399999141693115
+        },
+        {
+          "word": "想",
+          "start": 3.8399999141693115,
+          "end": 4.179999828338623
+        },
+        {
+          "word": "醒",
+          "start": 4.179999828338623,
+          "end": 4.400000095367432
+        },
+        {
+          "word": "来。",
+          "start": 4.400000095367432,
+          "end": 4.739999771118164
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 480
+        },
+        {
+          "charIndex": 1,
+          "startMs": 480,
+          "endMs": 960
+        },
+        {
+          "charIndex": 2,
+          "startMs": 960,
+          "endMs": 1560
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1560,
+          "endMs": 1780
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1780,
+          "endMs": 2000
+        },
+        {
+          "charIndex": 5,
+          "startMs": 2000,
+          "endMs": 2560
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2560,
+          "endMs": 2760
+        },
+        {
+          "charIndex": 7,
+          "startMs": 3020,
+          "endMs": 3840
+        },
+        {
+          "charIndex": 8,
+          "startMs": 3840,
+          "endMs": 4180
+        },
+        {
+          "charIndex": 9,
+          "startMs": 4180,
+          "endMs": 4400
+        },
+        {
+          "charIndex": 10,
+          "startMs": 4400,
+          "endMs": 4740
+        }
+      ]
+    },
+    {
+      "fileName": "L503-G02-prefix.m4a",
+      "expected": "一覺",
+      "transcript": "宜教",
+      "actual": "宜教",
+      "durationMs": 1015,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "宜",
+          "start": 0,
+          "end": 0.5199999809265137
+        },
+        {
+          "word": "教",
+          "start": 0.5199999809265137,
+          "end": 0.7400000095367432
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 520
+        },
+        {
+          "charIndex": 1,
+          "startMs": 520,
+          "endMs": 740
+        }
+      ],
+      "phoneticCheck": {
+        "status": "PASS",
+        "expected": "ㄧˊ ㄐㄧㄠˋ",
+        "evidence": "Two unprompted ASR results of the final M4A agree with the expected syllables. 宜教 is an exact phonetic match; 一叫 matches with 一 tone sandhi.",
+        "transcripts": [
+          {
+            "model": "whisper-1",
+            "text": "宜教"
+          },
+          {
+            "model": "gpt-4o-transcribe",
+            "text": "一叫"
+          }
+        ]
+      }
+    },
+    {
+      "fileName": "L503-G02-suffix.m4a",
+      "expected": "來夢裡的事全忘了",
+      "transcript": "來夢裡的事全忘了",
+      "actual": "來夢裡的事全忘了",
+      "durationMs": 3357,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "來",
+          "start": 0,
+          "end": 0.3799999952316284
+        },
+        {
+          "word": "夢",
+          "start": 0.3799999952316284,
+          "end": 0.6800000071525574
+        },
+        {
+          "word": "裡",
+          "start": 0.6800000071525574,
+          "end": 0.8600000143051147
+        },
+        {
+          "word": "的",
+          "start": 0.8600000143051147,
+          "end": 1.059999942779541
+        },
+        {
+          "word": "事",
+          "start": 1.059999942779541,
+          "end": 1.4600000381469727
+        },
+        {
+          "word": "全",
+          "start": 1.4600000381469727,
+          "end": 2.259999990463257
+        },
+        {
+          "word": "忘",
+          "start": 2.259999990463257,
+          "end": 2.5199999809265137
+        },
+        {
+          "word": "了",
+          "start": 2.5199999809265137,
+          "end": 2.740000009536743
+        }
+      ],
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 380
+        },
+        {
+          "charIndex": 1,
+          "startMs": 380,
+          "endMs": 680
+        },
+        {
+          "charIndex": 2,
+          "startMs": 680,
+          "endMs": 860
+        },
+        {
+          "charIndex": 3,
+          "startMs": 860,
+          "endMs": 1060
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1060,
+          "endMs": 1460
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1460,
+          "endMs": 2260
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2260,
+          "endMs": 2520
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2520,
+          "endMs": 2740
+        }
+      ]
+    },
+    {
+      "fileName": "L503-G05-wrong-one.m4a",
+      "expected": "我覺得另外一組比較用心",
+      "transcript": "我觉得另外一组比较用心",
+      "actual": "我覺得另外一組比較用心",
+      "durationMs": 4390,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "我觉得",
+          "start": 0,
+          "end": 0.6600000262260437
+        },
+        {
+          "word": "另外",
+          "start": 0.6600000262260437,
+          "end": 1.6200000047683716
+        },
+        {
+          "word": "一",
+          "start": 1.6200000047683716,
+          "end": 2.0199999809265137
+        },
+        {
+          "word": "组",
+          "start": 2.0199999809265137,
+          "end": 2.1600000858306885
+        },
+        {
+          "word": "比",
+          "start": 2.1600000858306885,
+          "end": 2.940000057220459
+        },
+        {
+          "word": "较",
+          "start": 2.940000057220459,
+          "end": 3.2200000286102295
+        },
+        {
+          "word": "用",
+          "start": 3.2200000286102295,
+          "end": 3.5799999237060547
+        },
+        {
+          "word": "心",
+          "start": 3.5799999237060547,
+          "end": 3.799999952316284
+        }
+      ]
+    },
+    {
+      "fileName": "L503-G05-wrong-two.m4a",
+      "expected": "我覺得另外一組比較小心",
+      "transcript": "我觉得另外一组比较小心。",
+      "actual": "我覺得另外一組比較小心",
+      "durationMs": 4642,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "我觉得",
+          "start": 0,
+          "end": 0.7599999904632568
+        },
+        {
+          "word": "另外",
+          "start": 0.7599999904632568,
+          "end": 2
+        },
+        {
+          "word": "一",
+          "start": 2,
+          "end": 2.4200000762939453
+        },
+        {
+          "word": "组",
+          "start": 2.4200000762939453,
+          "end": 2.5799999237060547
+        },
+        {
+          "word": "比",
+          "start": 2.5799999237060547,
+          "end": 3.319999933242798
+        },
+        {
+          "word": "较",
+          "start": 3.319999933242798,
+          "end": 3.5399999618530273
+        },
+        {
+          "word": "小心。",
+          "start": 3.5399999618530273,
+          "end": 4.119999885559082
+        }
+      ]
+    },
+    {
+      "fileName": "char-u9192.m4a",
+      "expected": "醒",
+      "transcript": "醒",
+      "actual": "醒",
+      "durationMs": 3096,
+      "decode": "PASS",
+      "words": [
+        {
+          "word": "醒",
+          "start": 0,
+          "end": 0.8199999928474426
+        }
+      ],
+      "phoneticCheck": "The isolated TTS input was 醒, with xǐng and ㄒㄧㄥˇ specified."
+    }
+  ],
+  "result": "PASS"
+}
