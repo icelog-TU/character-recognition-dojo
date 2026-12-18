@@ -4,7 +4,7 @@
 
 Source main 374ab04ed97fb19c0e61a747dbd725b72db1dee5 through L510「響」 and R064. 516 allowed Han, including provisional L511「按」 and new 鈴. Claim commit 998f2a0a.
 
-Audited exact text, display lines, allowed characters, coverage 鈴3、按2、響2、梯2、樓1、鐘1, all Stage 4 indices, option order and G02 split. 1583982 total asset bytes. G05 mean-volume spread 0.8 dB.
+Audited exact text, display lines, allowed characters, coverage 鈴3、按2、響2、梯2、樓1、鐘1, all Stage 4 indices, option order and G02 split. 1578002 total asset bytes. G05 mean-volume spread 0.8 dB.
 
 ## Images
 
@@ -23,6 +23,10 @@ Ten AAC files from gpt-4o-mini-tts. Coral by default, Sage for the regenerated G
 ## Browser QA
 
 Browser QA in local L512 fixture: Five images rendered and all five sentence controls played to ended. G01, G03 and G04 accepted the intended answers. G02 displayed 鈴 and was skipped. All three G05 option playback controls played to ended. G02 hold-to-record, cue and stitched replay were not exercised. Human listening was not performed.
+
+## S04 elevator call-button correction
+
+Call button mounted on the beige wall outside the elevator frame; the girl presses it. Both door leaves are clear. The final exported WebP passed side-by-side L058 style and recurring-cast checks.
 
 ## Final sentence records
 
@@ -265,7 +269,7 @@ Browser QA in local L512 fixture: Five images rendered and all five sentence con
     "spokenText": "我幫老太太按電梯",
     "focusChar": "按",
     "imageNotes": "老太太雙手提著沉重的購物袋，主角女孩主動幫忙按電梯外的叫梯按鈕。",
-    "imagePrompt": "Square Taiwanese preschool reading picture book illustration. Use the first row of the mosaic for L058 style only, watercolor and colored pencil, rich warm paper texture and natural proportions. For protagonist girl and mother use the later cast panels: girl black bob pink clip and pink cardigan, mother short dark bob cream blouse. Phone-readable, fully clothed characters, no readable lettering or numerals. Fixed protagonist girl reaches for the external call button on the wall beside closed elevator doors. An elderly East Asian woman with silver hair holding a heavy full shopping bag in each hand is grateful; two hands each visibly hold a single bag. The call panel is outside the cabin, simple abstract arrow or a lit plain button only, no digits letters. Clearly correct hand anatomy.",
+    "imagePrompt": "Square Taiwanese preschool reading picture book illustration. Use the first row of the mosaic for L058 style only, watercolor and colored pencil, rich warm paper texture and natural proportions. For protagonist girl and mother use the later cast panels: girl black bob pink clip and pink cardigan, mother short dark bob cream blouse. Phone-readable, fully clothed characters, no readable lettering or numerals. Fixed protagonist girl reaches for the external call button on the wall beside closed elevator doors. An elderly East Asian woman with silver hair holding a heavy full shopping bag in each hand is grateful; two hands each visibly hold a single bag. The call panel is outside the cabin, simple abstract arrow or a lit plain button only, no digits letters. Clearly correct hand anatomy. Final wall-mounted button correction: undefined",
     "approved": true,
     "imageSrc": "/assets/lessons/L512/images/L512-S04.webp",
     "audio": {

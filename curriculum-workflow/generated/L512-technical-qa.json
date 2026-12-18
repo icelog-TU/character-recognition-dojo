@@ -152,12 +152,16 @@
     },
     {
       "filename": "L512-S04.webp",
-      "sha256": "25cc5db5a98f0fa5c890889a31d126f26a80f5f906448762380facce841717b4",
+      "sha256": "775d9ea415a416da7abb161905c82bda590542a2c0602f91489385ce6c2dd289",
       "width": 1024,
       "height": 1024,
-      "bytes": 252794,
+      "bytes": 246814,
       "styleLock": "PASS",
-      "cast": "PASS"
+      "cast": "PASS",
+      "repair": {
+        "previousSha256": "25cc5db5a98f0fa5c890889a31d126f26a80f5f906448762380facce841717b4",
+        "description": "Call button mounted on the beige wall outside the elevator frame; the girl presses it. Both door leaves are clear."
+      }
     },
     {
       "filename": "L512-S05.webp",
@@ -170,7 +174,7 @@
     }
   ],
   "optionMeanVolumeSpreadDb": 0.8,
-  "totalBytes": 1583982,
+  "totalBytes": 1578002,
   "sentenceTimingBounds": "PASS",
   "allowedCharacterAndStage4Audit": "PASS",
   "browserQA": {
