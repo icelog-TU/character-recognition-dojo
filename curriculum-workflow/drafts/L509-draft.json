@@ -1080,6 +1080,13 @@
       "L506",
       "L507",
       "L508"
-    ]
+    ],
+    "playbackQA": {
+      "status": "PASS",
+      "previewRef": "53999b900242e17e1264a10b718aef750447003f",
+      "scope": "Fixed GitHub Pages review preview",
+      "result": "All 11 playback controls completed and 5 images loaded at 1024×1024 in the initial preview. The only changed media, G02 prefix, completed playback again at the recorded ref.",
+      "limitations": "Preview playback and file-level charTimings verified. In-app live highlighting, G02 microphone and subjective listening were not exercised."
+    }
   }
 }
