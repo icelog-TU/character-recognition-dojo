@@ -1178,6 +1178,13 @@
       "L523",
       "L524",
       "L525"
-    ]
+    ],
+    "playbackQA": {
+      "status": "PASS",
+      "previewRef": "0ddc5f91b7528fd0dfb8af32373d281d605408a4",
+      "scope": "Fixed pre-merge GitHub Pages review page",
+      "result": "10/10 playback controls completed without media errors and 5/5 images loaded at 1024×1024.",
+      "limitations": "In-app highlighting, live G02 microphone and subjective listening were not exercised."
+    }
   }
 }
