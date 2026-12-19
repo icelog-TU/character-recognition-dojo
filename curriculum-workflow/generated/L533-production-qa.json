@@ -1,0 +1,411 @@
+{
+  "unit": "L533",
+  "productionBase": {
+    "ref": "9aef2c08",
+    "latestLesson": "L530",
+    "latestReview": "R066",
+    "learnedCharCount": 534
+  },
+  "totalMediaBytes": 1578352,
+  "images": [
+    {
+      "src": "/assets/lessons/L533/images/L533-S01.webp",
+      "bytes": 255864,
+      "sha256": "a737bcdf27453ef6c67132c318f11e9d9d36c3aa2e49fb08e9c15443ec1b46f5",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "check": "泛用雙胞胎女孩有相同深色雙辮與臉型。一位主動招手，另一位靠母親遮擋身體。"
+    },
+    {
+      "src": "/assets/lessons/L533/images/L533-S02.webp",
+      "bytes": 248198,
+      "sha256": "c83ff51ba29d0eb4fed6b33f323b185c337a5e3bd47ef13160241bfad2550fa5",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "check": "固定老師與主角女孩。白紙為完整三乘三九宮格，中央只有一顆黃星，另外八格留白。"
+    },
+    {
+      "src": "/assets/lessons/L533/images/L533-S03.webp",
+      "bytes": 236016,
+      "sha256": "3ca23e29e084bf0d3a150dda9e1b951e327ed19c6f2be32e965c0c2ce201298f",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "check": "主角爸爸和女孩登記，短髮工作人員指向完整長方形無字報名表上的欄位。"
+    },
+    {
+      "src": "/assets/lessons/L533/images/L533-S04.webp",
+      "bytes": 243322,
+      "sha256": "8408dd5db68510a6437f5ef15ff1bda2f183e12d0e8b6a66adf07cd5e6c2ec09",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "check": "主角女孩輕摸年幼小馬的額頭思考名字。背景和動物皆保有水彩質地。"
+    },
+    {
+      "src": "/assets/lessons/L533/images/L533-S05.webp",
+      "bytes": 246780,
+      "sha256": "ace442fc1dcd43ef221199edaaaf3953eca3e3872b67e029b113c5f0eb363e27",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "check": "主角女孩滿臉通紅拿資料向前，主任有汗珠並以文件搧風，牆上冷氣沒有運轉光效。"
+    }
+  ],
+  "audio": [
+    {
+      "id": "L533-S01",
+      "expected": "兩人長得像性格卻不同",
+      "src": "/assets/lessons/L533/audio/L533-S01.m4a",
+      "asr": {
+        "gpt-4o-transcribe": "兩人長得像，性格卻不同。",
+        "gpt-4o-mini-transcribe": "两人长得像,性格却不同。"
+      },
+      "listening": "{\"text\": \"两人长得像，性格却不同。\", \"third_syllable\": \"zhang\"}",
+      "durationMs": 4342,
+      "events": [
+        [
+          "start",
+          719
+        ],
+        [
+          "end",
+          826
+        ],
+        [
+          "start",
+          1610
+        ],
+        [
+          "end",
+          2172
+        ],
+        [
+          "start",
+          2939
+        ],
+        [
+          "end",
+          3117
+        ],
+        [
+          "start",
+          4099
+        ],
+        [
+          "end",
+          4342
+        ]
+      ],
+      "mean": -18.1,
+      "max": -0.9,
+      "bytes": 54424,
+      "sha256": "a315f93123b5c7f623438951676d46b0bf5d8d0d71b5ab6a13cdd7dbb8b1650e"
+    },
+    {
+      "id": "L533-S02",
+      "expected": "任選一格畫上星星",
+      "src": "/assets/lessons/L533/audio/L533-S02.m4a",
+      "asr": {
+        "gpt-4o-transcribe": "任選一格畫上星星。",
+        "gpt-4o-mini-transcribe": "任選一格,畫上星星。"
+      },
+      "listening": null,
+      "durationMs": 2879,
+      "events": [
+        [
+          "start",
+          1153
+        ],
+        [
+          "end",
+          1441
+        ],
+        [
+          "start",
+          2645
+        ],
+        [
+          "end",
+          2879
+        ]
+      ],
+      "mean": -17.7,
+      "max": -1.7,
+      "bytes": 36211,
+      "sha256": "0a3ee30faca4559194914422166726062d08ee0cca431cb4e1747d2aa5b05dcd"
+    },
+    {
+      "id": "L533-S03",
+      "expected": "表格上要寫名字和性別",
+      "src": "/assets/lessons/L533/audio/L533-S03.m4a",
+      "asr": {
+        "gpt-4o-transcribe": "表格上要写名字和性别。",
+        "gpt-4o-mini-transcribe": "表格上要写名字和性别。"
+      },
+      "listening": null,
+      "durationMs": 3878,
+      "events": [
+        [
+          "start",
+          984
+        ],
+        [
+          "end",
+          1278
+        ],
+        [
+          "start",
+          2434
+        ],
+        [
+          "end",
+          2675
+        ],
+        [
+          "start",
+          3651
+        ],
+        [
+          "end",
+          3878
+        ]
+      ],
+      "mean": -17.5,
+      "max": -1,
+      "bytes": 48223,
+      "sha256": "44168e395f2d7f24da1228f5017f091699194ea7a867ffc382adcf08f6dea087"
+    },
+    {
+      "id": "L533-S04",
+      "expected": "我負責幫小馬命名",
+      "src": "/assets/lessons/L533/audio/L533-S04.m4a",
+      "asr": {
+        "gpt-4o-transcribe": "我负责帮小马命名。",
+        "gpt-4o-mini-transcribe": "我负责帮小马命名。"
+      },
+      "listening": null,
+      "durationMs": 2972,
+      "events": [
+        [
+          "start",
+          1777
+        ],
+        [
+          "end",
+          2009
+        ],
+        [
+          "start",
+          2723
+        ],
+        [
+          "end",
+          2972
+        ]
+      ],
+      "mean": -17.7,
+      "max": -3.5,
+      "bytes": 36377,
+      "sha256": "c93bc46bfa77576713d3afb59aeeb1f4c363d5546196099eae2b57add4510fa5"
+    },
+    {
+      "id": "L533-S05",
+      "expected": "主任的辦公室熱得要命",
+      "src": "/assets/lessons/L533/audio/L533-S05.m4a",
+      "asr": {
+        "gpt-4o-transcribe": "主任的辦公室熱得要命。",
+        "gpt-4o-mini-transcribe": "主任的辦公室熱得要命"
+      },
+      "listening": null,
+      "durationMs": 3576,
+      "events": [
+        [
+          "start",
+          1658
+        ],
+        [
+          "end",
+          2172
+        ],
+        [
+          "start",
+          3339
+        ],
+        [
+          "end",
+          3576
+        ]
+      ],
+      "mean": -17.6,
+      "max": -1.6,
+      "bytes": 44787,
+      "sha256": "a58a18545078af6a386270b6fd804458e34247780da8aef31830e2b4e82843cc"
+    },
+    {
+      "id": "L533-G02-prefix",
+      "expected": "任選一",
+      "src": "/assets/lessons/L533/audio/L533-G02-prefix.m4a",
+      "asr": {
+        "gpt-4o-transcribe": "任選一。",
+        "gpt-4o-mini-transcribe": "任選役"
+      },
+      "listening": "{\"text\": \"任選一\", \"pitch_movement_third_syllable\": \"falling\"}",
+      "durationMs": 1300,
+      "events": [
+        [
+          "start",
+          1070
+        ],
+        [
+          "end",
+          1300
+        ]
+      ],
+      "mean": -17.4,
+      "max": -2.9,
+      "bytes": 15757,
+      "sha256": "57b32579af8867e06f82c57d19843d6c06eec9f60b5cd5150f9bd036a9773f2a"
+    },
+    {
+      "id": "L533-G02-suffix",
+      "expected": "畫上星星",
+      "src": "/assets/lessons/L533/audio/L533-G02-suffix.m4a",
+      "asr": {
+        "gpt-4o-transcribe": "畫上星星。",
+        "gpt-4o-mini-transcribe": "畫上星星"
+      },
+      "listening": null,
+      "durationMs": 1834,
+      "events": [
+        [
+          "start",
+          1587
+        ],
+        [
+          "end",
+          1834
+        ]
+      ],
+      "mean": -17.9,
+      "max": -3.2,
+      "bytes": 22929,
+      "sha256": "ac589edeb44fd1102310d9a0c55dc12217bef9d4f379b10536976398e0127721"
+    },
+    {
+      "id": "L533-G05-O2",
+      "expected": "主任的辦公室冷得要命",
+      "src": "/assets/lessons/L533/audio/L533-G05-wrong-one.m4a",
+      "asr": {
+        "gpt-4o-transcribe": "主任的辦公室冷得要命。",
+        "gpt-4o-mini-transcribe": "主任的辦公室冷得要命"
+      },
+      "listening": null,
+      "durationMs": 3135,
+      "events": [
+        [
+          "start",
+          1450
+        ],
+        [
+          "end",
+          1791
+        ],
+        [
+          "start",
+          2903
+        ],
+        [
+          "end",
+          3135
+        ]
+      ],
+      "mean": -17.4,
+      "max": -1.7,
+      "bytes": 37762,
+      "sha256": "a4f8c252ce813b04055e223ba19e4cbcc016ee2060d486bfb47239d8cc0ea2f5"
+    },
+    {
+      "id": "L533-G05-O3",
+      "expected": "主任的辦公室吵得要命",
+      "src": "/assets/lessons/L533/audio/L533-G05-wrong-two.m4a",
+      "asr": {
+        "gpt-4o-transcribe": "主任的辦公室吵得要命。",
+        "gpt-4o-mini-transcribe": "主任的辦公室吵得要命"
+      },
+      "listening": null,
+      "durationMs": 3251,
+      "events": [
+        [
+          "start",
+          1515
+        ],
+        [
+          "end",
+          1859
+        ],
+        [
+          "start",
+          3006
+        ],
+        [
+          "end",
+          3251
+        ]
+      ],
+      "mean": -17.5,
+      "max": -1.6,
+      "bytes": 40052,
+      "sha256": "6927069100469a557eefcce83f20a30de6df3ba01012f083c628593a5ef16dae"
+    },
+    {
+      "id": "char-u683c",
+      "expected": "格",
+      "src": "/assets/lessons/L533/audio/char-u683c.m4a",
+      "asr": {
+        "gpt-4o-transcribe": "隔。",
+        "gpt-4o-mini-transcribe": "隔"
+      },
+      "listening": "{\"syllable\": \"ge\", \"pinyin\": \"ge2\", \"tone\": 2, \"pitch\": \"rising\"}",
+      "durationMs": 836,
+      "events": [
+        [
+          "start",
+          487
+        ],
+        [
+          "end",
+          836
+        ]
+      ],
+      "mean": -16.7,
+      "max": -4.7,
+      "bytes": 11650,
+      "sha256": "714dc15a6ff780631bf410d0c7a82760ed803ade14c6eaf9f985a38989b3a97c"
+    }
+  ],
+  "notes": [
+    "五張最終 WebP 和 L058 並排核對，均通過角色及水彩畫風檢查。",
+    "S01「長得像」的「長」使用單句注音覆寫 ㄓㄤˇ，直接音訊分析辨識為 zhǎng。",
+    "單字「格」另錄，最終 M4A 的基頻由約 170 Hz 升到 250 Hz。音訊分析確認 gé，通用轉寫出現同音字歧異。",
+    "G02 兩段獨立生成。前段用同音稿「義」引導「一」隨「格」讀 ㄧˋ，畫面與 spokenText 保留「一」。末音節實測約 225 Hz 降至 109 Hz。後段重錄「畫上星星」。兩個 G05 錯項各自錄製完整句。",
+    "九段音訊有字級對齊，十段 M4A 均可由 FFmpeg 解碼。Browser QA 以 Chrome 390×844 解碼五張 WebP 並讓十段音訊播到 ended。正式遊戲介面的逐字高亮及實體麥克風錄放未測。"
+  ]
+}

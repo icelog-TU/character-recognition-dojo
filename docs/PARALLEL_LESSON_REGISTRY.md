@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L533 | 格 | claimed | Production B | `codex/l533-complete-package` | L531, L532 | 性、命 | `curriculum-workflow/lesson-requests/L533.json`; `curriculum-workflow/generated/L533-generation-packet.md`; `curriculum-workflow/drafts/L533-draft.json` | `public/assets/lessons/L533/` | Teacher-approved handoff. Production base `9aef2c08`. |
+| L533 | 格 | ready-blocked-by-dependency | Production B | `codex/l533-complete-package` | L531, L532 | 性、命 | `curriculum-workflow/lesson-requests/L533.json`; `curriculum-workflow/generated/L533-generation-packet.md`; `curriculum-workflow/drafts/L533-draft.json` | `public/assets/lessons/L533/` | Production base `9aef2c08`. 依序待 L531、L532。 Scoped QA in `curriculum-workflow/generated/L533-production-qa.json`. |
 
 ## Status Values
 
