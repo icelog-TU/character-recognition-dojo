@@ -1,0 +1,127 @@
+{
+  "unit": "L540",
+  "packageStatus": "dependency-blocked-asset-complete",
+  "folderSize": 1355412,
+  "images": [
+    {
+      "src": "/assets/lessons/L540/images/L540-S01.webp",
+      "bytes": 210280,
+      "sha256": "b6f4d76223b08ec68157081c6c4a4a08b770c95cd1821357619344e7f1ddd573",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "check": "固定女孩拿白苦瓜問媽媽，攤上白綠苦瓜並排。"
+    },
+    {
+      "src": "/assets/lessons/L540/images/L540-S02.webp",
+      "bytes": 188058,
+      "sha256": "95fc4c57f60c2ef1a926db26ec1a1017436a46614536a62ed56a4dd7e53196a2",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "check": "固定爸爸和女孩在果攤各自輕拍西瓜，女孩跟著示範做。"
+    },
+    {
+      "src": "/assets/lessons/L540/images/L540-S03.webp",
+      "bytes": 138136,
+      "sha256": "5f6660ca500e8fadd214cc4802024d723d2706a2f428321c59ea56a3da81d718",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "check": "固定女孩手中的地瓜兩端微翹，思考泡泡的小船輪廓相應。"
+    },
+    {
+      "src": "/assets/lessons/L540/images/L540-S04.webp",
+      "bytes": 172560,
+      "sha256": "b1a1ebb4c1fc45e0295d686a6ea0227fb8cd2af5024afae62352be9420415cc8",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "check": "固定哥哥想提示，女孩持筆並抬手示意，作業本無可讀內容。"
+    },
+    {
+      "src": "/assets/lessons/L540/images/L540-S05.webp",
+      "bytes": 206846,
+      "sha256": "07cb5f47b92a0905ce71d9d77527d80af2e31803f3052397b92f97f7f4ce34d3",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "check": "過年客廳中固定一家四口與親戚圍坐，瓜子、殼與糖果盤可辨。"
+    }
+  ],
+  "audio": [
+    {
+      "file": "char-u74dc.m4a",
+      "bytes": 28049,
+      "sha256": "ce99a6ef76ae00c7e01a453287561b998021d5dd7b864cde1f9c4e814c5881b8"
+    },
+    {
+      "file": "L540-G02-prefix.m4a",
+      "bytes": 15640,
+      "sha256": "7a301eae876ff9ad6538bba8b3eec8a571599d58cd771436afbc94d82526e7dd"
+    },
+    {
+      "file": "L540-G02-suffix.m4a",
+      "bytes": 33826,
+      "sha256": "b8170411a725ccbe1b96b6061ca532f84fcbfe974e3906a8cd4b5b41c10d51f5"
+    },
+    {
+      "file": "L540-G05-wrong-one.m4a",
+      "bytes": 53224,
+      "sha256": "12b6b06fa04875cf4c01ad2350b8df96c7507d508df52a8017c9cf4b0ea02624"
+    },
+    {
+      "file": "L540-G05-wrong-two.m4a",
+      "bytes": 58820,
+      "sha256": "552437bd7d5ce3d3c65c32c6eaffd33bff66c02b2b4fb022fd03839c4d4e0d05"
+    },
+    {
+      "file": "L540-S01.m4a",
+      "bytes": 43842,
+      "sha256": "49aeafe2d6e72d56421681c6a1187a9f8d8a5ddfaf61fcb37e7d3bed2f45f1c2"
+    },
+    {
+      "file": "L540-S02.m4a",
+      "bytes": 39696,
+      "sha256": "6abb80c9f4c389c93815c5a4dfa95bfd2fd223d205edad2337d0475505bf5a00"
+    },
+    {
+      "file": "L540-S03.m4a",
+      "bytes": 49028,
+      "sha256": "aea27c5b4e323449068ff3fea55ea8200b45682f9f1f5bdcb4017579ee443486"
+    },
+    {
+      "file": "L540-S04.m4a",
+      "bytes": 57799,
+      "sha256": "fa0244a68310815620c4443d3b1669aca8bfbb2abee73c7f125f17f6fd3774fc"
+    },
+    {
+      "file": "L540-S05.m4a",
+      "bytes": 59608,
+      "sha256": "6bddb4a3277475f52e6c748f376f74ebdf1f2b128981c25a8ad6c8e325bd7707"
+    }
+  ],
+  "productionQA": {
+    "curriculum": "544 locked Han; approved text, display lines, coverage, G02 split, G03 and G04 cards, and G05 choices verified.",
+    "images": "Compared each final WebP against L058 and role references. S01 style-lock PASS, cast PASS. 固定女孩拿白苦瓜問媽媽，攤上白綠苦瓜並排。 S02 style-lock PASS, cast PASS. 固定爸爸和女孩在果攤各自輕拍西瓜，女孩跟著示範做。 S03 style-lock PASS, cast PASS. 固定女孩手中的地瓜兩端微翹，思考泡泡的小船輪廓相應。 S04 style-lock PASS, cast PASS. 固定哥哥想提示，女孩持筆並抬手示意，作業本無可讀內容。 S05 style-lock PASS, cast PASS. 過年客廳中固定一家四口與親戚圍坐，瓜子、殼與糖果盤可辨。",
+    "audio": "Ten AAC tracks processed by the repo audio pipeline. The five sentences and both full G05 choices matched the approved Han sequences. G02 prefix and suffix were synthesized separately. Re-recorded S05 to retain 天 and selected the independently generated alloy suffix starting with 的. G05 mean-volume spread was 1.1 dB.",
+    "timing": "AI transcript and word-timestamp alignment for five full sentences and four Stage 4 tracks. Refined short spans against the final audio envelope. Validated complete, ordered, nonoverlapping timings and synchronized Stage 4 references.",
+    "browser": "Chrome 390×844 media smoke: five images decoded and ten audios played to completion. Full in-game interaction and physical microphone recording/replay were not exercised.",
+    "release": "Source 497fb21c through L537/R066. L538 and L539 must precede L540 Release. R067/R068 follow L540."
+  }
+}
