@@ -5,7 +5,7 @@ packageStatus dependency-blocked-asset-complete
 前置 L531。待整合 L531。
 
 ## 定稿
-- L532-S01 過馬路不看車，小心丟掉性命。｜spokenText 過馬路不看車小心丟掉性命｜displayLines ["過馬路","不看車，小心","丟掉性命。"]｜focusChar 命｜imageNotes 主角女孩準備走上斑馬線，沒注意來車，主角媽媽及時牽住女孩，指著駛來的汽車嚴肅提醒。母女仍在路邊安全處。｜imagePrompt Square, full-bleed Taiwanese children’s picture book with full L058 style references and relevant cast anchors. Colored pencil, warm natural light, fine watercolor texture, correct natural proportions. No readable text or numbers. 主角女孩準備走上斑馬線，沒注意來車，主角媽媽及時牽住女孩，指著駛來的汽車嚴肅提醒。母女仍在路邊安全處。
+- L532-S01 過馬路不看車，小心丟掉性命。｜spokenText 過馬路不看車小心丟掉性命｜displayLines ["過馬路","不看車，小心","丟掉性命。"]｜focusChar 命｜imageNotes 主角女孩沒留意來車，正要踏上斑馬線。一輛車快速掠過斑馬線，主角媽媽及時抓住女孩的手，把她拉回人行道。畫面看得到牽拉動作、路緣和來車之間的距離，沒有接觸或受傷。｜imagePrompt Square L058-style. A car speeds across the zebra crossing in the foreground. At the curb the fixed mother braces and urgently pulls her daughter back by the hand. Visible separation between car and people. No injuries, writing, or numbers.
 - L532-S02 老師任命小光當隊長。｜spokenText 老師任命小光當隊長｜displayLines ["老師任命小光","當隊長。"]｜focusChar 命｜imageNotes 固定老師在操場將無字隊長臂章交給固定小光（xiaoguang.webp），其他隊員鼓掌。｜imagePrompt Square, full-bleed Taiwanese children’s picture book with full L058 style references and relevant cast anchors. Colored pencil, warm natural light, fine watercolor texture, correct natural proportions. No readable text or numbers. 固定老師在操場將無字隊長臂章交給固定小光（xiaoguang.webp），其他隊員鼓掌。
 - L532-S03 他真任性，每次都要第一個玩。｜spokenText 他真任性每次都要第一個玩｜displayLines ["他真任性，","每次都要","第一個玩。"]｜focusChar 性｜imageNotes 遊樂場孩子正排隊等著玩溜滑梯，一位一般小男孩硬要擠到最前面。｜imagePrompt Square, full-bleed Taiwanese children’s picture book with full L058 style references and relevant cast anchors. Colored pencil, warm natural light, fine watercolor texture, correct natural proportions. No readable text or numbers. 遊樂場孩子正排隊等著玩溜滑梯，一位一般小男孩硬要擠到最前面。
 - L532-S04 你負責唱歌，我負責跳舞。｜spokenText 你負責唱歌我負責跳舞｜displayLines ["你負責唱歌，","我負責跳舞。"]｜focusChar 責｜imageNotes 固定「你」小男孩拿麥克風唱歌，主角女孩在旁跳舞，兩人一起排練。｜imagePrompt Square, full-bleed Taiwanese children’s picture book with full L058 style references and relevant cast anchors. Colored pencil, warm natural light, fine watercolor texture, correct natural proportions. No readable text or numbers. 固定「你」小男孩拿麥克風唱歌，主角女孩在旁跳舞，兩人一起排練。
@@ -21,12 +21,14 @@ packageStatus dependency-blocked-asset-complete
 Coverage 命3、性2、任2、責2、負2、勝1。允用字、逐句分行、題型索引、填字及排序機械核對 PASS。
 
 ## 圖音 QA
-- L532-S01 style-lock PASS, cast PASS. 女孩與媽媽雙腳在路緣內，媽媽拉住女孩並指向來車
+- L532-S01 style-lock PASS, cast PASS. 車輛快速掠過斑馬線，媽媽拉住女兒手臂帶回人行道，人物和車輛全程分開。
 - L532-S02 style-lock PASS, cast PASS. 固定老師將無字臂章交給小光，隊友鼓掌
 - L532-S03 style-lock PASS, cast PASS. 一般小男孩插到溜滑梯隊伍前方
 - L532-S04 style-lock PASS, cast PASS. 固定小男孩唱歌，主角女孩跳舞
 - L532-S05 style-lock PASS, cast PASS. 籃球穿過籃網，女孩與同色隊友跳起歡呼
 
-5 WebP、10 M4A、9 組字級 timing，共 1406586 bytes。單字「命」讀 ㄇㄧㄥˋ，獨立發聲約 0.65 秒。隊長的長讀 ㄓㄤˇ，命中的中讀 ㄓㄨㄥˋ。G02 前後片段與 G05 錯選項皆各自完整錄製。
+5 WebP、10 M4A、9 組字級 timing，共 1434530 bytes。單字「命」讀 ㄇㄧㄥˋ，獨立發聲約 0.65 秒。隊長的長讀 ㄓㄤˇ，命中的中讀 ㄓㄨㄥˋ。G02 前後片段與 G05 錯選項皆各自完整錄製。
 
 Browser QA: 390px Chrome decoded all five WebP assets and played ten M4A files to completion. Scope covers exported media playback. App microphone interaction and playback-driven highlighting were outside this test.
+
+審核修正：S01 改畫為車輛快速掠過斑馬線、媽媽及時將女兒拉回人行道。
