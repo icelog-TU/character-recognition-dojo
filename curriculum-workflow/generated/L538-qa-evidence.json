@@ -1,0 +1,285 @@
+{
+  "unit": "L538",
+  "packageStatus": "asset-complete-package",
+  "images": [
+    {
+      "id": "L538-S01",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "女孩向固定哥哥比保密手勢，生日蛋糕已備好",
+      "bytes": 184596
+    },
+    {
+      "id": "L538-S02",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "女孩在操場向固定老師求助，指向膝蓋擦傷的同學",
+      "bytes": 202082
+    },
+    {
+      "id": "L538-S03",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "女孩在泳池櫃台問報名，媽媽在旁",
+      "bytes": 199924
+    },
+    {
+      "id": "L538-S04",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "媽媽使用研磨機，白糖顆粒與糖粉清楚對照",
+      "bytes": 217366
+    },
+    {
+      "id": "L538-S05",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "固定一家四口逛燈會，金魚、兔子、蓮花和龍造型發光",
+      "bytes": 248548
+    }
+  ],
+  "assetBytes": 1453160,
+  "imageGeneration": "Built-in imagegen. Exported WebPs compared with the L058 set and relevant refined, family and teacher reference images.",
+  "rejectedImages": [
+    "S02 first take placed the injured classmate in the recurring brother’s striped shirt. A new take distinguishes the classmate and teacher."
+  ],
+  "audio": {
+    "metrics": [
+      {
+        "file": "char-u8a34.m4a",
+        "durationMs": 1080,
+        "loudness": {
+          "max": -6.4,
+          "mean": -23.7
+        },
+        "listening": {
+          "file": "char-u8a34-final.m4a",
+          "sha256": "0ddfba8a020218c1c48829f95a81ae6bcede5a2be6ef961b6a626fdc880e233a",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\": \"su\", \"pinyin\": \"su4\", \"omissions\": [], \"repetitions\": [], \"beginning_complete\": true, \"ending_complete\": true, \"naturally_lost_syllables\": [], \"single_syllable_analysis\": {\"consonant\": \"s\", \"vowel\": \"u\", \"tone_contour\": \"falling (4th tone)\", \"audible_breath\": false}}"
+        }
+      },
+      {
+        "file": "L538-G02-prefix.m4a",
+        "durationMs": 2400,
+        "loudness": {
+          "max": -4.6,
+          "mean": -19.8
+        },
+        "listening": {
+          "file": "L538-G02-prefix-final.m4a",
+          "sha256": "998d6005e442c6eea21cd7264a71258e536743aa657f2f0fe1b57658c07d50be",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"有人受傷，告。\",\"pinyin\":\"yǒu rén shòu shāng, gào\",\"omissions\":{},\"repetitions\":{},\"beginning_complete\":true,\"ending_complete\":true,\"audible_finals\":true,\"naturally_lost_syllables\":[]}"
+        }
+      },
+      {
+        "file": "L538-G02-suffix.m4a",
+        "durationMs": 2160,
+        "loudness": {
+          "max": -5.7,
+          "mean": -22.2
+        },
+        "listening": {
+          "file": "L538-G02-suffix-final.m4a",
+          "sha256": "4029d181ce63839e24d76ba6b9bd4cda9f9383777b50b187cb245445e0d79d9c",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"老師不算告狀。\",\"pinyin\":\"lǎo shī bú suàn gào zhuàng\",\"omissions\":[],\"repetitions\":[],\"beginning_complete\":true,\"ending_complete\":true,\"notes\":\"All syllables audible with correct tones and finals. No wrong vowels or tones detected.\"}"
+        }
+      },
+      {
+        "file": "L538-G05-wrong-one.m4a",
+        "durationMs": 4500,
+        "loudness": {
+          "max": -6.7,
+          "mean": -23.6
+        },
+        "listening": {
+          "file": "L538-G05-wrong-one-final.m4a",
+          "sha256": "9cd7b4e4e1061d7c413226b44fd710a63944add811b58dd6c91448d5fd9589d9",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\": \"形形色色的花燈特別好看\", \"pinyin\": \"xíng xíng sè sè de huā dēng tè bié hǎo kàn\", \"omissions_repetitions\": \"No omissions or unintended repetitions.\", \"beginning_complete\": true, \"ending_complete\": true, \"audibility\": \"All syllables are audible through their final sounds.\", \"lost_syllable\": \"None\"}"
+        }
+      },
+      {
+        "file": "L538-G05-wrong-two.m4a",
+        "durationMs": 3670,
+        "loudness": {
+          "max": -6.4,
+          "mean": -21.7
+        },
+        "listening": {
+          "file": "L538-G05-wrong-two-final.m4a",
+          "sha256": "c54f62d0ac1700362f577b8725fcbe5e24c6219791fc74b22c7634032aabd7aa",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"形形色色的花燈，格外好玩。\",\"pinyin\":\"xíng xíng sè sè de huā dēng, gé wài hǎo wán.\",\"omitted_or_repeated_syllables\": \"No omitted or repeated syllables observed.\",\"beginning_complete\": true,\"ending_complete\": true,\"details\":\"All syllables are clearly audible with their final consonants or vowels. Tones and vowels appear accurate with no noticeable errors or natural losses.\"}"
+        }
+      },
+      {
+        "file": "L538-S01.m4a",
+        "durationMs": 2960,
+        "loudness": {
+          "max": -6.7,
+          "mean": -22.4
+        },
+        "listening": {
+          "file": "L538-S01-final.m4a",
+          "sha256": "e4aae1ad5775ed92b5b92ae71542e78c4a0c05084a62ddfc6bd0e2d8c178a7da",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"別告訴爸爸，這是驚喜。\",\"pinyin\":\"bié gào su bà ba, zhè shì jīng xǐ.\",\"omissions\":\"none\",\"repetitions\":\"none\",\"beginning_complete\":true,\"ending_complete\":true}"
+        }
+      },
+      {
+        "file": "L538-S02.m4a",
+        "durationMs": 4480,
+        "loudness": {
+          "max": -4.2,
+          "mean": -21.9
+        },
+        "listening": {
+          "file": "L538-S02-final.m4a",
+          "sha256": "8336d44ddae97d0b5d08390d44961e59196757a2b14fe604d5bc999b1cea1c27",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"有人受傷告訴老師不算告狀\",\"pinyin\":\"yǒu rén shòu shāng gào sù lǎo shī bù suàn gào zhuàng\",\"omissions\":[],\"repetitions\":[],\"wrong_vowel_tone\":false,\"beginning_complete\":true,\"ending_complete\":true,\"audibility\":{\"yǒu\":\"full\",\"rén\":\"full\",\"shòu\":\"full\",\"shāng\":\"full\",\"gào\":\"full\",\"sù\":\"full\",\"lǎo\":\"full\",\"shī\":\"full\",\"bù\":\"full\",\"suàn\":\"full\",\"gào\":\"full\",\"zhuàng\":\"full\"},\"naturally_lost_syllables\":[]}"
+        }
+      },
+      {
+        "file": "L538-S03.m4a",
+        "durationMs": 3130,
+        "loudness": {
+          "max": -8.6,
+          "mean": -22.9
+        },
+        "listening": {
+          "file": "L538-S03-final.m4a",
+          "sha256": "bc9014049e524cedaab019ea3edc18eeaee3e966968a0242be99832aa6d0da1d",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"可以告訴我報名方式嗎？\",\"pinyin_tone\":\"kě yǐ gào sù wǒ bào míng fāng shì ma\",\"omissions_repetitions\":\"none\",\"beginning_complete\":true,\"ending_complete\":true,\"audibility\":\"All syllables are fully audible through their final nasal consonant or final vowel\",\"naturally_lost_syllables\":\"none\"}"
+        }
+      },
+      {
+        "file": "L538-S04.m4a",
+        "durationMs": 3170,
+        "loudness": {
+          "max": -6.8,
+          "mean": -23.7
+        },
+        "listening": {
+          "file": "L538-S04-final.m4a",
+          "sha256": "c7222e7d86e3f2d1694d4ba01697679c4ef936e93f0c822300922f6cddf1ff3b",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\": \"白糖打成粉狀就是糖粉\", \"pinyin\": \"bái táng dǎ chéng fěn zhuàng jiù shì táng fěn\", \"omissions_repetitions\": \"None\", \"beginning_complete\": true, \"ending_complete\": true, \"lost_syllables\": \"None\"}"
+        }
+      },
+      {
+        "file": "L538-S05.m4a",
+        "durationMs": 3430,
+        "loudness": {
+          "max": -5.2,
+          "mean": -22.1
+        },
+        "listening": {
+          "file": "L538-S05-final.m4a",
+          "sha256": "f973325364b92a0b909fdbd372668f982d2f263963398da311357388e99e50a4",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"形形色色的花燈格外好看\",\"pinyin_with_tones\":\"xíng xíng sè sè de huā dēng gé wài hǎo kàn\",\"omissions_repetitions\":\"No omissions or repetitions\",\"beginning_complete\":true,\"ending_complete\":true,\"syllable_audibility\":\"All syllables are clearly audible through their final consonant or vowel\",\"natural_losses\":\"None\"}"
+        }
+      }
+    ],
+    "g05MeanSpreadDb": 1.9,
+    "method": "Acoustic review and independent Whisper alignment of exported assets. Stage 4 teach fragments and wrong options were recorded independently.",
+    "pitchNotes": [
+      {
+        "file": "char-u8a34.m4a",
+        "evidence": "Acoustic check identified sù (same phonetics as 素). Energy spans about 0.69 s and the voiced pitch falls from about 271 to 115 Hz."
+      }
+    ]
+  },
+  "browser": {
+    "viewport": 390,
+    "img": [
+      {
+        "src": "images/L538-S01.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L538-S02.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L538-S03.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L538-S04.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L538-S05.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      }
+    ],
+    "clips": [
+      {
+        "src": "audio/char-u8a34.m4a",
+        "duration": 1.08,
+        "ended": true
+      },
+      {
+        "src": "audio/L538-G02-prefix.m4a",
+        "duration": 2.4,
+        "ended": true
+      },
+      {
+        "src": "audio/L538-G02-suffix.m4a",
+        "duration": 2.16,
+        "ended": true
+      },
+      {
+        "src": "audio/L538-G05-wrong-one.m4a",
+        "duration": 4.5,
+        "ended": true
+      },
+      {
+        "src": "audio/L538-G05-wrong-two.m4a",
+        "duration": 3.67,
+        "ended": true
+      },
+      {
+        "src": "audio/L538-S01.m4a",
+        "duration": 2.96,
+        "ended": true
+      },
+      {
+        "src": "audio/L538-S02.m4a",
+        "duration": 4.48,
+        "ended": true
+      },
+      {
+        "src": "audio/L538-S03.m4a",
+        "duration": 3.13,
+        "ended": true
+      },
+      {
+        "src": "audio/L538-S04.m4a",
+        "duration": 3.17,
+        "ended": true
+      },
+      {
+        "src": "audio/L538-S05.m4a",
+        "duration": 3.43,
+        "ended": true
+      }
+    ]
+  }
+}
