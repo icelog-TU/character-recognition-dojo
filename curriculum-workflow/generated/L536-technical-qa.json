@@ -1,0 +1,184 @@
+{
+  "unit": "L536",
+  "status": "dependency-blocked-asset-complete",
+  "productionBase": {
+    "ref": "9aef2c08a878939f4749acba14934edbeaf6fe20",
+    "latestLesson": "L530",
+    "latestReview": "R066",
+    "learnedCharCount": 534
+  },
+  "allowedCount": 540,
+  "coverage": {
+    "狀": 3,
+    "形": 3,
+    "式": 2,
+    "格": 2,
+    "命": 1,
+    "性": 1
+  },
+  "images": [
+    {
+      "id": "L536-S01",
+      "path": "public/assets/lessons/L536/images/L536-S01.webp",
+      "width": 832,
+      "height": 832,
+      "bytes": 135338,
+      "sha256": "5c870d158f9c0bf0dcf474ec0960703fbdb573b157e35dedc8f40095b7f91cd5",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "主角女孩與固定小月躺在草地上，三朵雲呈馬、魚、手的輪廓。"
+    },
+    {
+      "id": "L536-S02",
+      "path": "public/assets/lessons/L536/images/L536-S02.webp",
+      "width": 832,
+      "height": 832,
+      "bytes": 124198,
+      "sha256": "7d2606b93dc5758f0c0f4e7e3855be15ee67048cf1fac03581b6b8a2041b6e26",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "女孩面前的紙有六格，圓、三角、正方、星、心、月牙各一。"
+    },
+    {
+      "id": "L536-S03",
+      "path": "public/assets/lessons/L536/images/L536-S03.webp",
+      "width": 832,
+      "height": 832,
+      "bytes": 160572,
+      "sha256": "6075a501ce16973b47ee0bb1e5284af63d2dbf3e1ef6c8741211bfc6ee1f8e68",
+      "styleLock": "PASS",
+      "cast": "不適用（無固定角色）",
+      "observation": "打開的糖果盒裡，糖果本身呈水果、星、花、小熊等形狀。"
+    },
+    {
+      "id": "L536-S04",
+      "path": "public/assets/lessons/L536/images/L536-S04.webp",
+      "width": 832,
+      "height": 832,
+      "bytes": 182198,
+      "sha256": "4d7c5600286c9e1c339568aa661dee9b8c747b0153f72f688b1b69822af70f81",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "木格子窗是畫面主體，固定媽媽與女孩從日式小店前走過。"
+    },
+    {
+      "id": "L536-S05",
+      "path": "public/assets/lessons/L536/images/L536-S05.webp",
+      "width": 832,
+      "height": 832,
+      "bytes": 202722,
+      "sha256": "90e6b13e28bef61ee6c2953127ecc31736cd7e2c37a3029aee10939f18ce1ba2",
+      "styleLock": "PASS",
+      "cast": "不適用（無固定角色）",
+      "observation": "披毯男子坐在安全區，由消防人員照顧，遠處有消防車與少量煙霧。"
+    }
+  ],
+  "audio": {
+    "model": "gpt-audio-1.5",
+    "method": "Final AAC M4A FFmpeg decode, FFprobe format and independent auditory review",
+    "results": [
+      {
+        "src": "/assets/lessons/L536/audio/char-u72c0.m4a",
+        "expected": "狀",
+        "bytes": 14194,
+        "durationMs": 1110,
+        "transcriptTraditional": "狀",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker pronounced 'zhuàng' with the correct falling fourth tone, a clear retroflex 'zh' onset, and a distinct final 'ng'. The syllable sounded accurate and matched the expected pronunciation.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L536/audio/L536-S01.m4a",
+        "expected": "天上的雲奇形怪狀",
+        "bytes": 46113,
+        "durationMs": 3690,
+        "transcriptTraditional": "天上的雲奇形怪狀",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker accurately pronounced each syllable with correct tones and clear articulation. No extra or missing syllables noted.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L536/audio/L536-S02.m4a",
+        "expected": "每一格都畫不同的形狀",
+        "bytes": 39205,
+        "durationMs": 3110,
+        "transcriptTraditional": "每一格都畫不同的形狀",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker accurately delivered every syllable clearly and maintained proper Taiwan Mandarin pronunciation.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L536/audio/L536-S03.m4a",
+        "expected": "這盒糖有各式各樣的形狀",
+        "bytes": 47898,
+        "durationMs": 3830,
+        "transcriptTraditional": "這盒糖有各式各樣的形狀",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker pronounced each syllable clearly with standard Taiwan Mandarin accent. No extra or missing syllables were detected.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L536/audio/L536-S04.m4a",
+        "expected": "這間日式小店有格子窗",
+        "bytes": 48526,
+        "durationMs": 3830,
+        "transcriptTraditional": "這間日式小店有格子窗",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker delivered each syllable clearly with accurate tones and standard Taiwan Mandarin pronunciation.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L536/audio/L536-S05.m4a",
+        "expected": "一場大火差點要了他的性命",
+        "bytes": 48317,
+        "durationMs": 3910,
+        "transcriptTraditional": "一場大火差點要了他的性命",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker clearly pronounced each syllable as expected. '火' was correct and not confused with '雨'. '差點' was articulated properly, and '他的' was used rather than '我的'. The phrase ended clearly with '性命'.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L536/audio/L536-G02-prefix.m4a",
+        "expected": "每一格都畫不同的形",
+        "bytes": 42338,
+        "durationMs": 3400,
+        "transcriptTraditional": "每一格都畫不同的形",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker pronounced every syllable clearly, with a proper rising tone on xíng and no extra trailing sounds.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L536/audio/L536-G05-wrong-one.m4a",
+        "expected": "一場大雨差點要了他的性命",
+        "bytes": 51626,
+        "durationMs": 4170,
+        "transcriptTraditional": "一場大雨差點要了他的性命",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker accurately pronounced all syllables, including '差點' as chā diǎn, and ended clearly on '性命'. There were no noticeable issues with accent or syllable endings.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L536/audio/L536-G05-wrong-two.m4a",
+        "expected": "一場大火差點要了我的性命",
+        "bytes": 54762,
+        "durationMs": 3940,
+        "transcriptTraditional": "一場大火差點要了我的性命",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker pronounced each syllable clearly. '火' sounded correct, '我' was accurate, '差點' had the proper tones, and '性命' was clearly articulated at the end.",
+        "defects": []
+      }
+    ]
+  },
+  "totalAssetBytes": 1198007,
+  "browserQA": "本機確認五張配圖載入，第二句播放可高亮到句末「狀」。390 px 寬度預覽操作 G02 重播及 G05 三個朗讀按鈕。手機實機錄音和五句全程高亮尚未驗證。",
+  "rejectedImageDrafts": []
+}
