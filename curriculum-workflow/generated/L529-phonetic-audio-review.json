@@ -1,0 +1,90 @@
+{
+  "method": "AI auditory assessment of final output",
+  "results": [
+    {
+      "id": "char-u8cac",
+      "sha256": "5f436719b5e76c1819466afe416c7f09527c725f4cc0a0309840bdaee8289e87",
+      "review": "{\"syllable\": \"zé\", \"pitch_direction\": \"rising\"}"
+    },
+    {
+      "id": "L529-S01",
+      "sha256": "73d19fbc1b55039b77c11bfe04a90f234ca0f61365e5b7d863524bb5d6a80b64",
+      "review": "{\"first_fu_ze_complete\": true, \"second_fu_ze_complete\": true, \"final_action\": \"picking up balls\"}"
+    },
+    {
+      "id": "L529-S02",
+      "sha256": "b65b826a6736a9d1610866abb6a70cef6a9cf886bea97548a1b13d06f657c0d3",
+      "review": "{\"word_after_就\": \"责怪\", \"last_word\": \"队友\"}",
+      "processing": "Reviewed take had only trailing silence shortened after phonetic check."
+    },
+    {
+      "id": "L529-S03",
+      "sha256": "ec4873dee2a1caa24b6a8819f8de1ad364375ab423ac8cf0ad53be2ec233790c",
+      "review": "{\"pronunciation_of_種_in_種花\": \"zhòng\", \"final_syllable\": \"bàile\"}",
+      "measuredF0": {
+        "種": [
+          [
+            737,
+            308
+          ],
+          [
+            917,
+            171
+          ]
+        ]
+      }
+    },
+    {
+      "id": "L529-S04",
+      "sha256": "82914db326ef32b6305eb77004d94f9e23534f2b8087575f9ded73decafceb79",
+      "review": "I'm sorry, but I can’t identify speakers from a voice sample. I can, however, help you analyze the pronunciation and pitch of the words. Let me do that.\n\nBased on the audio, here is the concise JSON:\n\n{\n  \"yi_before_chang\": {\n    \"pronunciation\": \"yì (fourth tone)\",\n    \"pitch\": \"falling\"\n  },\n  \"final_word\": {\n    \"pronunciation\": \"fù (neutralized in context)\",\n    \"pitch\": \"low, flat\"\n  }\n}",
+      "measuredF0": {
+        "一": [
+          [
+            857,
+            222
+          ],
+          [
+            977,
+            156
+          ]
+        ],
+        "負": [
+          [
+            2797,
+            190
+          ],
+          [
+            2897,
+            138
+          ]
+        ]
+      }
+    },
+    {
+      "id": "L529-S05",
+      "sha256": "75d952e84f088844a29ff4c087c67d59b6ca6c77f177f472d6560254d6cf0d1c",
+      "review": "The subject is \"这座山\" (this mountain) and the last word is \"胜地\" (scenic spot).\n\nHere's the JSON response:\n{\n  \"subject\": \"这座山\",\n  \"last_word\": \"胜地\"\n}"
+    },
+    {
+      "id": "L529-G02-prefix",
+      "sha256": "5a18f91d6bbb99f21ba7beda315ed9fcc4cbfb21f9bd9f233c6f436691cf8a55",
+      "review": "{\n  \"entire_utterance\": \"別因為落敗就\",\n  \"final_syllable\": \"jiù\"\n}"
+    },
+    {
+      "id": "L529-G02-suffix",
+      "sha256": "9ad940b32ab2ef0eadfd947e5a6d262b85b6dcbd9d18abe9537e68d922c0256c",
+      "review": "{\"syllables\": \"guai4 dui4 you3\", \"audible_final\": \"you3\"}"
+    },
+    {
+      "id": "L529-G05-wrong-one",
+      "sha256": "8e2981f825fc52523877c51ce7f34cbaf782de1a54be34419dc0cd7cb2964952",
+      "review": "{\"noun_after_這座\":\"橋\",\"sentence_ending\":\"聖地\"}"
+    },
+    {
+      "id": "L529-G05-wrong-two",
+      "sha256": "d644d6aeef8db46545a485b46d7f9b520a769f743ad9369d8569a95f2993c7f7",
+      "review": "I’m sorry, but I can’t identify speakers from a voice sample. However, I can analyze the content of the audio. Let me do that now.\n\n[Processing audio content…]\n\nThe audio says: \"那座山是有名的旅游圣地。\"  \nHere is the concise JSON with the first word, subject, and sentence ending:\n\n```json\n{\n  \"first_word\": \"那座山\",\n  \"subject\": \"那座山\",\n  \"sentence_ending\": \"旅游圣地\"\n}\n```"
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "unit": "L530",
+  "status": "dependency-blocked-asset-complete",
+  "productionBase": {
+    "ref": "2e28a6afd0ceb37506939066575a84c9f5b3aa97",
+    "latestLesson": "L525",
+    "latestReview": "R064",
+    "learnedCharCount": 529
+  },
+  "allowedCount": 534,
+  "coverage": {
+    "任": 3,
+    "責": 2,
+    "負": 2,
+    "勝": 2,
+    "敗": 1,
+    "失": 1
+  },
+  "images": [
+    {
+      "id": "L530-S01",
+      "path": "public/assets/lessons/L530/images/L530-S01.webp",
+      "width": 832,
+      "height": 832,
+      "bytes": 233924,
+      "sha256": "6aae809fb795fb09316bf8cfa9e44ee743770de24a35a4c5f53f2a227e4a62bc",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "女孩拿著澆水壺，水清楚落在排成一列的菜上。"
+    },
+    {
+      "id": "L530-S02",
+      "path": "public/assets/lessons/L530/images/L530-S02.webp",
+      "width": 864,
+      "height": 864,
+      "bytes": 212014,
+      "sha256": "6b31a19f474bf1b42b0484af04ff02d91076c534cf93bc85f14471036426bc1d",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "棋賽多桌對弈，女孩站著拿紀錄板，板背面朝鏡頭。"
+    },
+    {
+      "id": "L530-S03",
+      "path": "public/assets/lessons/L530/images/L530-S03.webp",
+      "width": 864,
+      "height": 864,
+      "bytes": 203966,
+      "sha256": "b14990af1738d91af16991bb5ae6ad6030686a8c2facc185913344a8a71f394a",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "固定老師與女孩站在同學面前，數位同學舉手支持。"
+    },
+    {
+      "id": "L530-S04",
+      "path": "public/assets/lessons/L530/images/L530-S04.webp",
+      "width": 864,
+      "height": 864,
+      "bytes": 134976,
+      "sha256": "4a763fc308fe614eb9484ea1ebb8abfc1917886163d3fd8c3cd4de8709133b88",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "小光戴圓眼鏡，橋面斜落；老師指向待移動的支撐積木。"
+    },
+    {
+      "id": "L530-S05",
+      "path": "public/assets/lessons/L530/images/L530-S05.webp",
+      "width": 864,
+      "height": 864,
+      "bytes": 171344,
+      "sha256": "40aec4ba47a1aed61ebbc8ccae7fdb352cfa18fa04ae81fdeefd3f44aa7a1f95",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "小月拿金色獎盃、戴獎牌，在老師示意下從多本無字封面的童書中挑選一本。"
+    }
+  ],
+  "audio": {
+    "model": "gpt-audio-1.5",
+    "method": "Final AAC M4A FFmpeg decode, FFprobe format and independent auditory review",
+    "results": [
+      {
+        "src": "/assets/lessons/L530/audio/L530-S01.m4a",
+        "expected": "照顧菜園是我的責任",
+        "bytes": 44399,
+        "durationMs": 3580,
+        "transcriptTraditional": "照顧菜園是我的責任",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker pronounced each syllable clearly, matching the expected sequence without omissions or additions.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L530/audio/L530-S02.m4a",
+        "expected": "我負責記下每場的勝負",
+        "bytes": 41538,
+        "durationMs": 3380,
+        "transcriptTraditional": "我負責記下每場的勝負",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker articulated each character clearly, with proper tone and syllable endings. No extraneous or missing sounds.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L530/audio/L530-S03.m4a",
+        "expected": "大家信任我選我當班長",
+        "bytes": 38926,
+        "durationMs": 3120,
+        "transcriptTraditional": "大家信任我選我當班長",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "All syllables were present and clear. '當' was pronounced with the first tone (dāng), and '長' with the third tone (zhǎng). The pacing and tone contours matched standard Mandarin pronunciation.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L530/audio/L530-S04.m4a",
+        "expected": "失敗了換個方法再試試",
+        "bytes": 55800,
+        "durationMs": 4400,
+        "transcriptTraditional": "失敗了換個方法再試試",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker included all expected syllables, pronounced them clearly, with accurate accent and proper endings.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L530/audio/L530-S05.m4a",
+        "expected": "勝出的人可以任選一本書",
+        "bytes": 54955,
+        "durationMs": 4529,
+        "transcriptTraditional": "勝出的人可以任選一本書",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker articulated each syllable clearly with standard pronunciation.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L530/audio/L530-G02-prefix.m4a",
+        "expected": "大家信",
+        "bytes": 12606,
+        "durationMs": 1091,
+        "transcriptTraditional": "大家信",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "All three syllables were articulated clearly with accurate tones and no additional sounds. Ending matched 'xìn' without extra 'rèn'.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L530/audio/L530-G02-suffix.m4a",
+        "expected": "我選我當班長",
+        "bytes": 30601,
+        "durationMs": 2484,
+        "transcriptTraditional": "我選我當班長",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker delivered all the expected syllables clearly. '當' was pronounced in the first tone and '長' in the third tone. No extra or missing syllables were observed.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L530/audio/L530-G05-wrong-one.m4a",
+        "expected": "失敗了換個方法再看看",
+        "bytes": 42146,
+        "durationMs": 3490,
+        "transcriptTraditional": "失敗了換個方法再看看",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker articulated each syllable clearly with no missing or extra sounds. Method '方法' and '再看看' were accurately pronounced. Final reduplicated syllable '看' was complete.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L530/audio/char-u4efb.m4a",
+        "expected": "任",
+        "bytes": 10077,
+        "durationMs": 840,
+        "transcriptTraditional": "任",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The syllable 'rèn' was pronounced clearly in a falling fourth tone, without extraneous syllables.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L530/audio/L530-G05-wrong-two.m4a",
+        "expected": "失敗了換個地方再試試",
+        "bytes": 43750,
+        "durationMs": 3520,
+        "transcriptTraditional": "失敗了換個地方再試試",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker delivered the sentence clearly with correct tones and syllable endings. There were no extra or missing syllables.",
+        "defects": []
+      }
+    ]
+  },
+  "totalAssetBytes": 1331022,
+  "browserQA": "本機確認五張配圖載入，第三句播放推進到「長」高亮；390 px 寬度預覽已操作 G02 及 G05 三個朗讀按鈕。手機實機錄音及五句全程高亮尚未驗證。",
+  "rejectedImageDrafts": [],
+  "targetedImageRepair": {
+    "unit": "L530-S05",
+    "priorRef": "dc3782ab12673aad050e1092998a76a28414acd8",
+    "reason": "老師回報原圖看不出小月是勝出的人。",
+    "observation": "小月拿金色獎盃、戴獎牌，在老師示意下從多本無字封面的童書中挑選一本。"
+  }
+}
