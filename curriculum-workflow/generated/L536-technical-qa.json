@@ -66,11 +66,11 @@
       "path": "public/assets/lessons/L536/images/L536-S05.webp",
       "width": 832,
       "height": 832,
-      "bytes": 202722,
-      "sha256": "90e6b13e28bef61ee6c2953127ecc31736cd7e2c37a3029aee10939f18ce1ba2",
+      "bytes": 199356,
+      "sha256": "cae92f25c6d222dcdfab3f068cecb921db99a12ea73c12f388ab2670dcab750c",
       "styleLock": "PASS",
       "cast": "不適用（無固定角色）",
-      "observation": "披毯男子坐在安全區，由消防人員照顧，遠處有消防車與少量煙霧。"
+      "observation": "叔叔披毯坐在安全區，由消防員照顧。遠處房屋屋頂局部燒塌、露出焦黑屋架，外牆及窗框有明顯燒損。"
     }
   ],
   "audio": {
@@ -91,12 +91,12 @@
       {
         "src": "/assets/lessons/L536/audio/L536-S01.m4a",
         "expected": "天上的雲奇形怪狀",
-        "bytes": 46113,
-        "durationMs": 3690,
+        "bytes": 41226,
+        "durationMs": 2820,
         "transcriptTraditional": "天上的雲奇形怪狀",
         "exactMatch": true,
         "pronunciationPASS": true,
-        "observation": "The speaker accurately pronounced each syllable with correct tones and clear articulation. No extra or missing syllables noted.",
+        "observation": "The fourth syllable '雲' was clearly pronounced as yún (ㄩㄣˊ) with appropriate tone and clarity. The rest of the sentence matched the expected text with proper intonation and articulation.",
         "defects": []
       },
       {
@@ -157,12 +157,12 @@
       {
         "src": "/assets/lessons/L536/audio/L536-G05-wrong-one.m4a",
         "expected": "一場大雨差點要了他的性命",
-        "bytes": 51626,
-        "durationMs": 4170,
+        "bytes": 50483,
+        "durationMs": 4020,
         "transcriptTraditional": "一場大雨差點要了他的性命",
         "exactMatch": true,
         "pronunciationPASS": true,
-        "observation": "The speaker accurately pronounced all syllables, including '差點' as chā diǎn, and ended clearly on '性命'. There were no noticeable issues with accent or syllable endings.",
+        "observation": "The phrase '一場大雨差點要了他的性命' is clear and matches the expected sentence. In '一場', the '一' is pronounced with a falling tone (yì), which is correct before the third tone '場'. The phrase '大雨' is also clearly enunciated.",
         "defects": []
       },
       {
@@ -178,7 +178,16 @@
       }
     ]
   },
-  "totalAssetBytes": 1198007,
+  "totalAssetBytes": 1188611,
   "browserQA": "本機確認五張配圖載入，第二句播放可高亮到句末「狀」。390 px 寬度預覽操作 G02 重播及 G05 三個朗讀按鈕。手機實機錄音和五句全程高亮尚未驗證。",
-  "rejectedImageDrafts": []
+  "rejectedImageDrafts": [],
+  "targetedRepair": {
+    "priorRef": "70f15340934d8f7c40bb95032f544fc35a42af0d",
+    "audio": [
+      "L536-S01",
+      "L536-G05-wrong-one"
+    ],
+    "image": "L536-S05",
+    "g05MeanVolumeSpreadDb": 0.8
+  }
 }
