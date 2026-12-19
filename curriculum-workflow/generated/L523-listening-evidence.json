@@ -1,0 +1,82 @@
+[
+  {
+    "file": "char-u4e1f.m4a",
+    "sha256": "d99ac598183bb3013fd0dece9932da733590bd0231f78456eec1d07616161d1b",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Give the pinyin and tone of the single Chinese syllable.",
+    "result": "Diū is the pinyin, and it uses the first tone (high level)."
+  },
+  {
+    "file": "L523-G02-prefix.m4a",
+    "sha256": "ac9b62e63d9fad84df25e096ac07f4630fbdbe138fbf30dd36084ab942ddb851",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "This is deliberately a short fragment that stops after its fifth syllable. Identify the actual last audible syllable in pinyin and whether its nasal ending is fully audible. Transcribe only what is spoken.",
+    "result": "{\"text\": \"lv xing shi, wo nong\"}"
+  },
+  {
+    "file": "L523-G02-suffix.m4a",
+    "sha256": "a11cc51d76f6d2cb931176e7052fac7686372f29875e556b3d5556922971ccd6",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Transcribe the whole short clip in Traditional Chinese. Identify the actual first syllable in pinyin and any extra or missing syllables.",
+    "result": "The transcription in Traditional Chinese is: 「了一隻手套。」  \nThe actual first syllable in pinyin is \"le\". There are no extra or missing syllables in this short clip."
+  },
+  {
+    "file": "L523-G05-wrong-one.m4a",
+    "sha256": "d6c2b922f19a7e84215e15fc20b06d318a7eba235d2afdaef9b340de2ed98098",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Write the exact Traditional Chinese transcript. Note missing or extra syllables, clipping, awkward pauses, and Taiwan Mandarin delivery. Give concise JSON.",
+    "result": "{\"transcript\": \"導演說這場戲要再拍\", \"notes\": \"No missing or extra syllables. Speech was clear with no noticeable clipping or awkward pauses. The delivery was in Taiwan Mandarin, with a light Taiwan accent.\"}"
+  },
+  {
+    "file": "L523-G05-wrong-two.m4a",
+    "sha256": "639a53b5538b1d158013258013a986d69b8adfbe7abb9622af8c9117232cca5e",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Transcribe the full sentence and identify the actual pronunciation of the syllable following 要. Judge from the recording.",
+    "result": "The transcription of the sentence is:  \n\"导演说，这场戏要重来。\"  \n\nRegarding the pronunciation of the syllable following \"要\", in standard Mandarin it is pronounced \"chóng\" in \"重来\". The phrase \"要重来\" would be pronounced \"yào chóng lái.\""
+  },
+  {
+    "file": "L523-S01.m4a",
+    "sha256": "c04250d32f91741ccba6bb5be2624f66d7621109f975e67c052ce52df24d18a3",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Write the exact Traditional Chinese transcript. Note missing or extra syllables, clipping, awkward pauses, and Taiwan Mandarin delivery. Give concise JSON.",
+    "result": "{\"transcript\": \"旅行時，我弄丟了一隻手套。\", \"notes\": \"No missing or extra syllables, clear pronunciation, smooth delivery, typical Taiwan Mandarin accent with soft intonation, no awkward pauses or clipping.\"}"
+  },
+  {
+    "file": "L523-S02.m4a",
+    "sha256": "bf6aeac2ca00620f2bbcbf2ebc722a0307608c5898909823d06dc58c63b7159f",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Write the exact Traditional Chinese transcript. Note missing or extra syllables, clipping, awkward pauses, and Taiwan Mandarin delivery. Give concise JSON.",
+    "result": "{\"transcript\": \"導遊弄錯了上車的地點。\", \"notes\": \"No missing or extra syllables, clear clipping-free pronunciation, slight Taiwan Mandarin intonation present.\"}"
+  },
+  {
+    "file": "L523-S03.m4a",
+    "sha256": "6f857c927020f02174015117717a79920776cfec9568c4ee828297e176ff9717",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Transcribe the full sentence and identify the actual pronunciation of the syllable following 要. Judge from the recording.",
+    "result": "Transcript: 导演说，这场戏要重拍。\n\nThe syllable following \"要\" is \"重,\" which in this context is pronounced with the second tone, \"chóng,\" as in \"重拍\" meaning \"reshoot.\""
+  },
+  {
+    "file": "L523-S04.m4a",
+    "sha256": "f2d8ba3672acb21e74e4f648144386a4c2d5ac50378d640a82fd5b6143bb9dfa",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Write the exact Traditional Chinese transcript. Note missing or extra syllables, clipping, awkward pauses, and Taiwan Mandarin delivery. Give concise JSON.",
+    "result": "{\"transcript\": \"我們在操場玩丟沙包的遊戲\", \"notes\": \"No missing or extra syllables, no noticeable clipping. Delivery exhibits typical Taiwan Mandarin intonation patterns.\"}"
+  },
+  {
+    "file": "L523-S05.m4a",
+    "sha256": "f322e97724fd5f343bdf40862b9c0b07b2fe6fa2389f7cda4946c4688c90b62d",
+    "model": "gpt-audio-1.5",
+    "method": "AI listening, not human QA",
+    "prompt": "Write the exact Traditional Chinese transcript. Note missing or extra syllables, clipping, awkward pauses, and Taiwan Mandarin delivery. Give concise JSON.",
+    "result": "{\"transcript\": \"別丟掉紙盒，我想拿來做小車\", \"notes\": \"No missing or extra syllables, no clipping, natural delivery in Taiwan Mandarin with a slight rising tone at the end of sentences.\"}"
+  }
+]

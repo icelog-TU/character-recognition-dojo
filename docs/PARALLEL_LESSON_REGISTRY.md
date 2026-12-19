@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L523 | 丟 | claimed | Production C / parallel-c | codex/l523-complete-package | L521, L522 | 導、弄 | curriculum-workflow/lesson-requests/L523.json; curriculum-workflow/generated/L523-generation-packet.md; curriculum-workflow/drafts/L523-draft.json | public/assets/lessons/L523/ | Teacher-approved handoff; source d5908228 through L520. |
+| L523 | 丟 | ready-blocked-by-dependency | Production C / parallel-c | codex/l523-complete-package | L521, L522 | 導、弄 | curriculum-workflow/lesson-requests/L523.json; curriculum-workflow/generated/L523-generation-packet.md; curriculum-workflow/drafts/L523-draft.json | public/assets/lessons/L523/ | Asset-complete package from d5908228 through L520/R064. Five WebPs, ten M4As, nine timed tracks. L521 and L522 precede Release. |
 
 ## Status Values
 
