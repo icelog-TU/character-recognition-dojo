@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L539 | 苦 | claimed | Production B | `codex/l539-complete-package` | L538 | 訴 | `curriculum-workflow/lesson-requests/L539.json`; `curriculum-workflow/generated/L539-generation-packet.md`; `curriculum-workflow/drafts/L539-draft.json` | `public/assets/lessons/L539/` | Teacher-approved handoff. Production base `497fb21c`. |
+| L539 | 苦 | ready-blocked-by-dependency | Production B | `codex/l539-complete-package` | L538 | 訴 | `curriculum-workflow/lesson-requests/L539.json`; `curriculum-workflow/generated/L539-generation-packet.md`; `curriculum-workflow/drafts/L539-draft.json` | `public/assets/lessons/L539/` | Production base `497fb21c`. L538「訴」仍為暫列依賴。 Scoped QA in `curriculum-workflow/generated/L539-production-qa.json`. |
 
 ## Status Values
 
