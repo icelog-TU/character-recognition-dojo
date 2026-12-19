@@ -66,11 +66,11 @@
       "path": "public/assets/lessons/L530/images/L530-S05.webp",
       "width": 864,
       "height": 864,
-      "bytes": 176076,
-      "sha256": "3738f6deaeb1d89390f15f6d7e95393beb7d59d8a4eb39882ddac54db91c7557",
+      "bytes": 171344,
+      "sha256": "40aec4ba47a1aed61ebbc8ccae7fdb352cfa18fa04ae81fdeefd3f44aa7a1f95",
       "styleLock": "PASS",
       "cast": "PASS",
-      "observation": "小月戴月牙髮夾，老師陪她從多本無字封面童書中挑選。"
+      "observation": "小月拿金色獎盃、戴獎牌，在老師示意下從多本無字封面的童書中挑選一本。"
     }
   ],
   "audio": {
@@ -189,7 +189,13 @@
       }
     ]
   },
-  "totalAssetBytes": 1335754,
+  "totalAssetBytes": 1331022,
   "browserQA": "本機確認五張配圖載入，第三句播放推進到「長」高亮；390 px 寬度預覽已操作 G02 及 G05 三個朗讀按鈕。手機實機錄音及五句全程高亮尚未驗證。",
-  "rejectedImageDrafts": []
+  "rejectedImageDrafts": [],
+  "targetedImageRepair": {
+    "unit": "L530-S05",
+    "priorRef": "dc3782ab12673aad050e1092998a76a28414acd8",
+    "reason": "老師回報原圖看不出小月是勝出的人。",
+    "observation": "小月拿金色獎盃、戴獎牌，在老師示意下從多本無字封面的童書中挑選一本。"
+  }
 }
