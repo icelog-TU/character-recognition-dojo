@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L521 | 導 | claimed | Production A / parallel-a | codex/l521-complete-package | — | — | curriculum-workflow/lesson-requests/L521.json; curriculum-workflow/generated/L521-generation-packet.md; curriculum-workflow/drafts/L521-draft.json | public/assets/lessons/L521/ | Approved Editor handoff; base d5908228. |
 
 ## Status Values
 
