@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L540 | 瓜 | claimed | Production C / parallel-c | codex/l540-complete-package | L538, L539 | 訴、苦 | curriculum-workflow/lesson-requests/L540.json; curriculum-workflow/generated/L540-generation-packet.md; curriculum-workflow/drafts/L540-draft.json | public/assets/lessons/L540/ | Teacher-approved handoff; source 497fb21c through L537/R066. |
 
 ## Status Values
 
