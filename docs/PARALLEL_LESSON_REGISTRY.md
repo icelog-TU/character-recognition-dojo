@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L534 | 式 | claimed | Production C / parallel-c | codex/l534-complete-package | L531, L532, L533 | 性、命、格 | curriculum-workflow/lesson-requests/L534.json; curriculum-workflow/generated/L534-generation-packet.md; curriculum-workflow/drafts/L534-draft.json | public/assets/lessons/L534/ | Teacher-approved handoff; source 9aef2c08 through L530/R066. S01 date numerals are explicitly approved. |
+| L534 | 式 | ready-blocked-by-dependency | Production C / parallel-c | codex/l534-complete-package | L531, L532, L533 | 性、命、格 | curriculum-workflow/lesson-requests/L534.json; curriculum-workflow/generated/L534-generation-packet.md; curriculum-workflow/drafts/L534-draft.json | public/assets/lessons/L534/ | Asset-complete package: five WebPs, ten M4As, nine aligned tracks; source 9aef2c08 through L530/R066. S01 date numerals are explicitly approved. |
 
 ## Status Values
 
