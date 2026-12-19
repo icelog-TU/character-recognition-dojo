@@ -1,0 +1,115 @@
+{
+  "method": "AI auditory assessment of final output",
+  "results": [
+    {
+      "id": "char-u5f62",
+      "sha256": "e915d385636111faa49c93ba56cfe0c5ddab26b3d88ae25c8a4b1c9b4da29a78",
+      "review": "{\"syllable\": \"xing\", \"tone\": 2, \"nasal_ending\": \"ng\"}"
+    },
+    {
+      "id": "L535-S01",
+      "sha256": "84ffd7a75bfb222a5f3e7dc4016090b0adc802a2b84ff3d440adc977bce7b84c",
+      "review": "{\"last_word\":\"三角形\",\"xing_tone\":\"2\"}"
+    },
+    {
+      "id": "L535-S02",
+      "sha256": "a041e0b7242a944dc7582b4fc2f2996bb37f2314d5733f150a2de3a1600673d2",
+      "review": "{\"final_three_syllables\": \"变形了\"}"
+    },
+    {
+      "id": "L535-S03",
+      "sha256": "dfb3a70501980278068c66f0d9471f0ece2cd4865d9a5fdb8af8af4e32794ab9",
+      "review": "{\"first_syllable_pitch\":\"falling then rising, characteristic of Mandarin third tone\",\"final_word\":\"耐心\"}",
+      "measuredF0": {
+        "教": [
+          [
+            117,
+            316
+          ],
+          [
+            257,
+            316
+          ],
+          [
+            297,
+            324
+          ]
+        ]
+      }
+    },
+    {
+      "id": "L535-S04",
+      "sha256": "b4046b1aba0ff9eaaf04a9f3fe4111e4c233e4af741e23d831ab073bd73f8119",
+      "review": "{\"first_syllable\": {\"pinyin\": \"zhong1\", \"tone\": 1}, \"final_verb\": {\"pinyin\": \"xuan3\", \"tone\": 3}}"
+    },
+    {
+      "id": "L535-S05",
+      "sha256": "b6343a6933c53600e47c2973e67c48340f013174d02445d6cc732e21a60d1ef2",
+      "review": "{\"first_two_syllables_pitch\": [\"falling-rising\", \"falling\"], \"final_syllable_pitch\": \"falling\", \"pinyin\": \"mìng zhòng xīnxíng tǔ'àn jiù duō yì tiáo mìng\"}",
+      "measuredF0": {
+        "中": [
+          [
+            477,
+            255
+          ],
+          [
+            717,
+            156
+          ]
+        ]
+      }
+    },
+    {
+      "id": "L535-G02-prefix",
+      "sha256": "a6e3aa361e070e26f9f4138c452f561dc35d1b7118a30bee22596bfa109f47b2",
+      "review": "I'm sorry, but I can't identify speakers or provide the exact final two syllables from the audio. Would you like a different type of analysis or assistance?"
+    },
+    {
+      "id": "L535-G02-suffix",
+      "sha256": "32a4fc1f169ab793c05a5ba039c1f698aaddea93eb1d567804aab5c5cc133dca",
+      "review": "{\"initial\": \"l\", \"vowel\": \"e\", \"syllable\": \"le\"}"
+    },
+    {
+      "id": "L535-G05-wrong-one",
+      "sha256": "8842f0bdbc070dc259574048f17d871e0fd2e12a56de67c0fced16b533f5daff",
+      "review": "{\"first_syllable\": {\"syllable\": \"jiao\", \"tone\": 1}, \"final_two_syllables\": \"nai xin\"}",
+      "measuredF0": {
+        "教": [
+          [
+            97,
+            353
+          ],
+          [
+            197,
+            343
+          ],
+          [
+            297,
+            353
+          ]
+        ]
+      }
+    },
+    {
+      "id": "L535-G05-wrong-two",
+      "sha256": "9306515f6fd20c847a73f8804c5c1852d812c615952578e8d5fe40547269215d",
+      "review": "{\"first_syllable\": {\"syllable\": \"jiao\", \"tone\": 1}, \"final_two_syllables\": [\"xin\", \"xin\"]}",
+      "measuredF0": {
+        "教": [
+          [
+            117,
+            300
+          ],
+          [
+            197,
+            300
+          ],
+          [
+            277,
+            316
+          ]
+        ]
+      }
+    }
+  ]
+}
