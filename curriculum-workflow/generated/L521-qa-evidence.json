@@ -38,7 +38,7 @@
       "bytes": 155704
     }
   ],
-  "assetBytes": 1353594,
+  "assetBytes": 1360909,
   "imageGeneration": "Built-in imagegen. Final WebPs compared with the five L058 images, refined examples, and relevant family and classmate identity anchors.",
   "rejectedImages": [
     "S01 initial image added a third hand to hold the stack of tickets; replacement uses the stack resting separately."
@@ -61,17 +61,18 @@
       },
       {
         "file": "L521-G02-prefix.m4a",
-        "durationMs": 1510,
+        "durationMs": 1650,
         "loudness": {
-          "max": -5.6,
-          "mean": -21.3
+          "max": -4.7,
+          "mean": -20.2
         },
         "listening": {
-          "file": "L521-G02-prefix-final.m4a",
-          "sha256": "77dc8a4fb41f9f7238d4e7618d31d89cb9b7c617f8f9f03123689821d85406a9",
+          "file": "L521-G02-prefix-repair.m4a",
+          "sha256": "4a6ad5542a3c4e34bfbe1f6b2446104e4518d425ae39e0694ff4c4a7af147af9",
           "model": "gpt-audio-1.5",
-          "result": "{\"transcript\": \"教練 執\", \"pinyin\": \"jiào liàn zhí\", \"omissions_repetitions\": \"none\", \"beginning_complete\": true, \"ending_complete\": true}"
-        }
+          "result": "{\"transcript\":\"教練職\",\"pinyin\":\"jiào liàn zhí\",\"omissions_or_repetitions\":\"None\",\"complete_beginning\":true,\"complete_ending\":true}"
+        },
+        "whisperTranscript": "教練職"
       },
       {
         "file": "L521-G02-suffix.m4a",
@@ -173,17 +174,18 @@
       },
       {
         "file": "L521-S05.m4a",
-        "durationMs": 3170,
+        "durationMs": 3130,
         "loudness": {
-          "max": -6.5,
-          "mean": -21.3
+          "max": -3,
+          "mean": -19.4
         },
         "listening": {
-          "file": "L521-S05-final.m4a",
-          "sha256": "ca0c372f74fc9b1c823daf341265558a4708e51dea548c8bb7f5da00eb3530df",
+          "file": "L521-S05-repair.m4a",
+          "sha256": "f96f4aa5756b07b462601beb6f7aec67d3f82e6b0b50008c8d95a21801b33625",
           "model": "gpt-audio-1.5",
-          "result": "{\"transcript\":\"教練指導我練習發球\",\"pinyin\":\"jiào4 liàn4 zhǐ3 dǎo3 wǒ3 liàn4 xí2 fā1 qiú2\",\"omissions_repetitions\":null,\"beginning_complete\":true,\"ending_complete\":true}"
-        }
+          "result": "{\"transcript\":\"教練指導我練習發球\",\"pinyin\":\"jiào liàn zhǐ dǎo wǒ liàn xí fā qiú\",\"omissions\":\"none\",\"repetitions\":\"none\",\"beginning_complete\":true,\"ending_complete\":true}"
+        },
+        "whisperTranscript": "教练指导我练习发球。"
       }
     ],
     "g05MeanSpreadDb": 0.9,
@@ -237,7 +239,7 @@
       },
       {
         "src": "audio/L521-G02-prefix.m4a",
-        "duration": 1.51,
+        "duration": 1.65,
         "ended": true
       },
       {
@@ -277,7 +279,7 @@
       },
       {
         "src": "audio/L521-S05.m4a",
-        "duration": 3.17,
+        "duration": 3.13,
         "ended": true
       }
     ]
