@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L530 | 任 | claimed | Production E | codex/l530-complete-package | R065, R066, L526, L527, L528, L529 | 敗 勝 負 責 | curriculum-workflow/lesson-requests/L530.json; curriculum-workflow/generated/L530-generation-packet.md; curriculum-workflow/drafts/L530-draft.json | public/assets/lessons/L530/ | Teacher-approved normal lesson. |
+| L530 | 任 | ready-blocked-by-dependency | Production E | codex/l530-complete-package | R065, R066, L526, L527, L528, L529 | 敗 勝 負 責 | curriculum-workflow/lesson-requests/L530.json; curriculum-workflow/generated/L530-generation-packet.md; curriculum-workflow/drafts/L530-draft.json | public/assets/lessons/L530/ | dependency-blocked-asset-complete. 5 images, 10 audio tracks, sentence and Stage 4 timing complete. Release dependencies R065、R066、L526–L529. |
 
 ## Status Values
 
