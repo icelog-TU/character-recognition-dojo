@@ -2,7 +2,7 @@
 
 Package status: dependency-blocked-asset-complete
 
-正式邊界 L525「失」，R064。加上敗、勝、負、責和任，允用 534 字，coverage 與 Stage 4 索引均通過。R065／R066 與 L526–L529 為整合前置。Release 依賴 L521、L522、L523、L524。
+正式邊界 L525「失」，R064。加上敗、勝、負、責和任，允用 534 字，coverage 與 Stage 4 索引均通過。R065／R066 與 L526–L529 為整合前置。
 
 - L530-S01 style-lock PASS，cast PASS。女孩拿著澆水壺，水清楚落在排成一列的菜上。
 - L530-S02 style-lock PASS，cast PASS。棋賽多桌對弈，女孩站著拿紀錄板，板背面朝鏡頭。
