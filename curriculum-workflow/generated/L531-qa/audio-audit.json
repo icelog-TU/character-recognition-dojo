@@ -454,114 +454,188 @@
     {
       "fileName": "L531-S05.m4a",
       "expected": "他個性好勝落敗就生氣",
-      "transcript": "他個性好勝,落敗就生氣",
+      "transcript": "他个性好胜,落败就生气",
       "actual": "他個性好勝落敗就生氣",
-      "durationMs": 3900,
+      "durationMs": 3607,
       "decode": "PASS",
       "words": [
         {
           "word": "他",
           "start": 0,
-          "end": 0.5400000214576721
+          "end": 0.46000000834465027
         },
         {
-          "word": "個",
-          "start": 0.5400000214576721,
-          "end": 0.8600000143051147
+          "word": "个",
+          "start": 0.46000000834465027,
+          "end": 0.7200000286102295
         },
         {
           "word": "性",
-          "start": 0.8600000143051147,
-          "end": 1.0800000429153442
+          "start": 0.7200000286102295,
+          "end": 1.059999942779541
         },
         {
           "word": "好",
-          "start": 1.0800000429153442,
-          "end": 1.5
+          "start": 1.059999942779541,
+          "end": 1.440000057220459
         },
         {
-          "word": "勝",
-          "start": 1.5,
-          "end": 1.7599999904632568
+          "word": "胜",
+          "start": 1.440000057220459,
+          "end": 1.6799999475479126
         },
         {
           "word": "落",
-          "start": 2.440000057220459,
-          "end": 2.5799999237060547
+          "start": 2.2200000286102295,
+          "end": 2.4200000762939453
         },
         {
-          "word": "敗",
-          "start": 2.5799999237060547,
-          "end": 2.7200000286102295
+          "word": "败",
+          "start": 2.4200000762939453,
+          "end": 2.5399999618530273
         },
         {
           "word": "就",
-          "start": 2.7200000286102295,
-          "end": 3.240000009536743
+          "start": 2.5399999618530273,
+          "end": 2.9200000762939453
         },
         {
           "word": "生",
-          "start": 3.240000009536743,
-          "end": 3.4600000381469727
+          "start": 2.9200000762939453,
+          "end": 3.1600000858306885
         },
         {
-          "word": "氣",
-          "start": 3.4600000381469727,
-          "end": 3.619999885559082
+          "word": "气",
+          "start": 3.1600000858306885,
+          "end": 3.319999933242798
         }
       ],
       "charTimings": [
         {
           "charIndex": 0,
           "startMs": 0,
-          "endMs": 540
+          "endMs": 460
         },
         {
           "charIndex": 1,
-          "startMs": 540,
-          "endMs": 860
+          "startMs": 460,
+          "endMs": 720
         },
         {
           "charIndex": 2,
-          "startMs": 860,
-          "endMs": 1080
+          "startMs": 720,
+          "endMs": 1060
         },
         {
           "charIndex": 3,
-          "startMs": 1080,
-          "endMs": 1500
+          "startMs": 1060,
+          "endMs": 1440
         },
         {
           "charIndex": 4,
-          "startMs": 1500,
-          "endMs": 1760
+          "startMs": 1440,
+          "endMs": 1680
         },
         {
           "charIndex": 5,
-          "startMs": 2440,
-          "endMs": 2580
+          "startMs": 2220,
+          "endMs": 2420
         },
         {
           "charIndex": 6,
-          "startMs": 2580,
-          "endMs": 2720
+          "startMs": 2420,
+          "endMs": 2540
         },
         {
           "charIndex": 7,
-          "startMs": 2720,
-          "endMs": 3240
+          "startMs": 2540,
+          "endMs": 2920
         },
         {
           "charIndex": 8,
-          "startMs": 3240,
-          "endMs": 3460
+          "startMs": 2920,
+          "endMs": 3160
         },
         {
           "charIndex": 9,
-          "startMs": 3460,
-          "endMs": 3620
+          "startMs": 3160,
+          "endMs": 3320
         }
-      ]
+      ],
+      "secondaryTranscript": "他个性好胜，落败就生气。",
+      "phoneticCheck": {
+        "note": "Regenerated the entire sentence. Synthesis used fourth-tone homophone 耗 as a phonetic cue. The approved display and spoken-text metadata retain 好. Both unprompted ASR outputs match the approved wording. Voiced-frame autocorrelation distinguishes the previous low contour from the clear fall in the replacement.",
+        "hanIndex": 3,
+        "pronunciation": "ㄏㄠˋ",
+        "previousPitchHz": [
+          [
+            1220,
+            148
+          ],
+          [
+            1240,
+            145
+          ],
+          [
+            1260,
+            142
+          ],
+          [
+            1280,
+            140
+          ],
+          [
+            1300,
+            142
+          ],
+          [
+            1320,
+            144
+          ],
+          [
+            1340,
+            142
+          ]
+        ],
+        "replacementPitchHz": [
+          [
+            1160,
+            186
+          ],
+          [
+            1180,
+            184
+          ],
+          [
+            1200,
+            178
+          ],
+          [
+            1220,
+            170
+          ],
+          [
+            1240,
+            162
+          ],
+          [
+            1260,
+            154
+          ],
+          [
+            1280,
+            145
+          ],
+          [
+            1300,
+            134
+          ],
+          [
+            1320,
+            126
+          ]
+        ]
+      }
     },
     {
       "fileName": "L531-G02-prefix.m4a",

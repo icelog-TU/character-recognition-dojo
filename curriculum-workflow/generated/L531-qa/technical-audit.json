@@ -11,7 +11,7 @@
     "images": 5,
     "audio": 10
   },
-  "mediaBytes": 1548375,
+  "mediaBytes": 1544587,
   "allowedCharacters": 535,
   "coverage": {
     "性": 3,
@@ -31,5 +31,79 @@
     "scope": "Fixed GitHub Pages review preview",
     "result": "All 11 playback controls completed and 5 images loaded at 1024×1024 in the initial preview. The only changed media, G02 prefix, completed playback again at the recorded ref.",
     "limitations": "Preview playback and file-level charTimings verified. In-app live highlighting, G02 microphone and subjective listening were not exercised."
+  },
+  "pronunciationRepair": {
+    "sentenceId": "L531-S05",
+    "note": "Regenerated the entire sentence. Synthesis used fourth-tone homophone 耗 as a phonetic cue. The approved display and spoken-text metadata retain 好. Both unprompted ASR outputs match the approved wording. Voiced-frame autocorrelation distinguishes the previous low contour from the clear fall in the replacement.",
+    "hanIndex": 3,
+    "pronunciation": "ㄏㄠˋ",
+    "previousPitchHz": [
+      [
+        1220,
+        148
+      ],
+      [
+        1240,
+        145
+      ],
+      [
+        1260,
+        142
+      ],
+      [
+        1280,
+        140
+      ],
+      [
+        1300,
+        142
+      ],
+      [
+        1320,
+        144
+      ],
+      [
+        1340,
+        142
+      ]
+    ],
+    "replacementPitchHz": [
+      [
+        1160,
+        186
+      ],
+      [
+        1180,
+        184
+      ],
+      [
+        1200,
+        178
+      ],
+      [
+        1220,
+        170
+      ],
+      [
+        1240,
+        162
+      ],
+      [
+        1260,
+        154
+      ],
+      [
+        1280,
+        145
+      ],
+      [
+        1300,
+        134
+      ],
+      [
+        1320,
+        126
+      ]
+    ]
   }
 }
