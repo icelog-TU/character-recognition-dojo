@@ -27,6 +27,8 @@ Coverage 敗3、失2、撿2、丟2、弄1、導1。允用字、逐句分行、�
 - L526-S04 style-lock PASS, cast PASS. 成人導遊持旗彎腰撿紙袋，旅行團後方停步
 - L526-S05 style-lock PASS, cast PASS. 固定小月將無字卡片交還主角女孩
 
-5 WebP、10 M4A、9 組字級 timing，共 1424593 bytes。單字「敗」注音 ㄅㄞˋ，失敗、打敗、落敗都使用同一字音。G02 前後片段與 G05 錯選項皆各自完整錄製。
+5 WebP、10 M4A、9 組字級 timing，共 1433412 bytes。單字「敗」注音 ㄅㄞˋ，失敗、打敗、落敗都使用同一字音。G02 前後片段與 G05 錯選項皆各自完整錄製。
 
 Browser QA: 390px Chrome decoded all five WebP assets and played all ten M4A files to completion. This test covers exported media playback. App microphone interaction and playback-driven highlights were outside this test.
+
+審核修正：延長獨立字音「敗」的實際發聲，由約 0.40 秒增至 0.68 秒，保留 ㄅㄞˋ 的下降。

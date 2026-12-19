@@ -38,22 +38,22 @@
       "bytes": 193898
     }
   ],
-  "assetBytes": 1424593,
+  "assetBytes": 1433412,
   "imageGeneration": "Built-in imagegen. Exported WebPs compared with full L058 anchors and relevant refined, family, and Xiaoyue references.",
   "audio": {
     "metrics": [
       {
         "file": "char-u6557.m4a",
-        "durationMs": 760,
+        "durationMs": 1254,
         "loudness": {
           "max": -3.8,
-          "mean": -21
+          "mean": -20.7
         },
         "listening": {
-          "file": "char-u6557-final.m4a",
-          "sha256": "a7c360f945a0759ca74596cbdced423b499b1f202d0a641bdc453a04fe705ad9",
+          "file": "char-u6557-long-safe.m4a",
+          "sha256": "a4299e7ca1fb38478ba5fc165533b53ef501b68f81d668e835af8ca55d7769cb",
           "model": "gpt-audio-1.5",
-          "result": "{\"transcript\":\"拜\",\"pinyin\":\"bài\",\"omitted_repeated_syllables\":null,\"beginning_complete\":true,\"ending_complete\":true}"
+          "result": "{\"transcript\":\"拜\",\"pinyin\":\"bài\",\"omissions_repetitions\":null,\"beginning_complete\":true,\"ending_complete\":true}"
         }
       },
       {
@@ -188,7 +188,7 @@
     "pitchNotes": [
       {
         "file": "char-u6557.m4a",
-        "evidence": "Standalone 敗 heard as homophone 拜, bài. The voiced pitch falls from about 163 Hz to 112 Hz, supporting the fourth tone."
+        "evidence": "Standalone single-character take adjusted with pitch-preserving tempo 0.59. At the same -44 dB threshold, the audible syllable interval increased from 395 ms to 675 ms. Autocorrelation tracked a falling vowel contour from about 178 to 111 Hz, and independent acoustic review identified one complete bài."
       },
       {
         "file": "L526-G02-suffix.m4a",
@@ -233,7 +233,7 @@
     "clips": [
       {
         "src": "audio/char-u6557.m4a",
-        "duration": 0.76,
+        "duration": 1.245011,
         "ended": true
       },
       {
