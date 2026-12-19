@@ -11,7 +11,7 @@
     "images": 5,
     "audio": 10
   },
-  "mediaBytes": 1502372,
+  "mediaBytes": 1530884,
   "allowedCharacters": 541,
   "coverage": {
     "告": 3,
@@ -33,5 +33,17 @@
     "scope": "Fixed GitHub Pages review preview",
     "result": "All 11 playback controls completed and 5 images loaded at 1024×1024 in the initial preview. The only changed media, G02 prefix, completed playback again at the recorded ref.",
     "limitations": "Preview playback and file-level charTimings verified. In-app live highlighting, G02 microphone and subjective listening were not exercised."
+  },
+  "repair": {
+    "images": [
+      "L537-S03",
+      "L537-S04"
+    ],
+    "audio": [
+      "L537-S03",
+      "L537-G02-suffix"
+    ],
+    "pronunciation": "日期 ㄖˋ ㄑㄧˊ",
+    "timings": "PASS"
   }
 }
