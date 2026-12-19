@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L524 | 撿 | claimed | Production D | codex/l524-complete-package | L521, L522, L523 | 導、弄、丟 | curriculum-workflow/lesson-requests/L524.json; curriculum-workflow/generated/L524-generation-packet.md; curriculum-workflow/drafts/L524-draft.json | public/assets/lessons/L524/ | Teacher-approved handoff; source main d5908228. |
+| L524 | 撿 | dependency-blocked-asset-complete | Production D | codex/l524-complete-package | L521, L522, L523 | 導、弄、丟 | curriculum-workflow/lesson-requests/L524.json; curriculum-workflow/generated/L524-generation-packet.md; curriculum-workflow/drafts/L524-draft.json | public/assets/lessons/L524/ | Teacher-approved handoff; source main d5908228; asset package complete; awaits L521–L523 integration. |
 
 ## Status Values
 
