@@ -1,0 +1,908 @@
+{
+  "unit": "R066",
+  "method": "Whisper unprompted word timing, second unprompted transcription when needed; FFmpeg decode and volume",
+  "manualListeningClaimed": false,
+  "files": [
+    {
+      "name": "R066-S01",
+      "src": "/assets/reviews/R066/audio/R066-S01.m4a",
+      "expected": "門鈴沒響再按一次吧",
+      "actual": "門鈴沒響再按一次吧",
+      "transcript": "【門鈴沒響,再按一次吧!】",
+      "secondaryTranscript": null,
+      "words": [
+        {
+          "word": "【",
+          "start": 0,
+          "end": 0.07999999821186066
+        },
+        {
+          "word": "門",
+          "start": 0.07999999821186066,
+          "end": 0.47999998927116394
+        },
+        {
+          "word": "鈴",
+          "start": 0.47999998927116394,
+          "end": 0.7400000095367432
+        },
+        {
+          "word": "沒",
+          "start": 0.7400000095367432,
+          "end": 1.1399999856948853
+        },
+        {
+          "word": "響",
+          "start": 1.1399999856948853,
+          "end": 1.3799999952316284
+        },
+        {
+          "word": "再",
+          "start": 1.7200000286102295,
+          "end": 2.0399999618530273
+        },
+        {
+          "word": "按",
+          "start": 2.0399999618530273,
+          "end": 2.259999990463257
+        },
+        {
+          "word": "一次",
+          "start": 2.259999990463257,
+          "end": 2.6600000858306885
+        },
+        {
+          "word": "吧",
+          "start": 2.6600000858306885,
+          "end": 2.8399999141693115
+        },
+        {
+          "word": "】",
+          "start": 2.8399999141693115,
+          "end": 3.0999999046325684
+        }
+      ],
+      "contentMatch": true,
+      "durationMs": 3192,
+      "meanDb": -18.9,
+      "peakDb": -2,
+      "decode": "PASS",
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 80,
+          "endMs": 480
+        },
+        {
+          "charIndex": 1,
+          "startMs": 480,
+          "endMs": 740
+        },
+        {
+          "charIndex": 2,
+          "startMs": 740,
+          "endMs": 1140
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1140,
+          "endMs": 1380
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1720,
+          "endMs": 2040
+        },
+        {
+          "charIndex": 5,
+          "startMs": 2040,
+          "endMs": 2260
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2260,
+          "endMs": 2460
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2460,
+          "endMs": 2660
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2660,
+          "endMs": 2840
+        }
+      ]
+    },
+    {
+      "name": "R066-S02",
+      "src": "/assets/reviews/R066/audio/R066-S02.m4a",
+      "expected": "我趕著搭船卻把船票弄丟了",
+      "actual": "我趕著搭船卻把船票弄丟了",
+      "transcript": "我赶着搭船却把船票弄丢了",
+      "secondaryTranscript": null,
+      "words": [
+        {
+          "word": "我",
+          "start": 0,
+          "end": 0.4000000059604645
+        },
+        {
+          "word": "赶",
+          "start": 0.4000000059604645,
+          "end": 0.699999988079071
+        },
+        {
+          "word": "着",
+          "start": 0.699999988079071,
+          "end": 0.8399999737739563
+        },
+        {
+          "word": "搭",
+          "start": 0.8399999737739563,
+          "end": 1.159999966621399
+        },
+        {
+          "word": "船",
+          "start": 1.159999966621399,
+          "end": 1.399999976158142
+        },
+        {
+          "word": "却",
+          "start": 1.399999976158142,
+          "end": 1.7599999904632568
+        },
+        {
+          "word": "把",
+          "start": 1.7599999904632568,
+          "end": 1.9800000190734863
+        },
+        {
+          "word": "船",
+          "start": 1.9800000190734863,
+          "end": 2.359999895095825
+        },
+        {
+          "word": "票",
+          "start": 2.359999895095825,
+          "end": 2.559999942779541
+        },
+        {
+          "word": "弄",
+          "start": 2.559999942779541,
+          "end": 2.9000000953674316
+        },
+        {
+          "word": "丢",
+          "start": 2.9000000953674316,
+          "end": 3.0799999237060547
+        },
+        {
+          "word": "了",
+          "start": 3.0799999237060547,
+          "end": 3.3399999141693115
+        }
+      ],
+      "contentMatch": true,
+      "durationMs": 3786,
+      "meanDb": -17.7,
+      "peakDb": -3.4,
+      "decode": "PASS",
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 400
+        },
+        {
+          "charIndex": 1,
+          "startMs": 400,
+          "endMs": 700
+        },
+        {
+          "charIndex": 2,
+          "startMs": 700,
+          "endMs": 840
+        },
+        {
+          "charIndex": 3,
+          "startMs": 840,
+          "endMs": 1160
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1160,
+          "endMs": 1400
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1400,
+          "endMs": 1760
+        },
+        {
+          "charIndex": 6,
+          "startMs": 1760,
+          "endMs": 1980
+        },
+        {
+          "charIndex": 7,
+          "startMs": 1980,
+          "endMs": 2360
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2360,
+          "endMs": 2560
+        },
+        {
+          "charIndex": 9,
+          "startMs": 2560,
+          "endMs": 2900
+        },
+        {
+          "charIndex": 10,
+          "startMs": 2900,
+          "endMs": 3080
+        },
+        {
+          "charIndex": 11,
+          "startMs": 3080,
+          "endMs": 3340
+        }
+      ]
+    },
+    {
+      "name": "R066-S03",
+      "src": "/assets/reviews/R066/audio/R066-S03.m4a",
+      "expected": "有位乘客撿到了我的眼鏡",
+      "actual": "有位乘客撿到了我的眼鏡",
+      "transcript": "有位乘客撿到了我的眼鏡",
+      "secondaryTranscript": null,
+      "words": [
+        {
+          "word": "有",
+          "start": 0,
+          "end": 0.3199999928474426
+        },
+        {
+          "word": "位",
+          "start": 0.3199999928474426,
+          "end": 0.6200000047683716
+        },
+        {
+          "word": "乘",
+          "start": 0.6200000047683716,
+          "end": 0.9200000166893005
+        },
+        {
+          "word": "客",
+          "start": 0.9200000166893005,
+          "end": 1.159999966621399
+        },
+        {
+          "word": "撿",
+          "start": 1.159999966621399,
+          "end": 1.7999999523162842
+        },
+        {
+          "word": "到了",
+          "start": 1.7999999523162842,
+          "end": 2.059999942779541
+        },
+        {
+          "word": "我的",
+          "start": 2.059999942779541,
+          "end": 2.380000114440918
+        },
+        {
+          "word": "眼",
+          "start": 2.380000114440918,
+          "end": 2.6600000858306885
+        },
+        {
+          "word": "鏡",
+          "start": 2.6600000858306885,
+          "end": 2.799999952316284
+        }
+      ],
+      "contentMatch": true,
+      "durationMs": 3366,
+      "meanDb": -18.1,
+      "peakDb": -2.6,
+      "decode": "PASS",
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 320
+        },
+        {
+          "charIndex": 1,
+          "startMs": 320,
+          "endMs": 620
+        },
+        {
+          "charIndex": 2,
+          "startMs": 620,
+          "endMs": 920
+        },
+        {
+          "charIndex": 3,
+          "startMs": 920,
+          "endMs": 1160
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1160,
+          "endMs": 1800
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1800,
+          "endMs": 1930
+        },
+        {
+          "charIndex": 6,
+          "startMs": 1930,
+          "endMs": 2060
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2060,
+          "endMs": 2220
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2220,
+          "endMs": 2380
+        },
+        {
+          "charIndex": 9,
+          "startMs": 2380,
+          "endMs": 2660
+        },
+        {
+          "charIndex": 10,
+          "startMs": 2660,
+          "endMs": 2800
+        }
+      ]
+    },
+    {
+      "name": "R066-S04",
+      "src": "/assets/reviews/R066/audio/R066-S04.m4a",
+      "expected": "除了拍戲導演還愛到處旅遊",
+      "actual": "除了拍戲導演還愛到處旅遊",
+      "transcript": "除了拍戏,导演还爱到处旅游。",
+      "secondaryTranscript": null,
+      "words": [
+        {
+          "word": "除",
+          "start": 0,
+          "end": 0.4000000059604645
+        },
+        {
+          "word": "了",
+          "start": 0.4000000059604645,
+          "end": 0.6600000262260437
+        },
+        {
+          "word": "拍",
+          "start": 0.6600000262260437,
+          "end": 0.9599999785423279
+        },
+        {
+          "word": "戏",
+          "start": 0.9599999785423279,
+          "end": 1.2000000476837158
+        },
+        {
+          "word": "导",
+          "start": 1.899999976158142,
+          "end": 1.9600000381469727
+        },
+        {
+          "word": "演",
+          "start": 1.9600000381469727,
+          "end": 2.200000047683716
+        },
+        {
+          "word": "还",
+          "start": 2.200000047683716,
+          "end": 2.6600000858306885
+        },
+        {
+          "word": "爱",
+          "start": 2.6600000858306885,
+          "end": 2.9800000190734863
+        },
+        {
+          "word": "到",
+          "start": 2.9800000190734863,
+          "end": 3.299999952316284
+        },
+        {
+          "word": "处",
+          "start": 3.299999952316284,
+          "end": 3.5999999046325684
+        },
+        {
+          "word": "旅",
+          "start": 3.5999999046325684,
+          "end": 3.859999895095825
+        },
+        {
+          "word": "游。",
+          "start": 3.859999895095825,
+          "end": 4.119999885559082
+        }
+      ],
+      "contentMatch": true,
+      "durationMs": 4800,
+      "meanDb": -18.9,
+      "peakDb": -4,
+      "decode": "PASS",
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 400
+        },
+        {
+          "charIndex": 1,
+          "startMs": 400,
+          "endMs": 660
+        },
+        {
+          "charIndex": 2,
+          "startMs": 660,
+          "endMs": 960
+        },
+        {
+          "charIndex": 3,
+          "startMs": 960,
+          "endMs": 1200
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1900,
+          "endMs": 1960
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1960,
+          "endMs": 2200
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2200,
+          "endMs": 2660
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2660,
+          "endMs": 2980
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2980,
+          "endMs": 3300
+        },
+        {
+          "charIndex": 9,
+          "startMs": 3300,
+          "endMs": 3600
+        },
+        {
+          "charIndex": 10,
+          "startMs": 3600,
+          "endMs": 3860
+        },
+        {
+          "charIndex": 11,
+          "startMs": 3860,
+          "endMs": 4120
+        }
+      ],
+      "prosody": {
+        "pauseAfter": "除了拍戲",
+        "acousticPauseMs": 438,
+        "pauseBoundsMs": [
+          1204,
+          1642
+        ],
+        "noAdditionalInternalPauseAtOrAboveMs": 130,
+        "measurement": "FFmpeg silencedetect at -37 dBFS; compared with the final word timestamps.",
+        "manualListeningClaimed": false
+      }
+    },
+    {
+      "name": "R066-S05",
+      "src": "/assets/reviews/R066/audio/R066-S05.m4a",
+      "expected": "我一失手魚又掉回河裡了",
+      "actual": "我一失手魚又掉回河裡了",
+      "transcript": "我一失手,鱼又掉回河里了。",
+      "secondaryTranscript": null,
+      "words": [
+        {
+          "word": "我",
+          "start": 0,
+          "end": 0.36000001430511475
+        },
+        {
+          "word": "一",
+          "start": 0.36000001430511475,
+          "end": 0.7599999904632568
+        },
+        {
+          "word": "失",
+          "start": 0.7599999904632568,
+          "end": 1.0399999618530273
+        },
+        {
+          "word": "手",
+          "start": 1.0399999618530273,
+          "end": 1.3600000143051147
+        },
+        {
+          "word": "鱼",
+          "start": 2.1600000858306885,
+          "end": 2.2200000286102295
+        },
+        {
+          "word": "又",
+          "start": 2.2200000286102295,
+          "end": 2.759999990463257
+        },
+        {
+          "word": "掉",
+          "start": 2.759999990463257,
+          "end": 2.940000057220459
+        },
+        {
+          "word": "回",
+          "start": 2.940000057220459,
+          "end": 3.2799999713897705
+        },
+        {
+          "word": "河",
+          "start": 3.2799999713897705,
+          "end": 3.5999999046325684
+        },
+        {
+          "word": "里",
+          "start": 3.5999999046325684,
+          "end": 3.7200000286102295
+        },
+        {
+          "word": "了。",
+          "start": 3.7200000286102295,
+          "end": 3.9600000381469727
+        }
+      ],
+      "contentMatch": true,
+      "durationMs": 4445,
+      "meanDb": -18.3,
+      "peakDb": -2,
+      "decode": "PASS",
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 360
+        },
+        {
+          "charIndex": 1,
+          "startMs": 360,
+          "endMs": 760
+        },
+        {
+          "charIndex": 2,
+          "startMs": 760,
+          "endMs": 1040
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1040,
+          "endMs": 1360
+        },
+        {
+          "charIndex": 4,
+          "startMs": 2160,
+          "endMs": 2220
+        },
+        {
+          "charIndex": 5,
+          "startMs": 2220,
+          "endMs": 2760
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2760,
+          "endMs": 2940
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2940,
+          "endMs": 3280
+        },
+        {
+          "charIndex": 8,
+          "startMs": 3280,
+          "endMs": 3600
+        },
+        {
+          "charIndex": 9,
+          "startMs": 3600,
+          "endMs": 3720
+        },
+        {
+          "charIndex": 10,
+          "startMs": 3720,
+          "endMs": 3960
+        }
+      ]
+    },
+    {
+      "name": "R066-G02-prefix",
+      "src": "/assets/reviews/R066/audio/R066-G02-prefix.m4a",
+      "expected": "門鈴沒",
+      "actual": "門鈴眉",
+      "transcript": "門鈴眉",
+      "secondaryTranscript": "門鈴沒。",
+      "words": [
+        {
+          "word": "門",
+          "start": 0,
+          "end": 0.5199999809265137
+        },
+        {
+          "word": "鈴",
+          "start": 0.5199999809265137,
+          "end": 0.8600000143051147
+        },
+        {
+          "word": "眉",
+          "start": 0.8600000143051147,
+          "end": 1.159999966621399
+        }
+      ],
+      "contentMatch": true,
+      "durationMs": 1950,
+      "meanDb": -19.1,
+      "peakDb": -4.6,
+      "decode": "PASS",
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 520
+        },
+        {
+          "charIndex": 1,
+          "startMs": 520,
+          "endMs": 860
+        },
+        {
+          "charIndex": 2,
+          "startMs": 860,
+          "endMs": 1160
+        }
+      ]
+    },
+    {
+      "name": "R066-G02-suffix",
+      "src": "/assets/reviews/R066/audio/R066-G02-suffix.m4a",
+      "expected": "再按一次吧",
+      "actual": "再按一次吧",
+      "transcript": "再按一次吧",
+      "secondaryTranscript": null,
+      "words": [
+        {
+          "word": "再",
+          "start": 0,
+          "end": 0.4399999976158142
+        },
+        {
+          "word": "按",
+          "start": 0.4399999976158142,
+          "end": 0.699999988079071
+        },
+        {
+          "word": "一次",
+          "start": 0.699999988079071,
+          "end": 1.059999942779541
+        },
+        {
+          "word": "吧",
+          "start": 1.059999942779541,
+          "end": 1.340000033378601
+        }
+      ],
+      "contentMatch": true,
+      "durationMs": 2670,
+      "meanDb": -19.6,
+      "peakDb": -2,
+      "decode": "PASS",
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 440
+        },
+        {
+          "charIndex": 1,
+          "startMs": 440,
+          "endMs": 700
+        },
+        {
+          "charIndex": 2,
+          "startMs": 700,
+          "endMs": 880
+        },
+        {
+          "charIndex": 3,
+          "startMs": 880,
+          "endMs": 1060
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1060,
+          "endMs": 1340
+        }
+      ]
+    },
+    {
+      "name": "R066-G05-wrong-one",
+      "src": "/assets/reviews/R066/audio/R066-G05-wrong-one.m4a",
+      "expected": "我趕著搭船卻把船票弄濕了",
+      "actual": "我趕著搭船卻把船票弄濕了",
+      "transcript": "我趕著搭船,卻把船票弄濕了。",
+      "secondaryTranscript": null,
+      "words": [
+        {
+          "word": "我",
+          "start": 0,
+          "end": 0.36000001430511475
+        },
+        {
+          "word": "趕",
+          "start": 0.36000001430511475,
+          "end": 0.699999988079071
+        },
+        {
+          "word": "著",
+          "start": 0.699999988079071,
+          "end": 0.8799999952316284
+        },
+        {
+          "word": "搭",
+          "start": 0.8799999952316284,
+          "end": 1.2000000476837158
+        },
+        {
+          "word": "船",
+          "start": 1.2000000476837158,
+          "end": 1.4800000190734863
+        },
+        {
+          "word": "卻",
+          "start": 2.0799999237060547,
+          "end": 2.259999990463257
+        },
+        {
+          "word": "把",
+          "start": 2.259999990463257,
+          "end": 2.5
+        },
+        {
+          "word": "船",
+          "start": 2.5,
+          "end": 2.880000114440918
+        },
+        {
+          "word": "票",
+          "start": 2.880000114440918,
+          "end": 3.1600000858306885
+        },
+        {
+          "word": "弄",
+          "start": 3.1600000858306885,
+          "end": 3.9800000190734863
+        },
+        {
+          "word": "濕",
+          "start": 3.9800000190734863,
+          "end": 4.159999847412109
+        },
+        {
+          "word": "了。",
+          "start": 4.159999847412109,
+          "end": 4.400000095367432
+        }
+      ],
+      "contentMatch": true,
+      "durationMs": 5106,
+      "meanDb": -17.5,
+      "peakDb": -2.3,
+      "decode": "PASS"
+    },
+    {
+      "name": "R066-G05-wrong-two",
+      "src": "/assets/reviews/R066/audio/R066-G05-wrong-two.m4a",
+      "expected": "我趕著搭船卻把船票弄破了",
+      "actual": "我趕著搭船卻把船票弄破了",
+      "transcript": "我趕著搭船,卻把船票弄破了!",
+      "secondaryTranscript": null,
+      "words": [
+        {
+          "word": "我",
+          "start": 0,
+          "end": 0.3799999952316284
+        },
+        {
+          "word": "趕",
+          "start": 0.3799999952316284,
+          "end": 0.6800000071525574
+        },
+        {
+          "word": "著",
+          "start": 0.6800000071525574,
+          "end": 0.8600000143051147
+        },
+        {
+          "word": "搭",
+          "start": 0.8600000143051147,
+          "end": 1.1799999475479126
+        },
+        {
+          "word": "船",
+          "start": 1.1799999475479126,
+          "end": 1.440000057220459
+        },
+        {
+          "word": "卻",
+          "start": 2.0199999809265137,
+          "end": 2.119999885559082
+        },
+        {
+          "word": "把",
+          "start": 2.119999885559082,
+          "end": 2.359999895095825
+        },
+        {
+          "word": "船",
+          "start": 2.359999895095825,
+          "end": 2.7200000286102295
+        },
+        {
+          "word": "票",
+          "start": 2.7200000286102295,
+          "end": 2.9800000190734863
+        },
+        {
+          "word": "弄",
+          "start": 2.9800000190734863,
+          "end": 3.640000104904175
+        },
+        {
+          "word": "破",
+          "start": 3.640000104904175,
+          "end": 3.8399999141693115
+        },
+        {
+          "word": "了",
+          "start": 3.8399999141693115,
+          "end": 4.079999923706055
+        }
+      ],
+      "contentMatch": true,
+      "durationMs": 5107,
+      "meanDb": -18,
+      "peakDb": -2,
+      "decode": "PASS"
+    }
+  ],
+  "result": "PASS"
+}
