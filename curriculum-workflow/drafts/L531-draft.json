@@ -1115,6 +1115,13 @@
     "releaseBlockers": [
       "L529",
       "L530"
-    ]
+    ],
+    "playbackQA": {
+      "status": "PASS",
+      "previewRef": "e4e987791d2e8c4ced32a48dd7853349444fa67d",
+      "scope": "Fixed GitHub Pages review preview",
+      "result": "All 11 playback controls completed and 5 images loaded at 1024×1024 in the initial preview. The only changed media, G02 prefix, completed playback again at the recorded ref.",
+      "limitations": "Preview playback and file-level charTimings verified. In-app live highlighting, G02 microphone and subjective listening were not exercised."
+    }
   }
 }
