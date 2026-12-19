@@ -16,6 +16,8 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| R067 | 複習六十七 | claimed | Production D (A044) | codex/r067-r068-complete-package | L540 | 瓜 | curriculum-workflow/review-requests/R067.json / curriculum-workflow/generated/R067-generation-packet.md / curriculum-workflow/drafts/R067-draft.json | public/assets/reviews/R067/ / curriculum-workflow/audio-inbox/R067/ | Claim only. Paired with R068. |
+| R068 | 複習六十八 | claimed | Production D (A044) | codex/r067-r068-complete-package | L540 | 瓜 | curriculum-workflow/review-requests/R068.json / curriculum-workflow/generated/R068-generation-packet.md / curriculum-workflow/drafts/R068-draft.json | public/assets/reviews/R068/ / curriculum-workflow/audio-inbox/R068/ | Claim only. Paired with R067. |
 
 ## Status Values
 
