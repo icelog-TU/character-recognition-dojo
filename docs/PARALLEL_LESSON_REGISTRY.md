@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L537 | 告 | claimed | Production F | codex/l537-complete-package | L531, L532, L533, L534, L535, L536 | 性、命、格、式、形、狀 | curriculum-workflow/lesson-requests/L537.json; curriculum-workflow/generated/L537-generation-packet.md; curriculum-workflow/drafts/L537-draft.json | public/assets/lessons/L537/ | Teacher approved five sentences and visuals. |
+| L537 | 告 | ready-blocked-by-dependency | Production F | codex/l537-complete-package | L531, L532, L533, L534, L535, L536 | 性、命、格、式、形、狀 | curriculum-workflow/lesson-requests/L537.json; curriculum-workflow/generated/L537-generation-packet.md; curriculum-workflow/drafts/L537-draft.json | public/assets/lessons/L537/ | Asset-complete. Five images and ten audio files, sentence and G02 alignments, lesson-local QA. Release awaits L531–L536. |
 
 ## Status Values
 
