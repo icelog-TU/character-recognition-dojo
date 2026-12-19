@@ -1,0 +1,394 @@
+{
+  "unit": "L522",
+  "productionBase": {
+    "ref": "d5908228",
+    "latestLesson": "L520",
+    "latestReview": "R064",
+    "learnedCharCount": 524
+  },
+  "totalMediaBytes": 1515321,
+  "images": [
+    {
+      "src": "/assets/lessons/L522/images/L522-S01.webp",
+      "bytes": 243064,
+      "sha256": "88dcf311f8e606636aee26086ac2fc7070bf03fbe27ea55a33743535abfc51a8",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "check": "水彩日出、觀景平台與面向遠山的導遊和旅客。導遊和旅客是獨立的泛用角色。"
+    },
+    {
+      "src": "/assets/lessons/L522/images/L522-S02.webp",
+      "bytes": 250638,
+      "sha256": "d9bc7bfaccb61b6003ea6a200e731e2d775da9ea59bc199aaffde11d751a0ebd",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "check": "片場導演提醒穿華麗戲服的小演員；巧克力冰淇淋尚未碰到乾淨的戲服。兩人都是泛用角色。"
+    },
+    {
+      "src": "/assets/lessons/L522/images/L522-S03.webp",
+      "bytes": 211382,
+      "sha256": "ecebad5c72656b5ee4417ffe5e43a3c21b1f1b25ae33470998ab14e97479c635",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "check": "固定哥哥拿著外殼開裂、按鈕脫落的掌機詢問家人。媽媽與妹妹的固定造型清楚。"
+    },
+    {
+      "src": "/assets/lessons/L522/images/L522-S04.webp",
+      "bytes": 233958,
+      "sha256": "b4e4c6110e967d2cdd4c26240b56311026360b84b876d233f78d39b55138faaa",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "check": "固定主角女孩在陽台持水管，水打到鞋面，衣物與前景地磚均維持水彩筆觸。"
+    },
+    {
+      "src": "/assets/lessons/L522/images/L522-S05.webp",
+      "bytes": 217068,
+      "sha256": "43bfa8ba669f526e11e16144f14b77c5ed7988901db9be6913e1c4afdd9cd125",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "check": "固定老師伸掌制止泛用男同學，亮色玩具蟲的硬殼和接縫清楚。"
+    }
+  ],
+  "audio": [
+    {
+      "id": "L522-S01",
+      "expected": "導遊帶旅客上山看日出",
+      "src": "/assets/lessons/L522/audio/L522-S01.m4a",
+      "asr": {
+        "gpt-4o-transcribe": "導遊帶旅客上山看日出。",
+        "gpt-4o-mini-transcribe": "導遊帶旅客上山看日出"
+      },
+      "listening": null,
+      "durationMs": 3088,
+      "events": [
+        [
+          "start",
+          2849
+        ],
+        [
+          "end",
+          3088
+        ]
+      ],
+      "mean": -16.8,
+      "max": -1,
+      "bytes": 38621,
+      "sha256": "90921669b3bfafb077a73666953017d68901da82d4fb87f2a84f86e1e3c82350"
+    },
+    {
+      "id": "L522-S02",
+      "expected": "導演說別把戲服弄髒了",
+      "src": "/assets/lessons/L522/audio/L522-S02.m4a",
+      "asr": {
+        "gpt-4o-transcribe": "導演說，別把戲服弄髒了。",
+        "gpt-4o-mini-transcribe": "导演说,别把戏服弄脏了。"
+      },
+      "listening": "{\"text\": \"导演说：别把戏服弄脏了。\", \"tone_finding\": \"弄 (nòng, fourth tone)\"}",
+      "durationMs": 4110,
+      "events": [
+        [
+          "start",
+          899
+        ],
+        [
+          "end",
+          1525
+        ],
+        [
+          "start",
+          2647
+        ],
+        [
+          "end",
+          3036
+        ],
+        [
+          "start",
+          3841
+        ],
+        [
+          "end",
+          4110
+        ]
+      ],
+      "mean": -17.9,
+      "max": -2.8,
+      "bytes": 50789,
+      "sha256": "becf6f608124efd0d863738e128fd881a7ce00d1284a56b4c86279d6f78fc6c6"
+    },
+    {
+      "id": "L522-S03",
+      "expected": "誰把我的遊戲機弄壞了",
+      "src": "/assets/lessons/L522/audio/L522-S03.m4a",
+      "asr": {
+        "gpt-4o-transcribe": "谁把我的游戏机弄坏了?",
+        "gpt-4o-mini-transcribe": "谁把我的游戏机弄坏了?"
+      },
+      "listening": "{\"text\": \"谁把我的游戏机弄坏了?\"}",
+      "durationMs": 3158,
+      "events": [
+        [
+          "start",
+          1738
+        ],
+        [
+          "end",
+          1971
+        ],
+        [
+          "start",
+          2861
+        ],
+        [
+          "end",
+          3158
+        ]
+      ],
+      "mean": -17.4,
+      "max": -1,
+      "bytes": 38329,
+      "sha256": "77730c4c3f1b2153de8cbaea40f544433ce2b2fffa7265aae53ab026088e6d36"
+    },
+    {
+      "id": "L522-S04",
+      "expected": "大掃除時我把鞋子弄濕了",
+      "src": "/assets/lessons/L522/audio/L522-S04.m4a",
+      "asr": {
+        "gpt-4o-transcribe": "大扫除时，我把鞋子弄湿了。",
+        "gpt-4o-mini-transcribe": "大扫除时,我把鞋子弄湿了。"
+      },
+      "listening": "",
+      "durationMs": 4017,
+      "events": [
+        [
+          "start",
+          1180
+        ],
+        [
+          "end",
+          1500
+        ],
+        [
+          "start",
+          2592
+        ],
+        [
+          "end",
+          2894
+        ],
+        [
+          "start",
+          3763
+        ],
+        [
+          "end",
+          4017
+        ]
+      ],
+      "mean": -17.6,
+      "max": -2.2,
+      "bytes": 49345,
+      "sha256": "f22a9152b7c0cb609d65d281730a66f96fbb9aa17f1d48d70ab78e2c76bf0501"
+    },
+    {
+      "id": "L522-S05",
+      "expected": "別用假蟲戲弄同學",
+      "src": "/assets/lessons/L522/audio/L522-S05.m4a",
+      "asr": {
+        "gpt-4o-transcribe": "別用假蟲戲弄同學。",
+        "gpt-4o-mini-transcribe": "別用甲蟲戲弄同學"
+      },
+      "listening": "{\"text\": \"别用甲虫戏弄同学。\", \"tone\": \"弄 is pronounced nòng (fourth tone)\"}",
+      "durationMs": 2717,
+      "events": [
+        [
+          "start",
+          2485
+        ],
+        [
+          "end",
+          2717
+        ]
+      ],
+      "mean": -16.3,
+      "max": -1,
+      "bytes": 33865,
+      "sha256": "c7a7a276d06e031f3f8fad2d3594c7d4aba5384ad86f367782dc21c6f4a34bf7"
+    },
+    {
+      "id": "L522-G02-prefix",
+      "expected": "別用假蟲戲",
+      "src": "/assets/lessons/L522/audio/L522-G02-prefix.m4a",
+      "asr": {
+        "gpt-4o-transcribe": "別用假蟲繫。",
+        "gpt-4o-mini-transcribe": "別用甲蟲系"
+      },
+      "listening": "<|aesthetics_3|>",
+      "durationMs": 2229,
+      "events": [
+        [
+          "start",
+          1982
+        ],
+        [
+          "end",
+          2229
+        ]
+      ],
+      "mean": -16.7,
+      "max": -4,
+      "bytes": 27986,
+      "sha256": "becaf0e02d9cf2bf549c3c5e71270e332fbc8681284f872e1b993449f9c373f9"
+    },
+    {
+      "id": "L522-G02-suffix",
+      "expected": "同學",
+      "src": "/assets/lessons/L522/audio/L522-G02-suffix.m4a",
+      "asr": {
+        "gpt-4o-transcribe": "同學",
+        "gpt-4o-mini-transcribe": "同學"
+      },
+      "listening": "{\"sample\":\"#audio sample content#\"}",
+      "durationMs": 1068,
+      "events": [
+        [
+          "start",
+          832
+        ],
+        [
+          "end",
+          1068
+        ]
+      ],
+      "mean": -16,
+      "max": -2.9,
+      "bytes": 12982,
+      "sha256": "edeb8fb4eb92cc3e44d49d9cbc32d4b22ba8e5f631c7671c8e522894f7bdfbfe"
+    },
+    {
+      "id": "L522-G05-O2",
+      "expected": "導遊帶旅客上山看日落",
+      "src": "/assets/lessons/L522/audio/L522-G05-wrong-one.m4a",
+      "asr": {
+        "gpt-4o-transcribe": "導遊帶旅客上山看日落。",
+        "gpt-4o-mini-transcribe": "導遊帶旅客上山看日落"
+      },
+      "listening": null,
+      "durationMs": 4040,
+      "events": [
+        [
+          "start",
+          687
+        ],
+        [
+          "end",
+          1134
+        ],
+        [
+          "start",
+          2019
+        ],
+        [
+          "end",
+          2238
+        ],
+        [
+          "start",
+          3791
+        ],
+        [
+          "end",
+          4040
+        ]
+      ],
+      "mean": -17.9,
+      "max": -1.9,
+      "bytes": 49506,
+      "sha256": "bb560a0abac02ef19bf9f00ca7060fa61e8d92540cd5297a41a30cb0e7a9ea24"
+    },
+    {
+      "id": "L522-G05-O3",
+      "expected": "導遊帶旅客上山看星星",
+      "src": "/assets/lessons/L522/audio/L522-G05-wrong-two.m4a",
+      "asr": {
+        "gpt-4o-transcribe": "導遊帶旅客上山看星星。",
+        "gpt-4o-mini-transcribe": "導遊帶旅客上山看星星"
+      },
+      "listening": null,
+      "durationMs": 3344,
+      "events": [
+        [
+          "start",
+          1858
+        ],
+        [
+          "end",
+          2220
+        ],
+        [
+          "start",
+          3103
+        ],
+        [
+          "end",
+          3344
+        ]
+      ],
+      "mean": -18,
+      "max": -2.8,
+      "bytes": 44603,
+      "sha256": "3c8b05af40112b789b6c568a64fa88e46e1230c45b9cb822cdc451be7d37d88e"
+    },
+    {
+      "id": "char-u5f04",
+      "expected": "弄",
+      "src": "/assets/lessons/L522/audio/char-u5f04.m4a",
+      "asr": {
+        "gpt-4o-transcribe": "Gnome",
+        "gpt-4o-mini-transcribe": "no."
+      },
+      "listening": "{\"sl\":\"no3\"}",
+      "durationMs": 906,
+      "events": [
+        [
+          "start",
+          680
+        ],
+        [
+          "end",
+          906
+        ]
+      ],
+      "mean": -15.3,
+      "max": -1.2,
+      "bytes": 13185,
+      "sha256": "5e098e6b383900cca383370c7d4cadf1d59da4b28de7591ed13d74132281a2d7"
+    }
+  ],
+  "notes": [
+    "瀏覽器媒體 QA 在 390×844 Chrome 視窗解碼五張 WebP，10 段 M4A 播到 ended。未測正式遊戲頁的逐字高亮或實體麥克風錄放。",
+    "「弄」的早期單字錄音不採用。最後檔案的基頻從約 239 Hz 降到 98 Hz，確認與第四聲下降走勢一致。單音節通用轉寫仍有歧異。",
+    "G02 引導音各自獨立生成。「別用假蟲戲」重錄後核對五個音節，末字讀 xì。單字與句段分別保留。",
+    "G05 兩個錯項各有完整音檔，均與定稿相符。確認五句與四段 Stage 4 音訊的字級區間。"
+  ]
+}

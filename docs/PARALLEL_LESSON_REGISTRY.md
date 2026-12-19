@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L522 | 弄 | claimed | Production B | `codex/l522-complete-package` | L521 | 導 | `curriculum-workflow/lesson-requests/L522.json`; `curriculum-workflow/generated/L522-generation-packet.md`; `curriculum-workflow/drafts/L522-draft.json` | `public/assets/lessons/L522/` | Teacher-approved handoff. Production base `d5908228`. |
+| L522 | 弄 | ready-blocked-by-dependency | Production B | `codex/l522-complete-package` | L521 | 導 | `curriculum-workflow/lesson-requests/L522.json`; `curriculum-workflow/generated/L522-generation-packet.md`; `curriculum-workflow/drafts/L522-draft.json` | `public/assets/lessons/L522/` | Production base `d5908228`. L521「導」仍為暫列依賴。 Scoped QA in `curriculum-workflow/generated/L522-production-qa.json`. |
 
 ## Status Values
 
