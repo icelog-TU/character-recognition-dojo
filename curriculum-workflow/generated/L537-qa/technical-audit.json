@@ -2,9 +2,9 @@
   "unit": "L537",
   "packageStatus": "dependency-blocked-asset-complete",
   "productionBase": {
-    "ref": "9aef2c08a878939f4749acba14934edbeaf6fe20",
-    "latestLesson": "L530",
-    "learnedCharCount": 534,
+    "ref": "144427b888bea7961743d8cc7b55eb1fdb8d66c7",
+    "latestLesson": "L535",
+    "learnedCharCount": 539,
     "latestReview": "R066"
   },
   "assetCount": {
@@ -25,11 +25,13 @@
   "timings": "PASS",
   "ffmpegDecode": "PASS",
   "releaseBlockers": [
-    "L531",
-    "L532",
-    "L533",
-    "L534",
-    "L535",
     "L536"
-  ]
+  ],
+  "playbackQA": {
+    "status": "PASS",
+    "previewRef": "a24f073e53158a61272163e5cf156fe428f1b478",
+    "scope": "Fixed GitHub Pages review preview",
+    "result": "All 11 playback controls completed and 5 images loaded at 1024×1024 in the initial preview. The only changed media, G02 prefix, completed playback again at the recorded ref.",
+    "limitations": "Preview playback and file-level charTimings verified. In-app live highlighting, G02 microphone and subjective listening were not exercised."
+  }
 }
