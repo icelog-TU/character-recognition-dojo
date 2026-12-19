@@ -16,8 +16,8 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| R065 | review | claimed | Production F | codex/r065-r066-complete-package | L521, L522, L523, L524, L525 | 導、弄、丟、撿、失 | curriculum-workflow/review-requests/R065.json; curriculum-workflow/generated/R065-generation-packet.md; curriculum-workflow/drafts/R065-draft.json | public/assets/reviews/R065/ | Milestone after L525, covers L496–L525. Teacher approved sentences and visuals. |
-| R066 | review | claimed | Production F | codex/r065-r066-complete-package | L521, L522, L523, L524, L525 | 導、弄、丟、撿、失 | curriculum-workflow/review-requests/R066.json; curriculum-workflow/generated/R066-generation-packet.md; curriculum-workflow/drafts/R066-draft.json | public/assets/reviews/R066/ | Milestone after L525, covers L496–L525. Teacher approved sentences and visuals. |
+| R065 | review | ready-blocked-by-dependency | Production F | codex/r065-r066-complete-package | L521, L522, L523, L524, L525 | 導、弄、丟、撿、失 | curriculum-workflow/review-requests/R065.json; curriculum-workflow/generated/R065-generation-packet.md; curriculum-workflow/drafts/R065-draft.json | public/assets/reviews/R065/ | Milestone after L525, covers L496–L525. Asset-complete pair, 30/30 coverage. Release awaits L521–L525; R065 then R066. |
+| R066 | review | ready-blocked-by-dependency | Production F | codex/r065-r066-complete-package | L521, L522, L523, L524, L525 | 導、弄、丟、撿、失 | curriculum-workflow/review-requests/R066.json; curriculum-workflow/generated/R066-generation-packet.md; curriculum-workflow/drafts/R066-draft.json | public/assets/reviews/R066/ | Milestone after L525, covers L496–L525. Asset-complete pair, 30/30 coverage. Release awaits L521–L525; R065 then R066. |
 
 ## Status Values
 
