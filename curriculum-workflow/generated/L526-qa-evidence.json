@@ -1,0 +1,286 @@
+{
+  "unit": "L526",
+  "packageStatus": "dependency-blocked-asset-complete",
+  "images": [
+    {
+      "id": "L526-S01",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "紙飛機機頭折彎栽地，女孩伸手驚訝",
+      "bytes": 209232
+    },
+    {
+      "id": "L526-S02",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "女孩舉雙手歡呼，爸爸驚訝，五枚黑子排成一行",
+      "bytes": 203276
+    },
+    {
+      "id": "L526-S03",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "籃球明顯從框旁彈出，雙方情緒分明",
+      "bytes": 182448
+    },
+    {
+      "id": "L526-S04",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "成人導遊持旗彎腰撿紙袋，旅行團後方停步",
+      "bytes": 217394
+    },
+    {
+      "id": "L526-S05",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "固定小月將無字卡片交還主角女孩",
+      "bytes": 193898
+    }
+  ],
+  "assetBytes": 1424593,
+  "imageGeneration": "Built-in imagegen. Exported WebPs compared with full L058 anchors and relevant refined, family, and Xiaoyue references.",
+  "audio": {
+    "metrics": [
+      {
+        "file": "char-u6557.m4a",
+        "durationMs": 760,
+        "loudness": {
+          "max": -3.8,
+          "mean": -21
+        },
+        "listening": {
+          "file": "char-u6557-final.m4a",
+          "sha256": "a7c360f945a0759ca74596cbdced423b499b1f202d0a641bdc453a04fe705ad9",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"拜\",\"pinyin\":\"bài\",\"omitted_repeated_syllables\":null,\"beginning_complete\":true,\"ending_complete\":true}"
+        }
+      },
+      {
+        "file": "L526-G02-prefix.m4a",
+        "durationMs": 2200,
+        "loudness": {
+          "max": -6.1,
+          "mean": -20.2
+        },
+        "listening": {
+          "file": "L526-G02-prefix-final.m4a",
+          "sha256": "de20f016b5c92e751f174f8d141da1021444c0ec1e092564ebd390ba0a374b93",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\": \"我下棋打\", \"pinyin\": \"wǒ xià qí dǎ\", \"omissions\": [], \"repetitions\": [], \"beginning_complete\": true, \"ending_complete\": true}"
+        }
+      },
+      {
+        "file": "L526-G02-suffix.m4a",
+        "durationMs": 1360,
+        "loudness": {
+          "max": -7.2,
+          "mean": -23.5
+        },
+        "listening": {
+          "file": "L526-G02-suffix-final.m4a",
+          "sha256": "240bfbbcdadc35a5050f0c5c2d14ecd1a05b20d05c79e80513f64ccf18ba58b3",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"了爸爸\",\"pinyin\":\"le5 ba4 ba5\",\"omissions_repetitions\":null,\"beginning_complete\":true,\"ending_complete\":true}"
+        }
+      },
+      {
+        "file": "L526-G05-wrong-one.m4a",
+        "durationMs": 3930,
+        "loudness": {
+          "max": -6.5,
+          "mean": -20.9
+        },
+        "listening": {
+          "file": "L526-G05-wrong-one-final.m4a",
+          "sha256": "f1bf006cd890158aa45fe1907677cbdd3e5012b8798beaeab129870114783bd7",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\": \"小岳找到了我弄丟的字卡\", \"pinyin\": \"xiǎo yuè zhǎo dào le wǒ nòng diū de zì kǎ\", \"omissions_repetitions\": \"none\", \"beginning_complete\": true, \"ending_complete\": true}"
+        }
+      },
+      {
+        "file": "L526-G05-wrong-two.m4a",
+        "durationMs": 4170,
+        "loudness": {
+          "max": -7.8,
+          "mean": -21.5
+        },
+        "listening": {
+          "file": "L526-G05-wrong-two-final.m4a",
+          "sha256": "01ab76ee9369edc495f64e938866e6a32a465e16533511bf9d6c1a386f70406e",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\": \"小岳撿到了我弄丟的球卡\", \"pinyin\": \"Xiǎo Yuè jiǎn dào le wǒ nòng diū de qiú kǎ\", \"omissions\": [], \"repetitions\": [], \"beginning_complete\": true, \"ending_complete\": true}"
+        }
+      },
+      {
+        "file": "L526-S01.m4a",
+        "durationMs": 4140,
+        "loudness": {
+          "max": -6.9,
+          "mean": -21.4
+        },
+        "listening": {
+          "file": "L526-S01-final.m4a",
+          "sha256": "c20b6671980650049df5d984756bfe7870e92dc0ab592dc8fcee63ee41b0b7f6",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\": \"紙飛機第一次試飛失敗了\", \"pinyin\": \"zhǐ fēi jī dì yī cì shì fēi shī bài le\", \"omissions_repetitions\": \"none\", \"beginning_complete\": true, \"ending_complete\": true}"
+        }
+      },
+      {
+        "file": "L526-S02.m4a",
+        "durationMs": 3200,
+        "loudness": {
+          "max": -8.1,
+          "mean": -22.1
+        },
+        "listening": {
+          "file": "L526-S02-final.m4a",
+          "sha256": "a188dec5c08662e378523210787b5ab4941e509df27f26df2159436284c39f70",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\": \"我下棋打敗了爸爸\", \"pinyin\": \"wǒ xià qí dǎ bài le bà ba\", \"omissions_repetitions\": \"none\", \"completeness\": \"complete\"}"
+        }
+      },
+      {
+        "file": "L526-S03.m4a",
+        "durationMs": 3960,
+        "loudness": {
+          "max": -5.9,
+          "mean": -21.7
+        },
+        "listening": {
+          "file": "L526-S03-final.m4a",
+          "sha256": "275feacee9da2ed8e34dc3f5a2451701e3b9d8acea670970bdc6d30655f08269",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\": \"最後一球失手了，我們落敗了\", \"pinyin\": \"zuì hòu yì qiú shī shǒu le, wǒ men luò bài le\", \"omissions_repetitions\": \"None\", \"beginning_complete\": true, \"ending_complete\": true}"
+        }
+      },
+      {
+        "file": "L526-S04.m4a",
+        "durationMs": 3680,
+        "loudness": {
+          "max": -7.2,
+          "mean": -21.7
+        },
+        "listening": {
+          "file": "L526-S04-final.m4a",
+          "sha256": "c6b969881feb37c9e66bc8be8824b7f2e817501183c5b8ecc8cdfa5cff748aa0",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"導遊撿起遊客亂丟的紙袋\",\"pinyin\":\"dǎo2 yóu2 jiǎn3 qǐ yóu2 kè4 luàn4 diū1 de5 zhǐ3 dài4\",\"omissions_repetitions\":\"none\",\"completeness\":{\"beginning\":\"complete\",\"ending\":\"complete\"}}"
+        }
+      },
+      {
+        "file": "L526-S05.m4a",
+        "durationMs": 3980,
+        "loudness": {
+          "max": -6.9,
+          "mean": -21
+        },
+        "listening": {
+          "file": "L526-S05-final.m4a",
+          "sha256": "dbbe5386f962059cd048cb6ed4a0b2eaea72dc94ff6a21c0ea0aaaa454ea8f50",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"小月撿到了我弄丟的字卡。\",\"pinyin\":\"xiǎo yuè jiǎn dào le wǒ nòng diū de zì kǎ\",\"omissions_or_repetitions\":\"None\",\"beginning_complete\":true,\"ending_complete\":true}"
+        }
+      }
+    ],
+    "g05MeanSpreadDb": 0.6,
+    "method": "Acoustic transcription and independently derived Whisper timings. G02 and wrong choices were independently recorded. The rendering of the homophonic 小岳 in acoustic transcripts was checked against audible xiǎo yuè.",
+    "pitchNotes": [
+      {
+        "file": "char-u6557.m4a",
+        "evidence": "Standalone 敗 heard as homophone 拜, bài. The voiced pitch falls from about 163 Hz to 112 Hz, supporting the fourth tone."
+      },
+      {
+        "file": "L526-G02-suffix.m4a",
+        "evidence": "Acoustic review recognized le bà ba. The stressed bà has a clear drop; the second ba is unstressed."
+      }
+    ]
+  },
+  "browser": {
+    "viewport": 390,
+    "img": [
+      {
+        "src": "images/L526-S01.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L526-S02.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L526-S03.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L526-S04.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L526-S05.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      }
+    ],
+    "clips": [
+      {
+        "src": "audio/char-u6557.m4a",
+        "duration": 0.76,
+        "ended": true
+      },
+      {
+        "src": "audio/L526-G02-prefix.m4a",
+        "duration": 2.2,
+        "ended": true
+      },
+      {
+        "src": "audio/L526-G02-suffix.m4a",
+        "duration": 1.36,
+        "ended": true
+      },
+      {
+        "src": "audio/L526-G05-wrong-one.m4a",
+        "duration": 3.93,
+        "ended": true
+      },
+      {
+        "src": "audio/L526-G05-wrong-two.m4a",
+        "duration": 4.17,
+        "ended": true
+      },
+      {
+        "src": "audio/L526-S01.m4a",
+        "duration": 4.14,
+        "ended": true
+      },
+      {
+        "src": "audio/L526-S02.m4a",
+        "duration": 3.2,
+        "ended": true
+      },
+      {
+        "src": "audio/L526-S03.m4a",
+        "duration": 3.96,
+        "ended": true
+      },
+      {
+        "src": "audio/L526-S04.m4a",
+        "duration": 3.68,
+        "ended": true
+      },
+      {
+        "src": "audio/L526-S05.m4a",
+        "duration": 3.98,
+        "ended": true
+      }
+    ]
+  }
+}

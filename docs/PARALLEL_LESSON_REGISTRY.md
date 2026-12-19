@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L526 | 敗 | claimed | Production A / parallel-a | codex/l526-complete-package | R065、R066 | — | curriculum-workflow/lesson-requests/L526.json; curriculum-workflow/generated/L526-generation-packet.md; curriculum-workflow/drafts/L526-draft.json | public/assets/lessons/L526/ | Approved Editor handoff; base 2e28a6af. Review pair is a release prerequisite. |
+| L526 | 敗 | ready-blocked-by-dependency | Production A / parallel-a | codex/l526-complete-package | R065、R066 | — | curriculum-workflow/lesson-requests/L526.json; curriculum-workflow/generated/L526-generation-packet.md; curriculum-workflow/drafts/L526-draft.json | public/assets/lessons/L526/ | dependency-blocked-asset-complete. 5 WebP, 10 M4A, 9 timing records; checked against 2e28a6af / L525. |
 
 ## Status Values
 
