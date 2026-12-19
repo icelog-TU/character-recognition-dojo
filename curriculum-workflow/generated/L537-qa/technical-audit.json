@@ -1,0 +1,49 @@
+{
+  "unit": "L537",
+  "packageStatus": "dependency-blocked-asset-complete",
+  "productionBase": {
+    "ref": "144427b888bea7961743d8cc7b55eb1fdb8d66c7",
+    "latestLesson": "L535",
+    "learnedCharCount": 539,
+    "latestReview": "R066"
+  },
+  "assetCount": {
+    "images": 5,
+    "audio": 10
+  },
+  "mediaBytes": 1530884,
+  "allowedCharacters": 541,
+  "coverage": {
+    "告": 3,
+    "狀": 2,
+    "形": 2,
+    "式": 2,
+    "格": 1,
+    "命": 1
+  },
+  "stage4": "PASS",
+  "timings": "PASS",
+  "ffmpegDecode": "PASS",
+  "releaseBlockers": [
+    "L536"
+  ],
+  "playbackQA": {
+    "status": "PASS",
+    "previewRef": "a24f073e53158a61272163e5cf156fe428f1b478",
+    "scope": "Fixed GitHub Pages review preview",
+    "result": "All 11 playback controls completed and 5 images loaded at 1024×1024 in the initial preview. The only changed media, G02 prefix, completed playback again at the recorded ref.",
+    "limitations": "Preview playback and file-level charTimings verified. In-app live highlighting, G02 microphone and subjective listening were not exercised."
+  },
+  "repair": {
+    "images": [
+      "L537-S03",
+      "L537-S04"
+    ],
+    "audio": [
+      "L537-S03",
+      "L537-G02-suffix"
+    ],
+    "pronunciation": "日期 ㄖˋ ㄑㄧˊ",
+    "timings": "PASS"
+  }
+}
