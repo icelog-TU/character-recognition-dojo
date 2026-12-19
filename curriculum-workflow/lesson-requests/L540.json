@@ -813,67 +813,67 @@
           "audio": {
             "spokenText": "過年時大家邊吃點心邊聊天",
             "src": "/assets/lessons/L540/audio/L540-G05-wrong-one.m4a",
-            "durationMs": 4544,
+            "durationMs": 4479,
             "charTimings": [
               {
                 "charIndex": 0,
                 "startMs": 0,
-                "endMs": 260
+                "endMs": 280
               },
               {
                 "charIndex": 1,
-                "startMs": 260,
-                "endMs": 660
+                "startMs": 280,
+                "endMs": 620
               },
               {
                 "charIndex": 2,
-                "startMs": 660,
-                "endMs": 940
+                "startMs": 620,
+                "endMs": 920
               },
               {
                 "charIndex": 3,
-                "startMs": 1370,
-                "endMs": 1630
+                "startMs": 1410,
+                "endMs": 1810
               },
               {
                 "charIndex": 4,
-                "startMs": 1630,
-                "endMs": 1800
+                "startMs": 1810,
+                "endMs": 1960
               },
               {
                 "charIndex": 5,
-                "startMs": 1800,
-                "endMs": 2040
+                "startMs": 1980,
+                "endMs": 2260
               },
               {
                 "charIndex": 6,
-                "startMs": 2040,
-                "endMs": 2300
+                "startMs": 2260,
+                "endMs": 2550
               },
               {
                 "charIndex": 7,
-                "startMs": 2300,
-                "endMs": 2520
-              },
-              {
-                "charIndex": 8,
-                "startMs": 2520,
+                "startMs": 2550,
                 "endMs": 2860
               },
               {
+                "charIndex": 8,
+                "startMs": 2860,
+                "endMs": 3120
+              },
+              {
                 "charIndex": 9,
-                "startMs": 3200,
-                "endMs": 3440
+                "startMs": 3380,
+                "endMs": 3660
               },
               {
                 "charIndex": 10,
-                "startMs": 3440,
-                "endMs": 3700
+                "startMs": 3660,
+                "endMs": 3900
               },
               {
                 "charIndex": 11,
-                "startMs": 3700,
-                "endMs": 4020
+                "startMs": 3900,
+                "endMs": 4180
               }
             ]
           }
@@ -1337,7 +1337,7 @@
   "productionQA": {
     "curriculum": "544 locked Han; approved text, display lines, coverage, G02 split, G03 and G04 cards, and G05 choices verified.",
     "images": "Compared each final WebP against L058 and role references. S01 style-lock PASS, cast PASS. 固定女孩拿白苦瓜問媽媽，攤上白綠苦瓜並排。 S02 style-lock PASS, cast PASS. 固定爸爸和女孩在果攤各自輕拍西瓜，女孩跟著示範做。 S03 style-lock PASS, cast PASS. 固定女孩手中的地瓜兩端微翹，思考泡泡的小船輪廓相應。 S04 style-lock PASS, cast PASS. 固定哥哥想提示，女孩持筆並抬手示意，作業本無可讀內容。 S05 style-lock PASS, cast PASS. 過年客廳中固定一家四口與親戚圍坐，瓜子、殼與糖果盤可辨。",
-    "audio": "Ten AAC tracks processed by the repo audio pipeline. The five sentences and both full G05 choices matched the approved Han sequences. G02 prefix and suffix were synthesized separately. Re-recorded S05 to retain 天 and selected the independently generated alloy suffix starting with 的. G05 mean-volume spread was 1.1 dB.",
+    "audio": "Ten AAC tracks processed by the repo audio pipeline. The five sentences and both full G05 choices matched the approved Han sequences. G02 prefix and suffix were synthesized separately. Re-recorded S05 to retain 天 and selected the independently generated alloy suffix starting with 的. Re-recorded the complete G05 wrong-one after teacher feedback. ASR matched the approved sentence, and the voiced part of 吃 was high and level (about 276–286 Hz before the transition), consistent with ㄔ. G05 mean-volume spread was 0.4 dB.",
     "timing": "AI transcript and word-timestamp alignment for five full sentences and four Stage 4 tracks. Refined short spans against the final audio envelope. Validated complete, ordered, nonoverlapping timings and synchronized Stage 4 references.",
     "browser": "Chrome 390×844 media smoke: five images decoded and ten audios played to completion. Full in-game interaction and physical microphone recording/replay were not exercised.",
     "release": "Source 497fb21c through L537/R066. L538 and L539 must precede L540 Release. R067/R068 follow L540."

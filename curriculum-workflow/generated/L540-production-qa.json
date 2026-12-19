@@ -1,7 +1,7 @@
 {
   "unit": "L540",
   "packageStatus": "dependency-blocked-asset-complete",
-  "folderSize": 1355412,
+  "folderSize": 1359063,
   "images": [
     {
       "src": "/assets/lessons/L540/images/L540-S01.webp",
@@ -82,8 +82,8 @@
     },
     {
       "file": "L540-G05-wrong-one.m4a",
-      "bytes": 53224,
-      "sha256": "12b6b06fa04875cf4c01ad2350b8df96c7507d508df52a8017c9cf4b0ea02624"
+      "bytes": 56875,
+      "sha256": "cc98f853f52537ac97dc57552229e9b38ef07a12f1ce916106f80d30b7090a6c"
     },
     {
       "file": "L540-G05-wrong-two.m4a",
@@ -119,7 +119,7 @@
   "productionQA": {
     "curriculum": "544 locked Han; approved text, display lines, coverage, G02 split, G03 and G04 cards, and G05 choices verified.",
     "images": "Compared each final WebP against L058 and role references. S01 style-lock PASS, cast PASS. 固定女孩拿白苦瓜問媽媽，攤上白綠苦瓜並排。 S02 style-lock PASS, cast PASS. 固定爸爸和女孩在果攤各自輕拍西瓜，女孩跟著示範做。 S03 style-lock PASS, cast PASS. 固定女孩手中的地瓜兩端微翹，思考泡泡的小船輪廓相應。 S04 style-lock PASS, cast PASS. 固定哥哥想提示，女孩持筆並抬手示意，作業本無可讀內容。 S05 style-lock PASS, cast PASS. 過年客廳中固定一家四口與親戚圍坐，瓜子、殼與糖果盤可辨。",
-    "audio": "Ten AAC tracks processed by the repo audio pipeline. The five sentences and both full G05 choices matched the approved Han sequences. G02 prefix and suffix were synthesized separately. Re-recorded S05 to retain 天 and selected the independently generated alloy suffix starting with 的. G05 mean-volume spread was 1.1 dB.",
+    "audio": "Ten AAC tracks processed by the repo audio pipeline. The five sentences and both full G05 choices matched the approved Han sequences. G02 prefix and suffix were synthesized separately. Re-recorded S05 to retain 天 and selected the independently generated alloy suffix starting with 的. Re-recorded the complete G05 wrong-one after teacher feedback. ASR matched the approved sentence, and the voiced part of 吃 was high and level (about 276–286 Hz before the transition), consistent with ㄔ. G05 mean-volume spread was 0.4 dB.",
     "timing": "AI transcript and word-timestamp alignment for five full sentences and four Stage 4 tracks. Refined short spans against the final audio envelope. Validated complete, ordered, nonoverlapping timings and synchronized Stage 4 references.",
     "browser": "Chrome 390×844 media smoke: five images decoded and ten audios played to completion. Full in-game interaction and physical microphone recording/replay were not exercised.",
     "release": "Source 497fb21c through L537/R066. L538 and L539 must precede L540 Release. R067/R068 follow L540."
