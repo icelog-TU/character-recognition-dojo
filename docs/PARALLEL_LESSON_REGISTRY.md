@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L527 | 勝 | claimed | Production B | `codex/l527-complete-package` | R065, R066, L526 | 敗 | `curriculum-workflow/lesson-requests/L527.json`; `curriculum-workflow/generated/L527-generation-packet.md`; `curriculum-workflow/drafts/L527-draft.json` | `public/assets/lessons/L527/` | Teacher-approved handoff. Production base `2e28a6af`. |
+| L527 | 勝 | ready-blocked-by-dependency | Production B | `codex/l527-complete-package` | R065, R066, L526 | 敗 | `curriculum-workflow/lesson-requests/L527.json`; `curriculum-workflow/generated/L527-generation-packet.md`; `curriculum-workflow/drafts/L527-draft.json` | `public/assets/lessons/L527/` | Production base `2e28a6af`. 依序待 R065、R066、L526。 Scoped QA in `curriculum-workflow/generated/L527-production-qa.json`. |
 
 ## Status Values
 
