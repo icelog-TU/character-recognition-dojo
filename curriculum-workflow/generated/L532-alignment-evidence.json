@@ -1,7 +1,8 @@
 {
   "source": "Whisper words on final AAC clips. Han-only timing indices.",
   "notes": [
-    "Used decoded audio energy to bound clause pauses and the end of the final syllable."
+    "Used decoded audio energy to bound clause pauses and the end of the final syllable.",
+    "S03 and the two G05 incorrect options independently re-recorded with a clear first-tone tā and realigned. The correct G05 option uses the updated S03 audio."
   ],
   "records": [
     {
@@ -129,67 +130,67 @@
       "id": "L532-S03",
       "spokenText": "他真任性每次都要第一個玩",
       "src": "/assets/lessons/L532/audio/L532-S03.m4a",
-      "durationMs": 4400,
+      "durationMs": 5000,
       "charTimings": [
         {
           "charIndex": 0,
           "startMs": 0,
-          "endMs": 520
+          "endMs": 460
         },
         {
           "charIndex": 1,
-          "startMs": 520,
-          "endMs": 900
+          "startMs": 460,
+          "endMs": 1080
         },
         {
           "charIndex": 2,
-          "startMs": 900,
-          "endMs": 1200
+          "startMs": 1080,
+          "endMs": 1400
         },
         {
           "charIndex": 3,
-          "startMs": 1200,
-          "endMs": 1472
+          "startMs": 1400,
+          "endMs": 1688
         },
         {
           "charIndex": 4,
-          "startMs": 1932,
-          "endMs": 2280
+          "startMs": 2292,
+          "endMs": 2640
         },
         {
           "charIndex": 5,
-          "startMs": 2280,
-          "endMs": 2520
+          "startMs": 2640,
+          "endMs": 3000
         },
         {
           "charIndex": 6,
-          "startMs": 2520,
-          "endMs": 2740
+          "startMs": 3000,
+          "endMs": 3280
         },
         {
           "charIndex": 7,
-          "startMs": 2740,
-          "endMs": 3100
+          "startMs": 3280,
+          "endMs": 3660
         },
         {
           "charIndex": 8,
-          "startMs": 3100,
-          "endMs": 3300
+          "startMs": 3660,
+          "endMs": 3853
         },
         {
           "charIndex": 9,
-          "startMs": 3300,
-          "endMs": 3500
+          "startMs": 3853,
+          "endMs": 4047
         },
         {
           "charIndex": 10,
-          "startMs": 3500,
-          "endMs": 3700
+          "startMs": 4047,
+          "endMs": 4240
         },
         {
           "charIndex": 11,
-          "startMs": 3700,
-          "endMs": 4149
+          "startMs": 4240,
+          "endMs": 4745
         }
       ]
     },
@@ -372,139 +373,139 @@
     },
     {
       "id": "L532-G05-O2",
+      "spokenText": "他真任性每次都要第二個玩",
       "src": "/assets/lessons/L532/audio/L532-G05-wrong-one.m4a",
-      "durationMs": 4590,
+      "durationMs": 4180,
       "charTimings": [
         {
           "charIndex": 0,
           "startMs": 0,
-          "endMs": 420
+          "endMs": 460
         },
         {
           "charIndex": 1,
-          "startMs": 420,
-          "endMs": 920
+          "startMs": 460,
+          "endMs": 820
         },
         {
           "charIndex": 2,
-          "startMs": 920,
-          "endMs": 1220
+          "startMs": 820,
+          "endMs": 1100
         },
         {
           "charIndex": 3,
-          "startMs": 1220,
-          "endMs": 1510
+          "startMs": 1100,
+          "endMs": 1355
         },
         {
           "charIndex": 4,
-          "startMs": 1954,
-          "endMs": 2300
+          "startMs": 1846,
+          "endMs": 2220
         },
         {
           "charIndex": 5,
-          "startMs": 2300,
-          "endMs": 2580
+          "startMs": 2220,
+          "endMs": 2560
         },
         {
           "charIndex": 6,
-          "startMs": 2580,
-          "endMs": 2840
+          "startMs": 2560,
+          "endMs": 2820
         },
         {
           "charIndex": 7,
-          "startMs": 2840,
-          "endMs": 3065
+          "startMs": 2820,
+          "endMs": 3080
         },
         {
           "charIndex": 8,
-          "startMs": 3249,
-          "endMs": 3450
+          "startMs": 3080,
+          "endMs": 3220
         },
         {
           "charIndex": 9,
-          "startMs": 3450,
-          "endMs": 3547
+          "startMs": 3220,
+          "endMs": 3360
         },
         {
           "charIndex": 10,
-          "startMs": 3547,
-          "endMs": 3780
+          "startMs": 3360,
+          "endMs": 3500
         },
         {
           "charIndex": 11,
-          "startMs": 3780,
-          "endMs": 4327
+          "startMs": 3500,
+          "endMs": 3921
         }
-      ],
-      "spokenText": "他真任性每次都要第二個玩"
+      ]
     },
     {
       "id": "L532-G05-O3",
+      "spokenText": "他真任性每次都要第一個走",
       "src": "/assets/lessons/L532/audio/L532-G05-wrong-two.m4a",
-      "durationMs": 3670,
+      "durationMs": 4380,
       "charTimings": [
         {
           "charIndex": 0,
           "startMs": 0,
-          "endMs": 340
+          "endMs": 560
         },
         {
           "charIndex": 1,
-          "startMs": 340,
-          "endMs": 660
-        },
-        {
-          "charIndex": 2,
-          "startMs": 660,
+          "startMs": 560,
           "endMs": 920
         },
         {
-          "charIndex": 3,
+          "charIndex": 2,
           "startMs": 920,
-          "endMs": 1114
+          "endMs": 1180
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1180,
+          "endMs": 1473
         },
         {
           "charIndex": 4,
-          "startMs": 1508,
-          "endMs": 1840
+          "startMs": 1854,
+          "endMs": 2220
         },
         {
           "charIndex": 5,
-          "startMs": 1840,
-          "endMs": 2120
+          "startMs": 2220,
+          "endMs": 2500
         },
         {
           "charIndex": 6,
-          "startMs": 2120,
-          "endMs": 2340
+          "startMs": 2500,
+          "endMs": 2760
         },
         {
           "charIndex": 7,
-          "startMs": 2340,
-          "endMs": 2620
+          "startMs": 2760,
+          "endMs": 3160
         },
         {
           "charIndex": 8,
-          "startMs": 2620,
-          "endMs": 2767
+          "startMs": 3160,
+          "endMs": 3360
         },
         {
           "charIndex": 9,
-          "startMs": 2767,
-          "endMs": 2913
+          "startMs": 3360,
+          "endMs": 3560
         },
         {
           "charIndex": 10,
-          "startMs": 2913,
-          "endMs": 3060
+          "startMs": 3560,
+          "endMs": 3760
         },
         {
           "charIndex": 11,
-          "startMs": 3060,
-          "endMs": 3409
+          "startMs": 3760,
+          "endMs": 4121
         }
-      ],
-      "spokenText": "他真任性每次都要第一個走"
+      ]
     }
   ]
 }

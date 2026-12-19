@@ -13,8 +13,8 @@
       "id": "L532-S02",
       "styleLock": "PASS",
       "cast": "PASS",
-      "scene": "固定老師將無字臂章交給小光，隊友鼓掌",
-      "bytes": 235540
+      "scene": "禮堂舞台上的正式授任，固定老師把無字臂章交給小光，隊員和觀禮者在場。",
+      "bytes": 140784
     },
     {
       "id": "L532-S03",
@@ -38,7 +38,7 @@
       "bytes": 157424
     }
   ],
-  "assetBytes": 1434530,
+  "assetBytes": 1354138,
   "imageGeneration": "Built-in imagegen. Exported WebPs compared with the full L058 style anchors, refined examples, and family, teacher, Xiao Guang, and you-role anchors where applicable.",
   "audio": {
     "metrics": [
@@ -86,31 +86,33 @@
       },
       {
         "file": "L532-G05-wrong-one.m4a",
-        "durationMs": 4590,
+        "durationMs": 4180,
         "loudness": {
-          "max": -6.8,
-          "mean": -20.8
+          "max": -8.2,
+          "mean": -22.2
         },
         "listening": {
-          "file": "L532-G05-wrong-one-final.m4a",
-          "sha256": "6bf7e5e95318e46cd0b447cae838889951bf71d763096a0b01f87226ef0aa00f",
+          "file": "L532-G05-wrong-one-fixfinal.m4a",
+          "sha256": "d9978d65009315055f0b6273a8d318e680ef90ab9fe26a216d11950e8677e702",
           "model": "gpt-audio-1.5",
-          "result": "{\"transcript\": \"他真任性，每次都要第二個碗。\", \"pinyin\": \"tā zhēn rènxìng, měi cì dōu yào dì-èr ge wǎn.\", \"details\": {\"omitted_or_repeated_syllable\": \"None\", \"beginning_complete\": true, \"ending_complete\": true, \"audibility\": \"All syllables fully audible through their final nasal consonant or vowel\", \"naturally_lost_syllable\": \"None\", \"wrong_vowel_or_tone\": \"None\"}}"
-        }
+          "result": "{\"transcript\": \"她真任性，每次都要第二個玩。\", \"pinyin\": \"tā zhēn rèn xìng, měi cì dōu yào dì èr ge wán.\", \"omissions_repetitions\": \"No syllables omitted or repeated.\", \"beginning_complete\": true, \"ending_complete\": true, \"first_syllable_pitch\": \"High level tone on 'tā' (ta1).\", \"final_syllable\": \"'wán' with rising tone, pronounced as wan2, correct vowel and tone contour.\"}"
+        },
+        "whisperTranscript": "他真任性,每次都要第二個玩!"
       },
       {
         "file": "L532-G05-wrong-two.m4a",
-        "durationMs": 3670,
+        "durationMs": 4380,
         "loudness": {
-          "max": -7.5,
-          "mean": -21.7
+          "max": -7.6,
+          "mean": -21.5
         },
         "listening": {
-          "file": "L532-G05-wrong-two-final.m4a",
-          "sha256": "bba4f121e03cb40c08c78d728a4a32d2cfb769ff5992b4bd80813583fd3c03f8",
+          "file": "L532-G05-wrong-two-fixfinal.m4a",
+          "sha256": "fa17c3826e824e2d2b367de127c73dcc839857ef14a08ee6c5e65d63cb5105d7",
           "model": "gpt-audio-1.5",
-          "result": "{\"transcript\":\"他真任性，每次都要第一個走。\",\"pinyin_tone_mark\":\"tā zhēn rènxìng, měicì dōu yào dì yī gè zǒu.\",\"omissions_repetitions\":\"No omissions or repetitions detected.\",\"completeness\":\"Both the beginning and ending are complete.\",\"audibility\":\"All syllables are audible through their final consonant or vowel with no natural loss of syllables.\"}"
-        }
+          "result": "{\"transcript\":\"他真任性，每次都要第一個走。\",\"pinyin\":\"tā zhēn rèn-xìng, měi-cì dōu yào dì-yī gè zǒu.\",\"omissions_repetitions\":\"none observed\",\"beginning_complete\":true,\"ending_complete\":true,\"first_syllable_surface_pitch\":\"high level\",\"final_syllable\":\"zǒu (3rd tone)\",\"tone_comparisons\":{\"tā\":\"tā is clearly 1st tone, not tǎ (3rd tone)\",\"wán\":\"\",\"wǎn\":\"\"}}"
+        },
+        "whisperTranscript": "他真任性,每次都要第一個走。"
       },
       {
         "file": "L532-S01.m4a",
@@ -142,17 +144,18 @@
       },
       {
         "file": "L532-S03.m4a",
-        "durationMs": 4400,
+        "durationMs": 5000,
         "loudness": {
-          "max": -7.7,
-          "mean": -20.6
+          "max": -5.8,
+          "mean": -20.8
         },
         "listening": {
-          "file": "L532-S03-final.m4a",
-          "sha256": "84fc08935026040e0ae074968ff5b4a25f638a1446ebb73be102d8a2ea04eb8b",
+          "file": "L532-S03-fixfinal.m4a",
+          "sha256": "3b370b659fcf8665d4bafd08c9cead17611aa674330a9da3f6266bc952f7b75d",
           "model": "gpt-audio-1.5",
-          "result": "{\"transcript\":\"他真任性，每次都要第一個玩。\",\"pinyin\":\"tā1 zhēn1 rèn4 xìng4, měi3 cì4 dōu1 yào4 dì4 yī1 gè5 wán2.\",\"omissions\":\"none\",\"repetitions\":\"none\",\"beginning_complete\":true,\"ending_complete\":true,\"naturally_lost_syllables\":\"none\",\"syllable_audibility\":\"All syllables are fully audible through their final consonants or vowels.\",\"wrong_vowel_or_tone\":\"None detected\"}"
-        }
+          "result": "{\"transcript\":\"她真任性，每次都要第一個玩。\",\"pinyin\":\"tā1 zhēn1 rèn4 xìng4, měi3 cì4 dōu1 yào4 dì4 yī1 gè5 wán2.\",\"omissions\":\"none\",\"repetitions\":\"none\",\"beginning_complete\":true,\"ending_complete\":true,\"audibility\":\"All syllables are clearly audible through their final consonant or vowel, with no naturally lost syllables.\"}"
+        },
+        "whisperTranscript": "他真任性,每次都要第一個玩!"
       },
       {
         "file": "L532-S04.m4a",
@@ -183,7 +186,7 @@
         }
       }
     ],
-    "g05MeanSpreadDb": 1.1,
+    "g05MeanSpreadDb": 1.4,
     "method": "Acoustic checks, pitch inspection and independent Whisper timings. Each G02 fragment and G05 foil was independently recorded.",
     "pitchNotes": [
       {
@@ -191,8 +194,16 @@
         "evidence": "Standalone mìng fourth tone; pitch-preserving tempo processing. Main voiced descent peaks around 276 Hz and falls to 140 Hz. Voiced segment is approximately 0.65 seconds."
       },
       {
+        "file": "L532-S03.m4a",
+        "evidence": "Re-recorded onset tā has approximately 211–219 Hz across its sustained vowel."
+      },
+      {
         "file": "L532-G05-wrong-one.m4a",
-        "evidence": "Full-text acoustic transcript sometimes confuses 玩 and 碗. The original take was identified as wán by the acoustic check, Whisper aligned the final export as 玩, and the final voiced portion of the take rises from about 142 to 205 Hz."
+        "evidence": "Re-recorded tā remains near 219–232 Hz through most of its onset vowel."
+      },
+      {
+        "file": "L532-G05-wrong-two.m4a",
+        "evidence": "Re-recorded tā remains near 203–216 Hz through its sustained vowel."
       }
     ]
   },
@@ -248,12 +259,12 @@
       },
       {
         "src": "audio/L532-G05-wrong-one.m4a",
-        "duration": 4.59,
+        "duration": 4.18,
         "ended": true
       },
       {
         "src": "audio/L532-G05-wrong-two.m4a",
-        "duration": 3.67,
+        "duration": 4.38,
         "ended": true
       },
       {
@@ -268,7 +279,7 @@
       },
       {
         "src": "audio/L532-S03.m4a",
-        "duration": 4.4,
+        "duration": 5,
         "ended": true
       },
       {
@@ -283,5 +294,5 @@
       }
     ]
   },
-  "imageRevision": "S01 composition revised after teacher review. Compared exported WebP side by side with old image, full L058 style, and mother/girl family references."
+  "imageRevision": "S01 composition revised after teacher review. Compared exported WebP side by side with old image, full L058 style, and mother/girl family references. S02 changed from an outdoor handover to a formal auditorium ceremony; final WebP compared with L058, the teacher and Xiao Guang references."
 }
