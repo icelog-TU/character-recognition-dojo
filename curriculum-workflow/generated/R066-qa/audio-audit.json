@@ -374,137 +374,148 @@
       "src": "/assets/reviews/R066/audio/R066-S04.m4a",
       "expected": "除了拍戲導演還愛到處旅遊",
       "actual": "除了拍戲導演還愛到處旅遊",
-      "transcript": "除了拍戏导演,还爱到处旅游。",
+      "transcript": "除了拍戏,导演还爱到处旅游。",
       "secondaryTranscript": null,
       "words": [
         {
           "word": "除",
           "start": 0,
-          "end": 0.3400000035762787
+          "end": 0.4000000059604645
         },
         {
           "word": "了",
-          "start": 0.3400000035762787,
-          "end": 0.7599999904632568
+          "start": 0.4000000059604645,
+          "end": 0.6600000262260437
         },
         {
           "word": "拍",
-          "start": 0.7599999904632568,
+          "start": 0.6600000262260437,
           "end": 0.9599999785423279
         },
         {
           "word": "戏",
           "start": 0.9599999785423279,
-          "end": 1.159999966621399
+          "end": 1.2000000476837158
         },
         {
           "word": "导",
-          "start": 1.159999966621399,
-          "end": 1.440000057220459
+          "start": 1.899999976158142,
+          "end": 1.9600000381469727
         },
         {
           "word": "演",
-          "start": 1.440000057220459,
-          "end": 1.6799999475479126
+          "start": 1.9600000381469727,
+          "end": 2.200000047683716
         },
         {
           "word": "还",
-          "start": 2.180000066757202,
-          "end": 2.3399999141693115
-        },
-        {
-          "word": "爱",
-          "start": 2.3399999141693115,
+          "start": 2.200000047683716,
           "end": 2.6600000858306885
         },
         {
-          "word": "到",
+          "word": "爱",
           "start": 2.6600000858306885,
-          "end": 3.0399999618530273
+          "end": 2.9800000190734863
+        },
+        {
+          "word": "到",
+          "start": 2.9800000190734863,
+          "end": 3.299999952316284
         },
         {
           "word": "处",
-          "start": 3.0399999618530273,
-          "end": 3.2799999713897705
+          "start": 3.299999952316284,
+          "end": 3.5999999046325684
         },
         {
           "word": "旅",
-          "start": 3.2799999713897705,
-          "end": 3.5
+          "start": 3.5999999046325684,
+          "end": 3.859999895095825
         },
         {
           "word": "游。",
-          "start": 3.5,
-          "end": 3.7200000286102295
+          "start": 3.859999895095825,
+          "end": 4.119999885559082
         }
       ],
       "contentMatch": true,
-      "durationMs": 4894,
-      "meanDb": -19.1,
-      "peakDb": -3.4,
+      "durationMs": 4800,
+      "meanDb": -18.9,
+      "peakDb": -4,
       "decode": "PASS",
       "charTimings": [
         {
           "charIndex": 0,
           "startMs": 0,
-          "endMs": 340
+          "endMs": 400
         },
         {
           "charIndex": 1,
-          "startMs": 340,
-          "endMs": 760
+          "startMs": 400,
+          "endMs": 660
         },
         {
           "charIndex": 2,
-          "startMs": 760,
+          "startMs": 660,
           "endMs": 960
         },
         {
           "charIndex": 3,
           "startMs": 960,
-          "endMs": 1160
+          "endMs": 1200
         },
         {
           "charIndex": 4,
-          "startMs": 1160,
-          "endMs": 1440
+          "startMs": 1900,
+          "endMs": 1960
         },
         {
           "charIndex": 5,
-          "startMs": 1440,
-          "endMs": 1680
+          "startMs": 1960,
+          "endMs": 2200
         },
         {
           "charIndex": 6,
-          "startMs": 2180,
-          "endMs": 2340
-        },
-        {
-          "charIndex": 7,
-          "startMs": 2340,
+          "startMs": 2200,
           "endMs": 2660
         },
         {
-          "charIndex": 8,
+          "charIndex": 7,
           "startMs": 2660,
-          "endMs": 3040
+          "endMs": 2980
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2980,
+          "endMs": 3300
         },
         {
           "charIndex": 9,
-          "startMs": 3040,
-          "endMs": 3280
+          "startMs": 3300,
+          "endMs": 3600
         },
         {
           "charIndex": 10,
-          "startMs": 3280,
-          "endMs": 3500
+          "startMs": 3600,
+          "endMs": 3860
         },
         {
           "charIndex": 11,
-          "startMs": 3500,
-          "endMs": 3720
+          "startMs": 3860,
+          "endMs": 4120
         }
-      ]
+      ],
+      "prosody": {
+        "pauseAfter": "除了拍戲",
+        "acousticPauseMs": 438,
+        "pauseBoundsMs": [
+          1204,
+          1642
+        ],
+        "noAdditionalInternalPauseAtOrAboveMs": 130,
+        "measurement": "FFmpeg silencedetect at -37 dBFS; compared with the final word timestamps.",
+        "manualListeningClaimed": false
+      }
     },
     {
       "name": "R066-S05",

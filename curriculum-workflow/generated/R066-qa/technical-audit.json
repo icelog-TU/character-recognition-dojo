@@ -6,7 +6,7 @@
     "audio": 9
   },
   "allowedCharacters": 529,
-  "mediaBytes": 1583441,
+  "mediaBytes": 1585539,
   "optionSpreadDb": 0.5,
   "pairCoverage": {
     "較": 2,
@@ -56,5 +56,17 @@
     "scope": "Fixed pre-merge GitHub Pages review page",
     "result": "10/10 playback controls completed without media errors and 5/5 images loaded at 1024×1024.",
     "limitations": "In-app highlighting, live G02 microphone and subjective listening were not exercised."
+  },
+  "prosodyRepair": {
+    "sentenceId": "R066-S04",
+    "pauseAfter": "除了拍戲",
+    "acousticPauseMs": 438,
+    "pauseBoundsMs": [
+      1204,
+      1642
+    ],
+    "noAdditionalInternalPauseAtOrAboveMs": 130,
+    "measurement": "FFmpeg silencedetect at -37 dBFS; compared with the final word timestamps.",
+    "manualListeningClaimed": false
   }
 }

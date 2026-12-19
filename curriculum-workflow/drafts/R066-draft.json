@@ -765,8 +765,8 @@
         "我的眼鏡。"
       ],
       "focusChar": "乘",
-      "imageNotes": "公車內一位成人乘客剛從座位下撿起眼鏡，正遞還主角女孩。",
-      "imagePrompt": "方形、L058 鉛筆水彩畫風與精修比例，參照固定家庭角色，動作在手機上清楚，無可讀文字和數字。公車內一位成人乘客剛從座位下撿起眼鏡，正遞還主角女孩。",
+      "imageNotes": "這句的「我」是固定爸爸。公車內一位成人乘客把從座位下撿到的成人眼鏡遞還爸爸，爸爸伸手接過。畫面聚焦兩位成人的交接。",
+      "imagePrompt": "方形、L058 鉛筆水彩畫風與精修比例，參照固定家庭角色，動作在手機上清楚，無可讀文字和數字。這句的「我」是固定爸爸。公車內一位成人乘客把從座位下撿到的成人眼鏡遞還爸爸，爸爸伸手接過。畫面聚焦兩位成人的交接。",
       "zhuyinOverrides": {
         "2": "ㄔㄥˊ"
       },
@@ -850,67 +850,67 @@
       "imageSrc": "/assets/reviews/R066/images/R066-S04.webp",
       "audio": {
         "src": "/assets/reviews/R066/audio/R066-S04.m4a",
-        "durationMs": 4894,
+        "durationMs": 4800,
         "charTimings": [
           {
             "charIndex": 0,
             "startMs": 0,
-            "endMs": 340
+            "endMs": 400
           },
           {
             "charIndex": 1,
-            "startMs": 340,
-            "endMs": 760
+            "startMs": 400,
+            "endMs": 660
           },
           {
             "charIndex": 2,
-            "startMs": 760,
+            "startMs": 660,
             "endMs": 960
           },
           {
             "charIndex": 3,
             "startMs": 960,
-            "endMs": 1160
+            "endMs": 1200
           },
           {
             "charIndex": 4,
-            "startMs": 1160,
-            "endMs": 1440
+            "startMs": 1900,
+            "endMs": 1960
           },
           {
             "charIndex": 5,
-            "startMs": 1440,
-            "endMs": 1680
+            "startMs": 1960,
+            "endMs": 2200
           },
           {
             "charIndex": 6,
-            "startMs": 2180,
-            "endMs": 2340
-          },
-          {
-            "charIndex": 7,
-            "startMs": 2340,
+            "startMs": 2200,
             "endMs": 2660
           },
           {
-            "charIndex": 8,
+            "charIndex": 7,
             "startMs": 2660,
-            "endMs": 3040
+            "endMs": 2980
+          },
+          {
+            "charIndex": 8,
+            "startMs": 2980,
+            "endMs": 3300
           },
           {
             "charIndex": 9,
-            "startMs": 3040,
-            "endMs": 3280
+            "startMs": 3300,
+            "endMs": 3600
           },
           {
             "charIndex": 10,
-            "startMs": 3280,
-            "endMs": 3500
+            "startMs": 3600,
+            "endMs": 3860
           },
           {
             "charIndex": 11,
-            "startMs": 3500,
-            "endMs": 3720
+            "startMs": 3860,
+            "endMs": 4120
           }
         ]
       }
@@ -1169,7 +1169,7 @@
   ],
   "productionQa": {
     "technical": "PASS",
-    "mediaBytes": 1583441,
+    "mediaBytes": 1585539,
     "optionSpreadDb": 0.5,
     "manualListeningClaimed": false,
     "releaseBlockers": [
