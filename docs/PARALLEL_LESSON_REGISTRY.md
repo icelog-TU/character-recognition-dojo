@@ -1,4 +1,4 @@
-﻿# Parallel Lesson Registry
+# Parallel Lesson Registry
 
 This file is the shared coordination board for parallel lesson and review-module production.
 
@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L528 | 負 | claimed | Production C / parallel-c | codex/l528-complete-package | R065, R066, L526, L527 | 敗、勝 | curriculum-workflow/lesson-requests/L528.json; curriculum-workflow/generated/L528-generation-packet.md; curriculum-workflow/drafts/L528-draft.json | public/assets/lessons/L528/ | Teacher-approved handoff; source 2e28a6af through L525/R064. R065/R066 are the L525 review milestone. |
 
 ## Status Values
 
