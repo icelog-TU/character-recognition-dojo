@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L531 | 性 | merge-ready | Production F | codex/l531-complete-package | — | — | curriculum-workflow/lesson-requests/L531.json; curriculum-workflow/generated/L531-generation-packet.md; curriculum-workflow/drafts/L531-draft.json | public/assets/lessons/L531/ | Asset-complete. Five images and ten audio files, sentence and G02 alignments, lesson-local QA. L529 and L530 merged. |
+| L531 | 性 | asset-complete-package | Production F | codex/l531-complete-package | — | — | curriculum-workflow/lesson-requests/L531.json; curriculum-workflow/generated/L531-generation-packet.md; curriculum-workflow/drafts/L531-draft.json | public/assets/lessons/L531/ | Asset-complete. Five images and ten audio files, sentence and G02 alignments, lesson-local QA. L529 and L530 merged. |
 
 ## Status Values
 
