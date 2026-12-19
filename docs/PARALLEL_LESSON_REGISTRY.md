@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L535 | 形 | claimed | Production D | codex/l535-complete-package | L531, L532, L533, L534 | 性、命、格、式 | curriculum-workflow/lesson-requests/L535.json; curriculum-workflow/generated/L535-generation-packet.md; curriculum-workflow/drafts/L535-draft.json | public/assets/lessons/L535/ | Teacher-approved handoff; source main 9aef2c08. |
+| L535 | 形 | dependency-blocked-asset-complete | Production D | codex/l535-complete-package | L531, L532, L533, L534 | 性、命、格、式 | curriculum-workflow/lesson-requests/L535.json; curriculum-workflow/generated/L535-generation-packet.md; curriculum-workflow/drafts/L535-draft.json | public/assets/lessons/L535/ | Teacher-approved handoff; source main 9aef2c08; asset package complete; awaits L531–L534 integration. |
 
 ## Status Values
 
