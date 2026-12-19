@@ -1,0 +1,287 @@
+{
+  "unit": "L521",
+  "packageStatus": "asset-complete-package",
+  "images": [
+    {
+      "id": "L521-S01",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "成人導遊在動物園入口持旗並發門票",
+      "bytes": 219284
+    },
+    {
+      "id": "L521-S02",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "草原上的導演和攝影組指揮古裝演員騎馬入鏡",
+      "bytes": 230896
+    },
+    {
+      "id": "L521-S03",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "小光、小月及同學示範桌遊，女孩第一次玩",
+      "bytes": 195118
+    },
+    {
+      "id": "L521-S04",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "女孩在回程車上摸頭，帽子只在旅店回想泡泡裡",
+      "bytes": 181152
+    },
+    {
+      "id": "L521-S05",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "scene": "羽球場上教練示範持拍及發球，女孩跟著練習",
+      "bytes": 155704
+    }
+  ],
+  "assetBytes": 1360909,
+  "imageGeneration": "Built-in imagegen. Final WebPs compared with the five L058 images, refined examples, and relevant family and classmate identity anchors.",
+  "rejectedImages": [
+    "S01 initial image added a third hand to hold the stack of tickets; replacement uses the stack resting separately."
+  ],
+  "audio": {
+    "metrics": [
+      {
+        "file": "char-u5c0e.m4a",
+        "durationMs": 960,
+        "loudness": {
+          "max": -7.4,
+          "mean": -25
+        },
+        "listening": {
+          "file": "char-u5c0e-final.m4a",
+          "sha256": "2efec14bf6ddcb1222dc07b606f76d3354df5f827bd9f9570851a47ee96e123a",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"倒\",\"pinyin\":\"dǎo3\",\"omitted_syllables\":false,\"repeated_syllables\":false,\"beginning_complete\":true,\"ending_complete\":true}"
+        }
+      },
+      {
+        "file": "L521-G02-prefix.m4a",
+        "durationMs": 1650,
+        "loudness": {
+          "max": -4.7,
+          "mean": -20.2
+        },
+        "listening": {
+          "file": "L521-G02-prefix-repair.m4a",
+          "sha256": "4a6ad5542a3c4e34bfbe1f6b2446104e4518d425ae39e0694ff4c4a7af147af9",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"教練職\",\"pinyin\":\"jiào liàn zhí\",\"omissions_or_repetitions\":\"None\",\"complete_beginning\":true,\"complete_ending\":true}"
+        },
+        "whisperTranscript": "教練職"
+      },
+      {
+        "file": "L521-G02-suffix.m4a",
+        "durationMs": 2340,
+        "loudness": {
+          "max": -6.9,
+          "mean": -22
+        },
+        "listening": {
+          "file": "L521-G02-suffix-final.m4a",
+          "sha256": "71268a303e480f46edb42a8ce5b1b16e341aad0f6bc9526cd6d939629bfd9548",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"我練習發球\",\"pinyin\":\"wǒ liàn xí fā qiú\",\"omissions_or_repetitions\":null,\"audio_complete\":true}"
+        }
+      },
+      {
+        "file": "L521-G05-wrong-one.m4a",
+        "durationMs": 3710,
+        "loudness": {
+          "max": -5.7,
+          "mean": -21.6
+        },
+        "listening": {
+          "file": "L521-G05-wrong-one-final.m4a",
+          "sha256": "9b45fe8782e961f4f4266144544352708bbe585888cf796a243f44df21af18f5",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\": \"我把外套忘在旅店了\", \"pinyin\": \"Wǒ bǎ wàitào wàng zài lǚdiàn le\", \"omissions_repetitions\": \"none\", \"beginning_complete\": true, \"ending_complete\": true}"
+        }
+      },
+      {
+        "file": "L521-G05-wrong-two.m4a",
+        "durationMs": 2870,
+        "loudness": {
+          "max": -6.9,
+          "mean": -22.5
+        },
+        "listening": {
+          "file": "L521-G05-wrong-two-final.m4a",
+          "sha256": "e8bd6afddd76663ae844bd92e2169144ef8cd6c8a99caedbb8474a90e2e0d992",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"我把帽子忘在學校了\",\"pinyin\":\"wǒ bǎ mào zi wàng zài xué xiào le\",\"omissions_repetitions\":\"none\",\"beginning_complete\":true,\"ending_complete\":true}"
+        }
+      },
+      {
+        "file": "L521-S01.m4a",
+        "durationMs": 3500,
+        "loudness": {
+          "max": -6.4,
+          "mean": -22
+        },
+        "listening": {
+          "file": "L521-S01-final.m4a",
+          "sha256": "16f97f8d0c203081959f027686cd8a64966896051cd4c377decb7f3142bb5758",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"導遊把門票發給旅客。\",\"pinyin\":\"dǎo yóu bǎ mén piào fā gěi lǚ kè\",\"omissions_repetitions\":\"none\",\"beginning_complete\":true,\"ending_complete\":true}"
+        }
+      },
+      {
+        "file": "L521-S02.m4a",
+        "durationMs": 3290,
+        "loudness": {
+          "max": -4.2,
+          "mean": -20.5
+        },
+        "listening": {
+          "file": "L521-S02-final.m4a",
+          "sha256": "390ed8865ea5f67f9a8f6e37fa8b567c6c9d82ebc4f6eb0b3c0f8bc7a2579b6f",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"導演正在草原上拍戲\",\"pinyin\":\"dǎo yǎn zhèng zài cǎo yuán shàng pāi xì\",\"omissions_repetitions\":\"none\",\"beginning_complete\":true,\"ending_complete\":true}"
+        }
+      },
+      {
+        "file": "L521-S03.m4a",
+        "durationMs": 3820,
+        "loudness": {
+          "max": -5.1,
+          "mean": -20.6
+        },
+        "listening": {
+          "file": "L521-S03-final.m4a",
+          "sha256": "4ddc629843dd87d836e155569fd7a02973945073c9490868264681dcb6e6d7bf",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\": \"除了我，大家都玩過這個遊戲。\", \"pinyin\": \"Chúle wǒ, dàjiā dōu wán guò zhège yóuxì.\", \"omissions_repetitions\": \"No omitted or repeated syllables.\", \"completeness\": \"The beginning and ending appear complete.\"}"
+        }
+      },
+      {
+        "file": "L521-S04.m4a",
+        "durationMs": 2880,
+        "loudness": {
+          "max": -6.8,
+          "mean": -21.6
+        },
+        "listening": {
+          "file": "L521-S04-final.m4a",
+          "sha256": "aaa5d9dfff4bb7572bf6cba58df58f07546faeaa1938b15b4d2ac03351ee3ff1",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"我把帽子忘在旅店了。\",\"pinyin\":\"wǒ bǎ mào zi wàng zài lǚ diàn le\",\"omitted_repeated\":null,\"beginning_complete\":true,\"ending_complete\":true}"
+        }
+      },
+      {
+        "file": "L521-S05.m4a",
+        "durationMs": 3130,
+        "loudness": {
+          "max": -3,
+          "mean": -19.4
+        },
+        "listening": {
+          "file": "L521-S05-repair.m4a",
+          "sha256": "f96f4aa5756b07b462601beb6f7aec67d3f82e6b0b50008c8d95a21801b33625",
+          "model": "gpt-audio-1.5",
+          "result": "{\"transcript\":\"教練指導我練習發球\",\"pinyin\":\"jiào liàn zhǐ dǎo wǒ liàn xí fā qiú\",\"omissions\":\"none\",\"repetitions\":\"none\",\"beginning_complete\":true,\"ending_complete\":true}"
+        },
+        "whisperTranscript": "教练指导我练习发球。"
+      }
+    ],
+    "g05MeanSpreadDb": 0.9,
+    "method": "AI acoustic review and Whisper alignment. G02 prefix audio ends with zhí to reflect third-tone sandhi before 導; standalone character and all other fragments were generated independently.",
+    "pitchNotes": [
+      {
+        "file": "char-u5c0e.m4a",
+        "evidence": "Acoustic classifier heard dǎo. Final vowel fell to around 139 Hz, then recovered to 190 Hz, supporting the third tone."
+      }
+    ]
+  },
+  "browser": {
+    "viewport": 390,
+    "img": [
+      {
+        "src": "images/L521-S01.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L521-S02.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L521-S03.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L521-S04.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L521-S05.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      }
+    ],
+    "clips": [
+      {
+        "src": "audio/char-u5c0e.m4a",
+        "duration": 0.96,
+        "ended": true
+      },
+      {
+        "src": "audio/L521-G02-prefix.m4a",
+        "duration": 1.65,
+        "ended": true
+      },
+      {
+        "src": "audio/L521-G02-suffix.m4a",
+        "duration": 2.34,
+        "ended": true
+      },
+      {
+        "src": "audio/L521-G05-wrong-one.m4a",
+        "duration": 3.71,
+        "ended": true
+      },
+      {
+        "src": "audio/L521-G05-wrong-two.m4a",
+        "duration": 2.87,
+        "ended": true
+      },
+      {
+        "src": "audio/L521-S01.m4a",
+        "duration": 3.5,
+        "ended": true
+      },
+      {
+        "src": "audio/L521-S02.m4a",
+        "duration": 3.29,
+        "ended": true
+      },
+      {
+        "src": "audio/L521-S03.m4a",
+        "duration": 3.82,
+        "ended": true
+      },
+      {
+        "src": "audio/L521-S04.m4a",
+        "duration": 2.88,
+        "ended": true
+      },
+      {
+        "src": "audio/L521-S05.m4a",
+        "duration": 3.13,
+        "ended": true
+      }
+    ]
+  }
+}

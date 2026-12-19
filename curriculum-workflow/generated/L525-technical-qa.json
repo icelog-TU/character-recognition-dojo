@@ -1,0 +1,197 @@
+{
+  "unit": "L525",
+  "status": "dependency-blocked-asset-complete",
+  "productionBase": {
+    "ref": "d5908228fe3623982fc18c0d23fcec53f2726db1",
+    "latestLesson": "L520",
+    "latestReview": "R064",
+    "learnedCharCount": 524
+  },
+  "allowedCount": 529,
+  "coverage": {
+    "失": 3,
+    "撿": 2,
+    "丟": 2,
+    "弄": 2,
+    "導": 1,
+    "戲": 1
+  },
+  "images": [
+    {
+      "id": "L525-S01",
+      "path": "public/assets/lessons/L525/images/L525-S01.webp",
+      "width": 864,
+      "height": 864,
+      "bytes": 149396,
+      "sha256": "47dd8c895985ad83a956de552ffebe83e77164ff394e0983ee80b6ef9fcb11d0",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "主角女孩把撿到的眼鏡交給固定老師，沒有試戴。"
+    },
+    {
+      "id": "L525-S02",
+      "path": "public/assets/lessons/L525/images/L525-S02.webp",
+      "width": 864,
+      "height": 864,
+      "bytes": 178058,
+      "sha256": "c716f6619241fc078013d55b311aa0f759f9d3cfc60d6fed059c2cd666b9bbdb",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "主角女孩意外碰倒洗筆杯，混濁顏色在作品上暈開。"
+    },
+    {
+      "id": "L525-S03",
+      "path": "public/assets/lessons/L525/images/L525-S03.webp",
+      "width": 864,
+      "height": 864,
+      "bytes": 193866,
+      "sha256": "8fa7b582bd9022b2125b20c7f0146e2e978e178cb948ebd56622e65d31158541",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "主角女孩在火車站驗票口旁翻找背包，向固定媽媽求助，背景可見列車。"
+    },
+    {
+      "id": "L525-S04",
+      "path": "public/assets/lessons/L525/images/L525-S04.webp",
+      "width": 864,
+      "height": 864,
+      "bytes": 155892,
+      "sha256": "51df65286bdd9a4346aca05eb25fba91dc0453b94b613b53eae5e93ab690baa5",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "主角女孩拾起落地的糖，固定媽媽指向垃圾桶。"
+    },
+    {
+      "id": "L525-S05",
+      "path": "public/assets/lessons/L525/images/L525-S05.webp",
+      "width": 864,
+      "height": 864,
+      "bytes": 142244,
+      "sha256": "c70cf081f62211e0dd12a64cc3c8d7bb109cc24903ec54d21fe64d3adfc52d1e",
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "observation": "導演指揮攝影師拍攝，窗戶的橘色燈光與少量煙霧呈現失火情境，棚燈及布景支架清楚可見。"
+    }
+  ],
+  "audio": {
+    "model": "gpt-audio-1.5",
+    "method": "Final AAC M4A FFmpeg decode, FFprobe format and independent auditory review",
+    "results": [
+      {
+        "src": "/assets/lessons/L525/audio/char-u5931.m4a",
+        "expected": "失",
+        "bytes": 15143,
+        "durationMs": 980,
+        "transcriptTraditional": "失",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The pronunciation was clear with the correct first tone. The syllable was articulated accurately without extra or missing sounds.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L525/audio/L525-S01.m4a",
+        "expected": "撿到失物請交給老師",
+        "bytes": 44607,
+        "durationMs": 3550,
+        "transcriptTraditional": "撿到失物請交給老師",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker clearly articulated each syllable with proper tones and endings; no extra or missing syllables were detected.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L525/audio/L525-S02.m4a",
+        "expected": "我一失手把畫弄髒了",
+        "bytes": 47662,
+        "durationMs": 3790,
+        "transcriptTraditional": "我一失手把畫弄髒了",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker recited each syllable as expected. The tones and articulation were clear and matched the target sequence without any extra or missing syllables.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L525/audio/L525-S03.m4a",
+        "expected": "我把車票弄丟了怎麼辦",
+        "bytes": 38234,
+        "durationMs": 3040,
+        "transcriptTraditional": "我把車票弄丟了，怎麼辦",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker followed the expected sequence accurately and ended clearly.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L525/audio/L525-S04.m4a",
+        "expected": "糖掉地上了撿起來丟掉",
+        "bytes": 61808,
+        "durationMs": 4780,
+        "transcriptTraditional": "糖掉地上了撿起來丟掉",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker followed the expected sequence accurately. '糖' was pronounced with a rising second tone as requested. The word '撿' was used correctly instead of '拿', and the ending was exactly '丟掉'. Pronunciation was clear with correct syllable endings.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L525/audio/L525-S05.m4a",
+        "expected": "導演要拍一場失火的戲",
+        "bytes": 46218,
+        "durationMs": 3740,
+        "transcriptTraditional": "導演要拍一場失火的戲",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker articulated each word clearly, including '一場' and '失火的戲', without extra or missing syllables.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L525/audio/L525-G02-prefix.m4a",
+        "expected": "我一",
+        "bytes": 12749,
+        "durationMs": 998,
+        "transcriptTraditional": "我一",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "Both syllables were clear with correct tones: third tone on '我' and fourth tone on '一'. The pronunciation matches expected Taiwan Mandarin standards.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L525/audio/L525-G05-wrong-one.m4a",
+        "expected": "糖掉地上了拿起來丟掉",
+        "bytes": 56367,
+        "durationMs": 4380,
+        "transcriptTraditional": "糖掉地上了拿起來丟掉",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker pronounced 糖 with a proper rising second tone, used 拿 correctly, and ended with 丟掉 as expected. Pronunciation and syllable endings were clear.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L525/audio/L525-G05-wrong-two.m4a",
+        "expected": "糖掉地上了撿起來吃掉",
+        "bytes": 49037,
+        "durationMs": 3810,
+        "transcriptTraditional": "糖掉地上了撿起來吃掉",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker used 撿 as expected, the tones sounded correct particularly the second tone on 糖, and ended with 吃掉 exactly as expected.",
+        "defects": []
+      },
+      {
+        "src": "/assets/lessons/L525/audio/L525-G02-suffix.m4a",
+        "expected": "手把畫弄髒了",
+        "bytes": 29765,
+        "durationMs": 2510,
+        "transcriptTraditional": "手把畫弄髒了",
+        "exactMatch": true,
+        "pronunciationPASS": true,
+        "observation": "The speaker pronounced each syllable clearly and ended the phrase correctly.",
+        "defects": []
+      }
+    ]
+  },
+  "totalAssetBytes": 1221046,
+  "browserQA": "本機已驗證第三句從播放推進至「丟」高亮，並在 390 px 寬度預覽操作 G02 與 G05 三個朗讀按鈕。手機實機錄音與五句全程高亮同步尚未驗證。",
+  "rejectedImageDrafts": [
+    "S05 初稿有未指定的家人旁觀，已改為導演與攝影師兩人。"
+  ]
+}

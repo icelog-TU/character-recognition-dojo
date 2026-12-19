@@ -1,0 +1,63 @@
+{
+  "method": "AI auditory assessment of final output",
+  "results": [
+    {
+      "id": "char-u64bf",
+      "sha256": "95b82dc5e2e53327ddfa5cf31119fdd1f534eff411074396b3a3fc84fec37e3a",
+      "review": "{\"syllable\": \"jiǎn\", \"contour\": \"falling-rising (third tone)\"}"
+    },
+    {
+      "id": "L524-S01",
+      "sha256": "dfd4d20dec849831153194d4b02da2d4b9530b3fd5cbad4e7c3211fed4231408",
+      "review": "{\"words\": [\"導遊\", \"撿到了\", \"我\", \"弄丟的\", \"皮包\"]}"
+    },
+    {
+      "id": "L524-S02",
+      "sha256": "591cb31f06242e197ad2175d926ce6fedcb492df7b586392f4a62eb5e43ebe88",
+      "review": "{\"syllables\": [\"一丟\", \"嚇得\", \"飛走了\"], \"pitch_shape_of_一\": \"high-level tone (Tone 1)\"}",
+      "measuredF0": {
+        "char": "一",
+        "fromHz": 308,
+        "toHz": 176,
+        "fromMs": 537,
+        "toMs": 697
+      }
+    },
+    {
+      "id": "L524-S03",
+      "sha256": "ea53e24c576b6742fd2751b3862ca6ca6edc0877a1922630b21953e05bdb428f",
+      "review": "{\"final_le_present\": true, \"verb_before_qilai\": \"捡\"}"
+    },
+    {
+      "id": "L524-S04",
+      "sha256": "6e05f2e45ac2bd568b0b48fa6beda362cfa06d14376f24f634aeee5303e54239",
+      "review": "{\"audible_sentence\": \"我和小月在公園裡撿紅葉\", \"final_two_syllables\": \"紅葉\"}"
+    },
+    {
+      "id": "L524-S05",
+      "sha256": "8dd21ed661ef1695d74fc11fb41100aa64464d9d4648c3c7eb1780a4ddb5bc0d",
+      "review": "{\n  \"action_after_shuye\": \"作畫\",\n  \"final_syllable\": \"hua\"\n}"
+    },
+    {
+      "id": "L524-G02-prefix",
+      "sha256": "4f743c5e5da79784a7f19944cbef8dbe3149f88ff220bdf134bb0b8f6771d298",
+      "review": "{\"transcription\": \"dǎo2 yóu2\"}"
+    },
+    {
+      "id": "L524-G02-suffix",
+      "sha256": "217ad65a773cf289d502e4c41ba6848645311945f4d833e07cc0d261b25a3044",
+      "review": "{\"transcription\": \"糟了，我弄丟的皮包\", \"final_word_audible\": true}",
+      "transcriptionCheck": "到了我弄丟的皮包 (Whisper alignment; independent transcription of matching take before trailing silence removal also recovered the complete phrase)."
+    },
+    {
+      "id": "L524-G05-wrong-one",
+      "sha256": "36242159407d0ee25d9e6b37a2e397d5db80e57bf3e67dc70cd0ce60f28467ae",
+      "review": "{\"final_two_syllables\": \"绿叶\"}"
+    },
+    {
+      "id": "L524-G05-wrong-two",
+      "sha256": "8492e6ca9881e50cc42a347d84b8f52fc9128956d686793d58bd6f9521bdaee8",
+      "review": "{\"final_two_syllables\": \"hóng huā\"}"
+    }
+  ]
+}
