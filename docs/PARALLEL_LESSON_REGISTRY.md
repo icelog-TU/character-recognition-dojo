@@ -16,6 +16,8 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| R069 | 複習六十九 | claimed | Production B / A044 | `codex/r069-r070-complete-package` | L554:拉, L555:牛 | 拉, 牛 | `review-requests/R069.json`, `generated/R069-generation-packet.md`, `drafts/R069-draft.json` | `curriculum-workflow/audio-inbox/R069/`, `public/assets/reviews/R069/` | Teacher-approved L555 milestone review pair. Verified base 22bac316 (L553/R068). |
+| R070 | 複習七十 | claimed | Production B / A044 | `codex/r069-r070-complete-package` | L554:拉, L555:牛 | 拉, 牛 | `review-requests/R070.json`, `generated/R070-generation-packet.md`, `drafts/R070-draft.json` | `curriculum-workflow/audio-inbox/R070/`, `public/assets/reviews/R070/` | Teacher-approved L555 milestone review pair. Verified base 22bac316 (L553/R068). |
 
 ## Status Values
 
