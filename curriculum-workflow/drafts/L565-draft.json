@@ -898,62 +898,62 @@
           "audio": {
             "spokenText": "這塊石頭連爸爸也拿不動",
             "src": "/assets/lessons/L565/audio/L565-G05-wrong-two.m4a",
-            "durationMs": 4774,
+            "durationMs": 3739,
             "charTimings": [
               {
                 "charIndex": 0,
                 "startMs": 0,
-                "endMs": 320
+                "endMs": 220
               },
               {
                 "charIndex": 1,
-                "startMs": 320,
-                "endMs": 680
+                "startMs": 220,
+                "endMs": 540
               },
               {
                 "charIndex": 2,
-                "startMs": 680,
-                "endMs": 940
+                "startMs": 540,
+                "endMs": 780
               },
               {
                 "charIndex": 3,
-                "startMs": 940,
-                "endMs": 1280
+                "startMs": 780,
+                "endMs": 1080
               },
               {
                 "charIndex": 4,
-                "startMs": 1580,
-                "endMs": 1920
+                "startMs": 1250,
+                "endMs": 1600
               },
               {
                 "charIndex": 5,
-                "startMs": 1920,
-                "endMs": 2160
+                "startMs": 1600,
+                "endMs": 1820
               },
               {
                 "charIndex": 6,
-                "startMs": 2160,
-                "endMs": 2420
+                "startMs": 1820,
+                "endMs": 2040
               },
               {
                 "charIndex": 7,
-                "startMs": 2800,
-                "endMs": 3100
+                "startMs": 2040,
+                "endMs": 2460
               },
               {
                 "charIndex": 8,
-                "startMs": 3100,
-                "endMs": 3300
+                "startMs": 2460,
+                "endMs": 2660
               },
               {
                 "charIndex": 9,
-                "startMs": 3300,
-                "endMs": 3540
+                "startMs": 2660,
+                "endMs": 2860
               },
               {
                 "charIndex": 10,
-                "startMs": 3540,
-                "endMs": 3710
+                "startMs": 2860,
+                "endMs": 3030
               }
             ]
           }
@@ -1455,62 +1455,62 @@
     "L565-G05-wrong-two": {
       "spokenText": "這塊石頭連爸爸也拿不動",
       "src": "/assets/lessons/L565/audio/L565-G05-wrong-two.m4a",
-      "durationMs": 4774,
+      "durationMs": 3739,
       "charTimings": [
         {
           "charIndex": 0,
           "startMs": 0,
-          "endMs": 320
+          "endMs": 220
         },
         {
           "charIndex": 1,
-          "startMs": 320,
-          "endMs": 680
+          "startMs": 220,
+          "endMs": 540
         },
         {
           "charIndex": 2,
-          "startMs": 680,
-          "endMs": 940
+          "startMs": 540,
+          "endMs": 780
         },
         {
           "charIndex": 3,
-          "startMs": 940,
-          "endMs": 1280
+          "startMs": 780,
+          "endMs": 1080
         },
         {
           "charIndex": 4,
-          "startMs": 1580,
-          "endMs": 1920
+          "startMs": 1250,
+          "endMs": 1600
         },
         {
           "charIndex": 5,
-          "startMs": 1920,
-          "endMs": 2160
+          "startMs": 1600,
+          "endMs": 1820
         },
         {
           "charIndex": 6,
-          "startMs": 2160,
-          "endMs": 2420
+          "startMs": 1820,
+          "endMs": 2040
         },
         {
           "charIndex": 7,
-          "startMs": 2800,
-          "endMs": 3100
+          "startMs": 2040,
+          "endMs": 2460
         },
         {
           "charIndex": 8,
-          "startMs": 3100,
-          "endMs": 3300
+          "startMs": 2460,
+          "endMs": 2660
         },
         {
           "charIndex": 9,
-          "startMs": 3300,
-          "endMs": 3540
+          "startMs": 2660,
+          "endMs": 2860
         },
         {
           "charIndex": 10,
-          "startMs": 3540,
-          "endMs": 3710
+          "startMs": 2860,
+          "endMs": 3030
         }
       ]
     }
@@ -1518,9 +1518,10 @@
   "productionQA": {
     "curriculum": "依正式 L560 / R070 加石、塊、冰、化、消，共 569 個准用字。五句 Han 字數 8、12、10、12、11，分行連接回原文且每行至多六字元。Stage 4 索引、選項、缺字與卡片順序已核對。兩個 G05 錯句各 11 個 Han 字，與正解分別差兩字與一字。",
     "images": "使用內建 ImageGen，逐張對照最終 1024×1024 WebP、L058 全套、細化畫風與角色錨點。S01 style-lock PASS, cast PASS（固定女孩舉手，老師身旁有清楚的食道、胃與腸道教具）。S02 style-lock PASS, cast PASS（魔術師空手，寶石只在女孩的思考泡泡）。S03 style-lock PASS, cast PASS（固定女孩向依 xiaoyue.webp 畫出的小月分享消息，冰店店員發送冰品）。S04 style-lock PASS, cast PASS（老師核准 A 版，老師以夾子操作透明玻璃容器中的一顆冰塊，女孩與依 xiaoguang.webp 畫出的小光觀看）。S05 style-lock PASS, cast PASS（固定爸爸在庭院試著搬動仍貼地的大石頭，女孩旁觀）。各圖無可讀文字或數字。",
-    "audio": "十段由 OpenAI 分開生成並用課程流程處理，五句及 G02、G05 均核對最終 M4A 的 Han 字序。S04 重錄後由兩套轉錄確認熱水，音高複核放、熱為降調。S05 和 G05 媽媽選項重錄，並核對開頭「這塊石頭」為四音節。G02 後綴重錄為化的，辨識同音字形後確認兩音。G05 兩錯句各用完整文字獨立生成，三選項平均響度差 0.5 dB。",
+    "audio": "十段由 OpenAI 分開生成並用課程流程處理，五句及 G02、G05 均核對最終 M4A 的 Han 字序。S04 重錄後由兩套轉錄確認熱水，音高複核放、熱為降調。S05 和 G05 媽媽選項重錄，並核對開頭「這塊石頭」為四音節。G02 後綴重錄為化的，辨識同音字形後確認兩音。G05 兩錯句各用完整文字獨立生成，三選項平均響度差 0.6 dB。",
     "timing": "五句與四個 Stage 4 片段以最終 M4A 取得 AI 詞級時間戳，再依聲音包絡修正短音節和停頓。所有 Han 字位各有一筆有序且無重疊的時間戳，G05 正解沿用 S05。",
     "browser": "Browser QA（390×844 Chrome 本機課包測試頁）。五張 WebP 均可解碼，十段音檔均播完，五句分別有 8、12、10、12、11 個字位依時間軸高亮。G05 三個選項的播放按鈕均個別點按。實體麥克風與整合後完整遊戲流程待驗證。",
-    "assets": "本課 15 個資產檔，合計 1,330,027 bytes。五張 WebP 各低於 250 KB。"
+    "assets": "本課 15 個資產檔，合計 1,319,777 bytes。五張 WebP 各低於 250 KB。",
+    "audioRepair": "老師複核後重錄 G05 wrong-two 全句「這塊石頭連爸爸也拿不動。」。兩套獨立轉錄均辨識為原句，「頭」的韻尾音高由約 152 Hz 升到 167 Hz，呈二聲升調。依最終 M4A 重新對齊 11 個 Han 字位。"
   }
 }
