@@ -27,11 +27,11 @@ packageStatus dependency-blocked-asset-complete
 - L555-S01.webp style-lock PASS, cast PASS（217678 bytes）。
 - L555-S02.webp style-lock PASS, cast PASS（132640 bytes）。
 - L555-S03.webp style-lock PASS, cast PASS（154276 bytes）。
-- L555-S04.webp style-lock PASS, cast PASS（233226 bytes）。
+- L555-S04.webp style-lock PASS, cast PASS（217796 bytes）。茶農改為陌生的中年男性，保留草帽、茶籃和上山構圖。
 - L555-S05.webp style-lock PASS, cast PASS（198586 bytes）。
 
 - S05 初稿的想像泡泡太貼近上緣，重製後保留完整泡泡與鞋下留白。
 
 Browser QA 在 390 px Chrome 視窗確認 5 個 WebP 解碼與 10 個 M4A 播放至結束的 playback QA，並驗證 9 組逐字反白位置皆可於播放時觸發。獨立審聽覆核句音、字卡及 G02/G05 素材。字卡「牛」為 niú；S02 與 G02 後段的「倒」核對 dào，S05「跑得」核對輕聲 de。G02 前後兩段及 G05 錯選項均獨立錄製。9 組時間資料由最終 AAC 音檔產生。G05 平均音量差 0.3 dB。
 
-全課素材 1351394 bytes。
+全課素材 1335964 bytes。
