@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L556 | 杯 | claimed | A044 Production C | `codex/l556-complete-package` | L554, L555, R069/R070 (Release) | 拉、牛 | `curriculum-workflow/lesson-requests/L556.json`, `curriculum-workflow/generated/L556-generation-packet.md`, `curriculum-workflow/drafts/L556-draft.json` | `public/assets/lessons/L556/`, `curriculum-workflow/audio-inbox/L556/` | Teacher-approved L556 production claim. |
 
 ## Status Values
 
