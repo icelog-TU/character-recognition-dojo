@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L547 | 炒 | claimed | Production E (A044) | codex/l547-complete-package | — | — | curriculum-workflow/lesson-requests/L547.json, curriculum-workflow/generated/L547-generation-packet.md, curriculum-workflow/drafts/L547-draft.json | public/assets/lessons/L547/, curriculum-workflow/audio-inbox/L547/ | Teacher-approved handoff; base b322a57a through L546 / R068. |
+| L547 | 炒 | asset-complete-package | Production E (A044) | codex/l547-complete-package | — | — | curriculum-workflow/lesson-requests/L547.json, curriculum-workflow/generated/L547-generation-packet.md, curriculum-workflow/drafts/L547-draft.json | public/assets/lessons/L547/, curriculum-workflow/audio-inbox/L547/ | Production package with 5 WebPs, 10 M4As and 9 aligned tracks. Base b322a57a through L546 / R068. |
 
 ## Status Values
 
