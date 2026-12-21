@@ -859,8 +859,8 @@
         "冰冰的。"
       ],
       "focusChar": "冰",
-      "imageNotes": "一般家庭的媽媽幫寶寶換衣服時發現小肚子冰冰的，拿起小被子蓋在寶寶腹部。採獨立母嬰角色。",
-      "imagePrompt": "依 L058 鉛筆水彩畫風與適用的固定角色參考圖。方形，無可讀文字或數字。一般家庭的媽媽幫寶寶換衣服時發現小肚子冰冰的，拿起小被子蓋在寶寶腹部。採獨立母嬰角色。",
+      "imageNotes": "一般家庭的媽媽幫寶寶換衣服時，一手直接摸寶寶露出的小肚子，另一手拿著正要蓋上的小被子。媽媽有點擔心，寶寶微微皺眉、沒精神。採獨立母嬰角色。",
+      "imagePrompt": "依 L058 鉛筆水彩畫風與適用的固定角色參考圖。方形，無可讀文字或數字。一般家庭的媽媽幫寶寶換衣服時，一手直接摸寶寶露出的小肚子，另一手拿著正要蓋上的小被子。媽媽有點擔心，寶寶微微皺眉、沒精神。採獨立母嬰角色。",
       "approved": true,
       "imageSrc": "/assets/lessons/L563/images/L563-S02.webp",
       "audio": {
@@ -1065,49 +1065,52 @@
       "imageSrc": "/assets/lessons/L563/images/L563-S05.webp",
       "audio": {
         "src": "/assets/lessons/L563/audio/L563-S05.m4a",
-        "durationMs": 2670,
+        "durationMs": 2763,
         "charTimings": [
           {
             "charIndex": 0,
             "startMs": 0,
-            "endMs": 460
+            "endMs": 340
           },
           {
             "charIndex": 1,
-            "startMs": 460,
-            "endMs": 740
+            "startMs": 340,
+            "endMs": 640
           },
           {
             "charIndex": 2,
-            "startMs": 740,
-            "endMs": 1140
+            "startMs": 640,
+            "endMs": 840
           },
           {
             "charIndex": 3,
-            "startMs": 1140,
-            "endMs": 1500
+            "startMs": 1560,
+            "endMs": 1660
           },
           {
             "charIndex": 4,
-            "startMs": 1500,
-            "endMs": 1740
+            "startMs": 1660,
+            "endMs": 1820
           },
           {
             "charIndex": 5,
-            "startMs": 1740,
-            "endMs": 2060
+            "startMs": 1820,
+            "endMs": 2260
           },
           {
             "charIndex": 6,
-            "startMs": 2060,
-            "endMs": 2280
+            "startMs": 2260,
+            "endMs": 2360
           },
           {
             "charIndex": 7,
-            "startMs": 2280,
-            "endMs": 2520
+            "startMs": 2360,
+            "endMs": 2640
           }
         ]
+      },
+      "zhuyinOverrides": {
+        "0": "ㄧˋ"
       }
     }
   ],
@@ -1227,7 +1230,26 @@
           }
         ]
       },
-      "originalDurationMs": 4036
+      "originalDurationMs": 4036,
+      "pronunciationCheck": {
+        "character": "一",
+        "charIndex": 0,
+        "reading": "ㄧˋ",
+        "samplesMsHz": [
+          [
+            100,
+            302
+          ],
+          [
+            190,
+            271
+          ],
+          [
+            310,
+            167
+          ]
+        ]
+      }
     },
     {
       "id": "L563-G05-wrong-two",
@@ -1279,14 +1301,33 @@
           }
         ]
       },
-      "originalDurationMs": 3494
+      "originalDurationMs": 3494,
+      "pronunciationCheck": {
+        "character": "一",
+        "charIndex": 0,
+        "reading": "ㄧˋ",
+        "samplesMsHz": [
+          [
+            100,
+            271
+          ],
+          [
+            160,
+            222
+          ],
+          [
+            220,
+            186
+          ]
+        ]
+      }
     }
   ],
   "productionQA": {
     "vocabulary": "核准句、Han 字數、分行、遊戲索引與覆蓋字已核對。跨句覆蓋冰3、塊2、石2、寶2、肚1、肉1，字次依序為4、2、2、3、1、1。",
     "images": [
       "S01 style-lock PASS，cast PASS。固定女孩比出兩根手指，店員用冰夾夾著一顆冰塊，杯內已有一顆。",
-      "S02 style-lock PASS，cast PASS。獨立母嬰角色，小被子覆在寶寶腹部。",
+      "S02 style-lock PASS，cast PASS。媽媽直接摸寶寶的小肚子，手上拿著正要蓋的被子。媽媽擔心，寶寶有些沒精神。",
       "S03 style-lock PASS，cast PASS。固定女孩捧黃肉西瓜，桌上另有紅肉切片對照。",
       "S04 style-lock PASS，cast N/A。石拱橋下的河面結冰，岸邊積雪。",
       "S05 style-lock PASS，cast PASS。電燈熄滅，手中的寶石照亮固定女孩的臉。"
@@ -1294,7 +1335,8 @@
     "audio": "5 句與兩個 G05 錯句逐檔轉錄，兩個錯句各錄完整一遍。冰的單字音和 G02 前後段均獨立生成。S02 的寶寶和冰冰各有獨立時間碼。10 個 M4A 全部完成解碼。",
     "timing": "5 句以專案 assets:align:ai 對齊處理後的音檔，G02 和 G05 另以同一轉錄對齊方法核對。",
     "browser": "Browser QA：Chrome 載入 5／5 張正式 WebP，10／10 個音檔播至結束。五句均觸發逐字高亮，G01、G03、G04、G05 已操作並答對。G02 教讀介面已開啟，麥克風錄音、串接回放及人工聽驗未實測。",
-    "mediaBytes": 1489877,
-    "checkedMain": "1597e40c9eee2f8fea501c39b6ff5d5f4ef004fc"
+    "mediaBytes": 1433592,
+    "checkedMain": "1597e40c9eee2f8fea501c39b6ff5d5f4ef004fc",
+    "revision": "老師回饋修訂：S02 讓媽媽直接摸小肚子，寶寶有些沒精神。S05 由 Coral 整句重錄，「一關燈」的「一」標作ㄧˋ，音高從 271 Hz 降至 160 Hz。兩個 G05 錯句已確認原本皆為第四聲。"
   }
 }

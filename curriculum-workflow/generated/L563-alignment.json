@@ -230,54 +230,73 @@
   {
     "id": "L563-S05",
     "expected": "一關燈寶石就亮了",
-    "transcript": "一關燈寶石就亮了",
+    "transcript": "一关灯,宝石就亮了。",
     "audio": {
       "src": "/assets/lessons/L563/audio/L563-S05.m4a",
-      "durationMs": 2670,
+      "durationMs": 2763,
       "charTimings": [
         {
           "charIndex": 0,
           "startMs": 0,
-          "endMs": 460
+          "endMs": 340
         },
         {
           "charIndex": 1,
-          "startMs": 460,
-          "endMs": 740
+          "startMs": 340,
+          "endMs": 640
         },
         {
           "charIndex": 2,
-          "startMs": 740,
-          "endMs": 1140
+          "startMs": 640,
+          "endMs": 840
         },
         {
           "charIndex": 3,
-          "startMs": 1140,
-          "endMs": 1500
+          "startMs": 1560,
+          "endMs": 1660
         },
         {
           "charIndex": 4,
-          "startMs": 1500,
-          "endMs": 1740
+          "startMs": 1660,
+          "endMs": 1820
         },
         {
           "charIndex": 5,
-          "startMs": 1740,
-          "endMs": 2060
+          "startMs": 1820,
+          "endMs": 2260
         },
         {
           "charIndex": 6,
-          "startMs": 2060,
-          "endMs": 2280
+          "startMs": 2260,
+          "endMs": 2360
         },
         {
           "charIndex": 7,
-          "startMs": 2280,
-          "endMs": 2520
+          "startMs": 2360,
+          "endMs": 2640
         }
       ]
     },
-    "originalDurationMs": 3819
+    "originalDurationMs": 3615,
+    "pronunciationCheck": {
+      "character": "一",
+      "charIndex": 0,
+      "reading": "ㄧˋ",
+      "samplesMsHz": [
+        [
+          100,
+          271
+        ],
+        [
+          160,
+          216
+        ],
+        [
+          250,
+          160
+        ]
+      ]
+    }
   },
   {
     "id": "L563-G02-prefix",
@@ -394,7 +413,26 @@
         }
       ]
     },
-    "originalDurationMs": 4036
+    "originalDurationMs": 4036,
+    "pronunciationCheck": {
+      "character": "一",
+      "charIndex": 0,
+      "reading": "ㄧˋ",
+      "samplesMsHz": [
+        [
+          100,
+          302
+        ],
+        [
+          190,
+          271
+        ],
+        [
+          310,
+          167
+        ]
+      ]
+    }
   },
   {
     "id": "L563-G05-wrong-two",
@@ -446,7 +484,26 @@
         }
       ]
     },
-    "originalDurationMs": 3494
+    "originalDurationMs": 3494,
+    "pronunciationCheck": {
+      "character": "一",
+      "charIndex": 0,
+      "reading": "ㄧˋ",
+      "samplesMsHz": [
+        [
+          100,
+          271
+        ],
+        [
+          160,
+          222
+        ],
+        [
+          220,
+          186
+        ]
+      ]
+    }
   },
   {
     "id": "char-u51b0",
