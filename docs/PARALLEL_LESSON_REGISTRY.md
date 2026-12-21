@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L548 | 蛋 | claimed | Production F / A044 | codex/l548-complete-package | L547 | 炒 | curriculum-workflow/lesson-requests/L548.json; curriculum-workflow/generated/L548-generation-packet.md; curriculum-workflow/drafts/L548-draft.json | public/assets/lessons/L548/ | Teacher-approved handoff; base b322a57a. |
+| L548 | 蛋 | dependency-blocked-asset-complete | Production F / A044 | codex/l548-complete-package | L547 | 炒 | curriculum-workflow/lesson-requests/L548.json; curriculum-workflow/generated/L548-generation-packet.md; curriculum-workflow/drafts/L548-draft.json | public/assets/lessons/L548/ | Complete Production F package. Release dependency L547. |
 
 ## Status Values
 
