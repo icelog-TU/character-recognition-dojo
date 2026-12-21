@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L562 | 塊 | ready-blocked-by-dependency | A044 Production C | `codex/l562-complete-package` | L561 | 石 | `curriculum-workflow/lesson-requests/L562.json`, `curriculum-workflow/generated/L562-generation-packet.md`, `curriculum-workflow/drafts/L562-draft.json` | `public/assets/lessons/L562/`, `curriculum-workflow/audio-inbox/L562/` | dependency-blocked-asset-complete. Release follows L561. |
+| L562 | 塊 | ready-blocked-by-dependency | A044 Production C | `codex/l562-complete-package` (`55b35554` package) | L561 | 石 | `curriculum-workflow/lesson-requests/L562.json`, `curriculum-workflow/generated/L562-generation-packet.md`, `curriculum-workflow/drafts/L562-draft.json` | `public/assets/lessons/L562/`, `curriculum-workflow/audio-inbox/L562/` | dependency-blocked-asset-complete. Release follows L561. |
 
 ## Status Values
 
