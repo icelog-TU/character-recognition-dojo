@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L566 | 慢 | claimed | Production A / A044 | `codex/l566-complete-package` | L564, L565 | 化、消 | `curriculum-workflow/lesson-requests/L566.json`, `curriculum-workflow/generated/L566-generation-packet.md`, `curriculum-workflow/drafts/L566-draft.json` | `public/assets/lessons/L566/` | 老師核准，S02 版本 C。正式字至 L563，暫用化、消。 |
+| L566 | 慢 | ready-blocked-by-dependency | Production A / A044 | `codex/l566-complete-package` | L564, L565 | 化、消 | `curriculum-workflow/lesson-requests/L566.json`, `curriculum-workflow/generated/L566-generation-packet.md`, `curriculum-workflow/drafts/L566-draft.json` | `public/assets/lessons/L566/` | dependency-blocked-asset-complete。5 WebP、10 M4A、9 組逐字時間。 |
 
 ## Status Values
 
