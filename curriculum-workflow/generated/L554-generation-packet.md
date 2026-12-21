@@ -219,47 +219,47 @@ Package status: asset-complete-package
     "imageSrc": "/assets/lessons/L554/images/L554-S04.webp",
     "audio": {
       "src": "/assets/lessons/L554/audio/L554-S04.m4a",
-      "durationMs": 2670,
+      "durationMs": 2554,
       "charTimings": [
         {
           "charIndex": 0,
           "startMs": 0,
-          "endMs": 280
+          "endMs": 260
         },
         {
           "charIndex": 1,
-          "startMs": 280,
-          "endMs": 495
+          "startMs": 260,
+          "endMs": 520
         },
         {
           "charIndex": 2,
-          "startMs": 495,
-          "endMs": 790
+          "startMs": 520,
+          "endMs": 860
         },
         {
           "charIndex": 3,
-          "startMs": 790,
-          "endMs": 980
+          "startMs": 860,
+          "endMs": 1080
         },
         {
           "charIndex": 4,
-          "startMs": 980,
-          "endMs": 1290
+          "startMs": 1080,
+          "endMs": 1390
         },
         {
           "charIndex": 5,
-          "startMs": 1360,
-          "endMs": 1700
+          "startMs": 1430,
+          "endMs": 1780
         },
         {
           "charIndex": 6,
-          "startMs": 1700,
-          "endMs": 1860
+          "startMs": 1780,
+          "endMs": 1940
         },
         {
           "charIndex": 7,
-          "startMs": 1860,
-          "endMs": 2090
+          "startMs": 1940,
+          "endMs": 2190
         }
       ]
     }
@@ -349,5 +349,6 @@ Package status: asset-complete-package
 - 十段以 OpenAI 獨立生成並走課程音訊處理流程。五句、G02 兩段與 G05 兩個錯句皆對照最終 M4A 核對 Han 字序。G02 前段與 S05 重錄後另經獨立轉錄確認。G05 兩個錯句各用完整選項文字生成，三選項平均響度差 0.6 dB。S01 與 G02 後段的「長」有可辨的尾段升調，S02 的「種」有明顯降調，單字「拉」音高平穩。
 - 五句與四個 Stage 4 片段從最終 M4A 取得 AI 詞級時間戳。G02 調整轉錄語境後核對，並以獨立轉錄互相確認。依實際聲音包絡與各詞停頓修正短音節，逐字時間軸完整、依序且無重疊。G05 正解沿用 S03。
 - Browser QA（390×844 Chrome 本機課包測試頁）。最終五張 WebP 均可解碼，十段音檔均播完，五句分別有 7、9、10、8、9 個字位依時間軸高亮。G05 三個選項的播放按鈕均個別點按。實體麥克風與整合後完整遊戲流程待驗證。
-- 本課資產 15 檔、1,335,545 bytes。五張 WebP 各低於 250 KB。
+- 本課資產 15 檔、1,336,567 bytes。五張 WebP 各低於 250 KB。
 - 依賴 L551「泡」、L552「奶」、L553「茶」已合入 main（22bac316）。重核合入後的正式字庫加「拉」仍為同一組 558 字，五句和 Stage 4 選項均通過。
+- 老師複核後重錄 S04「我把沙拉油打翻了！」。兩套獨立轉錄均辨識為「沙拉油」。音高檢查顯示「沙、拉」維持平調，「油」由低點回升，三字連讀。成品做音量補償，依最終 M4A 重新對齊八個 Han 字位。
