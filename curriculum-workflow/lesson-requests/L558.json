@@ -589,13 +589,8 @@
     "R069",
     "R070"
   ],
-  "releaseBlockers": [
-    "R069",
-    "R070",
-    "L556",
-    "L557"
-  ],
-  "packageStatus": "dependency-blocked-asset-complete",
+  "releaseBlockers": [],
+  "packageStatus": "asset-complete-package",
   "requiredRounds": 5,
   "sentenceGames": [
     {
@@ -717,13 +712,13 @@
       "type": "partial-order",
       "sentenceId": "L558-S03",
       "targetChar": "牛",
-      "targetCharIndex": 2,
+      "targetCharIndex": 5,
       "prompt": "把字排回正確的順序。",
       "missingIndexes": [
-        2,
-        3,
-        4,
-        5
+        5,
+        6,
+        7,
+        8
       ],
       "options": [
         {
@@ -1194,14 +1189,14 @@
   },
   "productionQA": {
     "curriculum": "正式 L555／R068 加暫定字「杯、燒」與本課「肉」，共 562 字。五句、覆蓋、漢字數、顯示分行及題目索引均核對。",
-    "images": "逐張比對最終 WebP、L058 全套、細化範例及適用角色參考。S01 style-lock PASS, cast PASS。固定爸爸穿圍裙端紅燒牛肉，媽媽、女孩和哥哥期待地看著。 S02 style-lock PASS, cast PASS。B 版。固定女孩從尚有水果茶的透明杯裡舀起一塊紅西瓜，杯內仍有多塊果肉。 S03 style-lock PASS, cast PASS。固定女孩拉破棕色牛皮紙袋，撕口及懊惱表情清楚。 S04 style-lock PASS, cast PASS。固定女孩發燒躺在床上，固定爸爸在床邊遞給她一杯水。 S05 style-lock PASS, cast PASS。固定女孩盯著空盤，旁邊的小狗叼著半個露餡肉包，地上有碎屑。S05 初稿的驚訝符號已移除，初稿未提交。全圖無可讀文字與數字。",
-    "audio": "十段 OpenAI 台灣國語 M4A 由 repo 流程處理、FFmpeg 全部可解碼。字卡「肉」以單字及ㄖㄡˋ獨立生成，初版尾端停頓過長，已單獨重錄。S04 和 G05 的「倒」讀ㄉㄠˋ，S04 該音節的音高為下降輪廓。G05 兩個錯項各用完整句子錄製，選項平均響度差 0.6 dB。",
-    "timing": "五句與四段 Stage 4 音檔均用最終 M4A 的 AI 轉錄校對、逐字對齊。已依成品波形核對 S04 和 G05 停頓後的起音，校正逐字高亮。G05 正解沿用 S04。",
-    "browser": "Browser QA：無視窗 Chrome 檢查頁中五張 WebP 解碼成功、十段音檔播至 ended，五句每個字均依時間軸高亮。完整遊戲操作與實體麥克風錄音、重播未驗證。",
-    "assets": "本課資產 15 檔，1,536,781 bytes。五張 WebP 皆為 1024×1024，且低於 250 KiB。"
+    "images": "逐張比對最終 WebP、L058 全套、細化範例及適用角色參考。S01 style-lock PASS, cast PASS。固定爸爸穿圍裙端紅燒牛肉，媽媽、女孩和哥哥期待地看著。 S02 style-lock PASS, cast PASS。B 版。固定女孩從尚有水果茶的透明杯裡舀起一塊紅西瓜，杯內仍有多塊果肉。 S03 style-lock PASS, cast PASS。C 版逐張對照原圖、L058 全套及固定女孩參考。女孩把整袋往外拉，袋角卡在半開抽屜邊，短破口由夾點延伸，初稿所示撕袋口動作已換成意外拉破。 S04 style-lock PASS, cast PASS。固定女孩發燒躺在床上，固定爸爸在床邊遞給她一杯水。 S05 style-lock PASS, cast PASS。固定女孩盯著空盤，旁邊的小狗叼著半個露餡肉包，地上有碎屑。S05 初稿的驚訝符號已移除，初稿未提交。全圖無可讀文字與數字。",
+    "audio": "十段 OpenAI 台灣國語 M4A 由 repo 流程處理、FFmpeg 全部可解碼。字卡「肉」以單字及ㄖㄡˋ獨立生成，初版尾端停頓過長，已單獨重錄。S04 和 G05 的「倒」讀ㄉㄠˋ，S04 該音節的音高為下降輪廓。G05 兩個錯項各用完整句子錄製，選項平均響度差 0.6 dB。 S03 C 版單獨重錄，得按輕聲錄製，顯示注音為 ˙ㄉㄜ。",
+    "timing": "五句與四段 Stage 4 音檔均用最終 M4A 的 AI 轉錄校對、逐字對齊。已依成品波形核對 S04 和 G05 停頓後的起音，校正逐字高亮。G05 正解沿用 S04。 僅 S03 C 版重做 11 字時間軸，依成品波形修正「牛」與「破」的起音。",
+    "browser": "Browser QA：用實際 React 元件在 392 CSS px Chrome 檢查。Stage 2 顯示六張字卡，三張為「肉」。Stage 3 三行、輕聲注音、WebP、播放及 11 字高亮通過。Stage 4 G04 第二行四格，重播新音檔，依牛／皮／紙／袋點選後正確完成。",
+    "assets": "本課資產 15 檔，1,578,497 bytes。S03 C 版 WebP 為 1024×1024，237,496 bytes。"
   },
   "targetSentenceCount": 5,
-  "teacherNotes": "台灣國語。肉讀ㄖㄡˋ。S04 和 G05 的「倒」讀ㄉㄠˋ。S02 採老師選的 B 版插圖。全課圖中無文字與數字。",
+  "teacherNotes": "台灣國語。肉讀ㄖㄡˋ。S04 和 G05 的「倒」讀ㄉㄠˋ。S02 採老師選的 B 版插圖。全課圖中無文字與數字。 S03 採老師核准 C 版，得讀輕聲。",
   "approvedSentences": [
     {
       "id": "L558-S01",
@@ -1356,67 +1351,81 @@
     },
     {
       "id": "L558-S03",
-      "text": "我把牛皮紙袋拉破了。",
-      "spokenText": "我把牛皮紙袋拉破了",
+      "text": "拉得太用力，牛皮紙袋破了。",
+      "spokenText": "拉得太用力牛皮紙袋破了",
       "displayLines": [
-        "我把牛皮紙袋",
-        "拉破了。"
+        "拉得太用力，",
+        "牛皮紙袋",
+        "破了。"
       ],
       "focusChar": "拉",
-      "imageNotes": "固定女孩想拉開黏得很緊的棕色牛皮紙袋，太用力把紙袋拉破一大塊，露出懊惱表情。",
-      "imagePrompt": "L058 兒童繪本畫風，細緻彩鉛與水彩、自然暖光、清晰乾淨的細節、手機可辨的方形構圖。 依各自固定角色參考。 全圖無可讀文字、數字或注音。固定女孩想拉開黏得很緊的棕色牛皮紙袋，太用力把紙袋拉破一大塊，露出懊惱表情。",
+      "imageNotes": "固定女孩把整個棕色牛皮紙袋從半開的抽屜往外拉。一角卡在抽屜邊緣，從夾點裂開。女孩往同一方向拉整個袋子，露出意外驚訝的表情。方形畫面清楚看得到抽屜夾住的袋角、連在夾點的破口、往外拉的動作及表情。雙手沒有往相反方向扯袋口，沒有撕下長條紙。",
+      "imagePrompt": "L058 彩鉛水彩兒童繪本畫風，依固定女孩參考，手機可讀的方形構圖，圖中無文字、數字或注音。固定女孩把整個棕色牛皮紙袋從半開的抽屜往外拉。一角卡在抽屜邊緣，從夾點裂開。女孩往同一方向拉整個袋子，露出意外驚訝的表情。方形畫面清楚看得到抽屜夾住的袋角、連在夾點的破口、往外拉的動作及表情。雙手沒有往相反方向扯袋口，沒有撕下長條紙。",
       "approved": true,
       "imageSrc": "/assets/lessons/L558/images/L558-S03.webp",
       "audio": {
         "src": "/assets/lessons/L558/audio/L558-S03.m4a",
-        "durationMs": 4410,
+        "durationMs": 5591,
         "charTimings": [
           {
             "charIndex": 0,
             "startMs": 0,
-            "endMs": 360
+            "endMs": 380
           },
           {
             "charIndex": 1,
-            "startMs": 360,
-            "endMs": 720
+            "startMs": 380,
+            "endMs": 680
           },
           {
             "charIndex": 2,
-            "startMs": 720,
-            "endMs": 1480
+            "startMs": 680,
+            "endMs": 1240
           },
           {
             "charIndex": 3,
-            "startMs": 1480,
-            "endMs": 1800
+            "startMs": 1240,
+            "endMs": 1540
           },
           {
             "charIndex": 4,
-            "startMs": 1800,
-            "endMs": 2060
+            "startMs": 1540,
+            "endMs": 1780
           },
           {
             "charIndex": 5,
-            "startMs": 2060,
-            "endMs": 2380
+            "startMs": 2100,
+            "endMs": 2620
           },
           {
             "charIndex": 6,
-            "startMs": 2380,
-            "endMs": 3240
+            "startMs": 2620,
+            "endMs": 2920
           },
           {
             "charIndex": 7,
-            "startMs": 3240,
-            "endMs": 3520
+            "startMs": 2920,
+            "endMs": 3200
           },
           {
             "charIndex": 8,
-            "startMs": 3520,
-            "endMs": 3800
+            "startMs": 3200,
+            "endMs": 3400
+          },
+          {
+            "charIndex": 9,
+            "startMs": 3690,
+            "endMs": 4080
+          },
+          {
+            "charIndex": 10,
+            "startMs": 4080,
+            "endMs": 4300
           }
         ]
+      },
+      "zhuyinOverrides": {
+        "1": "˙ㄉㄜ"
       }
     },
     {
