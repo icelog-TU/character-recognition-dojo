@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L552 | 奶 | claimed | Production D (A044) | codex/l552-complete-package | L547, L548, L549, L550, L551 | 炒蛋油麵泡 | curriculum-workflow/lesson-requests/L552.json / curriculum-workflow/generated/L552-generation-packet.md / curriculum-workflow/drafts/L552-draft.json | public/assets/lessons/L552/ / curriculum-workflow/audio-inbox/L552/ | Claim only. |
+| L552 | 奶 | ready-blocked-by-dependency | Production D (A044) | codex/l552-complete-package (claim c6de58b7) | L547, L548, L549, L550, L551 | 炒蛋油麵泡 | curriculum-workflow/lesson-requests/L552.json / curriculum-workflow/generated/L552-generation-packet.md / curriculum-workflow/drafts/L552-draft.json | public/assets/lessons/L552/ / curriculum-workflow/audio-inbox/L552/ | Complete package. Release waits for L547, L548, L549, L550, L551. |
 
 ## Status Values
 
