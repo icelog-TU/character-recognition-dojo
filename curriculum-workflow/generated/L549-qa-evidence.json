@@ -33,7 +33,7 @@
       "cast": "PASS"
     }
   ],
-  "assetBytes": 1312793,
+  "assetBytes": 1309681,
   "styleReferences": "Compared every exported square WebP to L058, the refined L115/L118/L119/L128 images, and relevant family and 小月 reference.",
   "rejectedImages": [
     "S05 初稿只有小月在跑道上，改版在遠處加入另外兩名選手，讓跑步比賽的情境清楚。"
@@ -169,12 +169,12 @@
       },
       {
         "file": "char-u6cb9.m4a",
-        "meanDb": -19,
-        "peakDb": -5.7,
+        "meanDb": -20,
+        "peakDb": -7.3,
         "gaps": [
           [
-            0.709116,
-            1.06812
+            0.565465,
+            0.789478
           ]
         ]
       }
@@ -189,13 +189,13 @@
   "charCardPitch": {
     "unit": "Hz",
     "onset": 188,
-    "sustainedPeak": 262,
-    "note": "Independent standalone TTS take with duration extended at constant pitch. The voiced span is about 0.58 s, from about 0.12 to 0.70 s. Pitch rises through the vowel before final decay."
+    "sustainedPeak": 246,
+    "note": "Fresh near-field TTS at its original speaking pace. A short onset transition is followed by a sustained rise through the final vowel. Measured last audible portion at about 0.57 s; added trailing silence only to satisfy minimum clip duration."
   },
   "audioFiles": [
     {
       "file": "char-u6cb9.m4a",
-      "bytes": 14543
+      "bytes": 11431
     },
     {
       "file": "L549-G02-prefix.m4a",
@@ -237,9 +237,9 @@
   "listened": [
     {
       "file": "char-u6cb9.m4a",
-      "sha256": "32d5b64942fbd578e9f4b8e7c7b43a11f9c437bc9e210bc4590286ebcbf3df0f",
+      "sha256": "91389265c7cdd0f1f43cc42e584f40602849380ddd75d21bdbd3a706cb844f4c",
       "model": "gpt-audio-1.5",
-      "result": "{\"onset\":\"y\",\"final\":\"ou\",\"pitch_relative\":{\"early\":\"mid level\",\"middle\":\"mid level\",\"late\":\"mid level\"},\"pitch_dip_between_early_middle\":false,\"ou_audible\":true}"
+      "result": "The voice sounds close and dry without noticeable echo, no significant breathiness or extra sounds. The \"ou\" ending is complete, and the pitch rises slightly through the vowel."
     },
     {
       "file": "L549-G02-prefix.m4a",
@@ -333,7 +333,7 @@
     "clips": [
       {
         "src": "audio/char-u6cb9.m4a",
-        "duration": 1.053,
+        "duration": 0.774,
         "ended": true
       },
       {
@@ -388,7 +388,7 @@
     "tracks": [
       [
         "char-u6cb9.m4a",
-        1053,
+        774,
         0
       ],
       [
@@ -445,7 +445,7 @@
       "tracks": [
         [
           "char-u6cb9.m4a",
-          1053,
+          774,
           0
         ],
         [
@@ -462,6 +462,20 @@
           "L549-S03.m4a",
           3072,
           9
+        ]
+      ]
+    }
+  },
+  "charCardCorrection": {
+    "reason": "Teacher reported that the previous recording sounded hollow and had an echo.",
+    "method": "Fresh standalone recording at the original recorded speed. Used the standard gain and encoding pipeline, with trailing silence only if needed to meet playback length.",
+    "playback": {
+      "viewport": 390,
+      "tracks": [
+        [
+          "char-u6cb9.m4a",
+          774,
+          0
         ]
       ]
     }
