@@ -1,0 +1,457 @@
+{
+  "source": "Word-timed AI alignment of processed AAC using Han-only indexes. Checked pause boundaries and final syllable bounds against decoded audio energy. Used approved orthography for the same pronounced syllables in 戴著, 跑得, and the separately reviewed G02 prefix 我把.",
+  "records": [
+    {
+      "id": "L555-S01",
+      "src": "/assets/lessons/L555/audio/L555-S01.m4a",
+      "durationMs": 3514,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 520
+        },
+        {
+          "charIndex": 1,
+          "startMs": 520,
+          "endMs": 891
+        },
+        {
+          "charIndex": 2,
+          "startMs": 1122,
+          "endMs": 1440
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1440,
+          "endMs": 1640
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1640,
+          "endMs": 1880
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1880,
+          "endMs": 2080
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2080,
+          "endMs": 2340
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2340,
+          "endMs": 2615
+        }
+      ],
+      "spokenText": "水牛拉著一車木頭"
+    },
+    {
+      "id": "L555-S02",
+      "src": "/assets/lessons/L555/audio/L555-S02.m4a",
+      "durationMs": 5234,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 393
+        },
+        {
+          "charIndex": 1,
+          "startMs": 759,
+          "endMs": 1040
+        },
+        {
+          "charIndex": 2,
+          "startMs": 1040,
+          "endMs": 1460
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1460,
+          "endMs": 1748
+        },
+        {
+          "charIndex": 4,
+          "startMs": 2093,
+          "endMs": 2440
+        },
+        {
+          "charIndex": 5,
+          "startMs": 2440,
+          "endMs": 2780
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2780,
+          "endMs": 3200
+        },
+        {
+          "charIndex": 7,
+          "startMs": 3200,
+          "endMs": 3460
+        },
+        {
+          "charIndex": 8,
+          "startMs": 3460,
+          "endMs": 3720
+        }
+      ],
+      "spokenText": "我把牛奶倒進紅茶裡"
+    },
+    {
+      "id": "L555-S03",
+      "src": "/assets/lessons/L555/audio/L555-S03.m4a",
+      "durationMs": 3901,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 460
+        },
+        {
+          "charIndex": 1,
+          "startMs": 460,
+          "endMs": 760
+        },
+        {
+          "charIndex": 2,
+          "startMs": 760,
+          "endMs": 1120
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1120,
+          "endMs": 1440
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1440,
+          "endMs": 1820
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1820,
+          "endMs": 2240
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2240,
+          "endMs": 2500
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2500,
+          "endMs": 2840
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2840,
+          "endMs": 3092
+        }
+      ],
+      "spokenText": "奶奶最愛吃泡菜拉麵"
+    },
+    {
+      "id": "L555-S04",
+      "src": "/assets/lessons/L555/audio/L555-S04.m4a",
+      "durationMs": 4748,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 480
+        },
+        {
+          "charIndex": 1,
+          "startMs": 480,
+          "endMs": 720
+        },
+        {
+          "charIndex": 2,
+          "startMs": 720,
+          "endMs": 1140
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1140,
+          "endMs": 1440
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1440,
+          "endMs": 1840
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1840,
+          "endMs": 2069
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2344,
+          "endMs": 2780
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2780,
+          "endMs": 3100
+        },
+        {
+          "charIndex": 8,
+          "startMs": 3100,
+          "endMs": 3240
+        },
+        {
+          "charIndex": 9,
+          "startMs": 3240,
+          "endMs": 3449
+        }
+      ],
+      "spokenText": "茶農戴著草帽上山去了"
+    },
+    {
+      "id": "L555-S05",
+      "src": "/assets/lessons/L555/audio/L555-S05.m4a",
+      "durationMs": 4013,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 240
+        },
+        {
+          "charIndex": 1,
+          "startMs": 240,
+          "endMs": 480
+        },
+        {
+          "charIndex": 2,
+          "startMs": 480,
+          "endMs": 800
+        },
+        {
+          "charIndex": 3,
+          "startMs": 800,
+          "endMs": 1040
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1040,
+          "endMs": 1320
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1320,
+          "endMs": 1480
+        },
+        {
+          "charIndex": 6,
+          "startMs": 1480,
+          "endMs": 1700
+        },
+        {
+          "charIndex": 7,
+          "startMs": 1700,
+          "endMs": 2017
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2420,
+          "endMs": 2700
+        },
+        {
+          "charIndex": 9,
+          "startMs": 2700,
+          "endMs": 3000
+        },
+        {
+          "charIndex": 10,
+          "startMs": 3000,
+          "endMs": 3220
+        },
+        {
+          "charIndex": 11,
+          "startMs": 3220,
+          "endMs": 3480
+        }
+      ],
+      "spokenText": "你說你跑得比馬快別吹牛了"
+    },
+    {
+      "id": "L555-G02-prefix",
+      "src": "/assets/lessons/L555/audio/L555-G02-prefix.m4a",
+      "durationMs": 997,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 320
+        },
+        {
+          "charIndex": 1,
+          "startMs": 320,
+          "endMs": 563
+        }
+      ],
+      "spokenText": "我把"
+    },
+    {
+      "id": "L555-G02-suffix",
+      "src": "/assets/lessons/L555/audio/L555-G02-suffix.m4a",
+      "durationMs": 3474,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 541
+        },
+        {
+          "charIndex": 1,
+          "startMs": 762,
+          "endMs": 1040
+        },
+        {
+          "charIndex": 2,
+          "startMs": 1040,
+          "endMs": 1340
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1340,
+          "endMs": 1760
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1760,
+          "endMs": 2000
+        },
+        {
+          "charIndex": 5,
+          "startMs": 2000,
+          "endMs": 2320
+        }
+      ],
+      "spokenText": "奶倒進紅茶裡"
+    },
+    {
+      "id": "L555-G05-wrong-one",
+      "src": "/assets/lessons/L555/audio/L555-G05-wrong-one.m4a",
+      "durationMs": 4713,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 460
+        },
+        {
+          "charIndex": 1,
+          "startMs": 460,
+          "endMs": 801
+        },
+        {
+          "charIndex": 2,
+          "startMs": 1009,
+          "endMs": 1260
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1260,
+          "endMs": 1540
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1540,
+          "endMs": 1940
+        },
+        {
+          "charIndex": 5,
+          "startMs": 1940,
+          "endMs": 2060
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2060,
+          "endMs": 2540
+        },
+        {
+          "charIndex": 7,
+          "startMs": 2540,
+          "endMs": 2760
+        },
+        {
+          "charIndex": 8,
+          "startMs": 2760,
+          "endMs": 2950
+        },
+        {
+          "charIndex": 9,
+          "startMs": 2950,
+          "endMs": 3245
+        }
+      ],
+      "spokenText": "茶農戴著草帽下山去了"
+    },
+    {
+      "id": "L555-G05-wrong-two",
+      "src": "/assets/lessons/L555/audio/L555-G05-wrong-two.m4a",
+      "durationMs": 5679,
+      "charTimings": [
+        {
+          "charIndex": 0,
+          "startMs": 0,
+          "endMs": 440
+        },
+        {
+          "charIndex": 1,
+          "startMs": 440,
+          "endMs": 782
+        },
+        {
+          "charIndex": 2,
+          "startMs": 1082,
+          "endMs": 1380
+        },
+        {
+          "charIndex": 3,
+          "startMs": 1380,
+          "endMs": 1620
+        },
+        {
+          "charIndex": 4,
+          "startMs": 1620,
+          "endMs": 2080
+        },
+        {
+          "charIndex": 5,
+          "startMs": 2080,
+          "endMs": 2266
+        },
+        {
+          "charIndex": 6,
+          "startMs": 2644,
+          "endMs": 3020
+        },
+        {
+          "charIndex": 7,
+          "startMs": 3020,
+          "endMs": 3260
+        },
+        {
+          "charIndex": 8,
+          "startMs": 3260,
+          "endMs": 3450
+        },
+        {
+          "charIndex": 9,
+          "startMs": 3450,
+          "endMs": 3739
+        }
+      ],
+      "spokenText": "茶農戴著草帽出門去了"
+    }
+  ]
+}
