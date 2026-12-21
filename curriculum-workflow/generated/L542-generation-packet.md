@@ -23,62 +23,62 @@ Package status: dependency-blocked-asset-complete
     "imageSrc": "/assets/lessons/L542/images/L542-S01.webp",
     "audio": {
       "src": "/assets/lessons/L542/audio/L542-S01.m4a",
-      "durationMs": 4551,
+      "durationMs": 4611,
       "charTimings": [
         {
           "charIndex": 0,
           "startMs": 0,
-          "endMs": 340
+          "endMs": 320
         },
         {
           "charIndex": 1,
-          "startMs": 340,
-          "endMs": 760
+          "startMs": 320,
+          "endMs": 560
         },
         {
           "charIndex": 2,
-          "startMs": 1550,
-          "endMs": 1840
+          "startMs": 560,
+          "endMs": 920
         },
         {
           "charIndex": 3,
-          "startMs": 1840,
-          "endMs": 2180
+          "startMs": 920,
+          "endMs": 1200
         },
         {
           "charIndex": 4,
-          "startMs": 2180,
-          "endMs": 2400
+          "startMs": 1200,
+          "endMs": 1400
         },
         {
           "charIndex": 5,
-          "startMs": 2400,
-          "endMs": 2840
+          "startMs": 1400,
+          "endMs": 1880
         },
         {
           "charIndex": 6,
-          "startMs": 2840,
-          "endMs": 3020
+          "startMs": 1880,
+          "endMs": 2020
         },
         {
           "charIndex": 7,
-          "startMs": 3020,
-          "endMs": 3220
+          "startMs": 2020,
+          "endMs": 2260
         },
         {
           "charIndex": 8,
-          "startMs": 3220,
-          "endMs": 3500
+          "startMs": 2260,
+          "endMs": 2660
         },
         {
           "charIndex": 9,
-          "startMs": 3500,
-          "endMs": 3700
+          "startMs": 2660,
+          "endMs": 2820
         },
         {
           "charIndex": 10,
-          "startMs": 3700,
-          "endMs": 3940
+          "startMs": 2820,
+          "endMs": 3060
         }
       ]
     }
@@ -384,7 +384,8 @@ Package status: dependency-blocked-asset-complete
 
 - 正式 L540 / R068 加黃、田。五句的用字、覆蓋、分行、Han 字數及 Stage 4 零起算索引均已核對。S02 為「倒」加注音覆寫 ㄉㄠˋ。
 - 使用內建 ImageGen。每張最終 1024×1024 WebP 逐張與 L058 全套、細化範例及角色錨點並排核對。S01 style-lock PASS, cast PASS（固定爸爸及女孩，西瓜藤與成片黃花）。S02 style-lock PASS, cast PASS（固定女孩蹲在未插秧水田旁，水面可辨白雲倒影）。S03 style-lock PASS, cast PASS（固定女孩及十字分格空白田字格）。S04 style-lock PASS, cast PASS（固定爸爸拿切開的苦瓜向固定女孩解說）。S05 style-lock PASS, cast PASS（小月的捲髮、月牙夾、青綠百褶裙與黃色雨衣可辨）。全課圖中無可讀文字或數字。
-- 十段由 OpenAI 生成及用 repo 流程處理，FFmpeg 全部可解碼。G05 以完整句子重新各自錄製，三選項平均響度差 0.3 dB。S02 與 G02 後綴的「倒」在有聲段呈明顯降調。
+- 十段由 OpenAI 生成及用 repo 流程處理，FFmpeg 全部可解碼。G05 以完整句子重新各自錄製，三選項平均響度差 0.5 dB。S02 與 G02 後綴的「倒」在有聲段呈明顯降調。
 - 五句及四段 Stage 4 片段均從最終 M4A 經 OpenAI 詞級時間戳對齊。轉錄字形依繁簡等價核對，並以本課詞彙提供轉錄語境。用最終音檔的音量與基頻檢視調整顯著停頓及短音節。逐字時間軸涵蓋全部 Han 字位且無重疊。G05 正解沿用 S05。
 - Browser QA（390×844 Chrome 本機課包測試頁）。五張 WebP 均解碼，十段音檔均播完，五句各 11、9、10、12、9 字均依時間軸高亮，G05 三個播放按鈕均個別點按。實體麥克風錄音與完整遊戲流程留待整合環境驗證。
-- 本課資產 15 檔，1,514,455 bytes。五張 WebP 各低於 250 KB。
+- 本課資產 15 檔，1,500,251 bytes。五張 WebP 各低於 250 KB。
+- 老師複核後重錄 S01 與 G05 wrong-two。S01 的「瓜田裡」連讀，間隔檢查未見原本約 0.77 秒的停頓。G05 wrong-two 兩套獨立轉錄皆辨識為「小月穿著紅雨衣上學」，「衣」穩定段約 197–207 Hz，音高高於前一字「雨」的低點。Whisper 將同音「雨」寫為「羽」，本次僅以其詞級時間戳對齊。 修訂版在 390×844 Chrome 複測，S01 的 11 個字位依序高亮，S01 和 G05 的三個選項均可播完。
