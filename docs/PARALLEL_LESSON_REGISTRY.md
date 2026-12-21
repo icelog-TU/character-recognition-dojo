@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L550 | 麵 | claimed | Production B / A044 | `codex/l550-complete-package` | L547:炒, L548:蛋, L549:油 | 炒, 蛋, 油 | `lesson-requests/L550.json`, `generated/L550-generation-packet.md`, `drafts/L550-draft.json` | `curriculum-workflow/audio-inbox/L550/`, `public/assets/lessons/L550/` | Teacher-approved handoff; base b322a57a (L546/R068). |
+| L550 | 麵 | claimed | Production B / A044 | `codex/l550-complete-package` | L549:油 | 油 | `lesson-requests/L550.json`, `generated/L550-generation-packet.md`, `drafts/L550-draft.json` | `curriculum-workflow/audio-inbox/L550/`, `public/assets/lessons/L550/` | Corrected G05 handoff; verified boundary e63b8b06 (L548/R068). |
 
 ## Status Values
 
