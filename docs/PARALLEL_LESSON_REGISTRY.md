@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L541 | 黃 | claimed | Production E (A044) | codex/l541-complete-package | — | — | curriculum-workflow/lesson-requests/L541.json, curriculum-workflow/generated/L541-generation-packet.md, curriculum-workflow/drafts/L541-draft.json | public/assets/lessons/L541/, curriculum-workflow/audio-inbox/L541/ | Teacher-approved revised handoff; base f93e2299 through L540 / R068. |
 
 ## Status Values
 
