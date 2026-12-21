@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L544 | 豆 | claimed | Production B / A044 | `codex/l544-complete-package` | L541:黃, L542:田, L543:片 | 黃, 田, 片 | `lesson-requests/L544.json`, `generated/L544-generation-packet.md`, `drafts/L544-draft.json` | `curriculum-workflow/audio-inbox/L544/`, `public/assets/lessons/L544/` | Teacher-approved handoff; base f93e2299 (L540/R068). |
 
 ## Status Values
 
