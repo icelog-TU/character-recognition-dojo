@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L555 | 牛 | claimed | Production A / A044 | `codex/l555-complete-package` | L551, L552, L553, L554 | 泡、奶、茶、拉 | `curriculum-workflow/lesson-requests/L555.json`, `curriculum-workflow/generated/L555-generation-packet.md`, `curriculum-workflow/drafts/L555-draft.json` | `public/assets/lessons/L555/` | 老師核准。正式字至 L550，暫用泡、奶、茶、拉。 |
 
 ## Status Values
 
