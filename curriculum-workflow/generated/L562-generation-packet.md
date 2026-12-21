@@ -22,7 +22,7 @@ Package status: dependency-blocked-asset-complete
 - spokenText：寶寶的肚子上有個小紅點
 - displayLines：寶寶的肚子上 / 有個小紅點。
 - focusChar：寶
-- imageNotes：一般家庭的媽媽替寶寶換衣服時，發現寶寶圓滾滾的肚子上有一個小紅點，露出關心的表情。寶寶穿衣，只露出小範圍腹部。
+- imageNotes：一般家庭的媽媽替穿衣的寶寶換衣服時，注意到寶寶露出的小範圍腹部上有一個略大的紅點。紅點像一小塊淡紅色胎記，清楚可見。媽媽與寶寶皆非主角家庭。
 - 圖檔：/assets/lessons/L562/images/L562-S02.webp
 - 音檔：/assets/lessons/L562/audio/L562-S02.m4a
 
@@ -32,7 +32,7 @@ Package status: dependency-blocked-asset-complete
 - spokenText：我和爸爸一塊生火燒水
 - displayLines：我和爸爸一塊 / 生火燒水。
 - focusChar：塊
-- imageNotes：老師核准版本 A。固定爸爸和女孩在戶外露營，爸爸負責生火，女孩在安全距離幫忙準備小樹枝，旁邊放著準備燒水的水壺。一塊指一起。
+- imageNotes：老師核准版本 A。固定爸爸在露營地照看火堆，旁邊放著水壺。女孩在安全距離蹲下撿小樹枝，一手扶膝，一手拿樹枝。一塊指一起。
 - 圖檔：/assets/lessons/L562/images/L562-S03.webp
 - 音檔：/assets/lessons/L562/audio/L562-S03.m4a
 
@@ -52,7 +52,7 @@ Package status: dependency-blocked-asset-complete
 - spokenText：魚肚子裡怎麼會有一顆寶石
 - displayLines：魚肚子裡 / 怎麼會有 / 一顆寶石？
 - focusChar：石
-- imageNotes：童話想像場景。神奇透明小魚肚子裡有一顆閃閃發亮的寶石，主角女孩隔著水族箱驚奇地看著牠。
+- imageNotes：魚攤攤販剖開剛處理的魚腹，驚訝發現魚吞下的一顆寶石。寶石清楚位於魚腹的開口內。方形畫面可辨攤販、完整魚身與魚腹裡的寶石，無可讀文字。
 - 圖檔：/assets/lessons/L562/images/L562-S05.webp
 - 音檔：/assets/lessons/L562/audio/L562-S05.m4a
 
@@ -76,10 +76,10 @@ Package status: dependency-blocked-asset-complete
 ## 逐張圖像驗收
 
 - S01 style-lock PASS, cast PASS。女孩在海邊指給固定爸爸看，石頭的天然鳥形輪廓與岩石質地可辨。
-- S02 style-lock PASS, cast PASS。一般媽媽與穿衣寶寶，腹部一小處的紅點清楚。人物與主角一家區分。
-- S03 style-lock PASS, cast PASS。採版本 A，固定父女在露營地分工，女孩準備小樹枝並與火保持距離，水壺清楚。
+- S02 style-lock PASS, cast PASS。一般媽媽與穿衣寶寶，腹部紅點略放大為可辨識的淡紅色胎記狀斑點。
+- S03 style-lock PASS, cast PASS。維持版本 A 的固定父女及露營場景。女孩一手扶膝，一手撿樹枝，只有兩隻手。
 - S04 style-lock PASS, cast PASS。固定女孩叉起一大塊燉肉，肉塊大小與一口吃不下的動作可辨。
-- S05 style-lock PASS, cast PASS。固定女孩隔著水族箱看透明魚，單顆寶石明確位於魚的腹部。
+- S05 style-lock PASS, cast PASS。魚攤攤販剖魚後，在魚腹開口內發現一顆吞下的寶石。
 五張最終 WebP 逐張並排對照 L058 全套風格、精修示例與適用角色參考，無可讀文字或數字。S02、S04 首版含多餘人物，退回重製，僅納入複驗通過的圖。
 
 ## 音訊與回放
@@ -91,3 +91,7 @@ Browser QA（390×844 Chrome）：五張圖皆成功解碼，十段音訊均播�
 ## 交付
 
 基準 1597e40c 至 L560／R070。L561 納入正式課程後，再整合 L562。
+
+## 教師複核修正
+
+教師複核修正 S02、S03、S05 圖像；S02 擴大腹部紅點、S03 修正女孩手部、S05 改為魚攤剖魚發現寶石。S02 整句重錄，雙模型轉錄與聲學檢查確認「有個」兩個音節清楚，重新逐字對時；Chrome 390×844 驗證三張修圖與 G05 三段選項音訊。
