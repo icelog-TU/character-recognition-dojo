@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L551 | 泡 | ready-blocked-by-dependency | A044 Production C | `codex/l551-complete-package` | L547, L548, L549, L550 | 炒、蛋、油、麵 | `curriculum-workflow/lesson-requests/L551.json`, `curriculum-workflow/generated/L551-generation-packet.md`, `curriculum-workflow/drafts/L551-draft.json` | `public/assets/lessons/L551/`, `curriculum-workflow/audio-inbox/L551/` | dependency-blocked-asset-complete. Editor-approved G05 correction confirmed. Release follows L547–L550. |
+| L551 | 泡 | ready-blocked-by-dependency | A044 Production C | `codex/l551-complete-package` (`9a53dca0` package) | L547, L548, L549, L550 | 炒、蛋、油、麵 | `curriculum-workflow/lesson-requests/L551.json`, `curriculum-workflow/generated/L551-generation-packet.md`, `curriculum-workflow/drafts/L551-draft.json` | `public/assets/lessons/L551/`, `curriculum-workflow/audio-inbox/L551/` | dependency-blocked-asset-complete. Editor-approved G05 correction confirmed. Release follows L547–L550. |
 
 ## Status Values
 
