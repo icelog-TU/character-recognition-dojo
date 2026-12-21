@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L557 | 燒 | claimed | Production D (A044) | codex/l557-complete-package | L554, L555, L556, R069, R070 | 拉牛杯 | curriculum-workflow/lesson-requests/L557.json / curriculum-workflow/generated/L557-generation-packet.md / curriculum-workflow/drafts/L557-draft.json | public/assets/lessons/L557/ / curriculum-workflow/audio-inbox/L557/ | Claim only. R069/R070 follow L555 and precede L556. |
+| L557 | 燒 | ready-blocked-by-dependency | Production D (A044) | codex/l557-complete-package (claim 27fd234d) | L554, L555, L556, R069, R070 | 拉牛杯 | curriculum-workflow/lesson-requests/L557.json / curriculum-workflow/generated/L557-generation-packet.md / curriculum-workflow/drafts/L557-draft.json | public/assets/lessons/L557/ / curriculum-workflow/audio-inbox/L557/ | Complete package. Release waits for L556, R069, R070. R069/R070 follow L555 and precede L556. |
 
 ## Status Values
 
