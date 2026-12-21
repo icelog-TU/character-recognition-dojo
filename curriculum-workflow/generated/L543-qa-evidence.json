@@ -1,0 +1,288 @@
+{
+  "unit": "L543",
+  "packageStatus": "dependency-blocked-asset-complete",
+  "images": [
+    {
+      "file": "L543-S01.webp",
+      "bytes": 216200,
+      "styleLock": "PASS",
+      "cast": "PASS"
+    },
+    {
+      "file": "L543-S02.webp",
+      "bytes": 167584,
+      "styleLock": "PASS",
+      "cast": "PASS"
+    },
+    {
+      "file": "L543-S03.webp",
+      "bytes": 166412,
+      "styleLock": "PASS",
+      "cast": "PASS"
+    },
+    {
+      "file": "L543-S04.webp",
+      "bytes": 246242,
+      "styleLock": "PASS",
+      "cast": "PASS"
+    },
+    {
+      "file": "L543-S05.webp",
+      "bytes": 221128,
+      "styleLock": "PASS",
+      "cast": "PASS"
+    }
+  ],
+  "assetBytes": 1472586,
+  "styleReferences": "Compared every exported square WebP to L058, the refined L115/L118/L119/L128 images, and relevant family and 小光 references.",
+  "rejectedImages": [
+    "S03 included unrequested people; regenerated with the protagonist alone.",
+    "S04 placed the father in a crouched pose; regenerated with both characters standing."
+  ],
+  "audioFiles": [
+    {
+      "file": "char-u7247.m4a",
+      "bytes": 25088
+    },
+    {
+      "file": "L543-G02-prefix.m4a",
+      "bytes": 43798
+    },
+    {
+      "file": "L543-G02-suffix.m4a",
+      "bytes": 24591
+    },
+    {
+      "file": "L543-G05-wrong-one.m4a",
+      "bytes": 56852
+    },
+    {
+      "file": "L543-G05-wrong-two.m4a",
+      "bytes": 50022
+    },
+    {
+      "file": "L543-S01.m4a",
+      "bytes": 49359
+    },
+    {
+      "file": "L543-S02.m4a",
+      "bytes": 55906
+    },
+    {
+      "file": "L543-S03.m4a",
+      "bytes": 40908
+    },
+    {
+      "file": "L543-S04.m4a",
+      "bytes": 46552
+    },
+    {
+      "file": "L543-S05.m4a",
+      "bytes": 61944
+    }
+  ],
+  "listened": [
+    {
+      "file": "char-u7247.m4a",
+      "sha256": "14b0e3329796adb22edd8b949508bb9aefb9594c435e93a72aac6089b393cd48",
+      "model": "gpt-audio-1.5",
+      "result": "{\"transcript\":\"騙\",\"pinyin\":\"piàn\",\"details\":{\"beginning_complete\":true,\"ending_complete\":true,\"syllables\":[{\"syllable\":\"piàn\",\"tone_contour\":\"falling\",\"final_sound_audible\":true}],\"omitted_syllables\":[], \"repeated_syllables\":[], \"naturally_lost_syllables\":[], \"wrong_vowel_or_tone\":false}}"
+    },
+    {
+      "file": "L543-G02-prefix.m4a",
+      "sha256": "ffecd89b9798be4040d2eac4c0dc9aaac5b79d41332b97f14305f745c348d913",
+      "model": "gpt-audio-1.5",
+      "result": "{\"transcript\":\"車窗外是一大\",\"pinyin\":\"chē chuāng wài shì yí dà\",\"details\":{\"omitted_syllables\":\"none\",\"repeated_syllables\":\"none\",\"beginning_complete\":true,\"ending_complete\":false,\"audibility\":\"All syllables are audible through their final vowel or consonant.\",\"naturally_lost_syllables\":\"none\",\"wrong_vowel_or_tone\":\"None; all vowels and tones match standard pronunciation.\"}}"
+    },
+    {
+      "file": "L543-G02-suffix.m4a",
+      "sha256": "e764f26feb58f5fccce4cff31cb222d5d5931e57ca7ec4dfdef4981eaa324bf9",
+      "model": "gpt-audio-1.5",
+      "result": "{\"transcript\":\"刮田\",\"pinyin\":\"guā tián\",\"omitted_repeated_syllable\":null,\"beginning_complete\":true,\"ending_complete\":true,\"details\":{\"guā\":\"high-level tone, consistent with tone 1\",\"tián\":\"rising tone, consistent with tone 2, final nasal consonant /n/ is audible\"},\"naturally_lost_syllable\":null}"
+    },
+    {
+      "file": "L543-G05-wrong-one.m4a",
+      "sha256": "88e5217487f2a670ca1fde9cfe384bac83e4ad14770012f88b217bdb821a3418",
+      "model": "gpt-audio-1.5",
+      "result": "{\"transcript\":\"小光向我訴苦，說沒人幫他\",\"pinyin\":\"xiǎo1 guāng1 xiàng4 wǒ3 sù4 kǔ3，shuō1 méi2 rén2 bāng1 tā1\",\"beginning_complete\":true,\"ending_complete\":true,\"omitted_syllables\":[],\"repeated_syllables\":[],\"wrong_vowel_or_tone\":[],\"naturally_lost_syllables\":[]}"
+    },
+    {
+      "file": "L543-G05-wrong-two.m4a",
+      "sha256": "e93c8b1eebebce56856dd97b16db5f31cddfb26c464052435f1a7b512ca2a4fd",
+      "model": "gpt-audio-1.5",
+      "result": "{\"transcript\":\"小光向我訴苦，說沒人等他。\",\"pinyin\":\"Xiǎo Guāng xiàng wǒ sù kǔ, shuō méi rén děng tā.\",\"omissions_repetitions\":\"No syllables omitted or repeated.\",\"complete_beginning\":true,\"complete_ending\":true,\"natural_loss\":\"None, all syllables are clearly audible through their final consonants or vowels.\"}"
+    },
+    {
+      "file": "L543-S01.m4a",
+      "sha256": "732f755f6ca6a1b4de410ebafedf8568439acae7b870ed24a2ef8199e61ef8c6",
+      "model": "gpt-audio-1.5",
+      "result": "{\"transcript\":\"車窗外是一大片瓜田。\",\"pinyin\":\"chē1 chuāng1 wài4 shì4 yí2 dà4 piàn4 guā1 tián2\",\"omissions\":\"None\",\"repetitions\":\"None\",\"beginning_complete\":true,\"ending_complete\":true,\"syllable_completion\":\"All syllables audible through their final consonants or vowels.\",\"lost_syllables\":\"None\"}"
+    },
+    {
+      "file": "L543-S02.m4a",
+      "sha256": "b2f3df4d11e1ed0bdbb1d8702981b73289e0661c9d6aad25ee68e632fa4073ea",
+      "model": "gpt-audio-1.5",
+      "result": "{\"transcript\":\"我用黃色的紙做生日卡片\",\"pinyin\":\"wǒ yòng huángsè de zhǐ zuò shēngrì kǎpiàn\",\"omissions\":null,\"repetitions\":null,\"beginning_complete\":true,\"ending_complete\":true,\"syllable_completion\":true,\"lost_syllable\":null,\"wrong_vowel_or_tone\":null}"
+    },
+    {
+      "file": "L543-S03.m4a",
+      "sha256": "baef70609552f96b8babc074c58d5efb46ab76ce55c16f22c383fa214c68197a",
+      "model": "gpt-audio-1.5",
+      "result": "{\"transcript\":\"這片西瓜怎麼是黃色的？\",\"pinyin\":\"zhè piàn xī guā zěn me shì huáng sè de?\",\"repetitions\":[],\"omissions\":[],\"beginning_complete\":true,\"ending_complete\":true,\"lost_syllables\":[],\"notes\":\"All syllables audible with correct vowels and tones.\"}"
+    },
+    {
+      "file": "L543-S04.m4a",
+      "sha256": "f66c73c5838dadddc81c6b7410717b3e40d37a88a0b5bbd52ec5fd9858c9d78c",
+      "model": "gpt-audio-1.5",
+      "result": "{\"transcript\":\"照片裡的水田，現在是球場。\",\"pinyin\":\"zhào piàn lǐ de shuǐ tián, xiàn zài shì qiú chǎng.\",\"omissions_repetitions\":\"No omissions or repetitions detected.\",\"completeness\":{\"beginning\":\"complete\",\"ending\":\"complete\"}}"
+    },
+    {
+      "file": "L543-S05.m4a",
+      "sha256": "c743675e81b897f26eedb118f3777d8ce0b46436da1e174766b7906bf47ca640",
+      "model": "gpt-audio-1.5",
+      "result": "{\"transcript\":\"小光向我訴苦說沒人理他\",\"pinyin\":\"xiǎo guāng xiàng wǒ sù kǔ shuō méi rén lǐ tā\",\"omitted_repeated_syllable\":null,\"beginning_complete\":true,\"ending_complete\":true,\"naturally_lost_syllable\":null}"
+    }
+  ],
+  "browser": {
+    "viewport": 390,
+    "img": [
+      {
+        "src": "images/L543-S01.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L543-S02.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L543-S03.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L543-S04.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L543-S05.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      }
+    ],
+    "clips": [
+      {
+        "src": "audio/char-u7247.m4a",
+        "duration": 2.112993,
+        "ended": true
+      },
+      {
+        "src": "audio/L543-G02-prefix.m4a",
+        "duration": 4.32,
+        "ended": true
+      },
+      {
+        "src": "audio/L543-G02-suffix.m4a",
+        "duration": 2.042993,
+        "ended": true
+      },
+      {
+        "src": "audio/L543-G05-wrong-one.m4a",
+        "duration": 5.890998,
+        "ended": true
+      },
+      {
+        "src": "audio/L543-G05-wrong-two.m4a",
+        "duration": 4.563991,
+        "ended": true
+      },
+      {
+        "src": "audio/L543-S01.m4a",
+        "duration": 4.170998,
+        "ended": true
+      },
+      {
+        "src": "audio/L543-S02.m4a",
+        "duration": 4.572993,
+        "ended": true
+      },
+      {
+        "src": "audio/L543-S03.m4a",
+        "duration": 4.296009,
+        "ended": true
+      },
+      {
+        "src": "audio/L543-S04.m4a",
+        "duration": 3.831995,
+        "ended": true
+      },
+      {
+        "src": "audio/L543-S05.m4a",
+        "duration": 5.583991,
+        "ended": true
+      }
+    ]
+  },
+  "highlight": {
+    "images": 5,
+    "tracks": [
+      [
+        "char-u7247.m4a",
+        2113,
+        0
+      ],
+      [
+        "L543-G02-prefix.m4a",
+        4320,
+        6
+      ],
+      [
+        "L543-G02-suffix.m4a",
+        2043,
+        2
+      ],
+      [
+        "L543-G05-wrong-one.m4a",
+        5891,
+        11
+      ],
+      [
+        "L543-G05-wrong-two.m4a",
+        4564,
+        11
+      ],
+      [
+        "L543-S01.m4a",
+        4171,
+        9
+      ],
+      [
+        "L543-S02.m4a",
+        4573,
+        11
+      ],
+      [
+        "L543-S03.m4a",
+        4296,
+        10
+      ],
+      [
+        "L543-S04.m4a",
+        3832,
+        11
+      ],
+      [
+        "L543-S05.m4a",
+        5584,
+        11
+      ]
+    ]
+  }
+}
