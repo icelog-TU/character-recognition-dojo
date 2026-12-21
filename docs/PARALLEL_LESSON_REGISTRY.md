@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L564 | 化 | claimed | Production E (A044) | codex/l564-complete-package | L561, L562, L563 | 石、塊、冰 | curriculum-workflow/lesson-requests/L564.json, curriculum-workflow/generated/L564-generation-packet.md, curriculum-workflow/drafts/L564-draft.json | public/assets/lessons/L564/, curriculum-workflow/audio-inbox/L564/ | Teacher-approved handoff; base 1597e40c through L560 / R070. |
 
 ## Status Values
 
