@@ -104,42 +104,43 @@
     },
     {
       "id": "L549-S03",
+      "spokenText": "這袋米太重我搬不動",
       "src": "/assets/lessons/L549/audio/L549-S03.m4a",
-      "durationMs": 4872,
+      "durationMs": 3072,
       "charTimings": [
         {
           "charIndex": 0,
           "startMs": 0,
-          "endMs": 340
+          "endMs": 380
         },
         {
           "charIndex": 1,
-          "startMs": 340,
-          "endMs": 580
+          "startMs": 380,
+          "endMs": 660
         },
         {
           "charIndex": 2,
-          "startMs": 580,
-          "endMs": 800
+          "startMs": 660,
+          "endMs": 820
         },
         {
           "charIndex": 3,
-          "startMs": 800,
-          "endMs": 1160
+          "startMs": 820,
+          "endMs": 1240
         },
         {
           "charIndex": 4,
-          "startMs": 1160,
-          "endMs": 1432
+          "startMs": 1240,
+          "endMs": 1569
         },
         {
           "charIndex": 5,
-          "startMs": 1737,
-          "endMs": 2100
+          "startMs": 1841,
+          "endMs": 2160
         },
         {
           "charIndex": 6,
-          "startMs": 2100,
+          "startMs": 2160,
           "endMs": 2280
         },
         {
@@ -150,10 +151,9 @@
         {
           "charIndex": 8,
           "startMs": 2520,
-          "endMs": 2722
+          "endMs": 2692
         }
-      ],
-      "spokenText": "這袋米太重我搬不動"
+      ]
     },
     {
       "id": "L549-S04",
@@ -412,6 +412,12 @@
         }
       ],
       "spokenText": "這袋米太重他搬不動"
+    }
+  ],
+  "corrections": [
+    {
+      "id": "L549-S03",
+      "note": "Aligned the new complete recording after AAC processing. Checked the pause before 我 and the last syllable end against decoded audio energy."
     }
   ]
 }
