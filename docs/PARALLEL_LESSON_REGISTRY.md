@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L553 | 茶 | claimed | Production E (A044) | codex/l553-complete-package | L549, L550, L551, L552 | 油、麵、泡、奶 | curriculum-workflow/lesson-requests/L553.json, curriculum-workflow/generated/L553-generation-packet.md, curriculum-workflow/drafts/L553-draft.json | public/assets/lessons/L553/, curriculum-workflow/audio-inbox/L553/ | Teacher-approved handoff; base e63b8b06 through L548 / R068. |
+| L553 | 茶 | dependency-blocked-asset-complete | Production E (A044) | codex/l553-complete-package | L549, L550, L551, L552 | 油、麵、泡、奶 | curriculum-workflow/lesson-requests/L553.json, curriculum-workflow/generated/L553-generation-packet.md, curriculum-workflow/drafts/L553-draft.json | public/assets/lessons/L553/, curriculum-workflow/audio-inbox/L553/ | Production package with 5 WebPs, 10 M4As and 9 aligned tracks. Base e63b8b06 through L548 / R068. |
 
 ## Status Values
 
