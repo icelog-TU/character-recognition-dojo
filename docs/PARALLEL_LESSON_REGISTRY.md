@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L560 | 寶 | claimed | Production A / A044 | `codex/l560-complete-package` | L558, L559 | 肉、肚 | `curriculum-workflow/lesson-requests/L560.json`, `curriculum-workflow/generated/L560-generation-packet.md`, `curriculum-workflow/drafts/L560-draft.json` | `public/assets/lessons/L560/` | 老師核准，S02 版本 A。正式字至 L557，暫用肉、肚。 |
 
 ## Status Values
 
