@@ -27,11 +27,11 @@ packageStatus dependency-blocked-asset-complete
 - L543-S01.webp style-lock PASS, cast PASS（216200 bytes）。
 - L543-S02.webp style-lock PASS, cast PASS（167584 bytes）。
 - L543-S03.webp style-lock PASS, cast PASS（166412 bytes）。
-- L543-S04.webp style-lock PASS, cast PASS（246242 bytes）。
+- L543-S04.webp style-lock PASS, cast PASS（178664 bytes）。女孩左手自然垂在裙側，右手握背帶。
 - L543-S05.webp style-lock PASS, cast PASS（221128 bytes）。
 
 S03 移除額外人物後重製。S04 重製為父女皆站立，保留照片內外同一山形與老樹。兩張初稿均排除。
 
 Browser QA 在 390 px Chrome 視窗確認 5 個 WebP 解碼與 10 個 M4A 播放至結束的 playback QA，並驗證 9 組逐字反白位置皆可於播放時觸發。獨立審聽覆核句音、字卡及 G02/G05 素材。字卡「片」為 piàn，降調且尾音完整。G02 前後兩段及 G05 錯選項均獨立錄製。9 組時間資料由最終 AAC 音檔產生。
 
-全課素材 1472586 bytes。
+全課素材 1405008 bytes。
