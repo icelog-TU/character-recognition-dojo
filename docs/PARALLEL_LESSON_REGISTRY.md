@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L561 | 石 | claimed | Production B / A044 | `codex/l561-complete-package` | L558:肉, L559:肚, L560:寶 | 肉, 肚, 寶 | `lesson-requests/L561.json`, `generated/L561-generation-packet.md`, `drafts/L561-draft.json` | `curriculum-workflow/audio-inbox/L561/`, `public/assets/lessons/L561/` | Teacher-approved handoff; boundary 39c57e77 (L557/R070). |
 
 ## Status Values
 
