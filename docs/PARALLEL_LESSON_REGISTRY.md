@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L543 | 片 | claimed | Production A / A044 | `codex/l543-complete-package` | L541, L542 | 黃、田 | `curriculum-workflow/lesson-requests/L543.json`, `curriculum-workflow/generated/L543-generation-packet.md`, `curriculum-workflow/drafts/L543-draft.json` | `public/assets/lessons/L543/` | 老師核准。正式字至 L540，暫用黃、田。 |
 
 ## Status Values
 
