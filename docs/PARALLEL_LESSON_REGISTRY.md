@@ -1,4 +1,4 @@
-﻿# Parallel Lesson Registry
+# Parallel Lesson Registry
 
 This file is the shared coordination board for parallel lesson and review-module production.
 
@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L545 | 農 | `claimed` | A044 Production C | `codex/l545-complete-package` | L541, L542, L543, L544 | 黃、田、片、豆 | `curriculum-workflow/lesson-requests/L545.json`, `curriculum-workflow/generated/L545-generation-packet.md`, `curriculum-workflow/drafts/L545-draft.json` | `public/assets/lessons/L545/`, `curriculum-workflow/audio-inbox/L545/` | Teacher-approved L545 production claim. |
 
 ## Status Values
 
