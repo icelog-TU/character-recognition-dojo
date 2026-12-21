@@ -583,12 +583,8 @@
   ],
   "productionBase": "c59bad02",
   "handoffBoundary": "L550 / R068",
-  "releaseBlockers": [
-    "L551",
-    "L552",
-    "L553"
-  ],
-  "packageStatus": "dependency-blocked-asset-complete",
+  "releaseBlockers": [],
+  "packageStatus": "asset-complete-package",
   "requiredRounds": 5,
   "sentenceGames": [
     {
@@ -1426,6 +1422,7 @@
     "audio": "十段以 OpenAI 獨立生成並走課程音訊處理流程。五句、G02 兩段與 G05 兩個錯句皆對照最終 M4A 核對 Han 字序。G02 前段與 S05 重錄後另經獨立轉錄確認。G05 兩個錯句各用完整選項文字生成，三選項平均響度差 0.6 dB。S01 與 G02 後段的「長」有可辨的尾段升調，S02 的「種」有明顯降調，單字「拉」音高平穩。",
     "timing": "五句與四個 Stage 4 片段從最終 M4A 取得 AI 詞級時間戳。G02 調整轉錄語境後核對，並以獨立轉錄互相確認。依實際聲音包絡與各詞停頓修正短音節，逐字時間軸完整、依序且無重疊。G05 正解沿用 S03。",
     "browser": "Browser QA（390×844 Chrome 本機課包測試頁）。最終五張 WebP 均可解碼，十段音檔均播完，五句分別有 7、9、10、8、9 個字位依時間軸高亮。G05 三個選項的播放按鈕均個別點按。實體麥克風與整合後完整遊戲流程待驗證。",
-    "assets": "本課資產 15 檔、1,335,545 bytes。五張 WebP 各低於 250 KB。"
+    "assets": "本課資產 15 檔、1,335,545 bytes。五張 WebP 各低於 250 KB。",
+    "dependencies": "依賴 L551「泡」、L552「奶」、L553「茶」已合入 main（22bac316）。重核合入後的正式字庫加「拉」仍為同一組 558 字，五句和 Stage 4 選項均通過。"
   }
 }

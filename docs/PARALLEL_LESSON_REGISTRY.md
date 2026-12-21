@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L554 | 拉 | dependency-blocked-asset-complete | Production F / A044 | codex/l554-complete-package | L551, L552, L553 | 泡、奶、茶 | curriculum-workflow/lesson-requests/L554.json; curriculum-workflow/generated/L554-generation-packet.md; curriculum-workflow/drafts/L554-draft.json | public/assets/lessons/L554/ | Complete Production F package. Release dependencies L551, L552, L553. |
+| L554 | 拉 | asset-complete-package | Production F / A044 | codex/l554-complete-package | L551, L552, L553 | 泡、奶、茶 | curriculum-workflow/lesson-requests/L554.json; curriculum-workflow/generated/L554-generation-packet.md; curriculum-workflow/drafts/L554-draft.json | public/assets/lessons/L554/ | Complete Production F package. L551–L553 integrated at 22bac316. Allowed characters rechecked. |
 
 ## Status Values
 
