@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L565 | 消 | claimed | Production F / A044 | codex/l565-complete-package | L561, L562, L563, L564 | 石、塊、冰、化 | curriculum-workflow/lesson-requests/L565.json; curriculum-workflow/generated/L565-generation-packet.md; curriculum-workflow/drafts/L565-draft.json | public/assets/lessons/L565/ | Teacher-approved handoff, S04 version A, base 1597e40c. |
+| L565 | 消 | dependency-blocked-asset-complete | Production F / A044 | codex/l565-complete-package | L561, L562, L563, L564 | 石、塊、冰、化 | curriculum-workflow/lesson-requests/L565.json; curriculum-workflow/generated/L565-generation-packet.md; curriculum-workflow/drafts/L565-draft.json | public/assets/lessons/L565/ | Complete Production F package, S04 version A. Release dependencies L561, L562, L563, L564. |
 
 ## Status Values
 
