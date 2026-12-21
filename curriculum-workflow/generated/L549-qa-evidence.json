@@ -1,0 +1,441 @@
+{
+  "unit": "L549",
+  "packageStatus": "dependency-blocked-asset-complete",
+  "images": [
+    {
+      "file": "L549-S01.webp",
+      "bytes": 180330,
+      "styleLock": "PASS",
+      "cast": "PASS"
+    },
+    {
+      "file": "L549-S02.webp",
+      "bytes": 192364,
+      "styleLock": "PASS",
+      "cast": "PASS"
+    },
+    {
+      "file": "L549-S03.webp",
+      "bytes": 166986,
+      "styleLock": "PASS",
+      "cast": "PASS"
+    },
+    {
+      "file": "L549-S04.webp",
+      "bytes": 197290,
+      "styleLock": "PASS",
+      "cast": "PASS"
+    },
+    {
+      "file": "L549-S05.webp",
+      "bytes": 217618,
+      "styleLock": "PASS",
+      "cast": "PASS"
+    }
+  ],
+  "assetBytes": 1311316,
+  "styleReferences": "Compared every exported square WebP to L058, the refined L115/L118/L119/L128 images, and relevant family and 小月 reference.",
+  "rejectedImages": [
+    "S05 初稿只有小月在跑道上，改版在遠處加入另外兩名選手，讓跑步比賽的情境清楚。"
+  ],
+  "audioLevels": {
+    "levels": [
+      {
+        "file": "L549-G02-prefix.m4a",
+        "meanDb": -19,
+        "peakDb": -4.5,
+        "gaps": [
+          [
+            1.57794,
+            2.06658
+          ]
+        ]
+      },
+      {
+        "file": "L549-G02-suffix.m4a",
+        "meanDb": -19.5,
+        "peakDb": -2,
+        "gaps": [
+          [
+            1.00145,
+            2.78639
+          ]
+        ]
+      },
+      {
+        "file": "L549-G05-wrong-one.m4a",
+        "meanDb": -18.3,
+        "peakDb": -2,
+        "gaps": [
+          [
+            1.34383,
+            1.6329
+          ],
+          [
+            2.6051,
+            3.27401
+          ]
+        ]
+      },
+      {
+        "file": "L549-G05-wrong-two.m4a",
+        "meanDb": -18.5,
+        "peakDb": -2.1,
+        "gaps": [
+          [
+            0.940839,
+            1.18909
+          ],
+          [
+            1.92256,
+            2.33651
+          ],
+          [
+            3.27927,
+            4.13315
+          ]
+        ]
+      },
+      {
+        "file": "L549-S01.m4a",
+        "meanDb": -18.7,
+        "peakDb": -2,
+        "gaps": [
+          [
+            0.524626,
+            0.724626
+          ],
+          [
+            2.60717,
+            3.48299
+          ]
+        ]
+      },
+      {
+        "file": "L549-S02.m4a",
+        "meanDb": -18.7,
+        "peakDb": -2,
+        "gaps": [
+          [
+            1.28526,
+            1.71161
+          ],
+          [
+            3.12166,
+            3.99383
+          ]
+        ]
+      },
+      {
+        "file": "L549-S03.m4a",
+        "meanDb": -19.7,
+        "peakDb": -2,
+        "gaps": [
+          [
+            1.43245,
+            1.7366
+          ],
+          [
+            2.72211,
+            4.87619
+          ]
+        ]
+      },
+      {
+        "file": "L549-S04.m4a",
+        "meanDb": -19,
+        "peakDb": -2,
+        "gaps": [
+          [
+            1.80943,
+            2.26601
+          ],
+          [
+            2.97068,
+            4.13315
+          ]
+        ]
+      },
+      {
+        "file": "L549-S05.m4a",
+        "meanDb": -19,
+        "peakDb": -3.8,
+        "gaps": [
+          [
+            2.53492,
+            2.97215
+          ]
+        ]
+      },
+      {
+        "file": "char-u6cb9.m4a",
+        "meanDb": -19,
+        "peakDb": -3.7,
+        "gaps": [
+          [
+            0.42678,
+            0.859138
+          ]
+        ]
+      }
+    ],
+    "g05MeanDb": [
+      -18.3,
+      -18.5,
+      -19.7
+    ]
+  },
+  "g05MeanSpreadDb": 1.3999999999999986,
+  "charCardPitch": {
+    "unit": "Hz",
+    "onset": 172,
+    "sustainedPeak": 208,
+    "note": "The voiced syllable rises over its vowel. A slight drop occurs during final decay."
+  },
+  "audioFiles": [
+    {
+      "file": "char-u6cb9.m4a",
+      "bytes": 9544
+    },
+    {
+      "file": "L549-G02-prefix.m4a",
+      "bytes": 24712
+    },
+    {
+      "file": "L549-G02-suffix.m4a",
+      "bytes": 27024
+    },
+    {
+      "file": "L549-G05-wrong-one.m4a",
+      "bytes": 40302
+    },
+    {
+      "file": "L549-G05-wrong-two.m4a",
+      "bytes": 49475
+    },
+    {
+      "file": "L549-S01.m4a",
+      "bytes": 41544
+    },
+    {
+      "file": "L549-S02.m4a",
+      "bytes": 41406
+    },
+    {
+      "file": "L549-S03.m4a",
+      "bytes": 39983
+    },
+    {
+      "file": "L549-S04.m4a",
+      "bytes": 46469
+    },
+    {
+      "file": "L549-S05.m4a",
+      "bytes": 36269
+    }
+  ],
+  "listened": [
+    {
+      "file": "char-u6cb9.m4a",
+      "sha256": "fa53eeb2bddb3cd5b385c71afe31f5e5953711a7332a8c38cb765e5f45070946",
+      "model": "gpt-audio-1.5",
+      "result": "{\"syllables\":[{\"pinyin\":\"yo\",\"tone\":\"2\",\"final_vowel_audible\":true},{\"pinyin\":\"yo\",\"tone\":\"2\",\"final_vowel_audible\":true},{\"pinyin\":\"yo\",\"tone\":\"2\",\"final_vowel_audible\":true}]}"
+    },
+    {
+      "file": "L549-G02-prefix.m4a",
+      "sha256": "465076846c0a9514234007b64b00c8be929067fe374900cf369b8bad8acd0b2c",
+      "model": "gpt-audio-1.5",
+      "result": "{\"transcript\":\"爸爸用黃豆\",\"pinyin\":\"bà ba yòng huáng dòu\",\"omissions\":\"none\",\"repetitions\":\"none\",\"beginning_complete\":true,\"ending_complete\":true,\"lost_syllables\":\"none\"}"
+    },
+    {
+      "file": "L549-G02-suffix.m4a",
+      "sha256": "cae734e0f77893f120689ba40b054dd38f6ea815953d8d3c06b49c226158201f",
+      "model": "gpt-audio-1.5",
+      "result": "JSON:\n{\"transcript\":\"炒蛋\",\"pinyin\":\"chǎo dàn\",\"omissions\":null,\"repetitions\":null,\"beginning_complete\":true,\"ending_complete\":true,\"lost_syllables\":null}"
+    },
+    {
+      "file": "L549-G05-wrong-one.m4a",
+      "sha256": "d63fb62ff1a241759e57e58d4627781d9b98bf6ee52a30ed46bd72e1c7d4cf60",
+      "model": "gpt-audio-1.5",
+      "result": "{\"transcript\":\"這袋米太重，我拿不動。\",\"pinyin\":\"zhè dài mǐ tài zhòng, wǒ ná bù dòng.\",\"omitted_or_repeated_syllables\":\"None\",\"beginning_complete\":true,\"ending_complete\":true,\"audible_notes\":\"All syllables are audible through their final consonant or vowel; no syllable is naturally lost. The tones align with standard pronunciation.\"}"
+    },
+    {
+      "file": "L549-G05-wrong-two.m4a",
+      "sha256": "8c60f5f3f1f21e65046be2f4b92698e4d0cd10b2873f5cecaae68865d04e4698",
+      "model": "gpt-audio-1.5",
+      "result": "{\"transcript\":\"這袋米太重，他搬不動。\",\"pinyin\":\"Zhè dài mǐ tài zhòng, tā bān bù dòng.\",\"omitted_or_repeated_syllables\":\"No syllables omitted or repeated.\",\"beginning_complete\":true,\"ending_complete\":true,\"audible_final_syllables\":\"All syllables are clearly audible through their final vowel or nasal consonant.\",\"naturally_lost_syllable\":\"None\"}"
+    },
+    {
+      "file": "L549-S01.m4a",
+      "sha256": "4d5bdb7b97f01196c2ef42c578086ebcc83e21ff61e5a9b590b2578538b2dcfa",
+      "model": "gpt-audio-1.5",
+      "result": "{\"transcript\":\"爸爸用黃豆油炒蛋。\",\"pinyin\":\"bà ba yòng huáng dòu yóu chǎo dàn\",\"omissions_or_repeats\":null,\"beginning_complete\":true,\"ending_complete\":true,\"wrong_vowel_or_tone\":null,\"naturally_lost_syllable\":null}"
+    },
+    {
+      "file": "L549-S02.m4a",
+      "sha256": "bba5410886c2c13199064ab35accb3b6a5aa74e38db10a48557c683291908113",
+      "model": "gpt-audio-1.5",
+      "result": "{\"transcript\":\"做蛋炒飯要用哪種米？\",\"pinyin_tone\":\"zuò dàn chǎo fàn yào yòng nǎ zhǒng mǐ\",\"omissions_repetitions\":\"無\",\"beginning_complete\":true,\"ending_complete\":true,\"naturally_lost_syllable\":\"無\"}"
+    },
+    {
+      "file": "L549-S03.m4a",
+      "sha256": "2d960c93298d3ee9d09bb7fa614a7f9ee2c673f652d0d3143c4dbbd4e948326f",
+      "model": "gpt-audio-1.5",
+      "result": "{\"transcript\": \"這袋米太重，我搬不動。\", \"pinyin\": \"zhè dài mǐ tài zhòng, wǒ bān bù dòng.\", \"omissions_repetitions\": null, \"beginning_complete\": true, \"ending_complete\": true, \"audibility\": {\"這\": true, \"袋\": true, \"米\": true, \"太\": true, \"重\": true, \"我\": true, \"搬\": true, \"不\": true, \"動\": true}, \"naturally_lost_syllables\": null}"
+    },
+    {
+      "file": "L549-S04.m4a",
+      "sha256": "c581ef104e096aac35b013e35e675cc47e6bcfe4d2637d41e2c3a8fe4c482a45",
+      "model": "gpt-audio-1.5",
+      "result": "{\"transcript\": \"油畫裡的農場真美\", \"pinyin\": \"yóu huà lǐ de nóng chǎng zhēn měi\", \"omissions_repetitions\": \"無省略或重複\", \"beginning_complete\": true, \"ending_complete\": true, \"audibility\": \"所有音節皆可清晰聽到其韻母或尾音\", \"lost_syllables\": \"無\"}"
+    },
+    {
+      "file": "L549-S05.m4a",
+      "sha256": "e6e4bfe69a9d5fb1d4a66250532a409f7105c27b2105fd562739e5c42a3c30ef",
+      "model": "gpt-audio-1.5",
+      "result": "{\"transcript\":\"我在場邊幫小岳加油。\",\"pinyin\":\"wǒ zài chǎng biān bāng xiǎo yuè jiā yóu\",\"omissions\":[],\"repetitions\":[],\"beginning_complete\":true,\"ending_complete\":true,\"lost_syllables\":[]}"
+    }
+  ],
+  "browser": {
+    "viewport": 390,
+    "img": [
+      {
+        "src": "images/L549-S01.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L549-S02.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L549-S03.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L549-S04.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L549-S05.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      }
+    ],
+    "clips": [
+      {
+        "src": "audio/char-u6cb9.m4a",
+        "duration": 0.859002,
+        "ended": true
+      },
+      {
+        "src": "audio/L549-G02-prefix.m4a",
+        "duration": 2.066009,
+        "ended": true
+      },
+      {
+        "src": "audio/L549-G02-suffix.m4a",
+        "duration": 2.786009,
+        "ended": true
+      },
+      {
+        "src": "audio/L549-G05-wrong-one.m4a",
+        "duration": 3.250998,
+        "ended": true
+      },
+      {
+        "src": "audio/L549-G05-wrong-two.m4a",
+        "duration": 4.11,
+        "ended": true
+      },
+      {
+        "src": "audio/L549-S01.m4a",
+        "duration": 3.482993,
+        "ended": true
+      },
+      {
+        "src": "audio/L549-S02.m4a",
+        "duration": 3.978005,
+        "ended": true
+      },
+      {
+        "src": "audio/L549-S03.m4a",
+        "duration": 4.871995,
+        "ended": true
+      },
+      {
+        "src": "audio/L549-S04.m4a",
+        "duration": 4.110998,
+        "ended": true
+      },
+      {
+        "src": "audio/L549-S05.m4a",
+        "duration": 2.971995,
+        "ended": true
+      }
+    ]
+  },
+  "highlight": {
+    "images": 5,
+    "tracks": [
+      [
+        "char-u6cb9.m4a",
+        859,
+        0
+      ],
+      [
+        "L549-G02-prefix.m4a",
+        2066,
+        5
+      ],
+      [
+        "L549-G02-suffix.m4a",
+        2786,
+        2
+      ],
+      [
+        "L549-G05-wrong-one.m4a",
+        3251,
+        9
+      ],
+      [
+        "L549-G05-wrong-two.m4a",
+        4110,
+        9
+      ],
+      [
+        "L549-S01.m4a",
+        3483,
+        8
+      ],
+      [
+        "L549-S02.m4a",
+        3978,
+        9
+      ],
+      [
+        "L549-S03.m4a",
+        4872,
+        9
+      ],
+      [
+        "L549-S04.m4a",
+        4111,
+        8
+      ],
+      [
+        "L549-S05.m4a",
+        2972,
+        9
+      ]
+    ]
+  }
+}

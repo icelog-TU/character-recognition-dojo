@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L549 | 油 | claimed | Production A / A044 | `codex/l549-complete-package` | L547, L548 | 炒、蛋 | `curriculum-workflow/lesson-requests/L549.json`, `curriculum-workflow/generated/L549-generation-packet.md`, `curriculum-workflow/drafts/L549-draft.json` | `public/assets/lessons/L549/` | 老師核准。正式字至 L546，暫用炒、蛋。 |
+| L549 | 油 | ready-blocked-by-dependency | Production A / A044 | `codex/l549-complete-package` | L547, L548 | 炒、蛋 | `curriculum-workflow/lesson-requests/L549.json`, `curriculum-workflow/generated/L549-generation-packet.md`, `curriculum-workflow/drafts/L549-draft.json` | `public/assets/lessons/L549/` | dependency-blocked-asset-complete。5 WebP、10 M4A、9 組逐字時間。 |
 
 ## Status Values
 
