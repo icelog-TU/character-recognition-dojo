@@ -732,10 +732,12 @@ Note: R001-R004 have been migrated to the current 15-lesson review schedule. R00
 | R064 | review module | same as L510 | 我覺得另一把球拍比較輕。 / 夢裡的花園比我家的還美。 / 鐘聲一響，全班都醒了。 / 一大清早，誰在門外吵鬧？ / 有電梯，搬家具上樓輕鬆多了。 | 興 味 香 美 甜 聞 食 品 零 糖 商 超 袋 件 顆 較 挑 輕 另 覺 鬆 夢 醒 清 吵 鬧 鐘 樓 梯 響 | 複習六十四 after L510. Pair covers L481-L510. Source 076308989fb3dfb3f4ff12baacf8000957e34d27. Strict intake passed. |
 | R065 | review module | same as L525 | 我挑了比較輕的木頭做小船。 / 我覺得另一條長褲比較鬆。 / 我夢見白馬在雲上跑。 / 一大清早，鬧鐘就把我吵醒了。 / 樓梯剛擦過，還是濕的。 | 較 挑 輕 另 覺 鬆 夢 醒 清 吵 鬧 鐘 樓 梯 響 按 鈴 趕 搭 乘 票 除 旅 遊 戲 導 弄 丟 撿 失 | 複習六十五 after L525. Pair covers L496-L525. Source 6f657a136ad22a8181b52c2d1637136dbf02a446. Strict intake passed. |
 | R066 | review module | same as L525 | 門鈴沒響，再按一次吧。 / 我趕著搭船，卻把船票弄丟了。 / 有位乘客撿到了我的眼鏡。 / 除了拍戲，導演還愛到處旅遊。 / 我一失手，魚又掉回河裡了。 | 較 挑 輕 另 覺 鬆 夢 醒 清 吵 鬧 鐘 樓 梯 響 按 鈴 趕 搭 乘 票 除 旅 遊 戲 導 弄 丟 撿 失 | 複習六十六 after L525. Pair covers L496-L525. Source 6f657a136ad22a8181b52c2d1637136dbf02a446. Strict intake passed. |
+| R067 | review module | same as L540 | 快到站了，趕緊按鈴！ / 買了套票，任一種都能搭乘。 / 旅客跟著導遊走進山洞。 / 他戴著瓜皮帽上台唱戲。 / 除了撿球，我還負責收球拍。 | 按 鈴 趕 搭 乘 票 除 旅 遊 戲 導 弄 丟 撿 失 敗 勝 負 責 任 性 命 格 式 形 狀 告 訴 苦 瓜 | 複習六十七 after L540. Pair covers L511-L540. Source 1db470d23d8776390ec350d612380cc852695ec0. Strict intake passed. |
+| R068 | review module | same as L540 | 我把那件格子外套弄丟了。 / 第一次做西式早餐，我失敗了。 / 誰先命中紅心，誰就勝出。 / 我記性不好，再告訴我一次吧！ / 這條苦瓜的形狀好奇怪！ | 按 鈴 趕 搭 乘 票 除 旅 遊 戲 導 弄 丟 撿 失 敗 勝 負 責 任 性 命 格 式 形 狀 告 訴 苦 瓜 | 複習六十八 after L540. Pair covers L511-L540. Source 1db470d23d8776390ec350d612380cc852695ec0. Strict intake passed. |
 
 ## Planned Lessons
 
-Merged curriculum is complete through L540. Review modules R001-R066 are valid for the current 15-lesson schedule through the L525 milestone. Use `docs/PARALLEL_LESSON_REGISTRY.md` for not-yet-merged parallel lesson claims and provisional dependencies.
+Merged curriculum is complete through L540. Review modules R001-R068 are valid for the current 15-lesson schedule through the L540 milestone. Use `docs/PARALLEL_LESSON_REGISTRY.md` for not-yet-merged parallel lesson claims and provisional dependencies.
 
 Do not duplicate active parallel lesson rows here. Move information from the registry into this ledger only after a lesson is merged into `src/curriculum/sample-lessons.json`.
 
