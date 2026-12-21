@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L563 | 冰 | claimed | Production D (A044) | codex/l563-complete-package | L561, L562 | 石塊 | curriculum-workflow/lesson-requests/L563.json / curriculum-workflow/generated/L563-generation-packet.md / curriculum-workflow/drafts/L563-draft.json | public/assets/lessons/L563/ / curriculum-workflow/audio-inbox/L563/ | Claim only. |
+| L563 | 冰 | ready-blocked-by-dependency | Production D (A044) | codex/l563-complete-package (claim 3230ef13) | L561, L562 | 石塊 | curriculum-workflow/lesson-requests/L563.json / curriculum-workflow/generated/L563-generation-packet.md / curriculum-workflow/drafts/L563-draft.json | public/assets/lessons/L563/ / curriculum-workflow/audio-inbox/L563/ | Complete package. Release waits for L561, L562. |
 
 ## Status Values
 
