@@ -1,4 +1,4 @@
-﻿# Parallel Lesson Registry
+# Parallel Lesson Registry
 
 This file is the shared coordination board for parallel lesson and review-module production.
 
@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L576 | 代 | claimed | A044 Production F | codex/l576-complete-package | L573、L574、L575 | 觀、推、派 | curriculum-workflow/lesson-requests/L576.json, curriculum-workflow/generated/L576-generation-packet.md, curriculum-workflow/drafts/L576-draft.json | curriculum-workflow/audio-inbox/L576/, public/assets/lessons/L576/ | 老師已核准定稿，Production F 接手製作。 |
 
 ## Status Values
 
