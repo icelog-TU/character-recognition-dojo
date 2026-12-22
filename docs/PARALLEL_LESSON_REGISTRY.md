@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L579 | 平 | claimed | A044 Production C | `codex/l579-complete-package` | L574, L575, L576, L577, L578 | 推、派、代、參、價 | `curriculum-workflow/lesson-requests/L579.json`, `curriculum-workflow/generated/L579-generation-packet.md`, `curriculum-workflow/drafts/L579-draft.json` | `public/assets/lessons/L579/`, `curriculum-workflow/audio-inbox/L579/` | Teacher-approved L579 production claim. L574/L575 already integrated. |
 
 ## Status Values
 
