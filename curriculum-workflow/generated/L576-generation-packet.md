@@ -6,13 +6,13 @@
 
 ## 插圖
 
-逐張對照 L058 全套畫風、精修比例範例及適用角色參考。全課無圖文數字例外。每張輸出 1024 × 1024 WebP。
+逐張對照 L058 全套畫風、精修比例範例及適用角色參考。S05 的比分 18、24 是老師核准的數字例外，其餘插圖遵守原圖文限制。每張輸出 1024 × 1024 WebP。
 
 - L576-S01 style-lock PASS, cast PASS。三組同學分桌就座，每組一人拿作品站起準備報告。 187868 bytes。
 - L576-S02 style-lock PASS, cast PASS。固定主角女孩戴打擊頭盔持球棒，教練指向球場。 191084 bytes。
 - L576-S03 style-lock PASS, cast PASS。固定母女在家中整理書包，計算機的空白顯示窗和按鍵清楚可辨。 184470 bytes。
 - L576-S04 style-lock PASS, cast PASS。古代帆船上，一名水手看星指出方向，另一名水手掌舵。 212486 bytes。
-- L576-S05 style-lock PASS, cast PASS。籃球暫停時，教練握拳鼓勵仍在場邊的球員。 190726 bytes。
+- L576-S05 style-lock PASS, cast PASS。保留球員與教練。後牆比分板的青綠隊 18、橘隊 24，清楚交代暫停時青綠隊仍落後。 160796 bytes。
 
 ## 核准句子
 
@@ -256,67 +256,67 @@
     "approved": true,
     "audio": {
       "src": "/assets/lessons/L576/audio/L576-S04.m4a",
-      "durationMs": 4412,
+      "durationMs": 3877,
       "charTimings": [
         {
           "charIndex": 0,
           "startMs": 0,
-          "endMs": 290
+          "endMs": 220
         },
         {
           "charIndex": 1,
-          "startMs": 290,
-          "endMs": 580
+          "startMs": 220,
+          "endMs": 440
         },
         {
           "charIndex": 2,
-          "startMs": 580,
-          "endMs": 1000
+          "startMs": 440,
+          "endMs": 780
         },
         {
           "charIndex": 3,
-          "startMs": 1000,
-          "endMs": 1180
+          "startMs": 780,
+          "endMs": 920
         },
         {
           "charIndex": 4,
-          "startMs": 1180,
-          "endMs": 1480
+          "startMs": 920,
+          "endMs": 1220
         },
         {
           "charIndex": 5,
-          "startMs": 1480,
-          "endMs": 1980
+          "startMs": 1220,
+          "endMs": 1720
         },
         {
           "charIndex": 6,
-          "startMs": 1980,
-          "endMs": 2380
+          "startMs": 1720,
+          "endMs": 2100
         },
         {
           "charIndex": 7,
-          "startMs": 2380,
-          "endMs": 2695
+          "startMs": 2100,
+          "endMs": 2395
         },
         {
           "charIndex": 8,
-          "startMs": 3130,
-          "endMs": 3440
+          "startMs": 2705,
+          "endMs": 2980
         },
         {
           "charIndex": 9,
-          "startMs": 3440,
-          "endMs": 3640
+          "startMs": 2980,
+          "endMs": 3220
         },
         {
           "charIndex": 10,
-          "startMs": 3640,
-          "endMs": 3920
+          "startMs": 3220,
+          "endMs": 3480
         },
         {
           "charIndex": 11,
-          "startMs": 3920,
-          "endMs": 4200
+          "startMs": 3480,
+          "endMs": 3660
         }
       ]
     }
@@ -331,8 +331,8 @@
       "反敗為勝！"
     ],
     "focusChar": "觀",
-    "imageNotes": "籃球比賽暫停，球員因落後而垂頭喪氣，教練微笑握拳鼓勵，球員開始振作。",
-    "imagePrompt": "L058 暖色鉛筆水彩畫風，按角色錨點校對，正方形構圖，無可讀文字或數字。籃球比賽暫停，球員因落後而垂頭喪氣，教練微笑握拳鼓勵，球員開始振作。",
+    "imageNotes": "籃球比賽暫停，青綠球衣的球員坐在場邊，教練微笑握拳鼓勵。球場後牆固定的比分板顯示青綠隊 18、橘隊 24，讓孩子看出青綠隊還落後。老師特准此圖露出兩隊比分數字。",
+    "imagePrompt": "L058 暖色鉛筆水彩畫風，遵循已審插圖的角色比例與場景構圖。保留球員與教練。後牆比分板依牆面透視固定，青綠與橘色隊伍標記各在比分 18、24 上方。只出現老師准許的比分數字。",
     "zhuyinOverrides": {
       "1": "ㄌㄜˋ",
       "9": "ㄨㄟˊ"
@@ -791,10 +791,17 @@
 
 - 單字「代」 `/assets/lessons/L576/audio/char-u4ee3.m4a`。
 
-- OpenAI 台灣華語完整生成，五句與 G02、G05 均對齊成品。S04「觀星」以 Onyx 整句重錄；獨立轉錄及帶航海詞彙的轉錄確認定稿讀法，對齊以聲音時間核對停頓。G02 前綴的「交」核對高平聲調。保留尾音與呼吸，只刪除過長靜音。G05 三項平均音量為 −18.1、−17.9、−18.0 dB。
+- OpenAI 台灣華語完整生成。S04 依老師回饋用 Cedar 整句重錄，生成要求為單人近距離錄音、無空間音效。「觀星」通過獨立轉錄與詞彙校準對齊，檢查了中段停頓及尾音。G02、G05 沿用本課已對齊的完整錄音，G05 三項平均音量為 −18.1、−17.9、−18.0 dB。
 
 - Browser QA（Chrome 390×844） 測試載入五張 WebP、十段 M4A 逐一播放到結束；五句亮字覆蓋全部漢字索引。
 
 - 正式遊戲中的實體麥克風錄放，以及人工聽辨，留待人工複核。
 
-- 五張圖與十段音檔合計 1,390,955 bytes。
+- 五張圖與十段音檔合計 1,355,498 bytes。
+
+## 教師回饋修訂
+
+- S04 整句重錄並重新對齊 12 個漢字，尾端靜音約 0.19 秒。
+- S05 的比分板安裝在球場後牆，顏色與比分在手機尺寸可辨，老師特准露出 18 和 24。
+- Browser QA 另複核 S04 新版音檔與 S05 新版圖。
+- 回音的聽感保留給人工複聽確認。
