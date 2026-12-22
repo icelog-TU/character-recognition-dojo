@@ -652,37 +652,37 @@
         "suffixSrc": "/assets/lessons/L584/audio/L584-G02-suffix.m4a",
         "prefixAudio": {
           "src": "/assets/lessons/L584/audio/L584-G02-prefix.m4a",
-          "durationMs": 2929,
+          "durationMs": 2902,
           "charTimings": [
             {
               "charIndex": 0,
               "startMs": 0,
-              "endMs": 415
+              "endMs": 300
             },
             {
               "charIndex": 1,
-              "startMs": 415,
-              "endMs": 830
+              "startMs": 300,
+              "endMs": 568
             },
             {
               "charIndex": 2,
-              "startMs": 840,
-              "endMs": 1340
+              "startMs": 575,
+              "endMs": 850
             },
             {
               "charIndex": 3,
-              "startMs": 1355,
-              "endMs": 1820
+              "startMs": 855,
+              "endMs": 1183
             },
             {
               "charIndex": 4,
-              "startMs": 1830,
-              "endMs": 2270
+              "startMs": 1200,
+              "endMs": 1640
             },
             {
               "charIndex": 5,
-              "startMs": 2300,
-              "endMs": 2750
+              "startMs": 2175,
+              "endMs": 2698
             }
           ],
           "spokenText": "在海上行船難"
@@ -1136,8 +1136,8 @@
         "難免有風浪。"
       ],
       "focusChar": "免",
-      "imageNotes": "漁船在海上正常航行，波浪明顯起伏，船頭濺起白色浪花，穿救生衣的成年船員熟練操船。海況有風浪，船員平穩應對。",
-      "imagePrompt": "Square detailed warm L058 pencil and layered watercolor, separate identity refs. No words, numbers or logos. Fishing boat under way on rolling open water in normal daylight. Visible white spray at bow; adult crew members in life vests navigate calmly. No storm, beach or water play. Plain surfaces.",
+      "imageNotes": "白天的漁船遇到明顯風浪，船身隨波起伏，船頭濺起白色浪花。船長沉著自信地掌舵，另一位成年船員慌張地彎膝抓緊欄杆。兩人都穿救生衣，船仍持續航行。",
+      "imagePrompt": "Square L058 graphite and layered watercolor with warm daylight. A fishing boat pitches in choppy blue-green seas, with white spray rising and blowing sideways at the bow. A confident adult captain in a secured orange life jacket remains composed at the wheel. A visibly alarmed adult sailor in a secured orange life jacket bends their knees and grips the safety rail with both hands. The boat continues under control in daylight. No lettering, numerals or logos.",
       "zhuyinOverrides": {
         "3": "ㄒㄧㄥˊ",
         "5": "ㄋㄢˊ"
@@ -1358,37 +1358,37 @@
   "stage4AudioAlignment": {
     "L584-G02-prefix": {
       "src": "/assets/lessons/L584/audio/L584-G02-prefix.m4a",
-      "durationMs": 2929,
+      "durationMs": 2902,
       "charTimings": [
         {
           "charIndex": 0,
           "startMs": 0,
-          "endMs": 415
+          "endMs": 300
         },
         {
           "charIndex": 1,
-          "startMs": 415,
-          "endMs": 830
+          "startMs": 300,
+          "endMs": 568
         },
         {
           "charIndex": 2,
-          "startMs": 840,
-          "endMs": 1340
+          "startMs": 575,
+          "endMs": 850
         },
         {
           "charIndex": 3,
-          "startMs": 1355,
-          "endMs": 1820
+          "startMs": 855,
+          "endMs": 1183
         },
         {
           "charIndex": 4,
-          "startMs": 1830,
-          "endMs": 2270
+          "startMs": 1200,
+          "endMs": 1640
         },
         {
           "charIndex": 5,
-          "startMs": 2300,
-          "endMs": 2750
+          "startMs": 2175,
+          "endMs": 2698
         }
       ],
       "spokenText": "在海上行船難"
@@ -1531,7 +1531,7 @@
     }
   },
   "productionQa": {
-    "mediaBytes": 1475015,
+    "mediaBytes": 1479578,
     "verifiedSpokenTracks": 9,
     "styleLock": [
       {
@@ -1550,7 +1550,7 @@
         "id": "L584-S03",
         "style": "PASS",
         "cast": "PASS",
-        "note": "漁船在海上正常航行，船頭有白浪，穿救生衣的成年船員穩定掌舵。"
+        "note": "船頭掀起白色浪花。穿救生衣的船長沉著掌舵，甲板上的船員慌張地彎膝抓緊欄杆。"
       },
       {
         "id": "L584-S04",
@@ -1566,7 +1566,7 @@
       }
     ],
     "playbackQA": {
-      "result": "Browser QA（Chrome 390×844）解碼五張 WebP，十段 M4A 均播放至結束，九段有對齊資料的音軌依序覆蓋全部漢字索引。",
+      "result": "Browser QA（Chrome 390×844）解碼五張 WebP，十段 M4A 均播放至結束，九段有對齊資料的音軌依序覆蓋全部漢字索引。 修正後用 Chrome 複驗 S03 WebP 解碼及 G02 前段播放，六個漢字均依序對齊。",
       "limitations": "正式遊戲介面與實體麥克風錄放未測。"
     }
   }
