@@ -660,42 +660,42 @@
         "suffixAudio": {
           "spokenText": "價餐廳常常客滿",
           "src": "/assets/lessons/L579/audio/L579-G02-suffix.m4a",
-          "durationMs": 2570,
+          "durationMs": 2410,
           "charTimings": [
             {
               "charIndex": 0,
               "startMs": 0,
-              "endMs": 480
+              "endMs": 460
             },
             {
               "charIndex": 1,
-              "startMs": 480,
-              "endMs": 840
+              "startMs": 460,
+              "endMs": 800
             },
             {
               "charIndex": 2,
-              "startMs": 840,
-              "endMs": 1180
+              "startMs": 800,
+              "endMs": 1080
             },
             {
               "charIndex": 3,
-              "startMs": 1180,
-              "endMs": 1560
+              "startMs": 1080,
+              "endMs": 1460
             },
             {
               "charIndex": 4,
-              "startMs": 1560,
-              "endMs": 1860
+              "startMs": 1460,
+              "endMs": 1760
             },
             {
               "charIndex": 5,
-              "startMs": 1860,
-              "endMs": 2180
+              "startMs": 1760,
+              "endMs": 2020
             },
             {
               "charIndex": 6,
-              "startMs": 2180,
-              "endMs": 2300
+              "startMs": 2020,
+              "endMs": 2228
             }
           ]
         }
@@ -913,57 +913,57 @@
           "audio": {
             "spokenText": "海參特價爸爸買了兩盒",
             "src": "/assets/lessons/L579/audio/L579-G05-wrong-two.m4a",
-            "durationMs": 4340,
+            "durationMs": 3910,
             "charTimings": [
               {
                 "charIndex": 0,
                 "startMs": 0,
-                "endMs": 520
+                "endMs": 420
               },
               {
                 "charIndex": 1,
-                "startMs": 520,
-                "endMs": 880
+                "startMs": 420,
+                "endMs": 740
               },
               {
                 "charIndex": 2,
-                "startMs": 880,
-                "endMs": 1260
+                "startMs": 740,
+                "endMs": 1140
               },
               {
                 "charIndex": 3,
-                "startMs": 1260,
-                "endMs": 1500
+                "startMs": 1140,
+                "endMs": 1360
               },
               {
                 "charIndex": 4,
-                "startMs": 2140,
-                "endMs": 2540
+                "startMs": 1937,
+                "endMs": 2230
               },
               {
                 "charIndex": 5,
-                "startMs": 2540,
-                "endMs": 2640
+                "startMs": 2230,
+                "endMs": 2360
               },
               {
                 "charIndex": 6,
-                "startMs": 2640,
-                "endMs": 3220
+                "startMs": 2360,
+                "endMs": 2760
               },
               {
                 "charIndex": 7,
-                "startMs": 3220,
-                "endMs": 3420
+                "startMs": 2760,
+                "endMs": 2940
               },
               {
                 "charIndex": 8,
-                "startMs": 3420,
-                "endMs": 3820
+                "startMs": 2940,
+                "endMs": 3340
               },
               {
                 "charIndex": 9,
-                "startMs": 3820,
-                "endMs": 4100
+                "startMs": 3340,
+                "endMs": 3678
               }
             ]
           }
@@ -1351,6 +1351,7 @@
     "audio": "OpenAI 單字輸入生成「平」。五句、G02 前後綴和兩個 G05 錯句各自從完整核准文字生成。音訊以課程工具正規化音量並縮短句尾靜音。獨立語音複核辨識 S03「參賽」為 ㄘㄢ；G05 第一錯句辨識「海參」為 ㄕㄣ，其餘兩段「海參」的小節母音與之相符。字卡「平」核對上揚的二聲。G02 後綴重錄後，原音轉錄第一音節為同音「駕」，保留塞擦起音並核對四聲。",
     "timing": "五句及四段 Stage 4 音訊完成 AI 逐字對時。只補做有同音字形差異的句子及重錄後綴。按實測語音段調整明顯停頓兩端。",
     "browser": "Browser QA（390×844 Chrome）：五張圖皆成功解碼，十段音訊均播放到結束，模擬麥克風錄音與回放成功。實體裝置的完整課程流程未測試。",
-    "release": "基準 d58bcd7d 至 L575／R072。L574、L575 已進 main，准用字重核一致。Release 待 L576、L577、L578。"
+    "release": "基準 d58bcd7d 至 L575／R072。L574、L575 已進 main，准用字重核一致。Release 待 L576、L577、L578。",
+    "teacherReviewRepair": "依教師複核，G02 後綴「價餐廳常常客滿」以及 G05 錯句「海參特價，爸爸買了兩盒。」各自完整重錄。核對「餐」的起音與清晰韻尾，正式音檔峰值低於 0 dBFS；核對「爸爸」連讀，第二個「爸」較短較輕。兩段均重新逐字對時並通過手機尺寸 Chrome 播放。"
   }
 }
