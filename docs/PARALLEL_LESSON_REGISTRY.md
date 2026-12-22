@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L582 | 浪 | claimed | A044 Production F | codex/l582-complete-package | L579、L580、L581 | 平、安、靜 | curriculum-workflow/lesson-requests/L582.json, curriculum-workflow/generated/L582-generation-packet.md, curriculum-workflow/drafts/L582-draft.json | curriculum-workflow/audio-inbox/L582/, public/assets/lessons/L582/ | 老師已核准定稿，Production F 接手製作。 |
+| L582 | 浪 | ready-blocked-by-dependency | A044 Production F | codex/l582-complete-package | L579、L580、L581 | 平、安、靜 | curriculum-workflow/lesson-requests/L582.json, curriculum-workflow/generated/L582-generation-packet.md, curriculum-workflow/drafts/L582-draft.json | curriculum-workflow/audio-inbox/L582/, public/assets/lessons/L582/ | dependency-blocked-asset-complete。已核對五張圖、十段音檔與 Stage 4。L579、L580 已合入，發布待 L581。 |
 
 ## Status Values
 
