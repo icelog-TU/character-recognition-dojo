@@ -597,11 +597,8 @@
   ],
   "productionBase": "9ab258d3",
   "handoffBoundary": "L567 / R070",
-  "releaseBlockers": [
-    "L568",
-    "L569"
-  ],
-  "packageStatus": "dependency-blocked-asset-complete",
+  "releaseBlockers": [],
+  "packageStatus": "asset-complete-package",
   "requiredRounds": 5,
   "sentenceGames": [
     {
@@ -620,61 +617,61 @@
       "targetCharIndex": 3,
       "prompt": "聽一聽，念出這個字。",
       "teachAudio": {
-        "prefixText": "我用手",
-        "suffixText": "桌子的長度",
+        "prefixText": "爸爸在",
+        "suffixText": "新床的長度",
         "prefixSrc": "/assets/lessons/L570/audio/L570-G02-prefix.m4a",
         "suffixSrc": "/assets/lessons/L570/audio/L570-G02-suffix.m4a",
         "prefixAudio": {
-          "spokenText": "我用手",
+          "spokenText": "爸爸在",
           "src": "/assets/lessons/L570/audio/L570-G02-prefix.m4a",
-          "durationMs": 3018,
+          "durationMs": 2159,
           "charTimings": [
             {
               "charIndex": 0,
               "startMs": 0,
-              "endMs": 320
+              "endMs": 210
             },
             {
               "charIndex": 1,
-              "startMs": 320,
-              "endMs": 780
+              "startMs": 210,
+              "endMs": 420
             },
             {
               "charIndex": 2,
-              "startMs": 780,
-              "endMs": 1200
+              "startMs": 420,
+              "endMs": 780
             }
           ]
         },
         "suffixAudio": {
-          "spokenText": "桌子的長度",
+          "spokenText": "新床的長度",
           "src": "/assets/lessons/L570/audio/L570-G02-suffix.m4a",
-          "durationMs": 3142,
+          "durationMs": 3117,
           "charTimings": [
             {
               "charIndex": 0,
               "startMs": 0,
-              "endMs": 420
+              "endMs": 500
             },
             {
               "charIndex": 1,
-              "startMs": 420,
-              "endMs": 580
+              "startMs": 500,
+              "endMs": 760
             },
             {
               "charIndex": 2,
-              "startMs": 580,
-              "endMs": 940
+              "startMs": 760,
+              "endMs": 1320
             },
             {
               "charIndex": 3,
-              "startMs": 940,
-              "endMs": 1380
+              "startMs": 1320,
+              "endMs": 1740
             },
             {
               "charIndex": 4,
-              "startMs": 1380,
-              "endMs": 1600
+              "startMs": 1740,
+              "endMs": 1960
             }
           ]
         }
@@ -1045,8 +1042,8 @@
         "快按消音！"
       ],
       "focusChar": "量",
-      "imageNotes": "上課時，成人老師自己的手機突然大聲響起。老師趕緊拿起手機並按側邊消音鍵，學生抬頭反應。清楚呈現手機與按鍵動作，手機畫面無可讀文字或數字。",
-      "imagePrompt": "L058 彩鉛水彩畫風。教室裡，成人老師的手機突然響起，老師用手指按下手機側鍵消音，固定女孩在座位上抬頭反應。方形，畫面無可讀文字、數字或音量符號。",
+      "imageNotes": "成人演講廳。台上講師與台下聽眾全是成人。一位坐在台下的成人聽眾的手機突然大聲響起，手機旁用老師指定的非文字符號表示巨大聲響。手機主人慌張地按側鍵消音，附近聽眾轉頭，講師停下來看向台下。",
+      "imagePrompt": "L058 暖色彩鉛水彩。成人講師在台上，成人聽眾坐在台下。畫面焦點是台下一位成人聽眾慌張按自己的手機側鍵消音；手機旁有醒目的鋸齒與聲波音效記號。方形，沒有字、數字、標誌或文字擬聲詞。",
       "approved": true,
       "imageSrc": "/assets/lessons/L570/images/L570-S02.webp",
       "audio": {
@@ -1106,65 +1103,65 @@
     },
     {
       "id": "L570-S03",
-      "text": "我用手量桌子的長度。",
-      "spokenText": "我用手量桌子的長度",
+      "text": "爸爸在量新床的長度。",
+      "spokenText": "爸爸在量新床的長度",
       "displayLines": [
-        "我用手量",
-        "桌子的長度。"
+        "爸爸在量",
+        "新床的長度。"
       ],
       "focusChar": "量",
-      "imageNotes": "固定女孩用張開的雙手沿長桌外緣接續量長度。兩手手掌朝下，指尖貼近桌沿，手掌靠在桌邊；每手五指，拇指短而自然。兩手之間及裙子附近的桌面和桌沿完整。",
-      "imagePrompt": "L058 彩鉛水彩畫風，依固定女孩參考。雙手手掌朝下，沿外側直桌沿接續量長度。手腕在桌外，張開的手指貼近桌沿。拇指短而自然，每手五指，木桌與桌沿連續完整。方形，無尺、文字或數字。",
+      "imageNotes": "家具店展示區，固定爸爸正在用捲尺量一張新床的長度。側面略俯視呈現整張床；尺鉤勾住床尾，尺帶沿床墊的長邊平直拉到床頭，爸爸站在床頭一側俯身查看。床與尺帶為視覺重點。刻度可見短線，無可讀數字或標價。",
+      "imagePrompt": "L058 彩鉛水彩繪本畫風，沿用固定爸爸的角色參考。畫完整床頭、床尾及沿床墊長邊拉直的捲尺。方形，僅可見短刻度，無文字數字。",
       "approved": true,
       "imageSrc": "/assets/lessons/L570/images/L570-S03.webp",
       "audio": {
         "src": "/assets/lessons/L570/audio/L570-S03.m4a",
-        "durationMs": 4300,
+        "durationMs": 4200,
         "charTimings": [
           {
             "charIndex": 0,
             "startMs": 0,
-            "endMs": 340
+            "endMs": 230
           },
           {
             "charIndex": 1,
-            "startMs": 340,
-            "endMs": 660
+            "startMs": 230,
+            "endMs": 500
           },
           {
             "charIndex": 2,
-            "startMs": 660,
-            "endMs": 1080
+            "startMs": 900,
+            "endMs": 1260
           },
           {
             "charIndex": 3,
-            "startMs": 1510,
-            "endMs": 1960
+            "startMs": 1260,
+            "endMs": 1640
           },
           {
             "charIndex": 4,
-            "startMs": 1960,
-            "endMs": 2240
+            "startMs": 1640,
+            "endMs": 2020
           },
           {
             "charIndex": 5,
-            "startMs": 2240,
-            "endMs": 2380
+            "startMs": 2020,
+            "endMs": 2240
           },
           {
             "charIndex": 6,
-            "startMs": 2380,
-            "endMs": 2680
+            "startMs": 2240,
+            "endMs": 2560
           },
           {
             "charIndex": 7,
-            "startMs": 2680,
-            "endMs": 2980
+            "startMs": 2560,
+            "endMs": 2920
           },
           {
             "charIndex": 8,
-            "startMs": 2980,
-            "endMs": 3220
+            "startMs": 2920,
+            "endMs": 3140
           }
         ]
       },
@@ -1340,56 +1337,56 @@
   },
   "stage4AudioAlignment": {
     "L570-G02-prefix": {
-      "spokenText": "我用手",
+      "spokenText": "爸爸在",
       "src": "/assets/lessons/L570/audio/L570-G02-prefix.m4a",
-      "durationMs": 3018,
+      "durationMs": 2159,
       "charTimings": [
         {
           "charIndex": 0,
           "startMs": 0,
-          "endMs": 320
+          "endMs": 210
         },
         {
           "charIndex": 1,
-          "startMs": 320,
-          "endMs": 780
+          "startMs": 210,
+          "endMs": 420
         },
         {
           "charIndex": 2,
-          "startMs": 780,
-          "endMs": 1200
+          "startMs": 420,
+          "endMs": 780
         }
       ]
     },
     "L570-G02-suffix": {
-      "spokenText": "桌子的長度",
+      "spokenText": "新床的長度",
       "src": "/assets/lessons/L570/audio/L570-G02-suffix.m4a",
-      "durationMs": 3142,
+      "durationMs": 3117,
       "charTimings": [
         {
           "charIndex": 0,
           "startMs": 0,
-          "endMs": 420
+          "endMs": 500
         },
         {
           "charIndex": 1,
-          "startMs": 420,
-          "endMs": 580
+          "startMs": 500,
+          "endMs": 760
         },
         {
           "charIndex": 2,
-          "startMs": 580,
-          "endMs": 940
+          "startMs": 760,
+          "endMs": 1320
         },
         {
           "charIndex": 3,
-          "startMs": 940,
-          "endMs": 1380
+          "startMs": 1320,
+          "endMs": 1740
         },
         {
           "charIndex": 4,
-          "startMs": 1380,
-          "endMs": 1600
+          "startMs": 1740,
+          "endMs": 1960
         }
       ]
     },
@@ -1520,10 +1517,10 @@
   },
   "productionQA": {
     "curriculum": "正式 L567／R070 加暫定字「溫、度」與本課「量」，共 574 字。五句、覆蓋、漢字數、顯示分行及題目索引均核對。",
-    "images": "逐張比對最終 WebP、L058 全套、細化範例及適用角色參考。S01 style-lock PASS, cast PASS。固定女孩拿沒有顯示數字的體溫計，向固定媽媽報告退燒。 S02 style-lock PASS, cast PASS。課堂上老師手機突然響起，老師趕緊按側鍵消音。 S03 style-lock PASS, cast PASS。固定女孩把手放在桌沿量長度，兩手拇指比例自然，木桌外緣連續。 S04 style-lock PASS, cast PASS。固定一家四口穿厚外套站在寒冷高山，呼出的白霧可辨。 S05 style-lock PASS, cast N/A。奎壁山退潮後，濕潤的 S 形玄武岩礫石小路通往赤嶼。 S02、S03 已依教師審圖意見修正，逐張複查最終 WebP。S05 以礫石小路為主。全圖無可讀文字與數字。",
-    "audio": "十段 OpenAI 台灣國語 M4A 由專案流程處理，FFmpeg 全部解碼。字卡及 S01、S03 的「量」尾段音高上揚，S02「音量」的「量」音高下降。字卡與 G02 目標使用 ㄌㄧㄤˊ，G02 以獨立的「我用手」「桌子的長度」錄音配合 S03；G01 重播 S01，G03 重播 S02 並採 ㄌㄧㄤˋ 注音覆寫。G05 三選項平均響度差 2.2 dB。",
-    "timing": "五句與四段 Stage 4 音檔均用最終 M4A 的 AI 轉錄校對、逐字對齊。S05「小路」已用第二個模型核對，兩個「慢」分別標記。依成品波形校正短停頓後的字位。 G05 正解沿用 S04。",
-    "browser": "Browser QA：無視窗 Chrome 檢查頁中五張 WebP 解碼成功、十段音檔播至 ended，五句每個字均依時間軸高亮。實際 React 元件另通過 Stage 2 單字播放及 ㄌㄧㄤˊ 顯示、Stage 3 S02 的 ㄌㄧㄤˋ 顯示及播放、G02 的 ㄌㄧㄤˊ 顯示、前綴播放與後綴試播，以及 G03 重播 S02。完整遊戲操作、實體麥克風錄音及錄音重播未驗證。",
-    "assets": "本課資產 15 檔，1,471,442 bytes。五張 WebP 皆為 1024×1024，且低於 250 KiB。"
+    "images": "逐張比對最終 WebP、L058 全套、細化範例及適用角色參考。S01 style-lock PASS, cast PASS。固定女孩拿沒有顯示數字的體溫計，向固定媽媽報告退燒。 S02 style-lock PASS, cast PASS。全員為成人的演講廳；台下聽眾的手機冒出醒目的音效符號，手機主人慌張地按側鍵消音。 S03 style-lock PASS, cast PASS。固定爸爸站在床頭側，拉直的捲尺沿床墊長邊延伸到床尾。 S04 style-lock PASS, cast PASS。固定一家四口穿厚外套站在寒冷高山，呼出的白霧可辨。 S05 style-lock PASS, cast N/A。奎壁山退潮後，濕潤的 S 形玄武岩礫石小路通往赤嶼。 S02、S03 已依教師審圖意見修正，逐張複查最終 WebP。S05 以礫石小路為主。全圖無可讀文字與數字。",
+    "audio": "十段 OpenAI 台灣國語 M4A 由專案流程處理，FFmpeg 全部解碼。字卡及 S01、S03 的「量」尾段音高上揚，S02「音量」的「量」音高下降。字卡與 G02 目標使用 ㄌㄧㄤˊ，G02 以獨立的「爸爸在」「新床的長度」錄音配合新 S03；G01 重播 S01，G03 重播 S02 並採 ㄌㄧㄤˋ 注音覆寫。G05 三選項平均響度差 2.2 dB。",
+    "timing": "五句與四段 Stage 4 音檔均用最終 M4A 的 AI 轉錄校對、逐字對齊。S05「小路」已用第二個模型核對，兩個「慢」分別標記。依成品波形校正短停頓後的字位。 G05 正解沿用 S04。 新 S03 與 G02 前後段已重做逐字時間軸。",
+    "browser": "Browser QA：無視窗 Chrome 檢查頁中五張 WebP 解碼成功、十段音檔播至 ended，五句每個字均依時間軸高亮。實際 React 元件另通過 Stage 2 單字播放及 ㄌㄧㄤˊ 顯示、Stage 3 S02 的 ㄌㄧㄤˋ 顯示及播放、G02 的 ㄌㄧㄤˊ 顯示、前綴播放與後綴試播，以及 G03 重播 S02。完整遊戲操作、實體麥克風錄音及錄音重播未驗證。 新版 S03 另以實際課程元件通過兩行顯示、讀音注音、完整播放與 9 字高亮。新版 G02 前後段各自播放至 ended；完整錄音流程未驗證。",
+    "assets": "本課資產 15 檔，1,446,795 bytes。五張 WebP 皆為 1024×1024，且低於 250 KiB。"
   }
 }
