@@ -593,10 +593,8 @@
   ],
   "productionBase": "cbd12ba5",
   "handoffBoundary": "L566 / R070",
-  "releaseBlockers": [
-    "L567"
-  ],
-  "packageStatus": "dependency-blocked-asset-complete",
+  "releaseBlockers": [],
+  "packageStatus": "asset-complete-package",
   "requiredRounds": 5,
   "sentenceGames": [
     {
@@ -1283,6 +1281,6 @@
     "audio": "OpenAI 單字輸入生成「溫」。五句、G02 前後綴和兩個 G05 錯句各自從完整核准文字生成。音訊以課程工具正規化音量並縮短句尾靜音。G02 單字前綴重錄，轉錄及降調支持「氣」ㄑㄧˋ。後綴以含逗號的完整短語獨立重錄，在「大」後保留停頓。",
     "timing": "五句及四段 Stage 4 音訊完成 AI 逐字對時。S04 的兩個「慢」各有獨立且不重疊的時間區間，G04 缺字為第二個「慢」。",
     "browser": "Browser QA（390×844 Chrome）：五張圖皆成功解碼，十段音訊均播放到結束，模擬麥克風錄音與回放成功。實體裝置的完整課程流程未測試。",
-    "release": "基準 cbd12ba5 至 L566／R070。L567 納入正式課程後，再整合 L568。"
+    "release": "基準 cbd12ba5 至 L566／R070。L567 已於 9ab258d3 納入 main，L568 准用字已按正式字表重核。"
   }
 }

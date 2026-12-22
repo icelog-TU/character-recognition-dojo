@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L568 | 溫 | ready-blocked-by-dependency | A044 Production C | `codex/l568-complete-package` (`45070e23` package) | L567 | 退 | `curriculum-workflow/lesson-requests/L568.json`, `curriculum-workflow/generated/L568-generation-packet.md`, `curriculum-workflow/drafts/L568-draft.json` | `public/assets/lessons/L568/`, `curriculum-workflow/audio-inbox/L568/` | dependency-blocked-asset-complete. Release follows L567. |
+| L568 | 溫 | asset-complete-package | A044 Production C | `codex/l568-complete-package` (`45070e23` package) | L567 | 退 | `curriculum-workflow/lesson-requests/L568.json`, `curriculum-workflow/generated/L568-generation-packet.md`, `curriculum-workflow/drafts/L568-draft.json` | `public/assets/lessons/L568/`, `curriculum-workflow/audio-inbox/L568/` | asset-complete-package. L567 integrated at 9ab258d3; allowed characters rechecked. |
 
 ## Status Values
 

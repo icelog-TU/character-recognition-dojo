@@ -1,6 +1,6 @@
 # L568「溫」生成資料包
 
-Package status: dependency-blocked-asset-complete
+Package status: asset-complete-package
 
 基準 cbd12ba5（L566／R070）。暫學字退由 L567 引入。新字溫，ㄨㄣ。
 
@@ -90,4 +90,4 @@ Browser QA（390×844 Chrome）：五張圖皆成功解碼，十段音訊均播�
 
 ## 交付
 
-基準 cbd12ba5 至 L566／R070。L567 納入正式課程後，再整合 L568。
+基準 cbd12ba5 至 L566／R070。L567 已於 9ab258d3 納入 main，L568 准用字已按正式字表重核。
