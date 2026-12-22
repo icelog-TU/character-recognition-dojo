@@ -927,57 +927,57 @@
       "imageSrc": "/assets/lessons/L568/images/L568-S01.webp",
       "audio": {
         "src": "/assets/lessons/L568/audio/L568-S01.m4a",
-        "durationMs": 3550,
+        "durationMs": 4310,
         "charTimings": [
           {
             "charIndex": 0,
             "startMs": 0,
-            "endMs": 400
+            "endMs": 520
           },
           {
             "charIndex": 1,
-            "startMs": 400,
-            "endMs": 640
+            "startMs": 520,
+            "endMs": 800
           },
           {
             "charIndex": 2,
-            "startMs": 640,
-            "endMs": 1000
+            "startMs": 800,
+            "endMs": 1280
           },
           {
             "charIndex": 3,
-            "startMs": 1000,
-            "endMs": 1260
+            "startMs": 1280,
+            "endMs": 1660
           },
           {
             "charIndex": 4,
-            "startMs": 1260,
-            "endMs": 1454
+            "startMs": 1660,
+            "endMs": 1891
           },
           {
             "charIndex": 5,
-            "startMs": 2051,
-            "endMs": 2300
+            "startMs": 2557,
+            "endMs": 2880
           },
           {
             "charIndex": 6,
-            "startMs": 2300,
-            "endMs": 2560
+            "startMs": 2880,
+            "endMs": 3180
           },
           {
             "charIndex": 7,
-            "startMs": 2560,
-            "endMs": 2840
+            "startMs": 3180,
+            "endMs": 3480
           },
           {
             "charIndex": 8,
-            "startMs": 2840,
-            "endMs": 3120
+            "startMs": 3480,
+            "endMs": 3780
           },
           {
             "charIndex": 9,
-            "startMs": 3120,
-            "endMs": 3369
+            "startMs": 3780,
+            "endMs": 4124
           }
         ]
       }
@@ -1435,6 +1435,6 @@
     "timing": "五句及四段 Stage 4 音訊完成 AI 逐字對時。S04 的兩個「慢」各有獨立且不重疊的時間區間，G04 缺字為第二個「慢」。",
     "browser": "Browser QA（390×844 Chrome）：五張圖皆成功解碼，十段音訊均播放到結束，模擬麥克風錄音與回放成功。實體裝置的完整課程流程未測試。",
     "release": "基準 cbd12ba5 至 L566／R070。L567 已於 9ab258d3 納入 main，L568 准用字已按正式字表重核。",
-    "s01CommaRepair": "S01 依老師回饋整句重錄，於「大」後、「多」前保留實測 597 ms 的逗點停頓，已重新逐字對時並通過手機尺寸 Chrome 播放。"
+    "s01CommaRepair": "S01 依老師回饋再次整句重錄，雙模型轉錄均辨識為「氣溫」，並核對「溫」一聲的平穩音高。於「大」後、「多」前保留實測 666 ms 的逗點停頓，已重新逐字對時並通過手機尺寸 Chrome 播放。"
   }
 }
