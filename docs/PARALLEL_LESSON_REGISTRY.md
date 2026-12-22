@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L575 | 派 | dependency-blocked-asset-complete | Production E (A044) | codex/l575-complete-package | L571, L572, L573, L574, R071/R072 (Release) | 計、測、觀、推 | curriculum-workflow/lesson-requests/L575.json, curriculum-workflow/generated/L575-generation-packet.md, curriculum-workflow/drafts/L575-draft.json | public/assets/lessons/L575/, curriculum-workflow/audio-inbox/L575/ | Production package with 5 WebPs, 10 M4As and 9 aligned tracks. Base 3efcc81c through L570 / R070. Teacher review revision covers S02/S04 art and S01/G02/G05 audio. Release waits for L573/L574. |
+| L575 | 派 | dependency-blocked-asset-complete | Production E (A044) | codex/l575-complete-package | L571, L572, L573, L574, R071/R072 (Release) | 計、測、觀、推 | curriculum-workflow/lesson-requests/L575.json, curriculum-workflow/generated/L575-generation-packet.md, curriculum-workflow/drafts/L575-draft.json | public/assets/lessons/L575/, curriculum-workflow/audio-inbox/L575/ | Production package with 5 WebPs, 10 M4As and 9 aligned tracks. Base 3efcc81c through L570 / R070. Teacher review revision covers S02/S04 art and S01/G02/G05 audio. S02 update uses 4 and 5 candies with the left hand below the table. Release waits for L574. |
 
 ## Status Values
 
