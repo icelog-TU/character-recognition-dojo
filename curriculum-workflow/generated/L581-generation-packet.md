@@ -1,8 +1,8 @@
 # L581「靜」生成資料包
 
-Package status: dependency-blocked-asset-complete
+Package status: asset-complete-package
 
-新字 靜 ㄐㄧㄥˋ。基準 cb155cc7（L578／R072）。前置 L579、L580，暫定已學字平、安。Release 待 L579、L580 合入。
+新字 靜 ㄐㄧㄥˋ。基準 cb155cc7（L578／R072）。前置 L579、L580，暫定已學字平、安。L579、L580 已在遠端合入，原交接前置條件已滿足。
 
 覆蓋 靜×3、安×2、平×2、價×2、參×1、代×1。
 
