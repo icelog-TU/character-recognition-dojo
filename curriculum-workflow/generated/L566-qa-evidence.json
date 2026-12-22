@@ -1,0 +1,448 @@
+{
+  "unit": "L566",
+  "packageStatus": "dependency-blocked-asset-complete",
+  "images": [
+    {
+      "file": "L566-S01.webp",
+      "bytes": 177900,
+      "styleLock": "PASS",
+      "cast": "PASS"
+    },
+    {
+      "file": "L566-S02.webp",
+      "bytes": 163992,
+      "styleLock": "PASS",
+      "cast": "PASS"
+    },
+    {
+      "file": "L566-S03.webp",
+      "bytes": 158144,
+      "styleLock": "PASS",
+      "cast": "PASS"
+    },
+    {
+      "file": "L566-S04.webp",
+      "bytes": 197502,
+      "styleLock": "PASS",
+      "cast": "PASS"
+    },
+    {
+      "file": "L566-S05.webp",
+      "bytes": 143034,
+      "styleLock": "PASS",
+      "cast": "PASS"
+    }
+  ],
+  "assetBytes": 1191532,
+  "styleReferences": "Compared every exported square WebP to L058, the refined L115/L118/L119/L128 images, and the protagonist family and 小月 from xiaoyue.webp.",
+  "rejectedImages": [],
+  "audioLevels": {
+    "levels": [
+      {
+        "file": "L566-G02-prefix.m4a",
+        "meanDb": -22.7,
+        "peakDb": -7.7,
+        "gaps": [
+          [
+            0.5461,
+            1.18422
+          ]
+        ]
+      },
+      {
+        "file": "L566-G02-suffix.m4a",
+        "meanDb": -19.3,
+        "peakDb": -2,
+        "gaps": [
+          [
+            1.50714,
+            2.41488
+          ]
+        ]
+      },
+      {
+        "file": "L566-G05-wrong-one.m4a",
+        "meanDb": -18.9,
+        "peakDb": -3,
+        "gaps": [
+          [
+            0.979138,
+            1.48449
+          ],
+          [
+            2.05696,
+            2.27113
+          ],
+          [
+            3.06751,
+            4.17959
+          ]
+        ]
+      },
+      {
+        "file": "L566-G05-wrong-two.m4a",
+        "meanDb": -18.5,
+        "peakDb": -2,
+        "gaps": [
+          [
+            1.1166,
+            1.71079
+          ],
+          [
+            3.38508,
+            4.10993
+          ]
+        ]
+      },
+      {
+        "file": "L566-S01.m4a",
+        "meanDb": -18.5,
+        "peakDb": -2.4,
+        "gaps": [
+          [
+            1.61041,
+            2.00757
+          ],
+          [
+            3.03651,
+            3.76163
+          ]
+        ]
+      },
+      {
+        "file": "L566-S02.m4a",
+        "meanDb": -18.9,
+        "peakDb": -4.4,
+        "gaps": [
+          [
+            1.2785,
+            1.65918
+          ],
+          [
+            3.40909,
+            4.27247
+          ]
+        ]
+      },
+      {
+        "file": "L566-S03.m4a",
+        "meanDb": -18.2,
+        "peakDb": -2.8,
+        "gaps": [
+          [
+            2.46365,
+            3.08825
+          ]
+        ]
+      },
+      {
+        "file": "L566-S04.m4a",
+        "meanDb": -18.3,
+        "peakDb": -2.1,
+        "gaps": [
+          [
+            0.841905,
+            1.23912
+          ],
+          [
+            3.20891,
+            3.69197
+          ]
+        ]
+      },
+      {
+        "file": "L566-S05.m4a",
+        "meanDb": -19.5,
+        "peakDb": -2.6,
+        "gaps": [
+          [
+            1.16771,
+            1.69447
+          ],
+          [
+            3.23898,
+            4.62077
+          ]
+        ]
+      },
+      {
+        "file": "char-u6162.m4a",
+        "meanDb": -19,
+        "peakDb": -4.6,
+        "gaps": [
+          [
+            0.780544,
+            1.09134
+          ]
+        ]
+      }
+    ],
+    "g05MeanDb": [
+      -18.9,
+      -18.5,
+      -19.5
+    ]
+  },
+  "g05MeanSpreadDb": 1,
+  "charCardPitch": {
+    "unit": "Hz",
+    "vowelUpperPitch": 195,
+    "vowelEndPitch": 125,
+    "note": "Independently generated standalone màn. The exported AAC has a clear fourth-tone fall, a complete final n, and a dry sound."
+  },
+  "audioFiles": [
+    {
+      "file": "char-u6162.m4a",
+      "bytes": 13534
+    },
+    {
+      "file": "L566-G02-prefix.m4a",
+      "bytes": 9855
+    },
+    {
+      "file": "L566-G02-suffix.m4a",
+      "bytes": 23125
+    },
+    {
+      "file": "L566-G05-wrong-one.m4a",
+      "bytes": 42720
+    },
+    {
+      "file": "L566-G05-wrong-two.m4a",
+      "bytes": 49981
+    },
+    {
+      "file": "L566-S01.m4a",
+      "bytes": 40993
+    },
+    {
+      "file": "L566-S02.m4a",
+      "bytes": 49315
+    },
+    {
+      "file": "L566-S03.m4a",
+      "bytes": 36952
+    },
+    {
+      "file": "L566-S04.m4a",
+      "bytes": 41208
+    },
+    {
+      "file": "L566-S05.m4a",
+      "bytes": 43277
+    }
+  ],
+  "listened": [
+    {
+      "file": "char-u6162.m4a",
+      "sha256": "9624c19fbba96a601b7531f360745c3716806a7e92ecbdbc7e40db112ff039e0",
+      "model": "gpt-audio-1.5",
+      "result": "{\"transcript_traditional\":\"慢\",\"pinyin\":[\"màn\"],\"tone_contour\":\"falling, fourth tone\",\"audio_quality\":\"close and dry\",\"syllables_omitted_or_repeated\":null,\"beginning_complete\":true,\"ending_complete\":true}"
+    },
+    {
+      "file": "L566-G02-prefix.m4a",
+      "sha256": "50cf9de4c4ed0d28b612668082267fa78d4862bbd26c8b781784a4d5038f22d0",
+      "model": "gpt-audio-1.5",
+      "result": "{\"音節\":\"吃\",\"注音\":\"ㄔ\",\"聲調\":\"第一聲\",\"聲母\":\"ch\",\"尾音\":\"完整\"}"
+    },
+    {
+      "file": "L566-G02-suffix.m4a",
+      "sha256": "ec6885ec1fc42a6ff4a755fc10752f7f6fcc640fc47c53240a7fec322752ac33",
+      "model": "gpt-audio-1.5",
+      "result": "{\"transcript\": \"一點才好消化\", \"pinyin\": \"yì diǎn cái hǎo xiāo huà\", \"omissions_repetitions\": \"none\", \"beginning_complete\": true, \"ending_complete\": true}"
+    },
+    {
+      "file": "L566-G05-wrong-one.m4a",
+      "sha256": "ad95d3b08d3cb362ac7f05a0c3462915d0307bf1584cc0305f0d373c2fe9c11f",
+      "model": "gpt-audio-1.5",
+      "result": "{\"transcript\":\"別再玩了，冰棒都化了。\",\"pinyin\":[\"bié\",\"zài\",\"wán\",\"le\",\"bīng\",\"bàng\",\"dōu\",\"huà\",\"le\"],\"omissions_or_repetitions\":null,\"beginning_complete\":true,\"ending_complete\":true}"
+    },
+    {
+      "file": "L566-G05-wrong-two.m4a",
+      "sha256": "82def5a616b10242def72cd8d7f7846436d9b10f71124a694d71a04dc9c5aca8",
+      "model": "gpt-audio-1.5",
+      "result": "{\"transcript\":\"別再玩了，冰塊快化了\",\"pinyin\":[\"bié2\",\"zài4\",\"wán2\",\"le5\",\"bīng1\",\"kuài4\",\"kuài4\",\"huà4\",\"le5\"],\"omissions\":\"none\",\"repetitions\":\"none\",\"beginning_complete\":true,\"ending_complete\":true}"
+    },
+    {
+      "file": "L566-S01.m4a",
+      "sha256": "fa1e38de090d2397bbc70e8898c3e47fa1c1398c918e785bb6e1f32b50648081",
+      "model": "gpt-audio-1.5",
+      "result": "{\"transcript\":\"路上結冰了，開慢一點。\",\"pinyin\":[\"lu4\",\"shang4\",\"jie2\",\"bing1\",\"le5\",\"kai1\",\"man4\",\"yi4\",\"dian3\"],\"syllable_notes\":{\"omitted\":[],\"repeated\":[],\"lost\":[],\"beginning_complete\":true,\"ending_complete\":true},\"tone_accuracy\":\"All tones as expected.\",\"vowel_accuracy\":\"All vowels as expected.\"}"
+    },
+    {
+      "file": "L566-S02.m4a",
+      "sha256": "387912723d80c1da755b4eb7652da1f6910256f0d565044330d5cfb2918468a2",
+      "model": "gpt-audio-1.5",
+      "result": "{\"transcript_traditional\": \"他認錯後，我慢慢消氣了。\", \"pinyin\": \"ta1 ren4 cuo4 hou4, wo3 man4 man4 xiao1 qi4 le5.\", \"omitted_syllables\": [], \"repeated_syllables\": [], \"beginning_complete\": true, \"ending_complete\": true}"
+    },
+    {
+      "file": "L566-S03.m4a",
+      "sha256": "58297560e7677cdc984217779d2b4b2d7bf7d3e401fdb6c6d652423e99dfb39d",
+      "model": "gpt-audio-1.5",
+      "result": "{\"transcript\":\"吃慢一點才好消化\",\"pinyin\":\"chi1 man4 yi1 dian3 cai2 hao3 xiao1 hua4\",\"omissions\":null,\"repetitions\":null,\"beginning_complete\":true,\"ending_complete\":true}"
+    },
+    {
+      "file": "L566-S04.m4a",
+      "sha256": "8e33b582483fa6724953359abea652c5fefb962a8ed7408b5d993f15069b40f4",
+      "model": "gpt-audio-1.5",
+      "result": "{\"transcript\":\"走累了，坐在這塊石頭上吧。\",\"pinyin\":[\"zǒu\",\"lèi\",\"le\",\"zuò\",\"zài\",\"zhè\",\"kuài\",\"shí\",\"tóu\",\"shàng\",\"ba\"],\"beginning_complete\":true,\"ending_complete\":true,\"omitted_syllables\":[],\"repeated_syllables\":[],\"tone_contours\":{\"zǒu\":\"214\",\"lèi\":\"51\",\"le\":\"neutral\",\"zuò\":\"51\",\"zài\":\"51\",\"zhè\":\"51\",\"kuài\":\"51\",\"shí\":\"35\",\"tóu\":\"35\",\"shàng\":\"51\",\"ba\":\"neutral\"},\"vowel_tone_notes\":\"All vowels and tones sound clear and standard with full endings audible.\"}"
+    },
+    {
+      "file": "L566-S05.m4a",
+      "sha256": "3d249af312ff6f385ce2c4e8a5c9cb090fc278cb1e08330bbcb470ac66365c03",
+      "model": "gpt-audio-1.5",
+      "result": "{\"transcript\":\"別再玩了 冰棒快化了\",\"pinyin\":[\"bié2\",\"zài4\",\"wán2\",\"le5\",\"bīng1\",\"bàng4\",\"kuài4\",\"huà4\",\"le5\"],\"omitted_repeated_syllables\":null,\"beginning_complete\":true,\"ending_complete\":true,\"notes\":\"All syllables audible with full vowels and nasals; tones sound standard; no syllables lost.\"}"
+    }
+  ],
+  "browser": {
+    "viewport": 390,
+    "img": [
+      {
+        "src": "images/L566-S01.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L566-S02.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L566-S03.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L566-S04.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L566-S05.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      }
+    ],
+    "clips": [
+      {
+        "src": "audio/char-u6162.m4a",
+        "duration": 1.090998,
+        "ended": true
+      },
+      {
+        "src": "audio/L566-G02-prefix.m4a",
+        "duration": 1.173991,
+        "ended": true
+      },
+      {
+        "src": "audio/L566-G02-suffix.m4a",
+        "duration": 2.415011,
+        "ended": true
+      },
+      {
+        "src": "audio/L566-G05-wrong-one.m4a",
+        "duration": 4.176009,
+        "ended": true
+      },
+      {
+        "src": "audio/L566-G05-wrong-two.m4a",
+        "duration": 4.087007,
+        "ended": true
+      },
+      {
+        "src": "audio/L566-S01.m4a",
+        "duration": 3.759002,
+        "ended": true
+      },
+      {
+        "src": "audio/L566-S02.m4a",
+        "duration": 4.263991,
+        "ended": true
+      },
+      {
+        "src": "audio/L566-S03.m4a",
+        "duration": 3.081995,
+        "ended": true
+      },
+      {
+        "src": "audio/L566-S04.m4a",
+        "duration": 3.681995,
+        "ended": true
+      },
+      {
+        "src": "audio/L566-S05.m4a",
+        "duration": 4.599002,
+        "ended": true
+      }
+    ]
+  },
+  "highlight": {
+    "images": 5,
+    "tracks": [
+      [
+        "char-u6162.m4a",
+        1091,
+        0
+      ],
+      [
+        "L566-G02-prefix.m4a",
+        1174,
+        1
+      ],
+      [
+        "L566-G02-suffix.m4a",
+        2415,
+        6
+      ],
+      [
+        "L566-G05-wrong-one.m4a",
+        4176,
+        9
+      ],
+      [
+        "L566-G05-wrong-two.m4a",
+        4087,
+        9
+      ],
+      [
+        "L566-S01.m4a",
+        3759,
+        9
+      ],
+      [
+        "L566-S02.m4a",
+        4264,
+        10
+      ],
+      [
+        "L566-S03.m4a",
+        3082,
+        8
+      ],
+      [
+        "L566-S04.m4a",
+        3682,
+        11
+      ],
+      [
+        "L566-S05.m4a",
+        4599,
+        9
+      ]
+    ]
+  },
+  "g02PrefixQA": {
+    "startMs": 0,
+    "endMs": 570,
+    "observedVowelHz": [
+      195,
+      205
+    ],
+    "note": "Independently generated exact 吃 input. The isolated chī onset and full syllabic ending were confirmed on the selected take. The final AAC preserves a near-level sustained vowel; the interval includes the aspirated onset."
+  }
+}
