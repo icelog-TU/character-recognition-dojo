@@ -604,11 +604,7 @@
   "productionBase": "3efcc81c7c7e3756570e635fd1d36a94e530316c",
   "handoffBoundary": "L570 / R070",
   "releaseBlockers": [
-    "L571",
-    "L572",
-    "L573",
-    "R071",
-    "R072"
+    "L573"
   ],
   "packageStatus": "dependency-blocked-asset-complete",
   "requiredRounds": 5,
@@ -818,72 +814,81 @@
   "sentences": [
     {
       "id": "L574-S01",
-      "text": "我推測這是小狗的腳印。",
-      "spokenText": "我推測這是小狗的腳印",
+      "text": "我推測這裡以前是一片海。",
+      "spokenText": "我推測這裡以前是一片海",
       "displayLines": [
-        "我推測這是",
-        "小狗的腳印。"
+        "我推測這裡",
+        "以前是",
+        "一片海。"
       ],
       "focusChar": "推",
-      "imageNotes": "主角女孩蹲在泥土地上查看一串犬類腳印，思考泡泡裡出現小狗，現場沒有狗。",
-      "imagePrompt": "依 L058 鉛筆水彩畫風與固定角色參考圖。方形，無可讀文字或數字。主角女孩蹲在泥土地上查看一串犬類腳印，思考泡泡裡出現小狗，現場沒有狗。",
+      "imageNotes": "固定小光（xiaoguang.webp）蹲在有遠山與山脊的高山上，端詳嵌在岩石裡、螺旋紋清楚的菊石化石。思考泡泡呈現遠古同一地點的水下世界與活的菊石，實景只有高山。",
+      "imagePrompt": "依 L058 鉛筆水彩畫風與小光固定角色參考圖。方形，無可讀文字或數字。固定小光（xiaoguang.webp）蹲在有遠山與山脊的高山上，端詳嵌在岩石裡、螺旋紋清楚的菊石化石。思考泡泡呈現遠古同一地點的水下世界與活的菊石，實景只有高山。",
       "approved": true,
       "imageSrc": "/assets/lessons/L574/images/L574-S01.webp",
       "audio": {
         "src": "/assets/lessons/L574/audio/L574-S01.m4a",
-        "durationMs": 3343,
+        "durationMs": 3970,
         "charTimings": [
           {
             "charIndex": 0,
             "startMs": 0,
-            "endMs": 400
+            "endMs": 240
           },
           {
             "charIndex": 1,
-            "startMs": 400,
-            "endMs": 800
+            "startMs": 290,
+            "endMs": 570
           },
           {
             "charIndex": 2,
-            "startMs": 800,
-            "endMs": 1100
+            "startMs": 575,
+            "endMs": 880
           },
           {
             "charIndex": 3,
-            "startMs": 1100,
-            "endMs": 1420
+            "startMs": 1080,
+            "endMs": 1320
           },
           {
             "charIndex": 4,
-            "startMs": 1420,
-            "endMs": 1740
+            "startMs": 1320,
+            "endMs": 1600
           },
           {
             "charIndex": 5,
-            "startMs": 1740,
-            "endMs": 2200
+            "startMs": 1690,
+            "endMs": 1960
           },
           {
             "charIndex": 6,
-            "startMs": 2200,
-            "endMs": 2380
+            "startMs": 1970,
+            "endMs": 2340
           },
           {
             "charIndex": 7,
             "startMs": 2380,
-            "endMs": 2740
+            "endMs": 2690
           },
           {
             "charIndex": 8,
-            "startMs": 2740,
-            "endMs": 3000
+            "startMs": 2880,
+            "endMs": 3140
           },
           {
             "charIndex": 9,
-            "startMs": 3000,
-            "endMs": 3194
+            "startMs": 3150,
+            "endMs": 3470
+          },
+          {
+            "charIndex": 10,
+            "startMs": 3480,
+            "endMs": 3830
           }
         ]
+      },
+      "zhuyinOverrides": {
+        "8": "ㄧˊ"
       }
     },
     {
@@ -976,8 +981,8 @@
         "外觀像跑車。"
       ],
       "focusChar": "推",
-      "imageNotes": "大型超市裡，一台附紅色跑車造型兒童座位的購物手推車，購物籃與推把完整可見。",
-      "imagePrompt": "依 L058 鉛筆水彩畫風與固定角色參考圖。方形，無可讀文字或數字。大型超市裡，一台附紅色跑車造型兒童座位的購物手推車，購物籃與推把完整可見。",
+      "imageNotes": "參考老師提供的賣場親子購物車照片。前方是有弧形車頂、紅色跑車外殼和方向盤的兒童車艙，後方是高網籃及成人推把，共用連續底架。從推把側看，前景網籃的近側籃框遮住一部分後方座椅。",
+      "imagePrompt": "依 L058 鉛筆水彩畫風與固定角色參考圖。方形，無可讀文字或數字。參考老師提供的賣場親子購物車照片。前方是有弧形車頂、紅色跑車外殼和方向盤的兒童車艙，後方是高網籃及成人推把，共用連續底架。從推把側看，前景網籃的近側籃框遮住一部分後方座椅。",
       "approved": true,
       "imageSrc": "/assets/lessons/L574/images/L574-S03.webp",
       "audio": {
@@ -1345,119 +1350,158 @@
     {
       "id": "L574-G05-wrong-one",
       "expected": "我們計畫去日本觀光旅遊",
-      "transcript": "我們計劃去日本觀光旅遊。",
+      "transcript": "我们计划去日本观光旅游。",
+      "secondaryTranscript": "我们计划去日本观光旅游。",
       "words": [
         {
-          "word": "我們",
+          "word": "我们",
           "start": 0,
-          "end": 0.5400000214576721
+          "end": 0.47999998927116394
         },
         {
-          "word": "計",
-          "start": 0.5400000214576721,
-          "end": 1.0199999809265137
+          "word": "计",
+          "start": 0.47999998927116394,
+          "end": 1
         },
         {
-          "word": "劃",
-          "start": 1.0199999809265137,
+          "word": "划",
+          "start": 1,
           "end": 1.2599999904632568
         },
         {
           "word": "去",
           "start": 1.2599999904632568,
-          "end": 1.6799999475479126
+          "end": 1.6200000047683716
         },
         {
           "word": "日本",
-          "start": 1.6799999475479126,
-          "end": 2.1600000858306885
+          "start": 1.6200000047683716,
+          "end": 2.0999999046325684
         },
         {
-          "word": "觀",
-          "start": 2.1600000858306885,
-          "end": 2.5799999237060547
+          "word": "观",
+          "start": 2.0999999046325684,
+          "end": 2.5
         },
         {
           "word": "光",
-          "start": 2.5799999237060547,
-          "end": 2.819999933242798
+          "start": 2.5,
+          "end": 2.740000009536743
         },
         {
           "word": "旅",
-          "start": 2.819999933242798,
-          "end": 3.0799999237060547
+          "start": 2.740000009536743,
+          "end": 3
         },
         {
-          "word": "遊。",
-          "start": 3.0799999237060547,
-          "end": 3.359999895095825
+          "word": "游。",
+          "start": 3,
+          "end": 3.2799999713897705
         }
       ],
       "audio": {
         "src": "/assets/lessons/L574/audio/L574-G05-wrong-one.m4a",
-        "durationMs": 3552,
+        "durationMs": 3459,
         "charTimings": [
           {
             "charIndex": 0,
             "startMs": 0,
-            "endMs": 270
+            "endMs": 240
           },
           {
             "charIndex": 1,
-            "startMs": 270,
-            "endMs": 540
+            "startMs": 240,
+            "endMs": 480
           },
           {
             "charIndex": 2,
-            "startMs": 540,
-            "endMs": 1020
+            "startMs": 480,
+            "endMs": 1000
           },
           {
             "charIndex": 3,
-            "startMs": 1020,
+            "startMs": 1000,
             "endMs": 1260
           },
           {
             "charIndex": 4,
             "startMs": 1260,
-            "endMs": 1680
+            "endMs": 1620
           },
           {
             "charIndex": 5,
-            "startMs": 1680,
-            "endMs": 1920
+            "startMs": 1620,
+            "endMs": 1860
           },
           {
             "charIndex": 6,
-            "startMs": 1920,
+            "startMs": 1860,
             "endMs": 2160
           },
           {
             "charIndex": 7,
-            "startMs": 2160,
-            "endMs": 2580
+            "startMs": 2220,
+            "endMs": 2520
           },
           {
             "charIndex": 8,
-            "startMs": 2580,
-            "endMs": 2820
+            "startMs": 2520,
+            "endMs": 2770
           },
           {
             "charIndex": 9,
-            "startMs": 2820,
-            "endMs": 3080
+            "startMs": 2770,
+            "endMs": 3020
           },
           {
             "charIndex": 10,
-            "startMs": 3080,
-            "endMs": 3416
+            "startMs": 3020,
+            "endMs": 3300
           }
         ]
       },
       "levelsDb": {
-        "mean": -17,
-        "peak": -1.9
-      }
+        "mean": -17.2,
+        "peak": -2
+      },
+      "pronunciationChecks": [
+        {
+          "charIndex": 7,
+          "char": "觀",
+          "zhuyin": "ㄍㄨㄢ",
+          "samplesMsHz": [
+            [
+              2260,
+              246
+            ],
+            [
+              2290,
+              242
+            ],
+            [
+              2350,
+              232
+            ],
+            [
+              2380,
+              232
+            ],
+            [
+              2440,
+              242
+            ],
+            [
+              2470,
+              239
+            ],
+            [
+              2500,
+              235
+            ]
+          ]
+        }
+      ],
+      "revision": "Coral 整句獨立重錄。剪除句尾靜音；按波形核對觀光兩字位置。"
     },
     {
       "id": "L574-G05-wrong-two",
@@ -1580,16 +1624,16 @@
   "productionQA": {
     "vocabulary": "核准句、Han 字數、分行、遊戲索引及選項用字均通過。跨句覆蓋推3、觀2、測2、計2、量1、度1。「量」出現兩次。",
     "images": [
-      "S01 style-lock PASS，cast PASS。主角女孩、泥地的一串犬足印及只在思考泡泡裡出現的小狗清楚。",
+      "S01 style-lock PASS，cast PASS。以 L058 核對畫風，依 xiaoguang.webp 核對小光的圓眼鏡、海軍藍背心與綠色背包。高山岩面裡的菊石化石是實景線索，活菊石與古海只在思考泡泡。",
       "S02 style-lock PASS，cast PASS。主角女孩推門，陌生同學回頭；女主角的驚訝與尷尬可辨。",
-      "S03 style-lock PASS，cast 不適用。紅色跑車座椅、實際購物籃與推把都是同一輛手推車。",
+      "S03 style-lock PASS，cast 不適用。並排比對 L058 與老師提供的賣場親子購物車照片。車艙在前，網籃與推把在後，從推把側取景，讓近側網籃自然遮住部分座椅。",
       "S04 style-lock PASS，cast PASS。書包置於電子體重計，女孩低頭查看，刻度窗沒有可讀數字，牆面既有字樣已移除。",
       "S05 style-lock PASS，cast PASS。固定一家四口，泡泡內有富士山、櫻花、日式建築。"
     ],
-    "audio": "10 個 OpenAI Coral M4A 全部完整解碼及轉錄。G02 兩段獨立錄製；G05 三項均為各自完整錄音，平均音量最大差 0.2 dB。S04「測量」量為 ㄌㄧㄤˊ、「重量」量為 ㄌㄧㄤˋ；S05「假」為 ㄐㄧㄚˋ，均由音高曲線確認。",
-    "timing": "5 句使用專案 assets:align:ai，執行時補上轉錄用簡繁體及「劃／畫」對照，並按波形細調兩個量字的位置。對照只用於轉錄比對。G02/G05 另核對。每句尾段在 300 ms 內。",
-    "browser": "Browser QA（瀏覽器播放檢查）：Chrome 本機預覽 5 張圖解碼，10 個音檔播到結束，五句觸發逐字高亮。G01、G03、G04、G05 已完成作答。第四句圖卡兩個量字各自顯示正確聲調，G04 使用現有逐字卡及整句重播。G02 教讀畫面已核對，實體麥克風、串接回放與主觀人工聽驗未實測。",
-    "mediaBytes": 1555046,
-    "checkedMain": "3efcc81c7c7e3756570e635fd1d36a94e530316c"
+    "audio": "10 個 OpenAI Coral M4A 完整解碼及轉錄。G02 兩段獨立錄製；G05 三項均為完整錄音，平均音量最大差 0.2 dB。O2「我們計畫去日本觀光旅遊。」整句重錄，兩套轉錄均符合字稿，「觀」為高平第一聲 ㄍㄨㄢ。S04 的兩個「量」及 S05「假」均由音高曲線確認。 S01 新句完整重錄，「一片」的「一」依音高與注音核對為 ㄧˊ。",
+    "timing": "5 句使用專案 assets:align:ai，執行時補上轉錄用簡繁體及「劃／畫」對照，並按波形細調兩個量字的位置。G02/G05 分別核對。O2 重做逐字對齊，觀光各有獨立時間碼。每句尾段在 300 ms 內。 S01 另以正式對齊工具重跑新句，按波形修正到 11 個時間碼。",
+    "browser": "Browser QA（瀏覽器播放檢查）：Chrome 本機預覽 5 張圖解碼，10 個音檔播到結束，五句觸發逐字高亮。G01、G03、G04、G05 已完成作答。第四句圖卡兩個量字各自顯示正確聲調，G04 使用現有逐字卡及整句重播。G02 教讀畫面已核對，實體麥克風、串接回放與主觀人工聽驗未實測。 修訂版重驗 5／5 張圖與 10／10 音檔，實測 G01 顯示新句、圖卡可播放且逐字高亮，點選第二字「推」可過關。",
+    "mediaBytes": 1545857,
+    "checkedMain": "01d9e52d7c8e7418b5843d1aeb413b1dc82c5bb5"
   }
 }

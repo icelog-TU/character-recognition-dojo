@@ -1,115 +1,146 @@
 [
   {
     "id": "L574-S01",
-    "expected": "我推測這是小狗的腳印",
-    "transcript": "我推測這是小狗的腳印。",
+    "expected": "我推測這裡以前是一片海",
+    "transcript": "我推測,這裡以前是一片海。",
+    "secondaryTranscript": "我推测，这里以前是一片海。",
     "words": [
       {
         "word": "我",
         "start": 0,
-        "end": 0.41999998688697815
+        "end": 0.30000001192092896
       },
       {
         "word": "推",
-        "start": 0.41999998688697815,
-        "end": 0.8199999928474426
+        "start": 0.30000001192092896,
+        "end": 0.5799999833106995
       },
       {
         "word": "測",
-        "start": 0.8199999928474426,
-        "end": 1.100000023841858
+        "start": 0.5799999833106995,
+        "end": 0.9800000190734863
       },
       {
-        "word": "這是",
-        "start": 1.100000023841858,
-        "end": 1.7400000095367432
+        "word": "這裡",
+        "start": 1.340000033378601,
+        "end": 1.5
       },
       {
-        "word": "小",
-        "start": 1.7400000095367432,
-        "end": 2.2200000286102295
+        "word": "以前",
+        "start": 1.5,
+        "end": 2.2799999713897705
       },
       {
-        "word": "狗",
-        "start": 2.2200000286102295,
-        "end": 2.359999895095825
+        "word": "是",
+        "start": 2.2799999713897705,
+        "end": 2.9000000953674316
       },
       {
-        "word": "的",
-        "start": 2.359999895095825,
-        "end": 2.740000009536743
+        "word": "一",
+        "start": 2.9000000953674316,
+        "end": 3.180000066757202
       },
       {
-        "word": "腳",
-        "start": 2.740000009536743,
-        "end": 3
+        "word": "片",
+        "start": 3.180000066757202,
+        "end": 3.4600000381469727
       },
       {
-        "word": "印。",
-        "start": 3,
-        "end": 3.140000104904175
+        "word": "海。",
+        "start": 3.4600000381469727,
+        "end": 3.740000009536743
       }
     ],
     "audio": {
       "src": "/assets/lessons/L574/audio/L574-S01.m4a",
-      "durationMs": 3343,
+      "durationMs": 3970,
       "charTimings": [
         {
           "charIndex": 0,
           "startMs": 0,
-          "endMs": 400
+          "endMs": 240
         },
         {
           "charIndex": 1,
-          "startMs": 400,
-          "endMs": 800
+          "startMs": 290,
+          "endMs": 570
         },
         {
           "charIndex": 2,
-          "startMs": 800,
-          "endMs": 1100
+          "startMs": 575,
+          "endMs": 880
         },
         {
           "charIndex": 3,
-          "startMs": 1100,
-          "endMs": 1420
+          "startMs": 1080,
+          "endMs": 1320
         },
         {
           "charIndex": 4,
-          "startMs": 1420,
-          "endMs": 1740
+          "startMs": 1320,
+          "endMs": 1600
         },
         {
           "charIndex": 5,
-          "startMs": 1740,
-          "endMs": 2200
+          "startMs": 1690,
+          "endMs": 1960
         },
         {
           "charIndex": 6,
-          "startMs": 2200,
-          "endMs": 2380
+          "startMs": 1970,
+          "endMs": 2340
         },
         {
           "charIndex": 7,
           "startMs": 2380,
-          "endMs": 2740
+          "endMs": 2690
         },
         {
           "charIndex": 8,
-          "startMs": 2740,
-          "endMs": 3000
+          "startMs": 2880,
+          "endMs": 3140
         },
         {
           "charIndex": 9,
-          "startMs": 3000,
-          "endMs": 3194
+          "startMs": 3150,
+          "endMs": 3470
+        },
+        {
+          "charIndex": 10,
+          "startMs": 3480,
+          "endMs": 3830
         }
       ]
     },
     "levelsDb": {
-      "mean": -17,
-      "peak": -3
-    }
+      "mean": -17.4,
+      "peak": -2
+    },
+    "pronunciationChecks": [
+      {
+        "charIndex": 8,
+        "char": "一",
+        "zhuyin": "ㄧˊ",
+        "samplesMsHz": [
+          [
+            2980,
+            165
+          ],
+          [
+            3040,
+            195
+          ],
+          [
+            3070,
+            229
+          ],
+          [
+            3100,
+            239
+          ]
+        ]
+      }
+    ]
   },
   {
     "id": "L574-S02",
@@ -830,119 +861,158 @@
   {
     "id": "L574-G05-wrong-one",
     "expected": "我們計畫去日本觀光旅遊",
-    "transcript": "我們計劃去日本觀光旅遊。",
+    "transcript": "我们计划去日本观光旅游。",
+    "secondaryTranscript": "我们计划去日本观光旅游。",
     "words": [
       {
-        "word": "我們",
+        "word": "我们",
         "start": 0,
-        "end": 0.5400000214576721
+        "end": 0.47999998927116394
       },
       {
-        "word": "計",
-        "start": 0.5400000214576721,
-        "end": 1.0199999809265137
+        "word": "计",
+        "start": 0.47999998927116394,
+        "end": 1
       },
       {
-        "word": "劃",
-        "start": 1.0199999809265137,
+        "word": "划",
+        "start": 1,
         "end": 1.2599999904632568
       },
       {
         "word": "去",
         "start": 1.2599999904632568,
-        "end": 1.6799999475479126
+        "end": 1.6200000047683716
       },
       {
         "word": "日本",
-        "start": 1.6799999475479126,
-        "end": 2.1600000858306885
+        "start": 1.6200000047683716,
+        "end": 2.0999999046325684
       },
       {
-        "word": "觀",
-        "start": 2.1600000858306885,
-        "end": 2.5799999237060547
+        "word": "观",
+        "start": 2.0999999046325684,
+        "end": 2.5
       },
       {
         "word": "光",
-        "start": 2.5799999237060547,
-        "end": 2.819999933242798
+        "start": 2.5,
+        "end": 2.740000009536743
       },
       {
         "word": "旅",
-        "start": 2.819999933242798,
-        "end": 3.0799999237060547
+        "start": 2.740000009536743,
+        "end": 3
       },
       {
-        "word": "遊。",
-        "start": 3.0799999237060547,
-        "end": 3.359999895095825
+        "word": "游。",
+        "start": 3,
+        "end": 3.2799999713897705
       }
     ],
     "audio": {
       "src": "/assets/lessons/L574/audio/L574-G05-wrong-one.m4a",
-      "durationMs": 3552,
+      "durationMs": 3459,
       "charTimings": [
         {
           "charIndex": 0,
           "startMs": 0,
-          "endMs": 270
+          "endMs": 240
         },
         {
           "charIndex": 1,
-          "startMs": 270,
-          "endMs": 540
+          "startMs": 240,
+          "endMs": 480
         },
         {
           "charIndex": 2,
-          "startMs": 540,
-          "endMs": 1020
+          "startMs": 480,
+          "endMs": 1000
         },
         {
           "charIndex": 3,
-          "startMs": 1020,
+          "startMs": 1000,
           "endMs": 1260
         },
         {
           "charIndex": 4,
           "startMs": 1260,
-          "endMs": 1680
+          "endMs": 1620
         },
         {
           "charIndex": 5,
-          "startMs": 1680,
-          "endMs": 1920
+          "startMs": 1620,
+          "endMs": 1860
         },
         {
           "charIndex": 6,
-          "startMs": 1920,
+          "startMs": 1860,
           "endMs": 2160
         },
         {
           "charIndex": 7,
-          "startMs": 2160,
-          "endMs": 2580
+          "startMs": 2220,
+          "endMs": 2520
         },
         {
           "charIndex": 8,
-          "startMs": 2580,
-          "endMs": 2820
+          "startMs": 2520,
+          "endMs": 2770
         },
         {
           "charIndex": 9,
-          "startMs": 2820,
-          "endMs": 3080
+          "startMs": 2770,
+          "endMs": 3020
         },
         {
           "charIndex": 10,
-          "startMs": 3080,
-          "endMs": 3416
+          "startMs": 3020,
+          "endMs": 3300
         }
       ]
     },
     "levelsDb": {
-      "mean": -17,
-      "peak": -1.9
-    }
+      "mean": -17.2,
+      "peak": -2
+    },
+    "pronunciationChecks": [
+      {
+        "charIndex": 7,
+        "char": "觀",
+        "zhuyin": "ㄍㄨㄢ",
+        "samplesMsHz": [
+          [
+            2260,
+            246
+          ],
+          [
+            2290,
+            242
+          ],
+          [
+            2350,
+            232
+          ],
+          [
+            2380,
+            232
+          ],
+          [
+            2440,
+            242
+          ],
+          [
+            2470,
+            239
+          ],
+          [
+            2500,
+            235
+          ]
+        ]
+      }
+    ],
+    "revision": "Coral 整句獨立重錄。剪除句尾靜音；按波形核對觀光兩字位置。"
   },
   {
     "id": "L574-G05-wrong-two",
