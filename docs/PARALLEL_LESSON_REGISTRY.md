@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L584 | 免 | claimed | A044 Production B | codex/l584-complete-package | L581–L583 | 靜、浪、費 | curriculum-workflow/lesson-requests/L584.json; curriculum-workflow/generated/L584-generation-packet.md; curriculum-workflow/drafts/L584-draft.json | public/assets/lessons/L584/ | 老師已核准，從 99ec1a01 領件。 |
+| L584 | 免 | ready-blocked-by-dependency | A044 Production B | codex/l584-complete-package | L582、L583 | 浪、費 | curriculum-workflow/lesson-requests/L584.json; curriculum-workflow/generated/L584-generation-packet.md; curriculum-workflow/drafts/L584-draft.json | public/assets/lessons/L584/ | dependency-blocked-asset-complete，正式基準 5bc80015。 |
 
 ## Status Values
 
