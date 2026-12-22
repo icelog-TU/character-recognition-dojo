@@ -978,57 +978,57 @@
       "imageSrc": "/assets/lessons/L573/images/L573-S01.webp",
       "audio": {
         "src": "/assets/lessons/L573/audio/L573-S01.m4a",
-        "durationMs": 3690,
+        "durationMs": 3820,
         "charTimings": [
           {
             "charIndex": 0,
             "startMs": 0,
-            "endMs": 460
+            "endMs": 420
           },
           {
             "charIndex": 1,
-            "startMs": 460,
-            "endMs": 760
+            "startMs": 420,
+            "endMs": 780
           },
           {
             "charIndex": 2,
-            "startMs": 760,
-            "endMs": 1080
+            "startMs": 780,
+            "endMs": 1100
           },
           {
             "charIndex": 3,
-            "startMs": 1080,
-            "endMs": 1480
+            "startMs": 1100,
+            "endMs": 1390
           },
           {
             "charIndex": 4,
-            "startMs": 1640,
-            "endMs": 2020
+            "startMs": 1760,
+            "endMs": 2140
           },
           {
             "charIndex": 5,
-            "startMs": 2020,
-            "endMs": 2320
+            "startMs": 2140,
+            "endMs": 2480
           },
           {
             "charIndex": 6,
-            "startMs": 2320,
-            "endMs": 2660
+            "startMs": 2480,
+            "endMs": 2780
           },
           {
             "charIndex": 7,
-            "startMs": 2660,
-            "endMs": 2880
+            "startMs": 2780,
+            "endMs": 3020
           },
           {
             "charIndex": 8,
-            "startMs": 2880,
-            "endMs": 3220
+            "startMs": 3020,
+            "endMs": 3340
           },
           {
             "charIndex": 9,
-            "startMs": 3220,
-            "endMs": 3400
+            "startMs": 3340,
+            "endMs": 3640
           }
         ]
       }
@@ -1042,8 +1042,8 @@
         "溫室裡拍照。"
       ],
       "focusChar": "觀",
-      "imageNotes": "植物園大型玻璃溫室內，漂亮熱帶植物環繞，遊客正在拍照。",
-      "imagePrompt": "以整套 L058 為畫風參考，採鉛筆水彩細緻描繪與暖色自然光。固定人物比對精修角色錨點，構圖為有安全邊界的方形，手機可辨讀，畫面無文字及數字。植物園大型玻璃溫室內，漂亮熱帶植物環繞，遊客正在拍照。",
+      "imageNotes": "植物園大型玻璃溫室內，熱帶植物環繞。兩位與主角家人無關的陌生遊客，一位銀髮橘衫遊客舉起相機拍照，另一位灰白短捲髮、深綠背心與紫圍巾的遊客在旁看花。",
+      "imagePrompt": "以整套 L058 為畫風參考，採鉛筆水彩細緻描繪與暖色自然光。方形構圖，保留溫室建築與植物，遊客外貌和衣著與主角家人有清楚區別，畫面無文字及數字。植物園大型玻璃溫室內，熱帶植物環繞。兩位與主角家人無關的陌生遊客，一位銀髮橘衫遊客舉起相機拍照，另一位灰白短捲髮、深綠背心與紫圍巾的遊客在旁看花。",
       "approved": true,
       "imageSrc": "/assets/lessons/L573/images/L573-S02.webp",
       "audio": {
@@ -1500,10 +1500,11 @@
   },
   "productionQA": {
     "curriculum": "核對五句定稿、用字邊界、Han 字數、覆蓋、分行、Stage 4 索引及等長錯句。",
-    "images": "S01 style-lock PASS, cast PASS。小光準備觀星用品，夜空流星出現在思考泡泡。\nS02 style-lock PASS, cast PASS。遊客在玻璃溫室裡拍照，周圍是熱帶植物。\nS03 style-lock PASS, cast PASS。身穿印度傳統服飾的舞者在台上表演，主角一家在台下觀看。\nS04 style-lock PASS, cast PASS。固定哥哥擊打力量測試機的軟墊，旁邊一列指示燈亮起。\nS05 style-lock PASS, cast PASS。固定女孩與小月在校園查看透明雨量計，只有短線刻度。\n五張最終 WebP 逐張並排對照 L058 全套風格、精修示例與適用角色參考，無可讀文字或數字。",
+    "images": "S01 style-lock PASS, cast PASS。小光準備觀星用品，夜空流星出現在思考泡泡。\nS02 style-lock PASS, cast PASS。玻璃溫室裡兩位銀髮遊客的服裝、年齡與外貌皆與主角爸媽清楚區別，其中一位正在拍照。\nS03 style-lock PASS, cast PASS。身穿印度傳統服飾的舞者在台上表演，主角一家在台下觀看。\nS04 style-lock PASS, cast PASS。固定哥哥擊打力量測試機的軟墊，旁邊一列指示燈亮起。\nS05 style-lock PASS, cast PASS。固定女孩與小月在校園查看透明雨量計，只有短線刻度。\n五張最終 WebP 逐張並排對照 L058 全套風格、精修示例與適用角色參考，無可讀文字或數字。",
     "audio": "OpenAI 單字輸入生成「觀」。五句、G02 前後綴和兩個 G05 錯句各自從完整核准文字生成。音訊以課程工具正規化音量並縮短句尾靜音。「觀」字卡、G02 後綴與 G05 第一錯句重錄後由兩個模型確認文字。聲學抽查核對「觀」一聲，以及「力量」和雨量計選項中的「量」四聲。",
     "timing": "五句及四段 Stage 4 音訊完成 AI 逐字對時。S05 兩個「看」各有獨立且不重疊的逐字區間。",
     "browser": "Browser QA（390×844 Chrome）：五張圖皆成功解碼，十段音訊均播放到結束，模擬麥克風錄音與回放成功。實體裝置的完整課程流程未測試。",
-    "release": "基準 06a5bac3 至 L569／R070。L570 已進 main，准用字重核一致。Release 待 L571、L572、R071/R072。"
+    "release": "基準 06a5bac3 至 L569／R070。L570 已進 main，准用字重核一致。Release 待 L571、L572、R071/R072。",
+    "teacherReviewRepair": "S01 依老師回饋整句重錄，雙模型轉錄均辨識「今晚」，並核對「晚」有明顯低音區的第三聲。已重新逐字對時。S02 只更換溫室中的兩位遊客。兩項均通過手機尺寸 Chrome 複驗。"
   }
 }

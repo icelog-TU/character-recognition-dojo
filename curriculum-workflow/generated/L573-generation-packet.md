@@ -22,7 +22,7 @@ Package status: dependency-blocked-asset-complete
 - spokenText：觀光客在溫室裡拍照
 - displayLines：觀光客在 / 溫室裡拍照。
 - focusChar：觀
-- imageNotes：植物園大型玻璃溫室內，漂亮熱帶植物環繞，遊客正在拍照。
+- imageNotes：植物園大型玻璃溫室內，熱帶植物環繞。兩位與主角家人無關的陌生遊客，一位銀髮橘衫遊客舉起相機拍照，另一位灰白短捲髮、深綠背心與紫圍巾的遊客在旁看花。
 - 圖檔：/assets/lessons/L573/images/L573-S02.webp
 - 音檔：/assets/lessons/L573/audio/L573-S02.m4a
 
@@ -76,7 +76,7 @@ Package status: dependency-blocked-asset-complete
 ## 逐張圖像驗收
 
 - S01 style-lock PASS, cast PASS。小光準備觀星用品，夜空流星出現在思考泡泡。
-- S02 style-lock PASS, cast PASS。遊客在玻璃溫室裡拍照，周圍是熱帶植物。
+- S02 style-lock PASS, cast PASS。玻璃溫室裡兩位銀髮遊客的服裝、年齡與外貌皆與主角爸媽清楚區別，其中一位正在拍照。
 - S03 style-lock PASS, cast PASS。身穿印度傳統服飾的舞者在台上表演，主角一家在台下觀看。
 - S04 style-lock PASS, cast PASS。固定哥哥擊打力量測試機的軟墊，旁邊一列指示燈亮起。
 - S05 style-lock PASS, cast PASS。固定女孩與小月在校園查看透明雨量計，只有短線刻度。
@@ -91,3 +91,7 @@ Browser QA（390×844 Chrome）：五張圖皆成功解碼，十段音訊均播�
 ## 交付
 
 基準 06a5bac3 至 L569／R070。L570 已進 main，准用字重核一致。Release 待 L571、L572、R071/R072。
+
+## 教師複核修正
+
+S01 依老師回饋整句重錄，雙模型轉錄均辨識「今晚」，並核對「晚」有明顯低音區的第三聲。已重新逐字對時。S02 只更換溫室中的兩位遊客。兩項均通過手機尺寸 Chrome 複驗。
