@@ -1,0 +1,80 @@
+{
+  "unit": "L583",
+  "packageStatus": "partial-package",
+  "imageBytes": 1042960,
+  "tool": "內建 imagegen",
+  "rejectedImages": [],
+  "styleReferences": "逐張比對實際 WebP、L058 全套、精修 L115/L118/L119/L128 參考與 L154/L162/L163 固定家庭參考。",
+  "imageTextException": {
+    "sentenceId": "L583-S05",
+    "approval": "老師核准，僅 L583-S05 可用指定數字入圖。",
+    "allowed": [
+      {
+        "icon": "書本",
+        "digits": "30"
+      },
+      {
+        "icon": "貨車",
+        "digits": "80"
+      }
+    ],
+    "scope": "僅平板兩列，其他插圖與畫面區域不得出現文字或數字。"
+  },
+  "images": [
+    {
+      "id": "L583-S01",
+      "cast": "PASS",
+      "details": "固定女孩和媽媽依家族圖比對。女孩用夾子夾起大量食物，媽媽指向她的餐盤提醒。無文字、數字。",
+      "file": "L583-S01.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 222394,
+      "sha256": "5b4f873246d96fec43a0492eb05ee65b385dfca4ee3c5755322a241fdeb64196",
+      "styleLock": "PASS"
+    },
+    {
+      "id": "L583-S02",
+      "cast": "PASS",
+      "details": "依家族圖比對固定女孩。她坐在海邊乾燥處，閉眼、淚痕可見，後方海浪清楚。無文字、數字。",
+      "file": "L583-S02.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 191506,
+      "sha256": "fd25921f870e0bdf7af14c5b17f93f13b3165668c7d9b5e706487a5ae6049893",
+      "styleLock": "PASS"
+    },
+    {
+      "id": "L583-S03",
+      "cast": "N/A",
+      "details": "一般家庭角色以髮型與衣著和主角家人區分。媽媽做小聲手勢、寶寶熟睡、較大孩子在玩積木。無文字、數字。",
+      "file": "L583-S03.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 231708,
+      "sha256": "4d903dcb530057a10874b591544071aadd9d413ec11b170638dcab478ea91841",
+      "styleLock": "PASS"
+    },
+    {
+      "id": "L583-S04",
+      "cast": "PASS",
+      "details": "依家族圖比對固定母女，櫃台工作人員與媽媽的髮型和衣著有別，後方學生在寫功課。無文字、數字。",
+      "file": "L583-S04.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 205166,
+      "sha256": "ee5589c10c567f70e8fd0178da8fae7a69aeee54020642691764b5e608d10e0f",
+      "styleLock": "PASS"
+    },
+    {
+      "id": "L583-S05",
+      "cast": "PASS",
+      "details": "依家族圖比對固定爸爸。平板上排書本圖示旁 30，下排貨車圖示旁 80，全圖無其他文字或數字。符合老師核准的 S05 單圖例外。",
+      "file": "L583-S05.webp",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 192186,
+      "sha256": "1f47af4311c589d8f1655e87894915f6aef97a166246f6530925a3cf6580a6e7",
+      "styleLock": "PASS"
+    }
+  ]
+}
