@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L574 | 推 | ready-blocked-by-dependency | Production D (A044) | codex/l574-complete-package (claim 5640e8ba) | L571, L572, L573 | 計、測、觀 | curriculum-workflow/lesson-requests/L574.json / curriculum-workflow/generated/L574-generation-packet.md / curriculum-workflow/drafts/L574-draft.json | public/assets/lessons/L574/ / curriculum-workflow/audio-inbox/L574/ | Complete package. Release waits for L571, L572, L573, R071, R072. |
+| L574 | 推 | needs-rework | Production D (A044) | codex/l574-complete-package (claim 5640e8ba) | L571, L572, L573 | 計、測、觀 | curriculum-workflow/lesson-requests/L574.json / curriculum-workflow/generated/L574-generation-packet.md / curriculum-workflow/drafts/L574-draft.json | public/assets/lessons/L574/ / curriculum-workflow/audio-inbox/L574/ | Teacher revision in progress. Hold Release and do not integrate ce4d3a84. A replacement SHA will follow. |
 
 ## Status Values
 
