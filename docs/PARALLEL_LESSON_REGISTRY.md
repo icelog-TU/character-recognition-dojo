@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L568 | 溫 | claimed | A044 Production C | `codex/l568-complete-package` | L567 | 退 | `curriculum-workflow/lesson-requests/L568.json`, `curriculum-workflow/generated/L568-generation-packet.md`, `curriculum-workflow/drafts/L568-draft.json` | `public/assets/lessons/L568/`, `curriculum-workflow/audio-inbox/L568/` | Teacher-approved L568 production claim. |
 
 ## Status Values
 
