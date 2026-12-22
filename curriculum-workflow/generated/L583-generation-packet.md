@@ -1,8 +1,8 @@
 # L583「費」生成資料包
 
-packageStatus partial-package
+packageStatus dependency-blocked-asset-complete
 
-交辦基準為 cb155cc7，正式課至 L578「價」，複習課至 R072。L579、L580、L581、L582 為前置，開工暫用字平、安、靜、浪。L579、L580 在製作期間已合入，發布只待 L581、L582。
+交辦基準為 cb155cc7，正式課至 L578「價」，複習課至 R072。L579、L580、L581、L582 為前置，開工暫用字平、安、靜、浪。製作期間已合入的依賴已自阻擋清單移除，發布待 L582。
 
 ## 定稿
 
@@ -26,7 +26,7 @@ packageStatus partial-package
 
 老師明確核准僅 L583-S05 平板入圖數字。書本圖示旁 30，貨車圖示旁 80，畫面不得出現其他文字或數字。S01、S02、S03、S04 全圖無文字與數字。
 
-圖稿使用內建 imagegen。最終 WebP 逐張對照 L058、精修畫風及各角色情境參考。音檔與逐字時間待語音流程核准。
+圖稿使用內建 imagegen。最終 WebP 逐張對照 L058、精修畫風及各角色情境參考。老師明確同意以 OpenAI 語音 API 生成本課核准文字。10 個音檔獨立生成，5 句與兩個錯項為各自完整錄音，處理時僅修整前後留白與音量。逐字時間在本機由 Faster-Whisper 產生，並以 SenseVoice 和音高曲線交叉檢查。
 
 - L583-S01 style-lock PASS，cast PASS。固定女孩和媽媽依家族圖比對。女孩用夾子夾起大量食物，媽媽指向她的餐盤提醒。無文字、數字。
 - L583-S02 style-lock PASS，cast PASS。依家族圖比對固定女孩。她坐在海邊乾燥處，閉眼、淚痕可見，後方海浪清楚。無文字、數字。
@@ -35,3 +35,5 @@ packageStatus partial-package
 - L583-S05 style-lock PASS，cast PASS。依家族圖比對固定爸爸。平板上排書本圖示旁 30，下排貨車圖示旁 80，全圖無其他文字或數字。符合老師核准的 S05 單圖例外。
 
 五張 WebP 為 1024 × 1024，總計 1042960 bytes。沒有淘汰圖稿。
+
+Browser QA 在 390 px Chrome 測試頁確認五張 WebP 解碼、十個 M4A 播放完畢，以及九組逐字反白。G05 平均音量差 0.5 dB。全課素材 1499773 bytes。

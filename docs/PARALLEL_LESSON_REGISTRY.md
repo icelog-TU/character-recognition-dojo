@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L583 | 費 | assets | Production A / A044 | `codex/l583-complete-package` | L579, L580, L581, L582 | 平、安、靜、浪 | `curriculum-workflow/lesson-requests/L583.json`, `curriculum-workflow/generated/L583-generation-packet.md`, `curriculum-workflow/drafts/L583-draft.json` | `public/assets/lessons/L583/` | partial-package。五張 WebP 已驗，含 S05 入圖數字例外。等待錄音授權。 |
+| L583 | 費 | ready-blocked-by-dependency | Production A / A044 | `codex/l583-complete-package` | L579, L580, L581, L582 | 平、安、靜、浪 | `curriculum-workflow/lesson-requests/L583.json`, `curriculum-workflow/generated/L583-generation-packet.md`, `curriculum-workflow/drafts/L583-draft.json` | `public/assets/lessons/L583/` | dependency-blocked-asset-complete。5 WebP、10 M4A、9 組逐字時間。 |
 
 ## Status Values
 
