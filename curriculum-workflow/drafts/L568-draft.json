@@ -927,57 +927,57 @@
       "imageSrc": "/assets/lessons/L568/images/L568-S01.webp",
       "audio": {
         "src": "/assets/lessons/L568/audio/L568-S01.m4a",
-        "durationMs": 3380,
+        "durationMs": 3550,
         "charTimings": [
           {
             "charIndex": 0,
             "startMs": 0,
-            "endMs": 440
+            "endMs": 400
           },
           {
             "charIndex": 1,
-            "startMs": 440,
-            "endMs": 780
+            "startMs": 400,
+            "endMs": 640
           },
           {
             "charIndex": 2,
-            "startMs": 780,
-            "endMs": 1100
+            "startMs": 640,
+            "endMs": 1000
           },
           {
             "charIndex": 3,
-            "startMs": 1100,
-            "endMs": 1340
+            "startMs": 1000,
+            "endMs": 1260
           },
           {
             "charIndex": 4,
-            "startMs": 1340,
-            "endMs": 1760
+            "startMs": 1260,
+            "endMs": 1454
           },
           {
             "charIndex": 5,
-            "startMs": 1760,
-            "endMs": 2080
+            "startMs": 2051,
+            "endMs": 2300
           },
           {
             "charIndex": 6,
-            "startMs": 2080,
-            "endMs": 2400
+            "startMs": 2300,
+            "endMs": 2560
           },
           {
             "charIndex": 7,
-            "startMs": 2400,
-            "endMs": 2640
+            "startMs": 2560,
+            "endMs": 2840
           },
           {
             "charIndex": 8,
-            "startMs": 2640,
-            "endMs": 2920
+            "startMs": 2840,
+            "endMs": 3120
           },
           {
             "charIndex": 9,
-            "startMs": 2920,
-            "endMs": 3140
+            "startMs": 3120,
+            "endMs": 3369
           }
         ]
       }
@@ -1434,6 +1434,7 @@
     "audio": "OpenAI 單字輸入生成「溫」。五句、G02 前後綴和兩個 G05 錯句各自從完整核准文字生成。音訊以課程工具正規化音量並縮短句尾靜音。G02 單字前綴重錄，轉錄及降調支持「氣」ㄑㄧˋ。後綴以含逗號的完整短語獨立重錄，在「大」後保留停頓。",
     "timing": "五句及四段 Stage 4 音訊完成 AI 逐字對時。S04 的兩個「慢」各有獨立且不重疊的時間區間，G04 缺字為第二個「慢」。",
     "browser": "Browser QA（390×844 Chrome）：五張圖皆成功解碼，十段音訊均播放到結束，模擬麥克風錄音與回放成功。實體裝置的完整課程流程未測試。",
-    "release": "基準 cbd12ba5 至 L566／R070。L567 已於 9ab258d3 納入 main，L568 准用字已按正式字表重核。"
+    "release": "基準 cbd12ba5 至 L566／R070。L567 已於 9ab258d3 納入 main，L568 准用字已按正式字表重核。",
+    "s01CommaRepair": "S01 依老師回饋整句重錄，於「大」後、「多」前保留實測 597 ms 的逗點停頓，已重新逐字對時並通過手機尺寸 Chrome 播放。"
   }
 }
