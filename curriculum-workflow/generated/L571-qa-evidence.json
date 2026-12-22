@@ -33,7 +33,7 @@
       "cast": "PASS"
     }
   ],
-  "assetBytes": 1262081,
+  "assetBytes": 1248352,
   "styleReferences": "Compared every exported square WebP to L058, the refined L115/L118/L119/L128 images, and the protagonist family, and the prior fantasy adventurer in L560-S05.",
   "rejectedImages": [],
   "audioLevels": {
@@ -111,16 +111,16 @@
       },
       {
         "file": "L571-S02.m4a",
-        "meanDb": -18.7,
-        "peakDb": -1.9,
+        "meanDb": -16.9,
+        "peakDb": -2.4,
         "gaps": [
           [
-            1.29181,
-            1.62982
+            1.19741,
+            1.50091
           ],
           [
-            3.49805,
-            4.94585
+            3.14542,
+            3.34367
           ]
         ]
       },
@@ -175,11 +175,11 @@
       },
       {
         "file": "char-u8a08.m4a",
-        "meanDb": -20.3,
-        "peakDb": -4.4,
+        "meanDb": -18.5,
+        "peakDb": -3.2,
         "gaps": [
           [
-            0.517596,
+            0.401565,
             0.812698
           ]
         ]
@@ -194,26 +194,62 @@
   "g05MeanSpreadDb": 1.1999999999999993,
   "charCardPitch": {
     "nominal": "jì",
-    "whisper": "G.",
-    "senseVoice": {
-      "file": "char-u8a08.m4a",
-      "single": "记忆。",
-      "repeated": "G挤挤。"
+    "voice": "Microsoft Yating, local Taiwan Mandarin",
+    "input": "計",
+    "controls": {
+      "fourthTone": "際",
+      "thirdTone": "幾",
+      "matchesFourthToneWavExactly": true,
+      "matchesThirdToneWav": false
     },
-    "frontVowelF2Hz": [
-      2905,
-      2913
+    "finalAacF0": [
+      [
+        145,
+        205
+      ],
+      [
+        170,
+        193
+      ],
+      [
+        195,
+        186
+      ],
+      [
+        220,
+        176
+      ],
+      [
+        245,
+        165
+      ],
+      [
+        270,
+        155
+      ],
+      [
+        295,
+        142
+      ],
+      [
+        320,
+        126
+      ],
+      [
+        345,
+        119
+      ],
+      [
+        370,
+        119
+      ]
     ],
-    "fallingContourHz": [
-      180,
-      124
-    ],
-    "note": "Generated independently from the exact character 計. Offline recognizers render the isolated syllable inconsistently. Checked the j-like onset, high front vowel and falling tone on the final AAC; no speech speed manipulation."
+    "note": "Independently synthesized 計. The raw WAV is byte-identical to the same-voice 際 and differs from 幾. The decoded AAC has a sustained falling contour. Isolated-ASR output was G and was not used to certify tone."
   },
   "audioFiles": [
     {
       "file": "char-u8a08.m4a",
-      "bytes": 13843
+      "bytes": 7052
     },
     {
       "file": "L571-G02-prefix.m4a",
@@ -237,7 +273,7 @@
     },
     {
       "file": "L571-S02.m4a",
-      "bytes": 48559
+      "bytes": 41621
     },
     {
       "file": "L571-S03.m4a",
@@ -290,10 +326,10 @@
     },
     {
       "file": "L571-S02.m4a",
-      "sha256": "44546734bcf8c5e1c5686550485716e3d75aaa613d60d73d1e650a6420d820e9",
-      "model": "gpt-audio-1.5",
-      "result": "{\"traditional_transcript\":\"中午的氣溫比早上高了三度\",\"pinyin\":[\"zhōng1\",\"wǔ3\",\"de5\",\"qì4\",\"wēn1\",\"bǐ3\",\"zǎo3\",\"shàng4\",\"gāo1\",\"le5\",\"sān1\",\"dù4\"],\"omitted_repeated_syllables\":null,\"beginning_complete\":true,\"ending_complete\":true}",
-      "offlineTranscript": "中午的氣溫比早上高了三度。"
+      "sha256": "068158b7ff78d0362d593dfe380a0d271dc29be0b71ec626f2d191f0417ebacf",
+      "model": "Microsoft Yating offline synthesis and local waveform QA",
+      "result": "Exact twelve-character transcript, a falling 氣 and a stable high first tone on 溫.",
+      "transcript": "中午的氣溫,比早上高了三度。"
     },
     {
       "file": "L571-S03.m4a",
@@ -311,10 +347,10 @@
     },
     {
       "file": "char-u8a08.m4a",
-      "sha256": "76f11fa3493d55b120c2c645391cdfc4e4693bd565bc5a5d7a4884bb6f07af0b",
-      "model": "Local Faster-Whisper small and waveform",
-      "result": "Standalone jì was checked acoustically; isolated ASR labels vary. The actual waveform contains one syllable, a high front vowel and a falling contour.",
-      "transcript": "G."
+      "sha256": "56b5b9b01c5dc76b14745b507586b1a4a2f889cfa53a65aa2ee740b5a5ab4c0b",
+      "model": "Microsoft Yating offline synthesis and local waveform QA",
+      "result": "Raw audio exactly matches the same-voice 際 and differs from 幾; decoded AAC falls from 205 Hz to 119 Hz.",
+      "transcript": "G"
     },
     {
       "file": "L571-S04.m4a",
@@ -361,7 +397,7 @@
     "clips": [
       {
         "src": "audio/char-u8a08.m4a",
-        "duration": 0.808005,
+        "duration": 0.791995,
         "ended": true
       },
       {
@@ -391,7 +427,7 @@
       },
       {
         "src": "audio/L571-S02.m4a",
-        "duration": 4.937007,
+        "duration": 3.34,
         "ended": true
       },
       {
@@ -416,7 +452,7 @@
     "tracks": [
       [
         "char-u8a08.m4a",
-        808,
+        792,
         0
       ],
       [
@@ -446,7 +482,7 @@
       ],
       [
         "L571-S02.m4a",
-        4937,
+        3340,
         12
       ],
       [
@@ -525,21 +561,106 @@
     },
     "char": {
       "nominal": "jì",
-      "whisper": "G.",
-      "senseVoice": {
-        "file": "char-u8a08.m4a",
-        "single": "记忆。",
-        "repeated": "G挤挤。"
+      "voice": "Microsoft Yating, local Taiwan Mandarin",
+      "input": "計",
+      "controls": {
+        "fourthTone": "際",
+        "thirdTone": "幾",
+        "matchesFourthToneWavExactly": true,
+        "matchesThirdToneWav": false
       },
-      "frontVowelF2Hz": [
-        2905,
-        2913
+      "finalAacF0": [
+        [
+          145,
+          205
+        ],
+        [
+          170,
+          193
+        ],
+        [
+          195,
+          186
+        ],
+        [
+          220,
+          176
+        ],
+        [
+          245,
+          165
+        ],
+        [
+          270,
+          155
+        ],
+        [
+          295,
+          142
+        ],
+        [
+          320,
+          126
+        ],
+        [
+          345,
+          119
+        ],
+        [
+          370,
+          119
+        ]
       ],
-      "fallingContourHz": [
-        180,
-        124
+      "note": "Independently synthesized 計. The raw WAV is byte-identical to the same-voice 際 and differs from 幾. The decoded AAC has a sustained falling contour. Isolated-ASR output was G and was not used to certify tone."
+    },
+    "s02": {
+      "clip": "L571-S02.m4a",
+      "voice": "Microsoft Yating, local Taiwan Mandarin",
+      "nominal": "qì wēn",
+      "transcript": "中午的氣溫,比早上高了三度。",
+      "qiFallingHz": [
+        200,
+        143
       ],
-      "note": "Generated independently from the exact character 計. Offline recognizers render the isolated syllable inconsistently. Checked the j-like onset, high front vowel and falling tone on the final AAC; no speech speed manipulation."
+      "wenHighPlateau": [
+        [
+          920,
+          186
+        ],
+        [
+          945,
+          190
+        ],
+        [
+          970,
+          193
+        ],
+        [
+          995,
+          193
+        ],
+        [
+          1020,
+          193
+        ],
+        [
+          1045,
+          193
+        ],
+        [
+          1070,
+          195
+        ],
+        [
+          1095,
+          195
+        ],
+        [
+          1120,
+          193
+        ]
+      ],
+      "note": "Re-recorded on teacher feedback. The comma in the synthesis input places a pause at the existing line break. All 12 Han characters are retained."
     }
   },
   "thermometerQA": {

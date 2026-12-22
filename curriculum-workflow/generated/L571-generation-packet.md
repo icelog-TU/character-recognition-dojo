@@ -31,6 +31,6 @@ packageStatus dependency-blocked-asset-complete
 - L571-S05.webp style-lock PASS, cast PASS（125914 bytes）。
 
 
-Browser QA 在 390 px Chrome 視窗確認 5 個 WebP 解碼與 10 個 M4A 播放至結束的 playback QA，並驗證 9 組逐字反白位置皆可於播放時觸發。以本機逐字辨識與音高分析覆核重錄的句音、字卡與遊戲素材。字卡「計」為 jì，S01 與 G02 後段的量為 liáng，S05 與兩錯項的電量為 diàn liàng，S04 中計為 zhòng jì。G02 前後兩段及 G05 錯選項均獨立錄製。9 組時間資料由最終 AAC 音檔產生。G05 平均音量差 1.2 dB。
+Browser QA 在 390 px Chrome 視窗確認 5 個 WebP 解碼與 10 個 M4A 播放至結束的 playback QA，並驗證 9 組逐字反白位置皆可於播放時觸發。以本機逐字辨識與音高分析覆核重錄的句音、字卡與遊戲素材。依老師回饋以本機臺灣國語重錄第二句和單字。第二句「氣溫」的溫保持一聲高平調，重新對齊 12 個字。單字「計」和同音對照「際」的原始 WAV 完全相同，與「幾」不同，成品聲調由 205 Hz 降至 119 Hz。S01 與 G02 後段的量為 liáng，S05 與兩錯項的電量為 diàn liàng，S04 中計為 zhòng jì。G02 前後兩段及 G05 錯選項均獨立錄製。9 組時間資料由最終 AAC 音檔產生。G05 平均音量差 1.2 dB。
 
-全課素材 1262081 bytes。
+全課素材 1248352 bytes。
