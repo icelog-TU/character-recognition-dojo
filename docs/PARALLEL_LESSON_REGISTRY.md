@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L580 | 安 | claimed | Production D (A044) | codex/l580-complete-package | L576, L577, L578, L579 | 代、參、價、平 | curriculum-workflow/lesson-requests/L580.json / curriculum-workflow/generated/L580-generation-packet.md / curriculum-workflow/drafts/L580-draft.json | public/assets/lessons/L580/ / curriculum-workflow/audio-inbox/L580/ | Claim only. |
+| L580 | 安 | ready-blocked-by-dependency | Production D (A044) | codex/l580-complete-package (claim 39a88647) | L576, L577, L578, L579 | 代、參、價、平 | curriculum-workflow/lesson-requests/L580.json / curriculum-workflow/generated/L580-generation-packet.md / curriculum-workflow/drafts/L580-draft.json | public/assets/lessons/L580/ / curriculum-workflow/audio-inbox/L580/ | Complete package. Release waits for L579. |
 
 ## Status Values
 
