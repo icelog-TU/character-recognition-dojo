@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L585 | 省 | claimed | A044 Production C | `codex/l585-complete-package` | L582, L583, L584 | 浪、費、免 | `curriculum-workflow/lesson-requests/L585.json`; `curriculum-workflow/generated/L585-generation-packet.md`; `curriculum-workflow/drafts/L585-draft.json` | `public/assets/lessons/L585/`; `curriculum-workflow/audio-inbox/L585/` | 自 5bc80015（L581／R072）平行製作；依賴僅阻擋 Release。 |
+| L585 | 省 | ready-blocked-by-dependency | A044 Production C | `codex/l585-complete-package` | L582, L583, L584 | 浪、費、免 | `curriculum-workflow/lesson-requests/L585.json`; `curriculum-workflow/generated/L585-generation-packet.md`; `curriculum-workflow/drafts/L585-draft.json` | `public/assets/lessons/L585/`; `curriculum-workflow/audio-inbox/L585/` | dependency-blocked-asset-complete；Release 待 L582、L583、L584。 |
 
 ## Status Values
 
