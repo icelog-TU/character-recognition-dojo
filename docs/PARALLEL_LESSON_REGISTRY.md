@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L578 | 價 | claimed | A044 Production B | codex/l578-complete-package | L574–L577 | 推、派、代、參 | curriculum-workflow/lesson-requests/L578.json; curriculum-workflow/generated/L578-generation-packet.md; curriculum-workflow/drafts/L578-draft.json | public/assets/lessons/L578/ | 老師已核准，從 0af1daa6 領件。 |
+| L578 | 價 | ready-blocked-by-dependency | A044 Production B | codex/l578-complete-package | L576、L577 | 代、參 | curriculum-workflow/lesson-requests/L578.json; curriculum-workflow/generated/L578-generation-packet.md; curriculum-workflow/drafts/L578-draft.json | public/assets/lessons/L578/ | dependency-blocked-asset-complete，正式基準 d58bcd7d。 |
 
 ## Status Values
 
