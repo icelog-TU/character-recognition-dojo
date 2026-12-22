@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L572 | 測 | claimed | Production B / A044 | `codex/l572-complete-package` | L570:量, L571:計 | 量, 計 | `lesson-requests/L572.json`, `generated/L572-generation-packet.md`, `drafts/L572-draft.json` | `curriculum-workflow/audio-inbox/L572/`, `public/assets/lessons/L572/` | Teacher-approved handoff; boundary 06a5bac3 (L569/R070). Release order includes R071/R072. |
 
 ## Status Values
 
