@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L571 | 計 | claimed | Production A / A044 | `codex/l571-complete-package` | L569, L570, R071, R072 | 量 | `curriculum-workflow/lesson-requests/L571.json`, `curriculum-workflow/generated/L571-generation-packet.md`, `curriculum-workflow/drafts/L571-draft.json` | `public/assets/lessons/L571/` | 老師核准。正式字至 L569，暫用量。 |
 
 ## Status Values
 
