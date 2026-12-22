@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L567 | 退 | claimed | Production B / A044 | `codex/l567-complete-package` | L566:慢 | 慢 | `lesson-requests/L567.json`, `generated/L567-generation-packet.md`, `drafts/L567-draft.json` | `curriculum-workflow/audio-inbox/L567/`, `public/assets/lessons/L567/` | Teacher-approved handoff; boundary e4d284af (L565/R070). |
+| L567 | 退 | asset-complete-package | Production B / A044 | `codex/l567-complete-package` | none | none | `lesson-requests/L567.json`, `generated/L567-generation-packet.md`, `drafts/L567-draft.json` | `curriculum-workflow/audio-inbox/L567/`, `public/assets/lessons/L567/` | asset-complete-package; L566 integrated. Boundary cbd12ba5 (L566/R070). |
 
 ## Status Values
 
