@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L577 | 參 | assets | Production A / A044 | `codex/l577-complete-package` | L574, L575, L576 | 推、派、代 | `curriculum-workflow/lesson-requests/L577.json`, `curriculum-workflow/generated/L577-generation-packet.md`, `curriculum-workflow/drafts/L577-draft.json` | `public/assets/lessons/L577/` | partial-package。五張 WebP 已驗，音檔與逐字時間待錄音方式核准。 |
+| L577 | 參 | ready-blocked-by-dependency | Production A / A044 | `codex/l577-complete-package` | L574, L575, L576 | 推、派、代 | `curriculum-workflow/lesson-requests/L577.json`, `curriculum-workflow/generated/L577-generation-packet.md`, `curriculum-workflow/drafts/L577-draft.json` | `public/assets/lessons/L577/` | dependency-blocked-asset-complete。5 WebP、10 M4A、9 組逐字時間。 |
 
 ## Status Values
 

@@ -1,6 +1,6 @@
 # L577「參」生成資料包
 
-packageStatus partial-package
+packageStatus dependency-blocked-asset-complete
 
 交辦基準為 0af1daa6，正式課至 L573「觀」，複習課至 R072。L574、L575、L576 為前置，暫用字推、派、代。
 
@@ -24,7 +24,7 @@ packageStatus partial-package
 
 ## 圖音 QA
 
-圖稿使用內建 imagegen。最終 WebP 逐張對照 L058、精修畫風及各角色情境參考。音檔與逐字時間待語音流程核准。
+圖稿使用內建 imagegen。最終 WebP 逐張對照 L058、精修畫風及各角色情境參考。老師明確同意以 OpenAI 語音 API 生成本課核准文字。10 個音檔獨立生成，5 句與兩個錯項為各自完整錄音，處理時僅修整前後留白與音量。逐字時間在本機由 Faster-Whisper 產生，並以 SenseVoice 和音高曲線交叉檢查。
 
 - S01 style-lock PASS，cast PASS。主角女孩為正式表演服，台下評審和側台選手清楚。
 - S02 style-lock PASS，cast PASS。老師對照 L420-S01，警車、警察和工作設備清楚。
@@ -33,3 +33,5 @@ packageStatus partial-package
 - S05 style-lock PASS，cast 不適用。平板手推車、搬家工人、紙箱和搬家車清楚。
 
 五張為 1024 × 1024 WebP，逐張驗收，皆無入圖文字數字。沒有淘汰圖稿。
+
+Browser QA 在 390 px Chrome 測試頁確認五張 WebP 解碼、十個 M4A 播放完畢，以及九組逐字反白。G05 平均音量差 0.5 dB。全課素材 1510504 bytes。
