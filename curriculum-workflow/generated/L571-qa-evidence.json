@@ -1,0 +1,736 @@
+{
+  "unit": "L571",
+  "packageStatus": "dependency-blocked-asset-complete",
+  "images": [
+    {
+      "file": "L571-S01.webp",
+      "bytes": 143260,
+      "styleLock": "PASS",
+      "cast": "PASS"
+    },
+    {
+      "file": "L571-S02.webp",
+      "bytes": 191728,
+      "styleLock": "PASS",
+      "cast": "N/A"
+    },
+    {
+      "file": "L571-S03.webp",
+      "bytes": 171992,
+      "styleLock": "PASS",
+      "cast": "PASS"
+    },
+    {
+      "file": "L571-S04.webp",
+      "bytes": 224298,
+      "styleLock": "PASS",
+      "cast": "PASS"
+    },
+    {
+      "file": "L571-S05.webp",
+      "bytes": 125914,
+      "styleLock": "PASS",
+      "cast": "PASS"
+    }
+  ],
+  "assetBytes": 1248352,
+  "styleReferences": "Compared every exported square WebP to L058, the refined L115/L118/L119/L128 images, and the protagonist family, and the prior fantasy adventurer in L560-S05.",
+  "rejectedImages": [],
+  "audioLevels": {
+    "levels": [
+      {
+        "file": "L571-G02-prefix.m4a",
+        "meanDb": -19,
+        "peakDb": -4.8,
+        "gaps": [
+          [
+            0.362336,
+            0.555782
+          ],
+          [
+            1.69059,
+            2.11302
+          ]
+        ]
+      },
+      {
+        "file": "L571-G02-suffix.m4a",
+        "meanDb": -19.1,
+        "peakDb": -2,
+        "gaps": [
+          [
+            1.61091,
+            2.64707
+          ]
+        ]
+      },
+      {
+        "file": "L571-G05-wrong-one.m4a",
+        "meanDb": -19.1,
+        "peakDb": -1.8,
+        "gaps": [
+          [
+            1.5783,
+            2.01132
+          ],
+          [
+            3.48088,
+            3.92417
+          ]
+        ]
+      },
+      {
+        "file": "L571-G05-wrong-two.m4a",
+        "meanDb": -19.7,
+        "peakDb": -2,
+        "gaps": [
+          [
+            1.54118,
+            1.93093
+          ],
+          [
+            3.29966,
+            4.38857
+          ]
+        ]
+      },
+      {
+        "file": "L571-S01.m4a",
+        "meanDb": -19.6,
+        "peakDb": -2.5,
+        "gaps": [
+          [
+            1.58934,
+            1.96193
+          ],
+          [
+            3.08145,
+            4.85297
+          ]
+        ]
+      },
+      {
+        "file": "L571-S02.m4a",
+        "meanDb": -16.9,
+        "peakDb": -2.4,
+        "gaps": [
+          [
+            1.19741,
+            1.50091
+          ],
+          [
+            3.14542,
+            3.34367
+          ]
+        ]
+      },
+      {
+        "file": "L571-S03.m4a",
+        "meanDb": -18.9,
+        "peakDb": -2.1,
+        "gaps": [
+          [
+            1.1585,
+            1.59803
+          ],
+          [
+            3.36608,
+            3.99383
+          ]
+        ]
+      },
+      {
+        "file": "L571-S04.m4a",
+        "meanDb": -18.6,
+        "peakDb": -2,
+        "gaps": [
+          [
+            2.16998,
+            2.63376
+          ],
+          [
+            3.20238,
+            3.4824
+          ],
+          [
+            4.39048,
+            4.73687
+          ]
+        ]
+      },
+      {
+        "file": "L571-S05.m4a",
+        "meanDb": -20.3,
+        "peakDb": -3.7,
+        "gaps": [
+          [
+            1.51714,
+            1.771
+          ],
+          [
+            2.95923,
+            4.80653
+          ]
+        ]
+      },
+      {
+        "file": "char-u8a08.m4a",
+        "meanDb": -18.5,
+        "peakDb": -3.2,
+        "gaps": [
+          [
+            0.401565,
+            0.812698
+          ]
+        ]
+      }
+    ],
+    "g05MeanDb": [
+      -19.1,
+      -19.7,
+      -20.3
+    ]
+  },
+  "g05MeanSpreadDb": 1.1999999999999993,
+  "charCardPitch": {
+    "nominal": "jì",
+    "voice": "Microsoft Yating, local Taiwan Mandarin",
+    "input": "計",
+    "controls": {
+      "fourthTone": "際",
+      "thirdTone": "幾",
+      "matchesFourthToneWavExactly": true,
+      "matchesThirdToneWav": false
+    },
+    "finalAacF0": [
+      [
+        145,
+        205
+      ],
+      [
+        170,
+        193
+      ],
+      [
+        195,
+        186
+      ],
+      [
+        220,
+        176
+      ],
+      [
+        245,
+        165
+      ],
+      [
+        270,
+        155
+      ],
+      [
+        295,
+        142
+      ],
+      [
+        320,
+        126
+      ],
+      [
+        345,
+        119
+      ],
+      [
+        370,
+        119
+      ]
+    ],
+    "note": "Independently synthesized 計. The raw WAV is byte-identical to the same-voice 際 and differs from 幾. The decoded AAC has a sustained falling contour. Isolated-ASR output was G and was not used to certify tone."
+  },
+  "audioFiles": [
+    {
+      "file": "char-u8a08.m4a",
+      "bytes": 7052
+    },
+    {
+      "file": "L571-G02-prefix.m4a",
+      "bytes": 24805
+    },
+    {
+      "file": "L571-G02-suffix.m4a",
+      "bytes": 30061
+    },
+    {
+      "file": "L571-G05-wrong-one.m4a",
+      "bytes": 46095
+    },
+    {
+      "file": "L571-G05-wrong-two.m4a",
+      "bytes": 46762
+    },
+    {
+      "file": "L571-S01.m4a",
+      "bytes": 43103
+    },
+    {
+      "file": "L571-S02.m4a",
+      "bytes": 41621
+    },
+    {
+      "file": "L571-S03.m4a",
+      "bytes": 50202
+    },
+    {
+      "file": "L571-S04.m4a",
+      "bytes": 60150
+    },
+    {
+      "file": "L571-S05.m4a",
+      "bytes": 41309
+    }
+  ],
+  "listened": [
+    {
+      "file": "L571-G02-prefix.m4a",
+      "sha256": "4982341df16d03727efefd2edb1fbd1a8c8df3e1c70ea907677cb26fe1669c69",
+      "model": "gpt-audio-1.5",
+      "result": "{\"transcript_tc\":\"我用溫度\",\"pinyin\":[{\"syllable\":\"wǒ\",\"tone_contour\":\"214\"},{\"syllable\":\"yòng\",\"tone_contour\":\"51\"},{\"syllable\":\"wēn\",\"tone_contour\":\"55\"},{\"syllable\":\"dù\",\"tone_contour\":\"51\"}],\"omissions\":null,\"repetitions\":null,\"beginning_complete\":true,\"ending_complete\":true}",
+      "offlineTranscript": "我用溫度"
+    },
+    {
+      "file": "L571-G02-suffix.m4a",
+      "sha256": "c2812a5ae57be34987282763e45337bbef12fd5bdef096f99f7a3865caa3dcc9",
+      "model": "Local Faster-Whisper small and waveform",
+      "result": "Exact lexical match; rising liáng and complete shuǐ wēn.",
+      "transcript": "量水溫"
+    },
+    {
+      "file": "L571-G05-wrong-one.m4a",
+      "sha256": "6bccdda94820c1a7404bb45ee6d4a6f87ad7395a67a4ce0641162271e61189f0",
+      "model": "gpt-audio-1.5",
+      "result": "{\"transcript_traditional\": \"手機的電量只剩一格了\", \"pinyin\": [\"shou3\", \"ji1\", \"de5\", \"dian4\", \"liang4\", \"zhi3\", \"sheng4\", \"yi1\", \"ge2\", \"le5\"], \"omitted_or_repeated\": null, \"beginning_complete\": true, \"ending_complete\": true}",
+      "offlineTranscript": "手機的電量只剩一格了。"
+    },
+    {
+      "file": "L571-G05-wrong-two.m4a",
+      "sha256": "96f514e2384157a90ba4335abfadf39e0a98233ec2c04848b6a79aa4df90b1b5",
+      "model": "gpt-audio-1.5",
+      "result": "{\"transcript\":\"手機的電量只剩一點了\",\"pinyin\":[{\"syllable\":\"shǒu\",\"tone\":\"falling-rising\"},{\"syllable\":\"jī\",\"tone\":\"high-level\"},{\"syllable\":\"de\",\"tone\":\"neutral\"},{\"syllable\":\"diàn\",\"tone\":\"falling\"},{\"syllable\":\"liàng\",\"tone\":\"falling\"},{\"syllable\":\"zhǐ\",\"tone\":\"falling-rising\"},{\"syllable\":\"shèng\",\"tone\":\"falling\"},{\"syllable\":\"yī\",\"tone\":\"high-level\"},{\"syllable\":\"diǎn\",\"tone\":\"falling-rising\"},{\"syllable\":\"le\",\"tone\":\"neutral\"}],\"omitted_syllables\":0,\"repeated_syllables\":0,\"beginning_complete\":true,\"ending_complete\":true}",
+      "offlineTranscript": "手機的電量只剩一點了。"
+    },
+    {
+      "file": "L571-S01.m4a",
+      "sha256": "da482ef71d49f3326c82a92f2b37d927e87d2e12cc29e818409dd4f4e18250d5",
+      "model": "Local Faster-Whisper small and waveform",
+      "result": "Full lexical match using traditional characters except the correctly pronounced liáng homophone 涼. Verified the pause after 計 and the rising verb.",
+      "transcript": "我用溫度計,涼水溫。"
+    },
+    {
+      "file": "L571-S02.m4a",
+      "sha256": "068158b7ff78d0362d593dfe380a0d271dc29be0b71ec626f2d191f0417ebacf",
+      "model": "Microsoft Yating offline synthesis and local waveform QA",
+      "result": "Exact twelve-character transcript, a falling 氣 and a stable high first tone on 溫.",
+      "transcript": "中午的氣溫,比早上高了三度。"
+    },
+    {
+      "file": "L571-S03.m4a",
+      "sha256": "b640ef69f2de60dc1c0be0127dd0868adc8b587372b575f7090a3f72241f7341",
+      "model": "gpt-audio-1.5",
+      "result": "{\"transcript\":\"我慢跑時，爸爸幫我計時\",\"pinyin\":[\"wo3\",\"man4\",\"pao3\",\"shi2\",\"ba4\",\"ba5\",\"bang1\",\"wo3\",\"ji4\",\"shi2\"],\"omitted_or_repeated\":\"No syllables omitted or repeated.\",\"beginning_complete\":true,\"ending_complete\":true}",
+      "offlineTranscript": "我慢跑時,爸爸幫我計時。"
+    },
+    {
+      "file": "L571-S05.m4a",
+      "sha256": "21e466b63a781d0329b45ce753522d58b38c90c7dd26d10e78050f81b064b5d0",
+      "model": "gpt-audio-1.5",
+      "result": "{\"transcript\":\"手機的電量只剩一半了\",\"pinyin\":[\"shǒu2 jī1 de5 diàn4 liàng4 zhǐ3 shèng4 yí2 bàn4 le5\"],\"notes\":\"All syllables audible with full vowel or nasal endings; tones standard. Beginning and ending complete. No omitted or repeated syllables. Tone contour for standalone syllables not applicable for this multi-syllable clip; the recording sounds clear and close without noticeable reverb.\"}",
+      "offlineTranscript": "手機的電量只剩一半了。"
+    },
+    {
+      "file": "char-u8a08.m4a",
+      "sha256": "56b5b9b01c5dc76b14745b507586b1a4a2f889cfa53a65aa2ee740b5a5ab4c0b",
+      "model": "Microsoft Yating offline synthesis and local waveform QA",
+      "result": "Raw audio exactly matches the same-voice 際 and differs from 幾; decoded AAC falls from 205 Hz to 119 Hz.",
+      "transcript": "G"
+    },
+    {
+      "file": "L571-S04.m4a",
+      "sha256": "7570e77079dc9b849d5a78e2f375a5a1c06e3c2d72674eacb495729cebbfcc98",
+      "model": "Local Faster-Whisper small and waveform",
+      "result": "Exact lexical match; independently checked pronounced fall on 中 and 計.",
+      "transcript": "勇者假裝後退,怪物中計了。"
+    }
+  ],
+  "browser": {
+    "viewport": 390,
+    "img": [
+      {
+        "src": "images/L571-S01.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L571-S02.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L571-S03.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L571-S04.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L571-S05.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      }
+    ],
+    "clips": [
+      {
+        "src": "audio/char-u8a08.m4a",
+        "duration": 0.791995,
+        "ended": true
+      },
+      {
+        "src": "audio/L571-G02-prefix.m4a",
+        "duration": 2.112993,
+        "ended": true
+      },
+      {
+        "src": "audio/L571-G02-suffix.m4a",
+        "duration": 2.647007,
+        "ended": true
+      },
+      {
+        "src": "audio/L571-G05-wrong-one.m4a",
+        "duration": 3.92,
+        "ended": true
+      },
+      {
+        "src": "audio/L571-G05-wrong-two.m4a",
+        "duration": 4.37,
+        "ended": true
+      },
+      {
+        "src": "audio/L571-S01.m4a",
+        "duration": 4.840998,
+        "ended": true
+      },
+      {
+        "src": "audio/L571-S02.m4a",
+        "duration": 3.34,
+        "ended": true
+      },
+      {
+        "src": "audio/L571-S03.m4a",
+        "duration": 3.988005,
+        "ended": true
+      },
+      {
+        "src": "audio/L571-S04.m4a",
+        "duration": 4.728005,
+        "ended": true
+      },
+      {
+        "src": "audio/L571-S05.m4a",
+        "duration": 4.806009,
+        "ended": true
+      }
+    ]
+  },
+  "highlight": {
+    "images": 5,
+    "tracks": [
+      [
+        "char-u8a08.m4a",
+        792,
+        0
+      ],
+      [
+        "L571-G02-prefix.m4a",
+        2113,
+        4
+      ],
+      [
+        "L571-G02-suffix.m4a",
+        2647,
+        3
+      ],
+      [
+        "L571-G05-wrong-one.m4a",
+        3920,
+        10
+      ],
+      [
+        "L571-G05-wrong-two.m4a",
+        4370,
+        10
+      ],
+      [
+        "L571-S01.m4a",
+        4841,
+        8
+      ],
+      [
+        "L571-S02.m4a",
+        3340,
+        12
+      ],
+      [
+        "L571-S03.m4a",
+        3988,
+        10
+      ],
+      [
+        "L571-S04.m4a",
+        4728,
+        11
+      ],
+      [
+        "L571-S05.m4a",
+        4806,
+        10
+      ]
+    ]
+  },
+  "pronunciationQA": {
+    "s01": {
+      "clip": "L571-S01.m4a",
+      "nominal": "溫度計／量水溫, liáng",
+      "boundaryMs": [
+        1589,
+        1962
+      ],
+      "risingContourHz": [
+        155,
+        267
+      ]
+    },
+    "teachSuffix": {
+      "clip": "L571-G02-suffix.m4a",
+      "nominal": "liáng shuǐ wēn",
+      "risingContourHz": [
+        176,
+        250
+      ]
+    },
+    "s04": {
+      "clip": "L571-S04.m4a",
+      "nominal": "zhòng jì",
+      "fallingContoursHz": [
+        [
+          291,
+          138
+        ],
+        [
+          271,
+          125
+        ]
+      ]
+    },
+    "g05": {
+      "nominal": "diàn liàng",
+      "clips": [
+        "L571-S05.m4a",
+        "L571-G05-wrong-one.m4a",
+        "L571-G05-wrong-two.m4a"
+      ],
+      "fallingContoursHz": [
+        [
+          225,
+          137
+        ],
+        [
+          200,
+          132
+        ],
+        [
+          198,
+          126
+        ]
+      ]
+    },
+    "char": {
+      "nominal": "jì",
+      "voice": "Microsoft Yating, local Taiwan Mandarin",
+      "input": "計",
+      "controls": {
+        "fourthTone": "際",
+        "thirdTone": "幾",
+        "matchesFourthToneWavExactly": true,
+        "matchesThirdToneWav": false
+      },
+      "finalAacF0": [
+        [
+          145,
+          205
+        ],
+        [
+          170,
+          193
+        ],
+        [
+          195,
+          186
+        ],
+        [
+          220,
+          176
+        ],
+        [
+          245,
+          165
+        ],
+        [
+          270,
+          155
+        ],
+        [
+          295,
+          142
+        ],
+        [
+          320,
+          126
+        ],
+        [
+          345,
+          119
+        ],
+        [
+          370,
+          119
+        ]
+      ],
+      "note": "Independently synthesized 計. The raw WAV is byte-identical to the same-voice 際 and differs from 幾. The decoded AAC has a sustained falling contour. Isolated-ASR output was G and was not used to certify tone."
+    },
+    "s02": {
+      "clip": "L571-S02.m4a",
+      "voice": "Microsoft Yating, local Taiwan Mandarin",
+      "nominal": "qì wēn",
+      "transcript": "中午的氣溫,比早上高了三度。",
+      "qiFallingHz": [
+        200,
+        143
+      ],
+      "wenHighPlateau": [
+        [
+          920,
+          186
+        ],
+        [
+          945,
+          190
+        ],
+        [
+          970,
+          193
+        ],
+        [
+          995,
+          193
+        ],
+        [
+          1020,
+          193
+        ],
+        [
+          1045,
+          193
+        ],
+        [
+          1070,
+          195
+        ],
+        [
+          1095,
+          195
+        ],
+        [
+          1120,
+          193
+        ]
+      ],
+      "note": "Re-recorded on teacher feedback. The comma in the synthesis input places a pause at the existing line break. All 12 Han characters are retained."
+    }
+  },
+  "thermometerQA": {
+    "leftTicks": [
+      313,
+      370,
+      428,
+      486,
+      544,
+      603,
+      662,
+      720,
+      778
+    ],
+    "rightTicks": [
+      313,
+      370,
+      428,
+      486,
+      544,
+      603,
+      662,
+      720,
+      778
+    ],
+    "leftTop": 659,
+    "rightTop": 482,
+    "leftLevelFromBottom": 3,
+    "rightLevelFromBottom": 6,
+    "tickDifference": 3
+  },
+  "batteryQA": {
+    "rows": [
+      {
+        "y": 519,
+        "inside": 647,
+        "outside": 758,
+        "fillEnd": 703,
+        "fraction": 0.509009009009009
+      },
+      {
+        "y": 524,
+        "inside": 646,
+        "outside": 757,
+        "fillEnd": 701,
+        "fraction": 0.5
+      },
+      {
+        "y": 529,
+        "inside": 644,
+        "outside": 756,
+        "fillEnd": 699,
+        "fraction": 0.4955357142857143
+      },
+      {
+        "y": 534,
+        "inside": 643,
+        "outside": 754,
+        "fillEnd": 698,
+        "fraction": 0.5
+      },
+      {
+        "y": 539,
+        "inside": 641,
+        "outside": 753,
+        "fillEnd": 696,
+        "fraction": 0.4955357142857143
+      }
+    ],
+    "fraction": 0.5000160875160875,
+    "note": "Measured across the middle of the analog icon, excluding its terminal."
+  }
+}
