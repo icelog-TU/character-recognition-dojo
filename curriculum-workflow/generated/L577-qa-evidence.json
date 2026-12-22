@@ -1,0 +1,610 @@
+{
+  "unit": "L577",
+  "packageStatus": "dependency-blocked-asset-complete",
+  "images": [
+    {
+      "file": "L577-S01.webp",
+      "bytes": 191078,
+      "sha256": "c23a9dfbe7886d80c33a944ccbf7ea6a4b12ea03a04735126922c6129b6e37e1",
+      "width": 1024,
+      "height": 1024,
+      "styleLock": "PASS",
+      "cast": "主角女孩",
+      "castCheck": "PASS"
+    },
+    {
+      "file": "L577-S02.webp",
+      "bytes": 214874,
+      "sha256": "56991f25b174e2927b34515e315e8a9e5fe314cd8802d0f7c18942579efa5f63",
+      "width": 1024,
+      "height": 1024,
+      "styleLock": "PASS",
+      "cast": "老師",
+      "castCheck": "PASS"
+    },
+    {
+      "file": "L577-S03.webp",
+      "bytes": 236588,
+      "sha256": "c569e3bc94c16acce67a0cca5ffa3cc1f6a397bf6c1dde164d8b6b5cccbc78a1",
+      "width": 1024,
+      "height": 1024,
+      "styleLock": "PASS",
+      "cast": "奶奶、主角女孩",
+      "castCheck": "PASS"
+    },
+    {
+      "file": "L577-S04.webp",
+      "bytes": 202048,
+      "sha256": "a67ee8f550e6ff777b4a2b5e57505e90bf290ad9dce805b16659357eb8392a68",
+      "width": 1024,
+      "height": 1024,
+      "styleLock": "PASS",
+      "cast": "小光",
+      "castCheck": "PASS"
+    },
+    {
+      "file": "L577-S05.webp",
+      "bytes": 230792,
+      "sha256": "425fdc64cf15de2549054b2f0334edbebd62b3619514802c92ce87e5d644b7da",
+      "width": 1024,
+      "height": 1024,
+      "styleLock": "PASS",
+      "cast": "一般搬家工人，無固定角色",
+      "castCheck": "N/A"
+    }
+  ],
+  "rejectedImages": [],
+  "assetBytes": 1510504,
+  "audioFiles": [
+    {
+      "file": "char-u53c3.m4a",
+      "bytes": 20769,
+      "sha256": "fea67eed269073587b45feaa4c1d5d31df3d36c12ca7c839778a23519dd91e4a",
+      "whisper": "臺灣國語字稿。",
+      "senseVoice": "餐。"
+    },
+    {
+      "file": "L577-G02-prefix.m4a",
+      "bytes": 28127,
+      "sha256": "62f87bfc2095fe17c5d546e56821409bd9f22859f408696773bfbacbabc666ee",
+      "whisper": "老師帶我們去。",
+      "senseVoice": "老师带我们去。"
+    },
+    {
+      "file": "L577-G02-suffix.m4a",
+      "bytes": 26227,
+      "sha256": "9157d0085de21d316a45e378c05ba15394dbfaa10e43af2150f500ce8d5327cb",
+      "whisper": "關派出所",
+      "senseVoice": "关派出所。"
+    },
+    {
+      "file": "L577-G05-wrong-one.m4a",
+      "bytes": 54157,
+      "sha256": "639600661681cfab49634425ae500dd28f20b8dea2a1d65f482e09f02988cc5c",
+      "whisper": "搬書時,手推車就派上用場了。",
+      "senseVoice": "搬书时，手推车就派上用场了。"
+    },
+    {
+      "file": "L577-G05-wrong-two.m4a",
+      "bytes": 60703,
+      "sha256": "5336795bd2006d4c9cce0e9bbd532f1220194814a31588d792523d9dc93f4a61",
+      "whisper": "搬家時,小推車就派上用場了。",
+      "senseVoice": "搬家时，小推车就派上用场了。"
+    },
+    {
+      "file": "L577-S01.m4a",
+      "bytes": 44901,
+      "sha256": "c3d1ed0f4af6b3a8ba58c4d9999aceda5cc724714c8342b2c50c31f58ff68b7e",
+      "whisper": "我代表學校,參加歌唱比賽。",
+      "senseVoice": "我代表学校参加歌唱比赛。"
+    },
+    {
+      "file": "L577-S02.m4a",
+      "bytes": 58388,
+      "sha256": "c50ba849ce4123d18946d43f2e943ca191b91bfeeff63593fdd112918bad102d",
+      "whisper": "老師,帶我們去參觀派出所。",
+      "senseVoice": "老师带我们去参观派出所。"
+    },
+    {
+      "file": "L577-S03.m4a",
+      "bytes": 41225,
+      "sha256": "97211255bee7b285afe5a8ea353d7bdfdece806c105ee4f35dd1655ebd92eed9",
+      "whisper": "奶奶泡的人身差有點苦。",
+      "senseVoice": "奶奶泡的人参茶有点苦。"
+    },
+    {
+      "file": "L577-S04.m4a",
+      "bytes": 47906,
+      "sha256": "9640ae4d740cd96a8516d66d18dfcbf8e9fad2f73fd21d942f2c27da6cd37dd5",
+      "whisper": "怎麼推測話實的年代。",
+      "senseVoice": "怎么推测化石的年代？"
+    },
+    {
+      "file": "L577-S05.m4a",
+      "bytes": 52721,
+      "sha256": "91f6abc51823df4f5b9ef3fa3672b49661536659abc4a4c73e724b2d35d644c5",
+      "whisper": "搬家時手推車就派上用場了。",
+      "senseVoice": "搬家时，手推车就派上用场了。"
+    }
+  ],
+  "levels": {
+    "levels": [
+      {
+        "file": "L577-G02-prefix.m4a",
+        "meanDb": -19.1,
+        "peakDb": -2,
+        "gaps": [
+          [
+            1.78435,
+            2.69351
+          ]
+        ]
+      },
+      {
+        "file": "L577-G02-suffix.m4a",
+        "meanDb": -21.1,
+        "peakDb": -2,
+        "gaps": [
+          [
+            1.67043,
+            2.27556
+          ]
+        ]
+      },
+      {
+        "file": "L577-G05-wrong-one.m4a",
+        "meanDb": -18.8,
+        "peakDb": -3.3,
+        "gaps": [
+          [
+            0.971814,
+            1.38018
+          ],
+          [
+            3.77401,
+            4.22603
+          ]
+        ]
+      },
+      {
+        "file": "L577-G05-wrong-two.m4a",
+        "meanDb": -18.3,
+        "peakDb": -2,
+        "gaps": [
+          [
+            1.10277,
+            1.54676
+          ],
+          [
+            2.61741,
+            2.8678
+          ],
+          [
+            4.32891,
+            4.64399
+          ]
+        ]
+      },
+      {
+        "file": "L577-S01.m4a",
+        "meanDb": -18.8,
+        "peakDb": -3.5,
+        "gaps": [
+          [
+            1.43816,
+            1.72227
+          ],
+          [
+            3.38608,
+            3.87773
+          ]
+        ]
+      },
+      {
+        "file": "L577-S02.m4a",
+        "meanDb": -19.6,
+        "peakDb": -2,
+        "gaps": [
+          [
+            0.769229,
+            1.16687
+          ],
+          [
+            4.39844,
+            4.71365
+          ]
+        ]
+      },
+      {
+        "file": "L577-S03.m4a",
+        "meanDb": -18.3,
+        "peakDb": -2.8,
+        "gaps": [
+          [
+            1.14859,
+            1.34673
+          ],
+          [
+            3.12027,
+            3.48299
+          ]
+        ]
+      },
+      {
+        "file": "L577-S04.m4a",
+        "meanDb": -18.8,
+        "peakDb": -2,
+        "gaps": [
+          [
+            1.2159,
+            1.51719
+          ],
+          [
+            2.4415,
+            2.7827
+          ],
+          [
+            3.48592,
+            3.87773
+          ]
+        ]
+      },
+      {
+        "file": "L577-S05.m4a",
+        "meanDb": -18.3,
+        "peakDb": -2,
+        "gaps": [
+          [
+            1.92494,
+            2.22107
+          ],
+          [
+            3.84705,
+            4.22603
+          ]
+        ]
+      },
+      {
+        "file": "char-u53c3.m4a",
+        "meanDb": -19,
+        "peakDb": -3.1,
+        "gaps": [
+          [
+            0.625034,
+            0.905578
+          ]
+        ]
+      }
+    ],
+    "g05MeanDb": [
+      -18.8,
+      -18.3,
+      -18.3
+    ]
+  },
+  "choiceMeanSpread": 0.5,
+  "pronounced": [
+    {
+      "file": "char-u53c3.m4a",
+      "expected": "ㄘㄢ",
+      "f0Hz": [
+        [
+          295,
+          246
+        ],
+        [
+          320,
+          239
+        ],
+        [
+          345,
+          235
+        ],
+        [
+          370,
+          235
+        ],
+        [
+          395,
+          239
+        ],
+        [
+          420,
+          242
+        ],
+        [
+          445,
+          246
+        ],
+        [
+          470,
+          246
+        ],
+        [
+          495,
+          242
+        ],
+        [
+          520,
+          246
+        ],
+        [
+          545,
+          250
+        ],
+        [
+          570,
+          254
+        ],
+        [
+          595,
+          258
+        ],
+        [
+          620,
+          254
+        ]
+      ],
+      "evidence": "獨立以「參」生成。交叉辨識為同音字「餐」，重複取樣辨識出「參／餐」，主母音區維持高平調。單音節的 Whisper 文字輸出不穩，因此用第二辨識器、音節及聲調覆核。"
+    },
+    {
+      "file": "L577-S01.m4a",
+      "expected": "參加 ㄘㄢ ㄐㄧㄚ",
+      "f0Hz": [
+        [
+          1895,
+          213
+        ],
+        [
+          1920,
+          211
+        ],
+        [
+          1945,
+          211
+        ],
+        [
+          1970,
+          208
+        ],
+        [
+          1995,
+          208
+        ],
+        [
+          2020,
+          208
+        ],
+        [
+          2045,
+          203
+        ]
+      ],
+      "evidence": "完整詞與句義在兩個本機辨識器吻合。"
+    },
+    {
+      "file": "L577-S02.m4a",
+      "expected": "參觀 ㄘㄢ ㄍㄨㄢ",
+      "f0Hz": [
+        [
+          2645,
+          258
+        ],
+        [
+          2670,
+          262
+        ],
+        [
+          2695,
+          262
+        ],
+        [
+          2720,
+          262
+        ],
+        [
+          2745,
+          258
+        ],
+        [
+          2770,
+          262
+        ],
+        [
+          2795,
+          262
+        ],
+        [
+          2820,
+          267
+        ],
+        [
+          2845,
+          267
+        ],
+        [
+          2870,
+          258
+        ]
+      ],
+      "evidence": "完整詞與句義在兩個本機辨識器吻合。"
+    },
+    {
+      "file": "L577-S03.m4a",
+      "expected": "人參茶 ㄖㄣˊ ㄕㄣ ㄔㄚˊ",
+      "f0Hz": [
+        [
+          1720,
+          258
+        ],
+        [
+          1745,
+          258
+        ],
+        [
+          1770,
+          254
+        ],
+        [
+          1795,
+          258
+        ],
+        [
+          1820,
+          258
+        ],
+        [
+          1845,
+          258
+        ],
+        [
+          1870,
+          258
+        ]
+      ],
+      "evidence": "SenseVoice 辨識為「人參茶」，Whisper 以同音字「身」標記參。音高曲線在參維持高平，在接續的茶上升。句內索引 5 覆寫為 ㄕㄣ，G03 讀完整同句。"
+    }
+  ],
+  "browser": {
+    "viewport": 390,
+    "img": [
+      {
+        "src": "images/L577-S01.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L577-S02.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L577-S03.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L577-S04.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L577-S05.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      }
+    ],
+    "clips": [
+      {
+        "src": "audio/char-u53c3.m4a",
+        "duration": 0.905011,
+        "ended": true
+      },
+      {
+        "src": "audio/L577-G02-prefix.m4a",
+        "duration": 2.692993,
+        "ended": true
+      },
+      {
+        "src": "audio/L577-G02-suffix.m4a",
+        "duration": 2.271995,
+        "ended": true
+      },
+      {
+        "src": "audio/L577-G05-wrong-one.m4a",
+        "duration": 4.21,
+        "ended": true
+      },
+      {
+        "src": "audio/L577-G05-wrong-two.m4a",
+        "duration": 4.64,
+        "ended": true
+      },
+      {
+        "src": "audio/L577-S01.m4a",
+        "duration": 3.860998,
+        "ended": true
+      },
+      {
+        "src": "audio/L577-S02.m4a",
+        "duration": 4.71,
+        "ended": true
+      },
+      {
+        "src": "audio/L577-S03.m4a",
+        "duration": 3.48,
+        "ended": true
+      },
+      {
+        "src": "audio/L577-S04.m4a",
+        "duration": 3.86,
+        "ended": true
+      },
+      {
+        "src": "audio/L577-S05.m4a",
+        "duration": 4.21,
+        "ended": true
+      }
+    ]
+  },
+  "highlight": {
+    "images": 5,
+    "tracks": [
+      [
+        "char-u53c3.m4a",
+        905,
+        0
+      ],
+      [
+        "L577-G02-prefix.m4a",
+        2693,
+        6
+      ],
+      [
+        "L577-G02-suffix.m4a",
+        2272,
+        4
+      ],
+      [
+        "L577-G05-wrong-one.m4a",
+        4210,
+        12
+      ],
+      [
+        "L577-G05-wrong-two.m4a",
+        4640,
+        12
+      ],
+      [
+        "L577-S01.m4a",
+        3861,
+        11
+      ],
+      [
+        "L577-S02.m4a",
+        4710,
+        11
+      ],
+      [
+        "L577-S03.m4a",
+        3480,
+        10
+      ],
+      [
+        "L577-S04.m4a",
+        3860,
+        9
+      ],
+      [
+        "L577-S05.m4a",
+        4210,
+        12
+      ]
+    ]
+  }
+}
