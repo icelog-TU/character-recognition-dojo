@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L583 | 費 | claimed | Production A / A044 | `codex/l583-complete-package` | L579, L580, L581, L582 | 平、安、靜、浪 | `curriculum-workflow/lesson-requests/L583.json`, `curriculum-workflow/generated/L583-generation-packet.md`, `curriculum-workflow/drafts/L583-draft.json` | `public/assets/lessons/L583/` | 老師核准。正式字至 L578，進入製作。 |
 
 ## Status Values
 
