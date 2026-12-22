@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L573 | 觀 | claimed | A044 Production C | `codex/l573-complete-package` | L570, L571, L572, R071/R072 (Release) | 量、計、測 | `curriculum-workflow/lesson-requests/L573.json`, `curriculum-workflow/generated/L573-generation-packet.md`, `curriculum-workflow/drafts/L573-draft.json` | `public/assets/lessons/L573/`, `curriculum-workflow/audio-inbox/L573/` | Teacher-approved L573 production claim. |
 
 ## Status Values
 
