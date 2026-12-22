@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L570 | 量 | claimed | Production E (A044) | codex/l570-complete-package | L568, L569 | 溫、度 | curriculum-workflow/lesson-requests/L570.json, curriculum-workflow/generated/L570-generation-packet.md, curriculum-workflow/drafts/L570-draft.json | public/assets/lessons/L570/, curriculum-workflow/audio-inbox/L570/ | Teacher-approved handoff; base 9ab258d3 through L567 / R070. |
 
 ## Status Values
 
