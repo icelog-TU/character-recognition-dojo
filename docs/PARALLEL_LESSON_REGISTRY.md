@@ -16,8 +16,8 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| R073 | 複習七十三 | claimed | Production D (A044) | codex/r073-r074-complete-package | L582, L583, L584, L585 | 浪、費、免、省 | curriculum-workflow/review-requests/R073.json / curriculum-workflow/generated/R073-generation-packet.md / curriculum-workflow/drafts/R073-draft.json | public/assets/reviews/R073/ / curriculum-workflow/audio-inbox/R073/ | Claim only. |
-| R074 | 複習七十四 | claimed | Production D (A044) | codex/r073-r074-complete-package | L582, L583, L584, L585 | 浪、費、免、省 | curriculum-workflow/review-requests/R074.json / curriculum-workflow/generated/R074-generation-packet.md / curriculum-workflow/drafts/R074-draft.json | public/assets/reviews/R074/ / curriculum-workflow/audio-inbox/R074/ | Claim only. |
+| R073 | 複習七十三 | asset-complete-package | Production D (A044) | codex/r073-r074-complete-package (claim 5785633f) | L582, L583, L584, L585 | 浪、費、免、省 | curriculum-workflow/review-requests/R073.json / curriculum-workflow/generated/R073-generation-packet.md / curriculum-workflow/drafts/R073-draft.json | public/assets/reviews/R073/ / curriculum-workflow/audio-inbox/R073/ | Complete pair package. L582-L585 verified on origin/main. |
+| R074 | 複習七十四 | asset-complete-package | Production D (A044) | codex/r073-r074-complete-package (claim 5785633f) | L582, L583, L584, L585 | 浪、費、免、省 | curriculum-workflow/review-requests/R074.json / curriculum-workflow/generated/R074-generation-packet.md / curriculum-workflow/drafts/R074-draft.json | public/assets/reviews/R074/ / curriculum-workflow/audio-inbox/R074/ | Complete pair package. L582-L585 verified on origin/main. |
 
 ## Status Values
 
