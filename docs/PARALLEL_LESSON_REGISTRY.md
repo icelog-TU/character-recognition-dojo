@@ -16,6 +16,8 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| R071 | review module | claimed | Production F / A044 | codex/r071-r072-complete-package | L568, L569, L570 | 溫、度、量 | curriculum-workflow/review-requests/R071.json; curriculum-workflow/generated/R071-generation-packet.md; curriculum-workflow/drafts/R071-draft.json | public/assets/reviews/R071/ | R071/R072 teacher-approved pair after L570. |
+| R072 | review module | claimed | Production F / A044 | codex/r071-r072-complete-package | L568, L569, L570 | 溫、度、量 | curriculum-workflow/review-requests/R072.json; curriculum-workflow/generated/R072-generation-packet.md; curriculum-workflow/drafts/R072-draft.json | public/assets/reviews/R072/ | R071/R072 teacher-approved pair after L570. |
 
 ## Status Values
 
