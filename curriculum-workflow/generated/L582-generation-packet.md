@@ -608,57 +608,57 @@ S01 初稿的哥哥服裝近似固定同學，已調整成家庭參考的藍色�
         },
         "audio": {
           "src": "/assets/lessons/L582/audio/L582-G05-wrong-one.m4a",
-          "durationMs": 4551,
+          "durationMs": 3274,
           "charTimings": [
             {
               "charIndex": 0,
               "startMs": 0,
-              "endMs": 500
+              "endMs": 360
             },
             {
               "charIndex": 1,
-              "startMs": 500,
-              "endMs": 800
+              "startMs": 360,
+              "endMs": 620
             },
             {
               "charIndex": 2,
-              "startMs": 800,
-              "endMs": 1240
+              "startMs": 620,
+              "endMs": 860
             },
             {
               "charIndex": 3,
-              "startMs": 1240,
-              "endMs": 1540
+              "startMs": 860,
+              "endMs": 1060
             },
             {
               "charIndex": 4,
-              "startMs": 1540,
-              "endMs": 1882
+              "startMs": 1060,
+              "endMs": 1263
             },
             {
               "charIndex": 5,
-              "startMs": 2267,
-              "endMs": 2680
+              "startMs": 1692,
+              "endMs": 2040
             },
             {
               "charIndex": 6,
-              "startMs": 2680,
-              "endMs": 2980
+              "startMs": 2040,
+              "endMs": 2260
             },
             {
               "charIndex": 7,
-              "startMs": 2980,
-              "endMs": 3260
+              "startMs": 2260,
+              "endMs": 2440
             },
             {
               "charIndex": 8,
-              "startMs": 3260,
-              "endMs": 4040
+              "startMs": 2440,
+              "endMs": 2880
             },
             {
               "charIndex": 9,
-              "startMs": 4040,
-              "endMs": 4335
+              "startMs": 2880,
+              "endMs": 3063
             }
           ],
           "spokenText": "假日看電影學生票半價"
@@ -737,16 +737,22 @@ S01 初稿的哥哥服裝近似固定同學，已調整成家庭參考的藍色�
 
 - 單字「浪」 `/assets/lessons/L582/audio/char-u6d6a.m4a`。
 
-- OpenAI 台灣華語完整生成並用專案音量流程處理。G02 以 Cedar 分別重錄完整前綴與後綴。成品透過互相獨立的轉錄核對句段，風評與風平、靖與靜為同音辨字差異。其餘錄音使用預設 Coral。S04「參」讀ㄘㄢ，G05「假日」的「假」核對降調。依成品波形調整短暫的錯位字界和尾音，G05 三段平均音量 −17.5、−18.1、−17.9 dB。
+- OpenAI 台灣華語完整生成並用專案音量流程處理。G02 以 Cedar 分別重錄完整前綴與後綴。成品透過互相獨立的轉錄核對句段，風評與風平、靖與靜為同音辨字差異。其餘錄音使用預設 Coral。S04「參」讀ㄘㄢ，G05「假日」的「假」核對降調。依成品波形調整短暫的錯位字界和尾音，G05 三段平均音量 −17.5、−17.9、−17.9 dB。
 
 - Browser QA（Chrome 390×844）五張 WebP 載入，十段 M4A 個別播放至結束，五句亮字涵蓋全部漢字索引。
 
 - 人工聽辨與正式遊戲的實體麥克風錄放尚待人工複核。
 
-- 五張圖與十段音檔合計 1,207,410 bytes。
+- 五張圖與十段音檔合計 1,192,260 bytes。
 
 ## 教師回饋修訂
 
 - S05 與 G05-O2 依定稿各自以 Coral 重錄完整句。兩個轉錄模型均辨識出完整句。用成品音高核對「平」第二聲、「日」第四聲，以及「假日」讀同「架日」的第四聲。S05 正解與錯項 O2 分別重新對齊十字。
 - Browser QA（Chrome 390×844）複核兩個替換音檔可個別播放至結束，各十字亮字依序出現。
 - 自然度與聲調聽感待人工複聽。
+
+## G05-O2 再錄複核
+
+- 老師複聽後指出「假」仍像第三聲。改用 Shimmer 整句重錄，保留定稿句。成品在第一個音節檢出的基頻約由 182 Hz 下降至 100 Hz，低點後接入「日」。兩種模型驗證整句並重新對齊十字。
+- Browser QA（Chrome 390×844）複核 O2 可獨立播放至結束，十字亮字依序出現。
+- 實際聽感待人工複聽。
