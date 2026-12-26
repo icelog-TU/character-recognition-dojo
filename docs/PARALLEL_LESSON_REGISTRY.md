@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L589 | 準 | claimed | A044 Production B | codex/l589-complete-package | L586–L588 | 節、目、標 | curriculum-workflow/lesson-requests/L589.json; curriculum-workflow/generated/L589-generation-packet.md; curriculum-workflow/drafts/L589-draft.json | public/assets/lessons/L589/ | 老師已核准，從 179cf8b9 領件。 |
+| L589 | 準 | ready-blocked-by-dependency | A044 Production B | codex/l589-complete-package | L586、L587、L588 | 節、目、標 | curriculum-workflow/lesson-requests/L589.json; curriculum-workflow/generated/L589-generation-packet.md; curriculum-workflow/drafts/L589-draft.json | public/assets/lessons/L589/ | dependency-blocked-asset-complete，正式基準 179cf8b9。 |
 
 ## Status Values
 
