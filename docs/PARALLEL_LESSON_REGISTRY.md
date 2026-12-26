@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L590 | 備 | claimed | A044 Production C | `codex/l590-complete-package` | L586, L587, L588, L589 | 節、目、標、準 | `curriculum-workflow/lesson-requests/L590.json`; `curriculum-workflow/generated/L590-generation-packet.md`; `curriculum-workflow/drafts/L590-draft.json` | `public/assets/lessons/L590/`; `curriculum-workflow/audio-inbox/L590/` | 自 179cf8b9（L585／R074）平行製作；依賴僅阻擋 Release。 |
+| L590 | 備 | ready-blocked-by-dependency | A044 Production C | `codex/l590-complete-package` | L586, L587, L588, L589 | 節、目、標、準 | `curriculum-workflow/lesson-requests/L590.json`; `curriculum-workflow/generated/L590-generation-packet.md`; `curriculum-workflow/drafts/L590-draft.json` | `public/assets/lessons/L590/`; `curriculum-workflow/audio-inbox/L590/` | dependency-blocked-asset-complete；Release 待 L586、L587、L588、L589。 |
 
 ## Status Values
 
