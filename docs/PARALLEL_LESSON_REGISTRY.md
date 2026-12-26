@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L588 | 標 | claimed | Production A / A044 | `codex/l588-complete-package` | L586, L587 | 節、目 | `curriculum-workflow/lesson-requests/L588.json`, `curriculum-workflow/generated/L588-generation-packet.md`, `curriculum-workflow/drafts/L588-draft.json` | `public/assets/lessons/L588/` | 老師核准。正式字至 L585，進入製作。 |
+| L588 | 標 | ready-blocked-by-dependency | Production A / A044 | `codex/l588-complete-package` | L586, L587 | 節、目 | `curriculum-workflow/lesson-requests/L588.json`, `curriculum-workflow/generated/L588-generation-packet.md`, `curriculum-workflow/drafts/L588-draft.json` | `public/assets/lessons/L588/` | dependency-blocked-asset-complete。5 WebP、10 M4A、9 組逐字時間。 |
 
 ## Status Values
 
