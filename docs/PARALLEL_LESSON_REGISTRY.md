@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L586 | 節 | claimed | Production E (A044) | codex/l586-complete-package | R073, R074 (Release) | 無 | curriculum-workflow/lesson-requests/L586.json, curriculum-workflow/generated/L586-generation-packet.md, curriculum-workflow/drafts/L586-draft.json | public/assets/lessons/L586/, curriculum-workflow/audio-inbox/L586/ | Teacher-approved handoff; base 02deb11b through L585 / R072. |
+| L586 | 節 | asset-complete-package | Production E (A044) | codex/l586-complete-package | R073, R074 (Release) | 無 | curriculum-workflow/lesson-requests/L586.json, curriculum-workflow/generated/L586-generation-packet.md, curriculum-workflow/drafts/L586-draft.json | public/assets/lessons/L586/, curriculum-workflow/audio-inbox/L586/ | Production package with 5 WebPs, 10 M4As and 9 aligned tracks. Base 02deb11b through L585 / R072. R073 and R074 integrated at 179cf8b9. |
 
 ## Status Values
 
