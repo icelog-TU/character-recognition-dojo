@@ -1,0 +1,639 @@
+{
+  "tool": "內建 imagegen",
+  "styleReferences": "L058 全套、L115、L118、L119、L128 精修參考及 L154、L162、L163 家庭與 L420 老師參考。",
+  "images": [
+    {
+      "file": "L588-S01.webp",
+      "bytes": 213886,
+      "width": 1024,
+      "height": 1024,
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "details": "固定女孩練球，泡泡內是決賽，無獎盃。",
+      "sha256": "69df349bba421f05d2ba28e44b905f8bc0bb175c0ecad96fb75ece2fcad660d5"
+    },
+    {
+      "file": "L588-S02.webp",
+      "bytes": 193688,
+      "width": 1024,
+      "height": 1024,
+      "styleLock": "PASS",
+      "cast": "N/A",
+      "details": "工人左手完全藏在路標後方，正面和邊緣無手指露出。右手用螺絲起子固定木板。",
+      "sha256": "a29ac642a5b3ed183e6694c17078ac6771f833d9fc0bdfece7144dd5dde57adc"
+    },
+    {
+      "file": "L588-S03.webp",
+      "bytes": 217464,
+      "width": 1024,
+      "height": 1024,
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "details": "固定老師與女孩，對照 L420-S01，展示樹葉標本。",
+      "sha256": "20c6ae953b42f54bc825cbdcb5bd24a5a629e03ecbdda99b22031c1c28868da8"
+    },
+    {
+      "file": "L588-S04.webp",
+      "bytes": 238366,
+      "width": 1024,
+      "height": 1024,
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "details": "固定爸爸和女孩指向穿過花園的近路。",
+      "sha256": "0878a432e7c384558d5dfe74fb44a05ab4e30c317719df4e0376ad04b0c2088c"
+    },
+    {
+      "file": "L588-S05.webp",
+      "bytes": 201946,
+      "width": 1024,
+      "height": 1024,
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "details": "固定媽媽和女孩在繪畫比賽櫃台，桌上有一張已付鈔票，其餘收回錢包，無數字。",
+      "sha256": "1434f6855b22281ce72c0229451052de465a09da1ab720c38c2deb73417f115b"
+    }
+  ],
+  "rejectedImages": [],
+  "unit": "L588",
+  "packageStatus": "dependency-blocked-asset-complete",
+  "assetBytes": 1474572,
+  "audioFiles": [
+    {
+      "file": "char-u6a19.m4a",
+      "bytes": 10950,
+      "sha256": "1e28c5d0287904ede97aa204ebd40be5a9b5bd9fec4d4b1316ea8a7e66355d96",
+      "whisper": "比歐",
+      "senseVoice": "标。"
+    },
+    {
+      "file": "L588-G02-prefix.m4a",
+      "bytes": 17272,
+      "sha256": "4d21007e5d64b1dade0e0b33c84ec450ec6ae0931caad98bfeceeacf7886f93c",
+      "whisper": "我的幕",
+      "senseVoice": "我的墓。"
+    },
+    {
+      "file": "L588-G02-suffix.m4a",
+      "bytes": 34663,
+      "sha256": "fb2f2962cd35f434ab2fa2700777d2e76e853ce68f2c980696a185aec751e539",
+      "whisper": "是打進決賽",
+      "senseVoice": "是打进决赛。"
+    },
+    {
+      "file": "L588-G05-wrong-one.m4a",
+      "bytes": 60654,
+      "sha256": "880b881bc8103f1750054352923c90572c52f3c5494df6f5fe5ede1785b00f74",
+      "whisper": "減免報名費,省了不少事。",
+      "senseVoice": "减免报名费，省了不少事。"
+    },
+    {
+      "file": "L588-G05-wrong-two.m4a",
+      "bytes": 43462,
+      "sha256": "05cab1b7f771eb21fe18136ad9fde2e33916bffb1f486917373bacc8edce4868",
+      "whisper": "減免報名費,省了好多錢。",
+      "senseVoice": "减免报名费，省了好多钱。"
+    },
+    {
+      "file": "L588-S01.m4a",
+      "bytes": 43653,
+      "sha256": "63e88c93fa33cf22f4cabbc21c75339be6dc538b84e36baeec79fc111332ff62",
+      "whisper": "我的目標是打進決賽。",
+      "senseVoice": "我的目标是打进决赛。"
+    },
+    {
+      "file": "L588-S02.m4a",
+      "bytes": 54049,
+      "sha256": "18bcbd2c3a4b213f5b551cd06b255b71e8b036086b775ee0806fb98b56bcf9f3",
+      "whisper": "路標要醒目,免得有人走錯路。",
+      "senseVoice": "路标要醒目，免得有人走错路。"
+    },
+    {
+      "file": "L588-S03.m4a",
+      "bytes": 37626,
+      "sha256": "1d0b0f924429de4eed6aaa213fefbe1e8067e5c546d41e5af3cd19ae99ec444c",
+      "whisper": "這節課要做樹葉標本。",
+      "senseVoice": "这节课要做树叶标本。"
+    },
+    {
+      "file": "L588-S04.m4a",
+      "bytes": 59300,
+      "sha256": "9673951783ea9b98776f35093ca66a26d59f2faa4eda306f473e148cee99756c",
+      "whisper": "走這條進路能節省多少時間。",
+      "senseVoice": "走这条近路能节省多少时间？"
+    },
+    {
+      "file": "L588-S05.m4a",
+      "bytes": 47593,
+      "sha256": "551ddd920dc5b6b25fac1a70d8020739e6c75487a90adeec7cd607dccf90c7af",
+      "whisper": "減免報名費,省了不少錢。",
+      "senseVoice": "减免报名费省了不少钱。"
+    }
+  ],
+  "levels": {
+    "levels": [
+      {
+        "file": "L588-G02-prefix.m4a",
+        "meanDb": -18.4,
+        "peakDb": -6.6,
+        "gaps": [
+          [
+            1.20272,
+            1.60218
+          ]
+        ]
+      },
+      {
+        "file": "L588-G02-suffix.m4a",
+        "meanDb": -19.9,
+        "peakDb": -1.9,
+        "gaps": [
+          [
+            0.538934,
+            0.861088
+          ],
+          [
+            2.32027,
+            2.78639
+          ]
+        ]
+      },
+      {
+        "file": "L588-G05-wrong-one.m4a",
+        "meanDb": -18.4,
+        "peakDb": -2,
+        "gaps": [
+          [
+            2.20846,
+            2.73381
+          ],
+          [
+            4.5744,
+            4.89941
+          ]
+        ]
+      },
+      {
+        "file": "L588-G05-wrong-two.m4a",
+        "meanDb": -18,
+        "peakDb": -2,
+        "gaps": [
+          [
+            1.3642,
+            1.78293
+          ],
+          [
+            3.08342,
+            3.48299
+          ]
+        ]
+      },
+      {
+        "file": "L588-S01.m4a",
+        "meanDb": -18.2,
+        "peakDb": -2,
+        "gaps": [
+          [
+            1.25417,
+            1.46889
+          ],
+          [
+            1.81113,
+            1.97952
+          ],
+          [
+            3.32066,
+            3.76163
+          ]
+        ]
+      },
+      {
+        "file": "L588-S02.m4a",
+        "meanDb": -18.5,
+        "peakDb": -4.1,
+        "gaps": [
+          [
+            0.70576,
+            0.90458
+          ],
+          [
+            1.85354,
+            2.29503
+          ],
+          [
+            4.15456,
+            4.76009
+          ]
+        ]
+      },
+      {
+        "file": "L588-S03.m4a",
+        "meanDb": -18.2,
+        "peakDb": -2,
+        "gaps": [
+          [
+            0.824467,
+            1.09862
+          ],
+          [
+            2.7378,
+            3.25079
+          ]
+        ]
+      },
+      {
+        "file": "L588-S04.m4a",
+        "meanDb": -18.2,
+        "peakDb": -2,
+        "gaps": [
+          [
+            1.87828,
+            2.2895
+          ],
+          [
+            4.46841,
+            5.22449
+          ]
+        ]
+      },
+      {
+        "file": "L588-S05.m4a",
+        "meanDb": -20.7,
+        "peakDb": -2.1,
+        "gaps": [
+          [
+            1.65429,
+            2.07524
+          ],
+          [
+            3.62388,
+            3.99383
+          ]
+        ]
+      },
+      {
+        "file": "char-u6a19.m4a",
+        "meanDb": -19.6,
+        "peakDb": -4.3,
+        "gaps": [
+          [
+            0.488639,
+            0.882358
+          ]
+        ]
+      }
+    ],
+    "g05MeanDb": [
+      -18.4,
+      -18,
+      -20.7
+    ]
+  },
+  "choiceMeanSpread": 2.6999999999999993,
+  "pronounced": [
+    {
+      "file": "char-u6a19.m4a",
+      "expected": "ㄅㄧㄠ",
+      "evidence": "單字獨立生成，SenseVoice 辨識標，單字 Whisper 辨識比歐。音高主要維持 178–195 Hz，與一聲相符。",
+      "f0Hz": [
+        [
+          120,
+          188
+        ],
+        [
+          145,
+          188
+        ],
+        [
+          170,
+          193
+        ],
+        [
+          195,
+          195
+        ],
+        [
+          220,
+          184
+        ],
+        [
+          245,
+          178
+        ],
+        [
+          270,
+          178
+        ],
+        [
+          295,
+          178
+        ],
+        [
+          320,
+          180
+        ],
+        [
+          345,
+          178
+        ],
+        [
+          370,
+          178
+        ],
+        [
+          395,
+          178
+        ],
+        [
+          420,
+          180
+        ],
+        [
+          445,
+          184
+        ]
+      ]
+    },
+    {
+      "file": "L588-S04.m4a",
+      "expected": "節省 ㄕㄥˇ",
+      "evidence": "省在低音區，兩套辨識均辨識節省。",
+      "f0Hz": [
+        [
+          3120,
+          133
+        ],
+        [
+          3145,
+          128
+        ],
+        [
+          3170,
+          126
+        ],
+        [
+          3195,
+          126
+        ],
+        [
+          3220,
+          126
+        ],
+        [
+          3245,
+          125
+        ]
+      ]
+    },
+    {
+      "file": "L588-S05.m4a",
+      "expected": "省了 ㄕㄥˇ",
+      "evidence": "低音後回升，完整正句兩套辨識均吻合。",
+      "f0Hz": [
+        [
+          2420,
+          152
+        ],
+        [
+          2445,
+          145
+        ],
+        [
+          2470,
+          142
+        ],
+        [
+          2495,
+          142
+        ],
+        [
+          2520,
+          145
+        ],
+        [
+          2545,
+          151
+        ]
+      ]
+    },
+    {
+      "file": "L588-G05-wrong-one.m4a",
+      "expected": "省了 ㄕㄥˇ",
+      "evidence": "低音後回升，完整錯句獨立錄製。",
+      "f0Hz": [
+        [
+          3170,
+          147
+        ],
+        [
+          3195,
+          142
+        ],
+        [
+          3220,
+          138
+        ],
+        [
+          3245,
+          138
+        ],
+        [
+          3270,
+          140
+        ],
+        [
+          3295,
+          140
+        ],
+        [
+          3320,
+          142
+        ],
+        [
+          3345,
+          150
+        ],
+        [
+          3370,
+          162
+        ]
+      ]
+    },
+    {
+      "file": "L588-G05-wrong-two.m4a",
+      "expected": "省了 ㄕㄥˇ",
+      "evidence": "低音後回升，完整錯句獨立錄製。",
+      "f0Hz": [
+        [
+          1970,
+          163
+        ],
+        [
+          1995,
+          151
+        ],
+        [
+          2020,
+          150
+        ],
+        [
+          2045,
+          152
+        ],
+        [
+          2070,
+          163
+        ],
+        [
+          2095,
+          180
+        ],
+        [
+          2120,
+          186
+        ]
+      ]
+    }
+  ],
+  "browser": {
+    "viewport": 390,
+    "img": [
+      {
+        "src": "images/L588-S01.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L588-S02.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L588-S03.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L588-S04.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L588-S05.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      }
+    ],
+    "clips": [
+      {
+        "src": "audio/char-u6a19.m4a",
+        "duration": 0.86,
+        "ended": true
+      },
+      {
+        "src": "audio/L588-G02-prefix.m4a",
+        "duration": 1.59,
+        "ended": true
+      },
+      {
+        "src": "audio/L588-G02-suffix.m4a",
+        "duration": 2.786009,
+        "ended": true
+      },
+      {
+        "src": "audio/L588-G05-wrong-one.m4a",
+        "duration": 4.88,
+        "ended": true
+      },
+      {
+        "src": "audio/L588-G05-wrong-two.m4a",
+        "duration": 3.46,
+        "ended": true
+      },
+      {
+        "src": "audio/L588-S01.m4a",
+        "duration": 3.745011,
+        "ended": true
+      },
+      {
+        "src": "audio/L588-S02.m4a",
+        "duration": 4.739002,
+        "ended": true
+      },
+      {
+        "src": "audio/L588-S03.m4a",
+        "duration": 3.245011,
+        "ended": true
+      },
+      {
+        "src": "audio/L588-S04.m4a",
+        "duration": 5.222993,
+        "ended": true
+      },
+      {
+        "src": "audio/L588-S05.m4a",
+        "duration": 3.98,
+        "ended": true
+      }
+    ]
+  },
+  "highlight": {
+    "images": 5,
+    "tracks": [
+      [
+        "char-u6a19.m4a",
+        860,
+        0
+      ],
+      [
+        "L588-G02-prefix.m4a",
+        1590,
+        3
+      ],
+      [
+        "L588-G02-suffix.m4a",
+        2786,
+        5
+      ],
+      [
+        "L588-G05-wrong-one.m4a",
+        4880,
+        10
+      ],
+      [
+        "L588-G05-wrong-two.m4a",
+        3460,
+        10
+      ],
+      [
+        "L588-S01.m4a",
+        3745,
+        9
+      ],
+      [
+        "L588-S02.m4a",
+        4739,
+        12
+      ],
+      [
+        "L588-S03.m4a",
+        3245,
+        9
+      ],
+      [
+        "L588-S04.m4a",
+        5223,
+        12
+      ],
+      [
+        "L588-S05.m4a",
+        3980,
+        10
+      ]
+    ]
+  }
+}
