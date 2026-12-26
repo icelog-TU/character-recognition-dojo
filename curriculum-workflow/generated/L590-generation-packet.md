@@ -91,4 +91,4 @@ Browser QA（390×844 Chrome 媒體檢查）五張圖解碼成功，十段音訊
 
 ## 交付
 
-基準 179cf8b9 至 L585／R074。L586、L587、L588、L589 尚未合入 main，只阻擋 Release。
+基準 179cf8b9 至 L585／R074。主線 1af66ab7 已合入 L586、L587，Release 待 L588、L589。
