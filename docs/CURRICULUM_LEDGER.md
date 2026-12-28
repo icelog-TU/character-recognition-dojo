@@ -800,10 +800,12 @@ Note: R001-R004 have been migrated to the current 15-lesson review schedule. R00
 | R072 | review module | same as L570 | 寶寶在媽媽肚子裡動了！ / 量一下水溫，看看有幾度。 / 我在山上撿到一塊化石！ / 等我退燒了，就能吃冰嗎？ / 跑慢一點，我吃不消了！ | 黃 田 片 豆 農 米 炒 蛋 油 麵 泡 奶 茶 拉 牛 杯 燒 肉 肚 寶 石 塊 冰 化 消 慢 退 溫 度 量 | 複習七十二 after L570. Pair covers L541-L570. Source 24e1af7bf4fb1c6f0f0dbee8ecc9d04f15135c51. Strict intake passed. |
 | R073 | review module | same as L585 | 寶寶退燒後，又有精神了。 / 我最愛吃魚肚那塊肉。 / 冰塊在杯子裡慢慢化成水。 / 海浪一過，腳印都消失了！ / 老師教我用溫度計測量氣溫。 | 杯 燒 肉 肚 寶 石 塊 冰 化 消 慢 退 溫 度 量 計 測 觀 推 派 代 參 價 平 安 靜 浪 費 免 省 | 複習七十三 after L585. Pair covers L556-L585. Source eae1233112f5e99dee1bd810c7ef701c95cb80f8. Strict intake passed. |
 | R074 | review module | same as L585 | 推土機把石子路整平了。 / 代課老師帶我們參觀菜園。 / 派對過後，家裡好安靜。 / 等玩具特價再買，比較省錢。 / 這裡可以免費修眼鏡嗎？ | 杯 燒 肉 肚 寶 石 塊 冰 化 消 慢 退 溫 度 量 計 測 觀 推 派 代 參 價 平 安 靜 浪 費 免 省 | 複習七十四 after L585. Pair covers L556-L585. Source eae1233112f5e99dee1bd810c7ef701c95cb80f8. Strict intake passed. |
+| R075 | review module | same as L600 | 這次派誰代表學校參賽？ / 爸爸設計了測量電量的機器。 / 這台手推車只賣半價。 / 風浪過後，海面又平靜下來了。 / 少開冷氣能節省電費。 | 計 測 觀 推 派 代 參 價 平 安 靜 浪 費 免 省 節 目 標 準 備 設 防 萬 救 護 保 需 必 求 證 | 複習七十五 after L600. Pair covers L571-L600. Source 9dc3736fa367546dda72341887c755d316d69d46. Strict intake passed. |
+| R076 | review module | same as L600 | 安全帶能保護乘客。 / 萬一失火，快向消防隊求救！ / 上山要準備哪些必需品？ / 有學生證，參觀就免費。 / 我的目標是自己看完一本書。 | 計 測 觀 推 派 代 參 價 平 安 靜 浪 費 免 省 節 目 標 準 備 設 防 萬 救 護 保 需 必 求 證 | 複習七十六 after L600. Pair covers L571-L600. Source 9dc3736fa367546dda72341887c755d316d69d46. Strict intake passed. |
 
 ## Planned Lessons
 
-Merged curriculum is complete through L600. Review modules R001-R074 are valid for the current 15-lesson schedule through the L585 milestone. Use `docs/PARALLEL_LESSON_REGISTRY.md` for not-yet-merged parallel lesson claims and provisional dependencies.
+Merged curriculum is complete through L600. Review modules R001-R076 are valid for the current 15-lesson schedule through the L600 milestone. Use `docs/PARALLEL_LESSON_REGISTRY.md` for not-yet-merged parallel lesson claims and provisional dependencies.
 
 Do not duplicate active parallel lesson rows here. Move information from the registry into this ledger only after a lesson is merged into `src/curriculum/sample-lessons.json`.
 
