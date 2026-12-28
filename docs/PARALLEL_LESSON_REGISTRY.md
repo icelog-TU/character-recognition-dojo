@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L598 | 必 | claimed | Production E (A044) | codex/l598-complete-package | L594, L595, L596, L597 | 救、護、保、需 | curriculum-workflow/lesson-requests/L598.json, curriculum-workflow/generated/L598-generation-packet.md, curriculum-workflow/drafts/L598-draft.json | public/assets/lessons/L598/, curriculum-workflow/audio-inbox/L598/ | Teacher-approved handoff; base 76d48668 through L593 / R074. |
+| L598 | 必 | dependency-blocked-asset-complete | Production E (A044) | codex/l598-complete-package | L594, L595, L596, L597 | 救、護、保、需 | curriculum-workflow/lesson-requests/L598.json, curriculum-workflow/generated/L598-generation-packet.md, curriculum-workflow/drafts/L598-draft.json | public/assets/lessons/L598/, curriculum-workflow/audio-inbox/L598/ | Production package with 5 WebPs, 10 M4As and 9 aligned tracks. Base 76d48668 through L593 / R074. |
 
 ## Status Values
 
