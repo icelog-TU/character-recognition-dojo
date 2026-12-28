@@ -1,4 +1,4 @@
-﻿# Parallel Lesson Registry
+# Parallel Lesson Registry
 
 This file is the shared coordination board for parallel lesson and review-module production.
 
@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L592 | 防 | claimed | Production E (A044) | codex/l592-complete-package | L590, L591 | 備、設 | curriculum-workflow/lesson-requests/L592.json, curriculum-workflow/generated/L592-generation-packet.md, curriculum-workflow/drafts/L592-draft.json | public/assets/lessons/L592/, curriculum-workflow/audio-inbox/L592/ | Teacher-approved handoff; base 722346eb through L589 / R074. |
 
 ## Status Values
 
