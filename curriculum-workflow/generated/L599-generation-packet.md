@@ -11,10 +11,10 @@
 - L599-S01 style-lock PASS, cast PASS。電梯突然停住，主角媽媽伸手按下電梯內的緊急警鈴，主角女孩站在身旁。 113060 bytes。
 - L599-S02 style-lock PASS, cast PASS。百貨公司裡主角女孩找不到媽媽，有點著急，主動向穿制服的保全求助。 134666 bytes。
 - L599-S03 style-lock PASS, cast PASS。玩具店裡主角女孩又指著一隻大型玩具熊，主角爸爸手上已提著好幾袋剛買的玩具，仍笑著點頭答應。 163502 bytes。
-- L599-S04 style-lock PASS, cast PASS。公園裡一棵巨大的老樹，工作人員正在替粗大的樹枝架設支撐木架。 255956 bytes。
+- L599-S04 style-lock PASS, cast PASS。公園裡的老樹有一根低垂的粗枝。工作人員用斜向木柱從下方承托，並檢查地面三角底座。 234036 bytes。
 - L599-S05 style-lock PASS, cast PASS。固定角色小月拿著一大疊快掉下來的書，主角女孩主動伸手表示願意幫忙。 135978 bytes。
 
-五張初稿均通過畫風與角色核對。
+依教師回饋重繪 S04，參考 Ancient Tree Forum 的古樹支撐手冊圖 9。
 
 ## 核准句子
 
@@ -243,8 +243,8 @@
       "大家的保護。"
     ],
     "focusChar": "保",
-    "imageNotes": "公園裡一棵巨大的老樹，工作人員正在替粗大的樹枝架設支撐木架。",
-    "imagePrompt": "依 L058 暖色鉛筆水彩畫風與個別固定角色錨點。正方形手機構圖，全圖無可讀文字或數字。公園裡一棵巨大的老樹，工作人員正在替粗大的樹枝架設支撐木架。",
+    "imageNotes": "公園裡的老樹有一根低垂的粗枝。工作人員用斜向木柱從下方承托，並檢查地面三角底座。",
+    "imagePrompt": "依 L058 暖色鉛筆水彩畫風與個別固定角色錨點。正方形手機構圖，全圖無可讀文字或數字。公園裡的老樹有一根低垂的粗枝。工作人員用斜向木柱從下方承托，並檢查地面三角底座。",
     "imageSrc": "/assets/lessons/L599/images/L599-S04.webp",
     "approved": true,
     "audio": {
@@ -320,57 +320,57 @@
     "approved": true,
     "audio": {
       "src": "/assets/lessons/L599/audio/L599-S05.m4a",
-      "durationMs": 3204,
+      "durationMs": 3390,
       "charTimings": [
         {
           "charIndex": 0,
           "startMs": 0,
-          "endMs": 220
+          "endMs": 280
         },
         {
           "charIndex": 1,
-          "startMs": 220,
-          "endMs": 440
+          "startMs": 280,
+          "endMs": 560
         },
         {
           "charIndex": 2,
-          "startMs": 440,
-          "endMs": 860
+          "startMs": 560,
+          "endMs": 920
         },
         {
           "charIndex": 3,
-          "startMs": 860,
-          "endMs": 1195
+          "startMs": 920,
+          "endMs": 1180
         },
         {
           "charIndex": 4,
-          "startMs": 1453,
-          "endMs": 1740
+          "startMs": 1180,
+          "endMs": 1420
         },
         {
           "charIndex": 5,
-          "startMs": 1740,
-          "endMs": 1960
+          "startMs": 1420,
+          "endMs": 1694
         },
         {
           "charIndex": 6,
-          "startMs": 1960,
-          "endMs": 2260
+          "startMs": 2114,
+          "endMs": 2400
         },
         {
           "charIndex": 7,
-          "startMs": 2260,
-          "endMs": 2480
+          "startMs": 2400,
+          "endMs": 2660
         },
         {
           "charIndex": 8,
-          "startMs": 2480,
-          "endMs": 2780
+          "startMs": 2660,
+          "endMs": 2980
         },
         {
           "charIndex": 9,
-          "startMs": 2780,
-          "endMs": 3011
+          "startMs": 2980,
+          "endMs": 3196
         }
       ]
     }
@@ -730,10 +730,10 @@
 
 - 單字「求」 `/assets/lessons/L599/audio/char-u6c42.m4a`。
 
-- 五句、G02 前後段及 G05 兩個錯項均完整生成。依最終音檔的停頓與尾音校正逐字時間。S03 有求必應的應讀ㄧㄥˋ。S05 小月採用 xiaoyue.webp。
+- 五句、G02 前後段及 G05 兩個錯項均完整生成。依最終音檔的停頓與尾音校正逐字時間。S03 有求必應的應讀ㄧㄥˋ。S05 小月採用 xiaoyue.webp。 S05 整句重錄，前六字連讀，說後停頓約 420 毫秒，重新對齊十字。
 
 - Browser QA（Chrome 390×844）五張 WebP 載入，十段 M4A 個別播放至結束，五句亮字涵蓋全部漢字索引。
 
 - 人工聽辨與正式遊戲的實體麥克風錄放尚待人工複核。
 
-- 五張圖與十段音檔合計 1,167,682 bytes。
+- 五張圖與十段音檔合計 1,148,621 bytes。
