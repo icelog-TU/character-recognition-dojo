@@ -17,6 +17,8 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
 
+| L597 | 需 | claimed | Production D (A044) | codex/l597-complete-package | L594, L595, L596 | 救, 護, 保 | curriculum-workflow/lesson-requests/L597.json / curriculum-workflow/generated/L597-generation-packet.md / curriculum-workflow/drafts/L597-draft.json | public/assets/lessons/L597/ / curriculum-workflow/audio-inbox/L597/ | Claim only. |
+
 ## Status Values
 
 - `planned`: Teacher has chosen the lesson order and new character(s), but no Codex thread owns it yet.
