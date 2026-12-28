@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L595 | 護 | claimed | A044 Production B | codex/l595-complete-package | L591–L594 | 設、防、萬、救 | curriculum-workflow/lesson-requests/L595.json; curriculum-workflow/generated/L595-generation-packet.md; curriculum-workflow/drafts/L595-draft.json | public/assets/lessons/L595/ | 老師已核准，從 81b1b780 領件。 |
 
 ## Status Values
 
