@@ -651,24 +651,18 @@
     "求",
     "證"
   ],
-  "dependsOnLessons": [
-    "L600"
-  ],
-  "provisionalLearnedChars": [
-    "證"
-  ],
+  "dependsOnLessons": [],
+  "provisionalLearnedChars": [],
   "baseMainSha": "136aa09cc8e6360f5dac1e05752970054321394e",
-  "lockedVocabularyRef": "9c8490baaa2bb7c141ed9b67b763678ffa62be99",
-  "releaseBlockers": [
-    "L600"
-  ],
+  "lockedVocabularyRef": "2ed5307e16dc61ae24f5c3dc783ff1ee6eb47632",
+  "releaseBlockers": [],
   "releaseOrder": [
     "L600",
     "R075",
     "R076"
   ],
   "coverageBoundaryNote": "兩課合計覆蓋 L571–L600 完整 30 字。准用字上限固定 L600。",
-  "packageStatus": "dependency-blocked-asset-complete",
+  "packageStatus": "asset-complete-package",
   "teacherNotes": "全課無圖文數字例外。",
   "sentenceGames": [
     {
@@ -1645,6 +1639,6 @@
       "result": "Browser QA（Chrome 390×844）解碼五張 WebP，九段 M4A 都播放到結束，逐字索引依序覆蓋全部漢字。 修正後以 Chrome 複驗 S02、S04 解碼，逐張對照 L058 與固定角色參考。",
       "limitations": "正式遊戲介面與實體麥克風錄放未測。"
     },
-    "dependencyVerifiedAt": "9c8490baaa2bb7c141ed9b67b763678ffa62be99"
+    "dependencyVerifiedAt": "2ed5307e16dc61ae24f5c3dc783ff1ee6eb47632"
   }
 }

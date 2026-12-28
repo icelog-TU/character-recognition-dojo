@@ -16,8 +16,8 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| R075 | review | ready-blocked-by-dependency | A044 Production B | codex/r075-r076-complete-package | L600 | 證 | curriculum-workflow/review-requests/R075.json; curriculum-workflow/generated/R075-generation-packet.md; curriculum-workflow/drafts/R075-draft.json | public/assets/reviews/R075/ | dependency-blocked-asset-complete，正式基準 9c8490ba。 |
-| R076 | review | ready-blocked-by-dependency | A044 Production B | codex/r075-r076-complete-package | L600 | 證 | curriculum-workflow/review-requests/R076.json; curriculum-workflow/generated/R076-generation-packet.md; curriculum-workflow/drafts/R076-draft.json | public/assets/reviews/R076/ | dependency-blocked-asset-complete，正式基準 9c8490ba。 |
+| R075 | review | asset-complete-package | A044 Production B | codex/r075-r076-complete-package | — | — | curriculum-workflow/review-requests/R075.json; curriculum-workflow/generated/R075-generation-packet.md; curriculum-workflow/drafts/R075-draft.json | public/assets/reviews/R075/ | asset-complete-package，正式基準 2ed5307e。 |
+| R076 | review | asset-complete-package | A044 Production B | codex/r075-r076-complete-package | — | — | curriculum-workflow/review-requests/R076.json; curriculum-workflow/generated/R076-generation-packet.md; curriculum-workflow/drafts/R076-draft.json | public/assets/reviews/R076/ | asset-complete-package，正式基準 2ed5307e。 |
 
 ## Status Values
 
