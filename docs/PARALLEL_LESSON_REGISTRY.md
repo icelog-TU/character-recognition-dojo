@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L596 | 保 | claimed | A044 Production C | `codex/l596-complete-package` | L594, L595 | 救、護 | `curriculum-workflow/lesson-requests/L596.json`; `curriculum-workflow/generated/L596-generation-packet.md`; `curriculum-workflow/drafts/L596-draft.json` | `public/assets/lessons/L596/`; `curriculum-workflow/audio-inbox/L596/` | 自 76d48668（L593／R074）平行製作；依賴僅阻擋 Release。 |
 
 ## Status Values
 
