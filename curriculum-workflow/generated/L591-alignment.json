@@ -165,98 +165,136 @@
       {
         "word": "这个",
         "start": 0,
-        "end": 0.41999998688697815
+        "end": 0.46000000834465027
       },
       {
         "word": "商",
-        "start": 0.41999998688697815,
-        "end": 0.7599999904632568
-      },
-      {
-        "word": "标",
-        "start": 0.7599999904632568,
+        "start": 0.46000000834465027,
         "end": 0.9599999785423279
       },
       {
-        "word": "是",
+        "word": "标",
         "start": 0.9599999785423279,
-        "end": 1.5399999618530273
+        "end": 1.2000000476837158
+      },
+      {
+        "word": "是",
+        "start": 1.2000000476837158,
+        "end": 1.9800000190734863
       },
       {
         "word": "谁",
-        "start": 1.5399999618530273,
-        "end": 1.840000033378601
+        "start": 1.9800000190734863,
+        "end": 2.380000114440918
       },
       {
         "word": "设",
-        "start": 1.840000033378601,
-        "end": 2.0799999237060547
+        "start": 2.380000114440918,
+        "end": 2.640000104904175
       },
       {
         "word": "计",
-        "start": 2.0799999237060547,
-        "end": 2.240000009536743
+        "start": 2.640000104904175,
+        "end": 2.799999952316284
       },
       {
         "word": "的",
-        "start": 2.240000009536743,
-        "end": 2.4000000953674316
+        "start": 2.799999952316284,
+        "end": 2.9800000190734863
       }
     ],
     "audio": {
       "src": "/assets/lessons/L591/audio/L591-S02.m4a",
-      "durationMs": 2577,
+      "durationMs": 3134,
       "charTimings": [
         {
-          "charIndex": 0,
           "startMs": 0,
-          "endMs": 210
+          "endMs": 290,
+          "charIndex": 0
         },
         {
-          "charIndex": 1,
-          "startMs": 210,
-          "endMs": 420
+          "startMs": 290,
+          "endMs": 510,
+          "charIndex": 1
         },
         {
-          "charIndex": 2,
-          "startMs": 420,
-          "endMs": 760
+          "startMs": 510,
+          "endMs": 900,
+          "charIndex": 2
         },
         {
-          "charIndex": 3,
-          "startMs": 760,
-          "endMs": 960
+          "startMs": 900,
+          "endMs": 1300,
+          "charIndex": 3
         },
         {
-          "charIndex": 4,
-          "startMs": 960,
-          "endMs": 1540
+          "startMs": 1610,
+          "endMs": 1970,
+          "charIndex": 4
         },
         {
-          "charIndex": 5,
-          "startMs": 1540,
-          "endMs": 1840
+          "startMs": 1970,
+          "endMs": 2340,
+          "charIndex": 5
         },
         {
-          "charIndex": 6,
-          "startMs": 1840,
-          "endMs": 2080
+          "startMs": 2340,
+          "endMs": 2630,
+          "charIndex": 6
         },
         {
-          "charIndex": 7,
-          "startMs": 2080,
-          "endMs": 2240
+          "startMs": 2630,
+          "endMs": 2830,
+          "charIndex": 7
         },
         {
-          "charIndex": 8,
-          "startMs": 2240,
-          "endMs": 2416
+          "startMs": 2830,
+          "endMs": 2980,
+          "charIndex": 8
         }
       ]
     },
     "levelsDb": {
-      "mean": -16.5
-    }
+      "mean": -17.5
+    },
+    "secondaryTranscript": "這個商標是誰設計的?",
+    "voice": "coral",
+    "pronunciationChecks": [
+      {
+        "charIndex": 2,
+        "zhuyin": "ㄕㄤ",
+        "samplesMsHz": [
+          [
+            670,
+            258
+          ],
+          [
+            700,
+            254
+          ],
+          [
+            730,
+            254
+          ],
+          [
+            760,
+            258
+          ],
+          [
+            790,
+            262
+          ],
+          [
+            820,
+            262
+          ],
+          [
+            850,
+            258
+          ]
+        ]
+      }
+    ]
   },
   {
     "id": "L591-S03",

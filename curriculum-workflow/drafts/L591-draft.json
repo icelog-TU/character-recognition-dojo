@@ -910,52 +910,52 @@
       "imageSrc": "/assets/lessons/L591/images/L591-S02.webp",
       "audio": {
         "src": "/assets/lessons/L591/audio/L591-S02.m4a",
-        "durationMs": 2577,
+        "durationMs": 3134,
         "charTimings": [
           {
-            "charIndex": 0,
             "startMs": 0,
-            "endMs": 210
+            "endMs": 290,
+            "charIndex": 0
           },
           {
-            "charIndex": 1,
-            "startMs": 210,
-            "endMs": 420
+            "startMs": 290,
+            "endMs": 510,
+            "charIndex": 1
           },
           {
-            "charIndex": 2,
-            "startMs": 420,
-            "endMs": 760
+            "startMs": 510,
+            "endMs": 900,
+            "charIndex": 2
           },
           {
-            "charIndex": 3,
-            "startMs": 760,
-            "endMs": 960
+            "startMs": 900,
+            "endMs": 1300,
+            "charIndex": 3
           },
           {
-            "charIndex": 4,
-            "startMs": 960,
-            "endMs": 1540
+            "startMs": 1610,
+            "endMs": 1970,
+            "charIndex": 4
           },
           {
-            "charIndex": 5,
-            "startMs": 1540,
-            "endMs": 1840
+            "startMs": 1970,
+            "endMs": 2340,
+            "charIndex": 5
           },
           {
-            "charIndex": 6,
-            "startMs": 1840,
-            "endMs": 2080
+            "startMs": 2340,
+            "endMs": 2630,
+            "charIndex": 6
           },
           {
-            "charIndex": 7,
-            "startMs": 2080,
-            "endMs": 2240
+            "startMs": 2630,
+            "endMs": 2830,
+            "charIndex": 7
           },
           {
-            "charIndex": 8,
-            "startMs": 2240,
-            "endMs": 2416
+            "startMs": 2830,
+            "endMs": 2980,
+            "charIndex": 8
           }
         ]
       }
@@ -1537,15 +1537,15 @@
     "vocabulary": "核准句、Han 字數、分行、遊戲索引及選項用字均通過。跨句覆蓋設3、備2、準2、標2、目1、節1。",
     "images": [
       "S01 style-lock PASS，cast PASS。禮堂安裝喇叭、麥克風與控制台，師生觀看。",
-      "S02 style-lock PASS，cast PASS。女孩指著果汁包裝上的原創橘子圖案問爸爸。",
+      "S02 style-lock PASS，cast PASS。女孩指著橘子商標，爸爸左手拿果汁盒，右手在女孩身後。",
       "S03 style-lock PASS，cast PASS。女孩調整無數字鬧鐘，旁有背包。",
       "S04 style-lock PASS，cast PASS。小光戴圓眼鏡、穿深藍背心，舉手問木製小車的工具。",
-      "S05 style-lock PASS，cast PASS。女孩向老師發問，學生展示不同圖畫。"
+      "S05 style-lock PASS，cast PASS。三名學生各坐一張小桌，女孩舉手問老師，老師站在走道上雙手交握。"
     ],
-    "audio": "十段 M4A 完整解碼。G02 前後段獨立錄製，G05 錯項各自完整錄製，三項平均音量差 0.7 dB。單字設採 Nova，其餘 Coral。短音轉錄為射、舍，依音高下降核對第四聲。",
-    "timing": "專案 assets:align:ai 五句通過，轉錄比對暫用簡繁字對照，按波形調整字位與句尾。S01 一套的「一」讀ㄧˊ。",
+    "audio": "十段 M4A 完整解碼。G02 前後段獨立錄製，G05 錯項各自完整錄製，三項平均音量差 0.7 dB。單字設採 Nova，其餘 Coral。短音轉錄為射、舍，依音高下降核對第四聲。 S02 重錄，商讀ㄕㄤ，670–850 ms 音高為 254–262 Hz。",
+    "timing": "專案 assets:align:ai 五句通過，轉錄比對暫用簡繁字對照，按波形調整字位與句尾。S01 一套的「一」讀ㄧˊ。 S02 依新錄音波形重新對齊九字。",
     "browser": "Browser QA：Chrome 解碼五張圖，十個音檔播至結束，五句均觸發逐字高亮。G01、G03、G04、G05 已作答。G02 教讀畫面已確認，實體麥克風、串接回放及人工聽驗未實測。",
-    "mediaBytes": 1512930,
+    "mediaBytes": 1556994,
     "checkedMain": "81b1b780cab143d69dd6cb878bd606565d2bdaa5"
   }
 }
