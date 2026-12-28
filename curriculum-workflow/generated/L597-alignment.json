@@ -580,22 +580,22 @@
   {
     "id": "L597-G02-prefix",
     "expected": "小鳥還",
-    "transcript": "小鳥涵",
+    "transcript": "小鳥孩",
     "words": [
       {
         "word": "小",
         "start": 0,
-        "end": 0.47999998927116394
+        "end": 0.5
       },
       {
         "word": "鳥",
-        "start": 0.47999998927116394,
-        "end": 0.7799999713897705
+        "start": 0.5,
+        "end": 0.800000011920929
       },
       {
-        "word": "涵",
-        "start": 0.7799999713897705,
-        "end": 1.0800000429153442
+        "word": "孩",
+        "start": 0.800000011920929,
+        "end": 1.1399999856948853
       }
     ],
     "pronunciationChecks": [
@@ -604,23 +604,27 @@
         "zhuyin": "ㄏㄞˊ",
         "samplesMsHz": [
           [
-            1000,
-            138
+            1030,
+            142
           ],
           [
             1090,
-            168
+            155
+          ],
+          [
+            1120,
+            176
           ],
           [
             1150,
-            216
+            203
           ],
           [
             1180,
-            229
+            211
           ]
         ],
-        "note": "轉錄為涵，核對韻尾與第二聲，待聽審。"
+        "note": "兩次轉錄為同音字孩，末字上揚。"
       }
     ],
     "audio": {
@@ -629,24 +633,26 @@
       "charTimings": [
         {
           "startMs": 0,
-          "endMs": 460,
+          "endMs": 500,
           "charIndex": 0
         },
         {
-          "startMs": 460,
-          "endMs": 740,
+          "startMs": 500,
+          "endMs": 780,
           "charIndex": 1
         },
         {
-          "startMs": 740,
+          "startMs": 780,
           "endMs": 1200,
           "charIndex": 2
         }
       ]
     },
     "levelsDb": {
-      "mean": -18.5
-    }
+      "mean": -18.1
+    },
+    "secondaryTranscript": "小鸟孩",
+    "voice": "coral"
   },
   {
     "id": "L597-G02-suffix",

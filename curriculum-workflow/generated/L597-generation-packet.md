@@ -395,16 +395,16 @@
         "charTimings": [
           {
             "startMs": 0,
-            "endMs": 460,
+            "endMs": 500,
             "charIndex": 0
           },
           {
-            "startMs": 460,
-            "endMs": 740,
+            "startMs": 500,
+            "endMs": 780,
             "charIndex": 1
           },
           {
-            "startMs": 740,
+            "startMs": 780,
             "endMs": 1200,
             "charIndex": 2
           }
@@ -558,6 +558,6 @@
 - S03 style-lock PASS，cast PASS。藍衣爸爸與店員看二手速克達，背景為機車。
 - S04 style-lock PASS，cast PASS。一樓窗內起火，消防員爬上長梯接近二樓陽台的居民。
 - S05 style-lock PASS，cast PASS。粉衣藍裙女孩雙手抱箱，保全拉開玻璃門。
-- 十段 Coral M4A 解碼通過。G02 前後段及 G05 錯句分別完整錄製。G05 最大音量差 1.5 dB。單字需轉錄為虚、区，G02 小鳥還轉錄為小鳥涵，核對音高後保留待聽審。
+- 十段 Coral M4A 解碼通過。G02 前後段及 G05 錯句分別完整錄製。G05 最大音量差 1.5 dB。單字需轉錄為虚、区，單字待聽審。G02 小鳥還重錄，末字ㄏㄞˊ，轉錄為同音字孩。
 - 以轉錄字位和波形校正五句及遊戲音檔，S03 只讀ㄓˇ，S04 長讀ㄔㄤˊ。
 - Browser QA：修圖後重測 S01、S04 播放及高亮通過。Chrome 解碼五張圖，十段音檔播至結束，五句觸發逐字高亮。G01、G03、G04、G05 作答完成，G02 確認教讀畫面後跳過。未實測麥克風、串接回放與人工聽驗。
