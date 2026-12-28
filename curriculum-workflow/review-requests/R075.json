@@ -736,37 +736,37 @@
         },
         "suffixAudio": {
           "src": "/assets/reviews/R075/audio/R075-G02-suffix.m4a",
-          "durationMs": 2280,
+          "durationMs": 2510,
           "charTimings": [
             {
               "charIndex": 0,
               "startMs": 0,
-              "endMs": 670
+              "endMs": 695
             },
             {
               "charIndex": 1,
-              "startMs": 700,
-              "endMs": 1050
+              "startMs": 720,
+              "endMs": 1090
             },
             {
               "charIndex": 2,
-              "startMs": 1050,
-              "endMs": 1360
+              "startMs": 1090,
+              "endMs": 1415
             },
             {
               "charIndex": 3,
-              "startMs": 1370,
-              "endMs": 1490
+              "startMs": 1420,
+              "endMs": 1620
             },
             {
               "charIndex": 4,
-              "startMs": 1540,
-              "endMs": 1750
+              "startMs": 1670,
+              "endMs": 1980
             },
             {
               "charIndex": 5,
-              "startMs": 1780,
-              "endMs": 2100
+              "startMs": 2010,
+              "endMs": 2345
             }
           ],
           "spokenText": "量電量的機器"
@@ -1427,37 +1427,37 @@
     },
     "R075-G02-suffix": {
       "src": "/assets/reviews/R075/audio/R075-G02-suffix.m4a",
-      "durationMs": 2280,
+      "durationMs": 2510,
       "charTimings": [
         {
           "charIndex": 0,
           "startMs": 0,
-          "endMs": 670
+          "endMs": 695
         },
         {
           "charIndex": 1,
-          "startMs": 700,
-          "endMs": 1050
+          "startMs": 720,
+          "endMs": 1090
         },
         {
           "charIndex": 2,
-          "startMs": 1050,
-          "endMs": 1360
+          "startMs": 1090,
+          "endMs": 1415
         },
         {
           "charIndex": 3,
-          "startMs": 1370,
-          "endMs": 1490
+          "startMs": 1420,
+          "endMs": 1620
         },
         {
           "charIndex": 4,
-          "startMs": 1540,
-          "endMs": 1750
+          "startMs": 1670,
+          "endMs": 1980
         },
         {
           "charIndex": 5,
-          "startMs": 1780,
-          "endMs": 2100
+          "startMs": 2010,
+          "endMs": 2345
         }
       ],
       "spokenText": "量電量的機器"
@@ -1568,7 +1568,7 @@
     }
   },
   "productionQa": {
-    "mediaBytes": 1262202,
+    "mediaBytes": 1265638,
     "verifiedSpokenTracks": 9,
     "styleLock": [
       {
@@ -1603,7 +1603,7 @@
       }
     ],
     "playbackQA": {
-      "result": "Browser QA（Chrome 390×844）解碼五張 WebP，九段 M4A 都播放到結束，逐字索引依序覆蓋全部漢字。",
+      "result": "Browser QA（Chrome 390×844）解碼五張 WebP，九段 M4A 都播放到結束，逐字索引依序覆蓋全部漢字。 修正後以 Chrome 複驗 G02 後段播完，六個漢字依序對齊。",
       "limitations": "正式遊戲介面與實體麥克風錄放未測。"
     },
     "dependencyVerifiedAt": "9c8490baaa2bb7c141ed9b67b763678ffa62be99"

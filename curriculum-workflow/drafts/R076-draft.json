@@ -741,8 +741,8 @@
         "求救！"
       ],
       "focusChar": "防",
-      "imageNotes": "遠處小屋冒濃煙，主角媽媽已在戶外安全位置打電話向消防隊求救，主角女孩在身邊，無災難傷亡。",
-      "imagePrompt": "Create a square 1:1 detailed warm L058 pencil-and-watercolor image. Use separate fixed cast anchors as applicable. Mother calls for help safely outside with girl, smoke from a distant house. No visible text, digits, brands or zhuyin.",
+      "imageNotes": "老師在教室向主角女孩和同學講解萬一失火時如何向消防隊求救，並示範打電話。冒煙的小屋與消防車只出現在黑板上的教學圖。",
+      "imagePrompt": "Square warm L058 pencil and layered watercolor, fixed character anchors. The teacher demonstrates calling for help during a classroom fire safety lesson. The smoky house and fire engine are only in a teaching picture pinned to the blackboard. No text, digits or logos.",
       "imageSrc": "/assets/reviews/R076/images/R076-S02.webp",
       "approved": true,
       "audio": {
@@ -886,8 +886,8 @@
         "參觀就免費。"
       ],
       "focusChar": "免",
-      "imageNotes": "主角女孩在展館入口出示附照片的學生證，工作人員微笑示意入場，不收錢，證件無可讀字。",
-      "imagePrompt": "Create a square 1:1 detailed warm L058 pencil-and-watercolor image. Use separate fixed cast anchors as applicable. Girl shows photo student ID at museum entrance, staff invite her inside. No visible text, digits, brands or zhuyin.",
+      "imageNotes": "主角女孩在展館入口用左手出示附照片的學生證，拇指按住證件正面，其餘手指在背面。工作人員微笑示意入場，不收錢，證件無可讀字。",
+      "imagePrompt": "Square warm L058 pencil and layered watercolor, fixed character anchors. Girl presents a photo student ID with her left hand, left thumb on the front and other fingers behind. Staff welcome her into the exhibition. No text, digits or logos.",
       "imageSrc": "/assets/reviews/R076/images/R076-S04.webp",
       "approved": true,
       "audio": {
@@ -1606,7 +1606,7 @@
     }
   },
   "productionQa": {
-    "mediaBytes": 1199259,
+    "mediaBytes": 1177163,
     "verifiedSpokenTracks": 9,
     "styleLock": [
       {
@@ -1619,7 +1619,7 @@
         "id": "R076-S02",
         "style": "PASS",
         "cast": "PASS",
-        "note": "遠處小屋冒濃煙，主角媽媽已在戶外安全位置打電話向消防隊求救，主角女孩在身邊，無災難傷亡。"
+        "note": "老師在教室向主角女孩和同學講解萬一失火時如何向消防隊求救，並示範打電話。冒煙的小屋與消防車只出現在黑板上的教學圖。"
       },
       {
         "id": "R076-S03",
@@ -1631,7 +1631,7 @@
         "id": "R076-S04",
         "style": "PASS",
         "cast": "PASS",
-        "note": "主角女孩在展館入口出示附照片的學生證，工作人員微笑示意入場，不收錢，證件無可讀字。"
+        "note": "主角女孩在展館入口用左手出示附照片的學生證，拇指按住證件正面，其餘手指在背面。工作人員微笑示意入場，不收錢，證件無可讀字。"
       },
       {
         "id": "R076-S05",
@@ -1641,7 +1641,7 @@
       }
     ],
     "playbackQA": {
-      "result": "Browser QA（Chrome 390×844）解碼五張 WebP，九段 M4A 都播放到結束，逐字索引依序覆蓋全部漢字。",
+      "result": "Browser QA（Chrome 390×844）解碼五張 WebP，九段 M4A 都播放到結束，逐字索引依序覆蓋全部漢字。 修正後以 Chrome 複驗 S02、S04 解碼，逐張對照 L058 與固定角色參考。",
       "limitations": "正式遊戲介面與實體麥克風錄放未測。"
     },
     "dependencyVerifiedAt": "9c8490baaa2bb7c141ed9b67b763678ffa62be99"
