@@ -4,6 +4,10 @@ The Release thread moves completed Production work into `main` in playable order
 
 Release is the only normal role that writes production curriculum order on `main`.
 
+### Graduation regression checks
+
+When changing progress, rewards or end-of-course navigation, use isolated test profiles. Verify L600 -> R075 -> R076. Only all 600 distinct lesson orders and all 76 review IDs unlock the certificate. Opening, skipping to or previewing R076 alone must not grant it. Check the last reward, missing earlier progress, completing a gap, reload, existing completed profiles, replay without duplicate rewards, and home navigation on phone and tablet. Keep the approved certificate text unchanged, without a name field or review count. This is app UI, not a new curriculum unit or sentence asset.
+
 ## Read First
 
 1. `docs/PROJECT_HANDOFF_SOP.md`

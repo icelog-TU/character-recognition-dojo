@@ -25,6 +25,7 @@ import {
   type CloudProgressSnapshot,
 } from "./lib/cloudProgress";
 import "./index.css";
+import { Certificate } from "./Certificate";
 
 const curriculum = curriculumData as unknown as Curriculum;
 const TEACH_TARGET_AUDIO_GUARD_MS = 170;
@@ -1387,6 +1388,7 @@ function App() {
     () => new Set(initialProgress?.completedReviewIds ?? []),
   );
   const [lessonOpen, setLessonOpen] = useState(false);
+  const [certificate, setCertificate] = useState<"award" | "view" | null>(null);
   const [activeReviewId, setActiveReviewId] = useState<string | null>(null);
   const [completionNotice, setCompletionNotice] = useState("");
   const [startingOrder, setStartingOrder] = useState<number | null>(null);
@@ -1426,6 +1428,12 @@ function App() {
   const [collectionFocus, setCollectionFocus] = useState<CollectionFocus>({ realmId: "land", characterId: null, nonce: 0 });
   const practiceEntries = useMemo(() => practiceSequence(curriculum.lessons, curriculum.reviewLessons ?? []), []);
   const currentPracticeEntry = nextPracticeEntry(practiceEntries, completedOrders, completedReviewIds);
+  const courseComplete = (claimId?: string) =>
+    curriculum.lessons.length === 600 && curriculum.reviewLessons?.length === 76 &&
+    practiceEntries.length === 676 && practiceEntries.every(entry =>
+      entry.id === claimId ||
+      practiceEntryComplete(entry, completedOrders, completedReviewIds));
+  const graduated = courseComplete();
   const currentPracticeIndex = Math.max(0, practiceEntries.findIndex((entry) => entry.id === currentPracticeEntry.id));
   const unlockedPracticeEntries = freeBrowse
     ? practiceEntries
@@ -1505,9 +1513,9 @@ function App() {
   if (initialProfileSeedRef.current === null) initialProfileSeedRef.current = progressSnapshot;
 
   useEffect(() => {
-    if (page === "practice" && lessonOpen) return;
+    if (certificate || (page === "practice" && lessonOpen)) return;
     speakGuide(PAGE_GUIDE_TEXT[page]);
-  }, [page, lessonOpen]);
+  }, [page, lessonOpen, certificate]);
 
   useEffect(() => {
     saveCloudProgressSettings({
@@ -1945,6 +1953,7 @@ function App() {
   }
 
   function returnToPracticeHome() {
+    setCertificate(null);
     stopPlayback();
     setPage("practice");
     setLessonOpen(false);
@@ -1988,6 +1997,15 @@ function App() {
       />
 
       <main className="app-shell">
+        {page === "practice" && !lessonOpen && graduated && (
+          <button className="btn certificate-open" onClick={() => {
+            stopPlayback();
+            setCertificate("view");
+          }}>我的證書</button>
+        )}
+        {certificate && graduated && (
+          <Certificate image={assetUrl("/assets/graduation.webp")} celebrate={certificate === "award"} onHome={returnToPracticeHome} />
+        )}
         {page === "practice" && !lessonOpen && (
           <PracticeHome
             unlockedEntries={unlockedPracticeEntries}
@@ -2030,6 +2048,7 @@ function App() {
               completed={activeReviewLesson ? completedReviewIds.has(activeReviewLesson.id) : completedOrders.has(selectedLesson.order)}
               locked={activeReviewLesson ? activeReviewLesson.afterLessonOrder > unlockOrder : selectedLesson.order > unlockOrder}
               hasNext={hasNextPracticeEntry}
+              requireLastAnswer={!graduated && (!hasNextPracticeEntry || courseComplete(activePracticeUnit.id))}
               session={lessonSessions[activePracticeUnit.id]}
               unitBadge={activeReviewLesson ? `第 ${activeReviewLesson.afterLessonOrder} 課後` : undefined}
               unitTitle={activeReviewLesson ? reviewLessonLabel(activeReviewLesson) : undefined}
@@ -2040,6 +2059,14 @@ function App() {
               onReward={(rewards) => {
                 if (activeReviewLesson) grantReviewReward(activeReviewLesson.id, rewards);
                 else grantLessonReward(selectedLesson.order, rewards);
+                if (!graduated && courseComplete(activePracticeUnit.id)) {
+                  returnToPracticeHome();
+                  setCompletionNotice("");
+                  setCertificate("award");
+                  playApplause(ensureToneAudioContext());
+                  return true;
+                }
+                return false;
               }}
               onComplete={(destination) => {
                 if (activeReviewLesson) finishReview(activeReviewLesson, destination);
@@ -3734,6 +3761,7 @@ function CreatureAvatar({
 }
 
 function LessonPanel({
+  requireLastAnswer,
   lesson,
   lessons,
   completed,
@@ -3755,6 +3783,7 @@ function LessonPanel({
   completed: boolean;
   locked: boolean;
   hasNext: boolean;
+  requireLastAnswer: boolean;
   session?: CloudLessonSessionSnapshot;
   unitBadge?: string;
   unitTitle?: string;
@@ -3762,7 +3791,7 @@ function LessonPanel({
   completedPillLabel?: string;
   isReview?: boolean;
   onSessionChange: (lessonId: string, session: CloudLessonSessionSnapshot) => void;
-  onReward: (rewards: LessonReward) => void;
+  onReward: (rewards: LessonReward) => boolean;
   onComplete: (destination: LessonDestination) => void;
   onExit: () => void;
 }) {
@@ -3967,13 +3996,13 @@ function LessonPanel({
     if (lessonReady && rewardState === "waiting") {
       if (completed) {
         setRewardState("claimed");
-        void speakForTarget(usesSentenceGames ? "stage4" : "stage3", "這一課已經練完了。要下一課，按紅色按鈕；要回入口，按白色按鈕。");
+        void speakForTarget(usesSentenceGames ? "stage4" : "stage3", hasNext ? "這一課已經練完了。要下一課，按紅色按鈕；要回入口，按白色按鈕。" : "這一課已經練完了。要回首頁，按白色按鈕。");
       } else {
         setRewardState("ready");
         void speakForTarget(usesSentenceGames ? "stage4" : "stage3", GUIDE_TEXT.rewardReady);
       }
     }
-  }, [completed, lessonReady, rewardState, usesSentenceGames]);
+  }, [completed, lessonReady, rewardState, usesSentenceGames, hasNext]);
 
   async function speakForTarget(target: SpeechTarget, text: string) {
     const runId = speechRunRef.current + 1;
@@ -4076,9 +4105,9 @@ function LessonPanel({
   async function handleClaimReward(force = false) {
     if ((!force && !lessonReady) || rewardState === "claiming" || rewardState === "claimed") return;
     setRewardState("claiming");
+    if (onReward(lessonReward)) return;
     playRewardChime();
-    void speakForTarget(usesSentenceGames ? "stage4" : "stage3", GUIDE_TEXT.rewardWon);
-    onReward(lessonReward);
+    void speakForTarget(usesSentenceGames ? "stage4" : "stage3", hasNext ? GUIDE_TEXT.rewardWon : finalRewardText);
     await waitMs(3600);
     setRewardState("claimed");
   }
@@ -4280,6 +4309,7 @@ function LessonPanel({
               zhuyinMap={zhuyinMap}
               disabled={locked}
               doneCount={gameDoneCount}
+              requireLastAnswer={requireLastAnswer && !completed}
               requiredCount={requiredGameRounds}
               onSpeakStart={setSpeakingTarget}
               onSpeakEnd={(target) => setSpeakingTarget((current) => (current === target ? null : current))}
@@ -4421,6 +4451,8 @@ function StageAdvancePrompt({
   );
 }
 
+const finalRewardText = "太棒了！你拿到金幣和星星了。要回首頁，按白色按鈕。";
+
 function RewardPanel({
   panelRef,
   state,
@@ -4448,10 +4480,10 @@ function RewardPanel({
 }) {
   const claimed = state === "claimed";
   const message = alreadyCompleted
-    ? "這一課已經練完了。要再練一次，按再次練習；要下一課，按紅色按鈕；要回入口，按白色按鈕。"
+    ? hasNext ? "這一課已經練完了。要再練一次，按再次練習；要下一課，按紅色按鈕；要回入口，按白色按鈕。" : "這一課已經練完了。要回首頁，按白色按鈕。"
     : state === "ready"
       ? GUIDE_TEXT.rewardReady
-      : GUIDE_TEXT.rewardWon;
+      : hasNext ? GUIDE_TEXT.rewardWon : finalRewardText;
   const coinCount = useRewardCount(reward.coins, state !== "ready");
   const starCount = useRewardCount(reward.stars, state !== "ready");
   return (
@@ -4504,9 +4536,7 @@ function RewardPanel({
               再次練習本課
             </button>
           )}
-          <button className="btn reward-next-button" disabled={!hasNext} onClick={onNext}>
-            {hasNext ? "下一課" : "沒有下一課"}
-          </button>
+          {hasNext && <button className="btn reward-next-button" onClick={onNext}>下一課</button>}
           <button className="btn reward-home-button" onClick={onHome}>
             回首頁休息
           </button>
@@ -5472,6 +5502,28 @@ function playStartChime() {
   ]);
 }
 
+// Scatter short, filtered noise bursts to simulate a crowd clapping.
+function playApplause(context: AudioContext | null) {
+  if (!context) return;
+  const buffer = context.createBuffer(1, Math.floor(context.sampleRate * 2.6), context.sampleRate);
+  const samples = buffer.getChannelData(0);
+  for (let clap = 0; clap < 170; clap++) {
+    const start = Math.floor(Math.random() * context.sampleRate * 2.3);
+    const level = 0.26 * (1 - start / samples.length);
+    for (let i = 0; i < context.sampleRate * 0.11; i++) {
+      samples[start + i] += level * (Math.random() * 2 - 1) * Math.exp(-48 * i / context.sampleRate);
+    }
+  }
+  const source = context.createBufferSource();
+  const filter = context.createBiquadFilter();
+  filter.type = "bandpass";
+  filter.frequency.value = 1500;
+  filter.Q.value = 0.65;
+  source.buffer = buffer;
+  source.connect(filter).connect(context.destination);
+  source.start();
+}
+
 function playRewardChime() {
   playToneSequence([
     { frequency: 523, endFrequency: 784, duration: 0.11, gain: 0.075 },
@@ -5542,6 +5594,7 @@ function ensureToneAudioContext() {
 }
 
 function SentencePracticePreview({
+  requireLastAnswer,
   lesson,
   zhuyinMap,
   disabled,
@@ -5555,6 +5608,7 @@ function SentencePracticePreview({
   zhuyinMap: Map<string, string>;
   disabled: boolean;
   doneCount: number;
+  requireLastAnswer: boolean;
   requiredCount: number;
   onSpeakStart: (target: SpeechTarget) => void;
   onSpeakEnd: (target: SpeechTarget) => void;
@@ -6355,7 +6409,7 @@ function SentencePracticePreview({
         <span className="pill">
           {visibleRoundNumber} / {requiredCount}
         </span>
-        {!isCurrentRoundComplete && (
+        {!isCurrentRoundComplete && !(requireLastAnswer && doneAfterThisRound) && (
           <button
             type="button"
             className="stage-four-skip-button"
