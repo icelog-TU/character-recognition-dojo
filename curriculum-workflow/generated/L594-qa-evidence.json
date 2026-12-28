@@ -1,0 +1,596 @@
+{
+  "suffixQA": "G02 後段重錄，完整原始錄音的 Whisper 與最終 M4A 的 SenseVoice 皆辨識出洞裡的小狗。最終 M4A 的 Whisper 辨識初動力的小狗，保留兩項結果。",
+  "tool": "內建 imagegen",
+  "styleReferences": "L058 全套、L115、L118、L119、L128 精修參考及 L154、L162、L163 家庭參考。",
+  "images": [
+    {
+      "file": "L594-S01.webp",
+      "bytes": 169044,
+      "width": 1024,
+      "height": 1024,
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "details": "教練示範喊救命，固定女孩與同學在池畔，池內無人。",
+      "sha256": "9d01dbe192aa06fedfe64b34b06b7ce78ef1df704da9b3716bdbf1f394c7de5e"
+    },
+    {
+      "file": "L594-S02.webp",
+      "bytes": 202180,
+      "width": 1024,
+      "height": 1024,
+      "styleLock": "PASS",
+      "cast": "N/A",
+      "details": "一般消防員以水帶對準木屋局部火苗。",
+      "sha256": "66ad98e7ffc406d0104d73df3a880e65bc60373f5ab344feb8d557459f2ed284"
+    },
+    {
+      "file": "L594-S03.webp",
+      "bytes": 226174,
+      "width": 1024,
+      "height": 1024,
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "details": "固定爸爸跪在深洞旁，雙手拉繩升起救援籃，小狗坐在籃內。",
+      "sha256": "c7982c0a3f67b3cb4601f6c72d3d485a2523a7300ffad96c4c7cf90854cc2c83"
+    },
+    {
+      "file": "L594-S04.webp",
+      "bytes": 144336,
+      "width": 1024,
+      "height": 1024,
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "details": "固定父女在後車廂前查看急救包，爸爸左鞋輪廓完整，白線從鞋後通過。",
+      "sha256": "7ba456c915edd2728d60a7e9f8419a0c5e989d42c056549f4f48031e6a75ad18"
+    },
+    {
+      "file": "L594-S05.webp",
+      "bytes": 108104,
+      "width": 1024,
+      "height": 1024,
+      "styleLock": "PASS",
+      "cast": "N/A",
+      "details": "表演前空舞台，燈光、喇叭與麥克風已架設完成。",
+      "sha256": "863f55cecc1617e2cc252a7690e58b25cd87d1b9035140da16613fe66b0a7bc5"
+    }
+  ],
+  "rejectedImages": [],
+  "unit": "L594",
+  "packageStatus": "asset-complete-package",
+  "assetBytes": 1276758,
+  "audioFiles": [
+    {
+      "file": "char-u6551.m4a",
+      "bytes": 11402,
+      "sha256": "c583f406255f18cfad1eb8cb71eb61bf4b42ed3a5688259d489a2361164f962d",
+      "whisper": "潮",
+      "senseVoice": "就。"
+    },
+    {
+      "file": "L594-G02-prefix.m4a",
+      "bytes": 20047,
+      "sha256": "9ae5a643f4feecf7c2fe912c7ac3be4d2834cfe834e889fe6079926661a652de",
+      "whisper": "爸爸設法",
+      "senseVoice": "爸爸设法。"
+    },
+    {
+      "file": "L594-G02-suffix.m4a",
+      "bytes": 26174,
+      "sha256": "4c543ab1e87655e9c0d9a923248ae3efc6747beac0084001b906a59cdc4d6c26",
+      "whisper": "初動力的小狗",
+      "senseVoice": "出洞里的小狗。"
+    },
+    {
+      "file": "L594-G05-wrong-one.m4a",
+      "bytes": 49694,
+      "sha256": "c6e71ecf1ec0242554d94579a94ec462b547f7277ee3cac34f6cda6be0e5360c",
+      "whisper": "車子上的設備都準備好了。",
+      "senseVoice": "车子上的设备都准备好了。"
+    },
+    {
+      "file": "L594-G05-wrong-two.m4a",
+      "bytes": 66864,
+      "sha256": "7a27d53acb96288917d2adc253cb82ebc89ad5766a46a67cef45e233ddbaa6f2",
+      "whisper": "舞臺上的設備快準備好了。",
+      "senseVoice": "舞台上的设备快准备好了。"
+    },
+    {
+      "file": "L594-S01.m4a",
+      "bytes": 50399,
+      "sha256": "d1efeb8c6115994523124f9c7e4a539009464adf52ef7c857dc9d960087dd392",
+      "whisper": "萬一落水,要大叫救命。",
+      "senseVoice": "万一落水要大叫救命。"
+    },
+    {
+      "file": "L594-S02.m4a",
+      "bytes": 41633,
+      "sha256": "98957cdc1bdec346447d732d0419b0a48b074fbd14900ba3b42abe9609cd882f",
+      "whisper": "消防員正忙著救火。",
+      "senseVoice": "消防员正忙着救火。"
+    },
+    {
+      "file": "L594-S03.m4a",
+      "bytes": 59605,
+      "sha256": "c2ae769c757fbb538cbaa215831ef033ce7c2812d76cb753492c2f179bffcfbf",
+      "whisper": "爸爸設法救出洞裡的小狗。",
+      "senseVoice": "爸爸设法救出洞里的小狗。"
+    },
+    {
+      "file": "L594-S04.m4a",
+      "bytes": 61474,
+      "sha256": "04051afbd81a5da1f281dedd8fc22c9ce2c3f45e44cc11f0fc1757f583adbb10",
+      "whisper": "以防萬一,車上備有急救包。",
+      "senseVoice": "以防万一车上备有急救包。"
+    },
+    {
+      "file": "L594-S05.m4a",
+      "bytes": 39628,
+      "sha256": "4051ec772a24111baedf379440656b38ef6c76e006d31eecbd21046c9a832937",
+      "whisper": "舞臺上的設備都準備好了。",
+      "senseVoice": "舞台上的设备都准备好了。"
+    }
+  ],
+  "levels": {
+    "levels": [
+      {
+        "file": "L594-G02-prefix.m4a",
+        "meanDb": -20.2,
+        "peakDb": -2,
+        "gaps": [
+          [
+            1.18224,
+            1.67184
+          ]
+        ]
+      },
+      {
+        "file": "L594-G02-suffix.m4a",
+        "meanDb": -20.5,
+        "peakDb": -4,
+        "gaps": [
+          [
+            0,
+            0.37229
+          ],
+          [
+            1.91141,
+            2.29878
+          ]
+        ]
+      },
+      {
+        "file": "L594-G05-wrong-one.m4a",
+        "meanDb": -20,
+        "peakDb": -2.8,
+        "gaps": [
+          [
+            1.59628,
+            2.0583
+          ],
+          [
+            3.52363,
+            5.43347
+          ]
+        ]
+      },
+      {
+        "file": "L594-G05-wrong-two.m4a",
+        "meanDb": -19.9,
+        "peakDb": -2,
+        "gaps": [
+          [
+            1.85927,
+            2.1783
+          ],
+          [
+            3.57025,
+            5.71211
+          ]
+        ]
+      },
+      {
+        "file": "L594-S01.m4a",
+        "meanDb": -18,
+        "peakDb": -2,
+        "gaps": [
+          [
+            0.794512,
+            1.0134
+          ],
+          [
+            1.83875,
+            2.13465
+          ],
+          [
+            3.75086,
+            4.15637
+          ]
+        ]
+      },
+      {
+        "file": "L594-S02.m4a",
+        "meanDb": -20.3,
+        "peakDb": -2.1,
+        "gaps": [
+          [
+            1.208,
+            1.45179
+          ],
+          [
+            3.07501,
+            5.06195
+          ]
+        ]
+      },
+      {
+        "file": "L594-S03.m4a",
+        "meanDb": -19,
+        "peakDb": -2,
+        "gaps": [
+          [
+            1.48968,
+            1.76737
+          ],
+          [
+            2.40937,
+            2.58882
+          ],
+          [
+            4.1483,
+            4.48145
+          ]
+        ]
+      },
+      {
+        "file": "L594-S04.m4a",
+        "meanDb": -18.8,
+        "peakDb": -2,
+        "gaps": [
+          [
+            1.44247,
+            1.71868
+          ],
+          [
+            4.07689,
+            5.36381
+          ]
+        ]
+      },
+      {
+        "file": "L594-S05.m4a",
+        "meanDb": -18.8,
+        "peakDb": -3.5,
+        "gaps": [
+          [
+            1.47442,
+            1.74088
+          ],
+          [
+            2.90726,
+            3.92417
+          ]
+        ]
+      },
+      {
+        "file": "char-u6551.m4a",
+        "meanDb": -21.2,
+        "peakDb": -5.4,
+        "gaps": [
+          [
+            0.489546,
+            0.882358
+          ]
+        ]
+      }
+    ],
+    "g05MeanDb": [
+      -20,
+      -19.9,
+      -18.8
+    ]
+  },
+  "choiceMeanSpread": 1.1999999999999993,
+  "pronounced": [
+    {
+      "file": "char-u6551.m4a",
+      "expected": "ㄐㄧㄡˋ",
+      "evidence": "獨立生成救。SenseVoice 辨識同音字就，Whisper 辨識潮，音高從 242 Hz 降至 98 Hz。",
+      "f0Hz": [
+        [
+          195,
+          232
+        ],
+        [
+          220,
+          235
+        ],
+        [
+          245,
+          242
+        ],
+        [
+          270,
+          232
+        ],
+        [
+          445,
+          96
+        ],
+        [
+          470,
+          98
+        ],
+        [
+          495,
+          99
+        ],
+        [
+          520,
+          98
+        ]
+      ]
+    },
+    {
+      "file": "L594-S01.m4a",
+      "expected": "救命",
+      "evidence": "兩套辨識皆確認救命。",
+      "f0Hz": [
+        [
+          3270,
+          296
+        ],
+        [
+          3295,
+          281
+        ],
+        [
+          3320,
+          254
+        ],
+        [
+          3345,
+          232
+        ],
+        [
+          3370,
+          203
+        ]
+      ]
+    },
+    {
+      "file": "L594-S02.m4a",
+      "expected": "救火",
+      "evidence": "兩套辨識皆確認消防員正忙著救火。",
+      "f0Hz": [
+        [
+          2470,
+          302
+        ],
+        [
+          2495,
+          286
+        ],
+        [
+          2520,
+          258
+        ]
+      ]
+    },
+    {
+      "file": "L594-S03.m4a",
+      "expected": "救出",
+      "evidence": "重錄後兩套辨識皆確認洞裡的小狗。",
+      "f0Hz": [
+        [
+          1870,
+          258
+        ],
+        [
+          1895,
+          246
+        ],
+        [
+          1920,
+          235
+        ],
+        [
+          1945,
+          203
+        ],
+        [
+          1970,
+          193
+        ],
+        [
+          1995,
+          184
+        ],
+        [
+          2020,
+          176
+        ],
+        [
+          2045,
+          168
+        ]
+      ]
+    },
+    {
+      "file": "L594-S04.m4a",
+      "expected": "急救包",
+      "evidence": "兩套辨識皆確認急救包。",
+      "f0Hz": [
+        [
+          3395,
+          176
+        ],
+        [
+          3420,
+          172
+        ],
+        [
+          3520,
+          250
+        ],
+        [
+          3545,
+          246
+        ],
+        [
+          3570,
+          235
+        ],
+        [
+          3645,
+          162
+        ],
+        [
+          3670,
+          150
+        ]
+      ]
+    }
+  ],
+  "browser": {
+    "viewport": 390,
+    "img": [
+      {
+        "src": "images/L594-S01.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L594-S02.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L594-S03.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L594-S04.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L594-S05.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      }
+    ],
+    "clips": [
+      {
+        "src": "audio/char-u6551.m4a",
+        "duration": 0.88,
+        "ended": true
+      },
+      {
+        "src": "audio/L594-G02-prefix.m4a",
+        "duration": 1.671995,
+        "ended": true
+      },
+      {
+        "src": "audio/L594-G02-suffix.m4a",
+        "duration": 2.28,
+        "ended": true
+      },
+      {
+        "src": "audio/L594-G05-wrong-one.m4a",
+        "duration": 5.42,
+        "ended": true
+      },
+      {
+        "src": "audio/L594-G05-wrong-two.m4a",
+        "duration": 5.695011,
+        "ended": true
+      },
+      {
+        "src": "audio/L594-S01.m4a",
+        "duration": 4.155011,
+        "ended": true
+      },
+      {
+        "src": "audio/L594-S02.m4a",
+        "duration": 5.043991,
+        "ended": true
+      },
+      {
+        "src": "audio/L594-S03.m4a",
+        "duration": 4.47,
+        "ended": true
+      },
+      {
+        "src": "audio/L594-S04.m4a",
+        "duration": 5.356009,
+        "ended": true
+      },
+      {
+        "src": "audio/L594-S05.m4a",
+        "duration": 3.916009,
+        "ended": true
+      }
+    ]
+  },
+  "highlight": {
+    "images": 5,
+    "tracks": [
+      [
+        "char-u6551.m4a",
+        880,
+        0
+      ],
+      [
+        "L594-G02-prefix.m4a",
+        1672,
+        4
+      ],
+      [
+        "L594-G02-suffix.m4a",
+        2280,
+        6
+      ],
+      [
+        "L594-G05-wrong-one.m4a",
+        5420,
+        11
+      ],
+      [
+        "L594-G05-wrong-two.m4a",
+        5695,
+        11
+      ],
+      [
+        "L594-S01.m4a",
+        4155,
+        9
+      ],
+      [
+        "L594-S02.m4a",
+        5044,
+        8
+      ],
+      [
+        "L594-S03.m4a",
+        4470,
+        11
+      ],
+      [
+        "L594-S04.m4a",
+        5356,
+        11
+      ],
+      [
+        "L594-S05.m4a",
+        3916,
+        11
+      ]
+    ]
+  }
+}
