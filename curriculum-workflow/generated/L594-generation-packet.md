@@ -1,6 +1,6 @@
 # L594「救」生成資料包
 
-packageStatus dependency-blocked-asset-complete
+packageStatus asset-complete-package
 
 正式課至 L590、R074，前置 L591、L592、L593，暫用設、防、萬。
 
@@ -8,7 +8,7 @@ packageStatus dependency-blocked-asset-complete
 
 - L594-S01 萬一落水，要大叫救命！｜spokenText 萬一落水要大叫救命｜displayLines ["萬一落水，","要大叫救命！"]｜focusChar 救｜imageNotes 游泳教練在泳池邊向主角女孩和同學示範落水時如何大聲求救，孩子們安全站在池邊聽講，不畫真的溺水。｜imagePrompt 以 L058 全套為畫風參考，精修範例與指定角色參考護持比例和角色身份。正方形細緻鉛筆水彩、留安全邊界、適合手機辨識。全圖無文字與數字。教練雙手圍住嘴示範，泳池內無人。
 - L594-S02 消防員正忙著救火。｜spokenText 消防員正忙著救火｜displayLines ["消防員","正忙著救火。"]｜focusChar 救｜imageNotes 消防員使用消防水帶撲滅小木屋的火，低風險，不災難化。｜imagePrompt 以 L058 全套為畫風參考，精修範例與指定角色參考護持比例和角色身份。正方形細緻鉛筆水彩、留安全邊界、適合手機辨識。全圖無文字與數字。水柱對準小木屋外牆局部火苗。
-- L594-S03 爸爸設法救出洞裡的小狗。｜spokenText 爸爸設法救出洞裡的小狗｜displayLines ["爸爸設法救出","洞裡的小狗。"]｜focusChar 救｜imageNotes 主角爸爸趴在地洞旁，伸手把受困的小狗抱出來。｜imagePrompt 以 L058 全套為畫風參考，精修範例與指定角色參考護持比例和角色身份。正方形細緻鉛筆水彩、留安全邊界、適合手機辨識。全圖無文字與數字。爸爸趴在深洞邊，伸直雙臂托住仍在地面以下的小狗。
+- L594-S03 爸爸設法救出洞裡的小狗。｜spokenText 爸爸設法救出洞裡的小狗｜displayLines ["爸爸設法救出","洞裡的小狗。"]｜focusChar 救｜imageNotes 主角爸爸在深洞旁拉繩，用救援籃救出受困的小狗。｜imagePrompt 以 L058 全套為畫風參考，精修範例與指定角色參考護持比例和角色身份。正方形細緻鉛筆水彩、留安全邊界、適合手機辨識。全圖無文字與數字。爸爸雙手拉著繩索，吊帶連接救援籃兩側，籃裡的小狗仍在地面以下。
 - L594-S04 以防萬一，車上備有急救包。｜spokenText 以防萬一車上備有急救包｜displayLines ["以防萬一，","車上備有","急救包。"]｜focusChar 防｜imageNotes 主角爸爸打開汽車後車廂，向主角女孩展示隨車攜帶的急救包。｜imagePrompt 以 L058 全套為畫風參考，精修範例與指定角色參考護持比例和角色身份。正方形細緻鉛筆水彩、留安全邊界、適合手機辨識。全圖無文字與數字。紅色急救包內有紗布和繃帶。爸爸左鞋與鞋底完整，地面白線從鞋後通過。
 - L594-S05 舞台上的設備都準備好了。｜spokenText 舞台上的設備都準備好了｜displayLines ["舞台上的設備","都準備好了。"]｜focusChar 設｜imageNotes 表演前舞台燈光、音響、麥克風已架設完成，尚未開演。｜imagePrompt 以 L058 全套為畫風參考，精修範例與指定角色參考護持比例和角色身份。正方形細緻鉛筆水彩、留安全邊界、適合手機辨識。全圖無文字與數字。紅幕、舞台燈、音箱和立式麥克風，無表演者。
 
@@ -28,8 +28,8 @@ packageStatus dependency-blocked-asset-complete
 
 - L594-S01.webp style-lock PASS，cast PASS。教練示範喊救命，固定女孩與同學在池畔，池內無人。
 - L594-S02.webp style-lock PASS，cast N/A。一般消防員以水帶對準木屋局部火苗。
-- L594-S03.webp style-lock PASS，cast PASS。固定爸爸趴在深洞旁伸直雙臂，雙手托住地面以下的小狗。
+- L594-S03.webp style-lock PASS，cast PASS。固定爸爸跪在深洞旁，雙手拉繩升起救援籃，小狗坐在籃內。
 - L594-S04.webp style-lock PASS，cast PASS。固定父女在後車廂前查看急救包，爸爸左鞋輪廓完整，白線從鞋後通過。
 - L594-S05.webp style-lock PASS，cast N/A。表演前空舞台，燈光、喇叭與麥克風已架設完成。
 
-Browser QA 在 390 px Chrome 測試頁確認五張 WebP 解碼、十個 M4A 播放完畢，以及九組逐字反白。G05 平均音量差 1.2 dB。全課素材 1266832 bytes。
+Browser QA 在 390 px Chrome 測試頁確認五張 WebP 解碼、十個 M4A 播放完畢，以及九組逐字反白。G05 平均音量差 1.2 dB。全課素材 1276758 bytes。
