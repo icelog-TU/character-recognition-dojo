@@ -1,4 +1,4 @@
-﻿# Parallel Lesson Registry
+# Parallel Lesson Registry
 
 This file is the shared coordination board for parallel lesson and review-module production.
 
@@ -16,6 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| L593 | 萬 | claimed | A044 Production F | codex/l593-complete-package | L590、L591、L592 | 備、設、防 | curriculum-workflow/lesson-requests/L593.json, curriculum-workflow/generated/L593-generation-packet.md, curriculum-workflow/drafts/L593-draft.json | curriculum-workflow/audio-inbox/L593/, public/assets/lessons/L593/ | 老師已核准定稿，Production F 接手製作。 |
 
 ## Status Values
 
