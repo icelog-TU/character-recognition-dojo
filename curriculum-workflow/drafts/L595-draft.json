@@ -657,7 +657,7 @@
       ],
       "focusChar": "護",
       "imageNotes": "救護車亮著警示燈駛來，前方車輛紛紛往兩側讓路。",
-      "imagePrompt": "Square detailed warm L058 pencil and layered watercolor, separate identity refs. No words, numbers or logos. Ambulance flashing lights, cars pull to both sides.",
+      "imagePrompt": "Square detailed warm L058 pencil and layered watercolor. No words, numbers or logos. A compact ambulance behind two foreground sedans, with a realistic van-to-car ratio. The sedans steer outward on the roadway.",
       "imageSrc": "/assets/lessons/L595/images/L595-S01.webp",
       "approved": true,
       "audio": {
@@ -792,8 +792,8 @@
         "要三萬塊。"
       ],
       "focusChar": "萬",
-      "imageNotes": "遊樂設備展示場，業務人員向幼兒園老師介紹一組色彩鮮明的小型溜滑梯與攀爬設施。非音響，不加價牌數字。",
-      "imagePrompt": "Square detailed warm L058 pencil and layered watercolor, separate identity refs. No words, numbers or logos. Salesperson shows preschool teacher a small slide and climbing playset.",
+      "imageNotes": "戶外遊樂設備展示場，業務人員向幼兒園老師介紹一組大型遊具。兩座有頂平台由橋連接，設有滑梯、攀爬牆和安全地墊。",
+      "imagePrompt": "Square detailed warm L058 pencil and layered watercolor. No words, numbers or logos. Outdoor demonstration of a large premium playground with two roofed towers, a bridge, multiple slides and a climbing wall. A salesperson explains the play structure to a preschool teacher.",
       "zhuyinOverrides": {
         "2": "ㄧㄡˊ",
         "3": "ㄌㄜˋ"
@@ -1527,14 +1527,14 @@
     }
   },
   "productionQa": {
-    "mediaBytes": 1298541,
+    "mediaBytes": 1332929,
     "verifiedSpokenTracks": 9,
     "styleLock": [
       {
         "id": "L595-S01",
         "style": "PASS",
         "cast": "PASS",
-        "note": "救護車亮著紅色警示燈，車輛往道路兩側讓路。"
+        "note": "救護車亮著警示燈從後方駛來，車身比例與道路透視相符，兩側轎車往外讓路。"
       },
       {
         "id": "L595-S02",
@@ -1546,7 +1546,7 @@
         "id": "L595-S03",
         "style": "PASS",
         "cast": "PASS",
-        "note": "業務人員向幼兒園老師介紹黃色溜滑梯及藍色攀爬設施。"
+        "note": "戶外大型遊具高過成人，業務人員向幼兒園老師介紹平台、滑梯與攀爬設施。"
       },
       {
         "id": "L595-S04",
@@ -1562,7 +1562,7 @@
       }
     ],
     "playbackQA": {
-      "result": "Browser QA（Chrome 390×844）解碼五張 WebP，十段 M4A 均播放至結束，九段有對齊資料的音軌依序覆蓋全部漢字索引。",
+      "result": "Browser QA（Chrome 390×844）解碼五張 WebP，十段 M4A 均播放至結束，九段有對齊資料的音軌依序覆蓋全部漢字索引。 修正版 S01、S03 已重新對照 L058 畫風及角色參考，並以 Chrome 驗證解碼。",
       "limitations": "正式遊戲介面與實體麥克風錄放未測。"
     }
   }
