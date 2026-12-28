@@ -1,0 +1,632 @@
+{
+  "certificateException": "老師核准 S05 文字與角色例外，僅證書正面四字認字證書，第一人稱讀者領獎。",
+  "tool": "內建 imagegen",
+  "styleReferences": "L058 全套、L115、L118、L119、L128 精修參考及 L154、L162、L163 家庭參考、L420 老師、xiaoguang.webp、xiaoyue.webp。",
+  "images": [
+    {
+      "file": "L600-S01.webp",
+      "bytes": 128210,
+      "width": 1024,
+      "height": 1024,
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "details": "固定爸爸與女孩在櫃台，爸爸左手自然平放在護照旁，手腕和五指已放大核對，照片、文件清楚。",
+      "sha256": "9bf7990b97a2a7aefc3dfc653efa17adb92859e3e321c0cf7b5dffa7ad6111a3"
+    },
+    {
+      "file": "L600-S02.webp",
+      "bytes": 123810,
+      "width": 1024,
+      "height": 1024,
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "details": "媽媽收起打火機與火柴，女孩舉手保證，無明火。",
+      "sha256": "275db772083aee9a157dd8bddd9124f33cc7d81087dd02239e63b73794a7cbbe"
+    },
+    {
+      "file": "L600-S03.webp",
+      "bytes": 185870,
+      "width": 1024,
+      "height": 1024,
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "details": "固定爸爸與女孩在引擎蓋前，扳手與工具箱清楚。",
+      "sha256": "1477097b62e51f3e6fd6d92fd7d2da431ad7b9eeeaa36031fee23a7e5ac0f095"
+    },
+    {
+      "file": "L600-S04.webp",
+      "bytes": 189416,
+      "width": 1024,
+      "height": 1024,
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "details": "主角女孩在陽台澆花，水落向根部泥土，斜射陽光照亮花葉。",
+      "sha256": "4d7af28ba0410ca8993c74b96f9d7134c5a3c1fe1c201455a10b6acdc1dcaff7"
+    },
+    {
+      "file": "L600-S05.webp",
+      "bytes": 163964,
+      "width": 1024,
+      "height": 1024,
+      "styleLock": "PASS",
+      "cast": "PASS",
+      "details": "老師直視鏡頭雙手遞出證書，讀者雙手接過，主角女孩、哥哥、小光、小月鼓掌。特批例外，正面僅有繁體認字證書，逐字正向目檢通過。",
+      "sha256": "da92a8f0cd23294e63c1ccd8cb62f69e9ca809462521630086e81ba3baed7aef"
+    }
+  ],
+  "rejectedImages": [],
+  "unit": "L600",
+  "packageStatus": "dependency-blocked-asset-complete",
+  "assetBytes": 1200565,
+  "audioFiles": [
+    {
+      "file": "char-u8b49.m4a",
+      "bytes": 16455,
+      "sha256": "9246fac1e0d925f3224302bc73fe1252696fdce508ddf8cfe357d0278d12ef81",
+      "whisper": "呈。",
+      "senseVoice": "正。"
+    },
+    {
+      "file": "L600-G02-prefix.m4a",
+      "bytes": 24245,
+      "sha256": "bd0e5d6462681a882daf946f82c46795167e02f7b35c3bc9258f91ff37234aab",
+      "whisper": "媽媽要求我寶。",
+      "senseVoice": "妈妈要求我保。"
+    },
+    {
+      "file": "L600-G02-suffix.m4a",
+      "bytes": 26026,
+      "sha256": "8aa45836895618ca372063dcdfbb2dca0b41be789ac66932e2425bea7ef93b3a",
+      "whisper": "不再玩火。",
+      "senseVoice": "不再玩火。"
+    },
+    {
+      "file": "L600-G05-wrong-one.m4a",
+      "bytes": 52806,
+      "sha256": "d4e08cc4aeeb1a1065f76994db43699e9d9837cb9d2a03c1a526a30e7dbad5a9",
+      "whisper": "爸爸會洗車,不必向別人求助。",
+      "senseVoice": "爸爸会洗车，不必向别人求助。"
+    },
+    {
+      "file": "L600-G05-wrong-two.m4a",
+      "bytes": 52664,
+      "sha256": "4b23dce1e3b02f52aff3612908a8a122417b27a00f2e70018f8c0e04eb9a17d8",
+      "whisper": "爸爸會修車,不必向媽媽求助。",
+      "senseVoice": "爸爸会修车，不必向妈妈求助。"
+    },
+    {
+      "file": "L600-S01.m4a",
+      "bytes": 48567,
+      "sha256": "df9e3988bc2fdd7bc7b62a482491ae1a30acff6637b5974ab1ff9e0c0d3d45c9",
+      "whisper": "辦護照需要哪些證件。",
+      "senseVoice": "办护照需要哪些证件？"
+    },
+    {
+      "file": "L600-S02.m4a",
+      "bytes": 41491,
+      "sha256": "203765eae3dcd8fe05ce3e410d6d9329fc0c1a73bd633bc626a655303b04db2d",
+      "whisper": "媽媽要求我保證不再玩火。",
+      "senseVoice": "妈妈要求我保证不再玩火。"
+    },
+    {
+      "file": "L600-S03.m4a",
+      "bytes": 56784,
+      "sha256": "de49eaf5f9c04049c22705a29e6d9ff71f39087277a4a95f568eda61475e5abe",
+      "whisper": "爸爸會修車,不必向別人求助。",
+      "senseVoice": "爸爸会修车，不必向别人求助。"
+    },
+    {
+      "file": "L600-S04.m4a",
+      "bytes": 51960,
+      "sha256": "4404368f8d4a24bfe585cbf32e05d5f5d7b7ec9b16c98421d46478cb9973492d",
+      "whisper": "水和陽光是花草所必須的。",
+      "senseVoice": "水和阳光是花草所必须的。"
+    },
+    {
+      "file": "L600-S05.m4a",
+      "bytes": 38297,
+      "sha256": "85110c212d09a1a97b7d8e9fcfb5fa4f2eb259e45f0960f4fc9a70c831aea2ad",
+      "whisper": "你拿到任字證書了。",
+      "senseVoice": "你拿到认字证书了。"
+    }
+  ],
+  "levels": {
+    "levels": [
+      {
+        "file": "L600-G02-prefix.m4a",
+        "meanDb": -23.8,
+        "peakDb": -3.6,
+        "gaps": [
+          [
+            1.42315,
+            2.13624
+          ]
+        ]
+      },
+      {
+        "file": "L600-G02-suffix.m4a",
+        "meanDb": -18.8,
+        "peakDb": -2.8,
+        "gaps": [
+          [
+            1.49311,
+            2.15946
+          ]
+        ]
+      },
+      {
+        "file": "L600-G05-wrong-one.m4a",
+        "meanDb": -18,
+        "peakDb": -3.2,
+        "gaps": [
+          [
+            1.51129,
+            1.97458
+          ],
+          [
+            3.83512,
+            4.24925
+          ]
+        ]
+      },
+      {
+        "file": "L600-G05-wrong-two.m4a",
+        "meanDb": -18,
+        "peakDb": -2.1,
+        "gaps": [
+          [
+            1.64841,
+            2.10408
+          ],
+          [
+            3.96932,
+            4.34213
+          ]
+        ]
+      },
+      {
+        "file": "L600-S01.m4a",
+        "meanDb": -18.8,
+        "peakDb": -2,
+        "gaps": [
+          [
+            1.11236,
+            1.38791
+          ],
+          [
+            3.06313,
+            3.41333
+          ]
+        ]
+      },
+      {
+        "file": "L600-S02.m4a",
+        "meanDb": -18.9,
+        "peakDb": -1.9,
+        "gaps": [
+          [
+            1.87306,
+            2.03376
+          ],
+          [
+            3.11692,
+            3.64553
+          ]
+        ]
+      },
+      {
+        "file": "L600-S03.m4a",
+        "meanDb": -18.4,
+        "peakDb": -2,
+        "gaps": [
+          [
+            0.619955,
+            0.803197
+          ],
+          [
+            1.78583,
+            2.11887
+          ],
+          [
+            3.8532,
+            4.24925
+          ]
+        ]
+      },
+      {
+        "file": "L600-S04.m4a",
+        "meanDb": -18.8,
+        "peakDb": -3.7,
+        "gaps": [
+          [
+            1.3012,
+            1.53676
+          ],
+          [
+            3.56079,
+            3.94739
+          ]
+        ]
+      },
+      {
+        "file": "L600-S05.m4a",
+        "meanDb": -19,
+        "peakDb": -3.7,
+        "gaps": [
+          [
+            2.62197,
+            2.99537
+          ]
+        ]
+      },
+      {
+        "file": "char-u8b49.m4a",
+        "meanDb": -19.1,
+        "peakDb": -2.1,
+        "gaps": [
+          [
+            0.515828,
+            0.905578
+          ]
+        ]
+      }
+    ],
+    "g05MeanDb": [
+      -18,
+      -18,
+      -18.4
+    ]
+  },
+  "choiceMeanSpread": 0.3999999999999986,
+  "pronounced": [
+    {
+      "file": "char-u8b49.m4a",
+      "expected": "ㄓㄥˋ",
+      "evidence": "單字獨立生成，SenseVoice 辨識同音字正，Whisper 辨識呈。音高從 281 Hz 下降至 122 Hz。",
+      "f0Hz": [
+        [
+          170,
+          281
+        ],
+        [
+          195,
+          271
+        ],
+        [
+          220,
+          258
+        ],
+        [
+          245,
+          246
+        ],
+        [
+          270,
+          235
+        ],
+        [
+          295,
+          219
+        ],
+        [
+          320,
+          208
+        ],
+        [
+          345,
+          190
+        ],
+        [
+          370,
+          176
+        ],
+        [
+          395,
+          160
+        ],
+        [
+          420,
+          145
+        ],
+        [
+          445,
+          133
+        ],
+        [
+          470,
+          127
+        ],
+        [
+          495,
+          122
+        ]
+      ]
+    },
+    {
+      "file": "L600-S02.m4a",
+      "expected": "要求 ㄧㄠ ㄑㄧㄡˊ",
+      "evidence": "要在高平音區，兩套辨識皆確認要求。",
+      "f0Hz": [
+        [
+          670,
+          250
+        ],
+        [
+          695,
+          246
+        ],
+        [
+          720,
+          242
+        ],
+        [
+          745,
+          239
+        ],
+        [
+          770,
+          242
+        ],
+        [
+          795,
+          242
+        ],
+        [
+          820,
+          239
+        ]
+      ]
+    },
+    {
+      "file": "L600-G02-prefix.m4a",
+      "expected": "要求 ㄧㄠ ㄑㄧㄡˊ",
+      "evidence": "要為一聲，末字保與寶同音。",
+      "f0Hz": [
+        [
+          520,
+          286
+        ],
+        [
+          545,
+          276
+        ],
+        [
+          570,
+          271
+        ],
+        [
+          595,
+          276
+        ],
+        [
+          620,
+          276
+        ],
+        [
+          645,
+          281
+        ],
+        [
+          670,
+          291
+        ],
+        [
+          695,
+          296
+        ],
+        [
+          720,
+          276
+        ]
+      ]
+    },
+    {
+      "file": "L600-S03.m4a",
+      "expected": "爸爸",
+      "evidence": "重錄主句與兩個錯項，皆為完整十二字。",
+      "f0Hz": [
+        [
+          270,
+          193
+        ],
+        [
+          295,
+          188
+        ],
+        [
+          470,
+          145
+        ],
+        [
+          520,
+          137
+        ],
+        [
+          545,
+          133
+        ]
+      ]
+    },
+    {
+      "file": "L600-S05.m4a",
+      "expected": "認字證書",
+      "evidence": "原始錄音兩套辨識器均讀出認字證書，最終音檔 SenseVoice 符合定稿，Whisper 將認寫為同音的任。",
+      "f0Hz": [
+        [
+          1770,
+          151
+        ],
+        [
+          1895,
+          239
+        ],
+        [
+          1920,
+          235
+        ],
+        [
+          1945,
+          225
+        ],
+        [
+          1970,
+          205
+        ],
+        [
+          1995,
+          186
+        ],
+        [
+          2020,
+          174
+        ],
+        [
+          2045,
+          172
+        ]
+      ]
+    }
+  ],
+  "browser": {
+    "viewport": 390,
+    "img": [
+      {
+        "src": "images/L600-S01.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L600-S02.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L600-S03.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L600-S04.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      },
+      {
+        "src": "images/L600-S05.webp",
+        "width": 1024,
+        "height": 1024,
+        "viewWidth": 390
+      }
+    ],
+    "clips": [
+      {
+        "src": "audio/char-u8b49.m4a",
+        "duration": 0.9,
+        "ended": true
+      },
+      {
+        "src": "audio/L600-G02-prefix.m4a",
+        "duration": 2.122993,
+        "ended": true
+      },
+      {
+        "src": "audio/L600-G02-suffix.m4a",
+        "duration": 2.148005,
+        "ended": true
+      },
+      {
+        "src": "audio/L600-G05-wrong-one.m4a",
+        "duration": 4.23,
+        "ended": true
+      },
+      {
+        "src": "audio/L600-G05-wrong-two.m4a",
+        "duration": 4.34,
+        "ended": true
+      },
+      {
+        "src": "audio/L600-S01.m4a",
+        "duration": 3.4,
+        "ended": true
+      },
+      {
+        "src": "audio/L600-S02.m4a",
+        "duration": 3.640998,
+        "ended": true
+      },
+      {
+        "src": "audio/L600-S03.m4a",
+        "duration": 4.24,
+        "ended": true
+      },
+      {
+        "src": "audio/L600-S04.m4a",
+        "duration": 3.94,
+        "ended": true
+      },
+      {
+        "src": "audio/L600-S05.m4a",
+        "duration": 2.995011,
+        "ended": true
+      }
+    ]
+  },
+  "highlight": {
+    "images": 5,
+    "tracks": [
+      [
+        "char-u8b49.m4a",
+        900,
+        0
+      ],
+      [
+        "L600-G02-prefix.m4a",
+        2123,
+        6
+      ],
+      [
+        "L600-G02-suffix.m4a",
+        2148,
+        4
+      ],
+      [
+        "L600-G05-wrong-one.m4a",
+        4230,
+        12
+      ],
+      [
+        "L600-G05-wrong-two.m4a",
+        4340,
+        12
+      ],
+      [
+        "L600-S01.m4a",
+        3400,
+        9
+      ],
+      [
+        "L600-S02.m4a",
+        3641,
+        11
+      ],
+      [
+        "L600-S03.m4a",
+        4240,
+        12
+      ],
+      [
+        "L600-S04.m4a",
+        3940,
+        11
+      ],
+      [
+        "L600-S05.m4a",
+        2995,
+        8
+      ]
+    ]
+  }
+}
