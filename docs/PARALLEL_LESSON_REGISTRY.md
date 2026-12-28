@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L594 | 救 | claimed | Production A / A044 | `codex/l594-complete-package` | L591, L592, L593 | 設、防、萬 | `curriculum-workflow/lesson-requests/L594.json`, `curriculum-workflow/generated/L594-generation-packet.md`, `curriculum-workflow/drafts/L594-draft.json` | `public/assets/lessons/L594/` | 老師核准。正式字至 L590，進入製作。 |
+| L594 | 救 | ready-blocked-by-dependency | Production A / A044 | `codex/l594-complete-package` | L591, L592, L593 | 設、防、萬 | `curriculum-workflow/lesson-requests/L594.json`, `curriculum-workflow/generated/L594-generation-packet.md`, `curriculum-workflow/drafts/L594-draft.json` | `public/assets/lessons/L594/` | dependency-blocked-asset-complete。5 WebP、10 M4A、9 組逐字時間。 |
 
 ## Status Values
 
