@@ -16,7 +16,7 @@ When the teacher wants to prepare 2-3 lessons or review modules at the same time
 
 | Unit | New Character(s) / Kind | Status | Owner / Thread | Branch / Commit | Depends On | Provisional Learned Chars | Request / Packet | Assets | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| L591 | 設 | claimed | Production D (A044) | codex/l591-complete-package | L590 | 備 | curriculum-workflow/lesson-requests/L591.json / curriculum-workflow/generated/L591-generation-packet.md / curriculum-workflow/drafts/L591-draft.json | public/assets/lessons/L591/ / curriculum-workflow/audio-inbox/L591/ | Claim only. |
+| L591 | 設 | asset-complete-package | Production D (A044) | codex/l591-complete-package (claim 63d6f10e) | L590 | 備 | curriculum-workflow/lesson-requests/L591.json / curriculum-workflow/generated/L591-generation-packet.md / curriculum-workflow/drafts/L591-draft.json | public/assets/lessons/L591/ / curriculum-workflow/audio-inbox/L591/ | Complete package. Dependencies verified on origin/main. |
 
 ## Status Values
 
