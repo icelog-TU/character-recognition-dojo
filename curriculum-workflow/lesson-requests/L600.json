@@ -640,7 +640,6 @@
     "L599"
   ],
   "releaseBlockers": [
-    "L597",
     "L598",
     "L599"
   ],
@@ -804,156 +803,18 @@
       "sentenceId": "L600-S03",
       "type": "choose-pronunciation",
       "targetChar": "求",
-      "targetCharIndex": 9,
+      "targetCharIndex": 10,
       "prompt": "聽一聽，選出正確的句子。",
       "options": [
         {
           "id": "O1",
-          "text": "我會修車，不必向別人求助。",
+          "text": "爸爸會修車，不必向別人求助。",
           "correct": true,
-          "spokenText": "我會修車不必向別人求助",
+          "spokenText": "爸爸會修車不必向別人求助",
           "audioSrc": "/assets/lessons/L600/audio/L600-S03.m4a",
           "audio": {
             "src": "/assets/lessons/L600/audio/L600-S03.m4a",
-            "durationMs": 3850,
-            "charTimings": [
-              {
-                "charIndex": 0,
-                "startMs": 0,
-                "endMs": 160
-              },
-              {
-                "charIndex": 1,
-                "startMs": 160,
-                "endMs": 420
-              },
-              {
-                "charIndex": 2,
-                "startMs": 420,
-                "endMs": 760
-              },
-              {
-                "charIndex": 3,
-                "startMs": 760,
-                "endMs": 1136
-              },
-              {
-                "charIndex": 4,
-                "startMs": 1399,
-                "endMs": 1540
-              },
-              {
-                "charIndex": 5,
-                "startMs": 1540,
-                "endMs": 1780
-              },
-              {
-                "charIndex": 6,
-                "startMs": 1780,
-                "endMs": 2020
-              },
-              {
-                "charIndex": 7,
-                "startMs": 2020,
-                "endMs": 2240
-              },
-              {
-                "charIndex": 8,
-                "startMs": 2240,
-                "endMs": 2480
-              },
-              {
-                "charIndex": 9,
-                "startMs": 2480,
-                "endMs": 2740
-              },
-              {
-                "charIndex": 10,
-                "startMs": 2740,
-                "endMs": 3056
-              }
-            ],
-            "spokenText": "我會修車不必向別人求助"
-          }
-        },
-        {
-          "id": "O2",
-          "text": "我會修鞋，不必向別人求助。",
-          "correct": false,
-          "spokenText": "我會修鞋不必向別人求助",
-          "audioSrc": "/assets/lessons/L600/audio/L600-G05-wrong-one.m4a",
-          "audio": {
-            "src": "/assets/lessons/L600/audio/L600-G05-wrong-one.m4a",
-            "durationMs": 4200,
-            "charTimings": [
-              {
-                "charIndex": 0,
-                "startMs": 0,
-                "endMs": 280
-              },
-              {
-                "charIndex": 1,
-                "startMs": 280,
-                "endMs": 560
-              },
-              {
-                "charIndex": 2,
-                "startMs": 560,
-                "endMs": 1080
-              },
-              {
-                "charIndex": 3,
-                "startMs": 1080,
-                "endMs": 1501
-              },
-              {
-                "charIndex": 4,
-                "startMs": 1939,
-                "endMs": 2080
-              },
-              {
-                "charIndex": 5,
-                "startMs": 2080,
-                "endMs": 2380
-              },
-              {
-                "charIndex": 6,
-                "startMs": 2380,
-                "endMs": 2640
-              },
-              {
-                "charIndex": 7,
-                "startMs": 2640,
-                "endMs": 2880
-              },
-              {
-                "charIndex": 8,
-                "startMs": 2880,
-                "endMs": 3180
-              },
-              {
-                "charIndex": 9,
-                "startMs": 3180,
-                "endMs": 3460
-              },
-              {
-                "charIndex": 10,
-                "startMs": 3460,
-                "endMs": 3824
-              }
-            ],
-            "spokenText": "我會修鞋不必向別人求助"
-          }
-        },
-        {
-          "id": "O3",
-          "text": "我會修車，不必向爸爸求助。",
-          "correct": false,
-          "spokenText": "我會修車不必向爸爸求助",
-          "audioSrc": "/assets/lessons/L600/audio/L600-G05-wrong-two.m4a",
-          "audio": {
-            "src": "/assets/lessons/L600/audio/L600-G05-wrong-two.m4a",
-            "durationMs": 5526,
+            "durationMs": 4240,
             "charTimings": [
               {
                 "charIndex": 0,
@@ -963,55 +824,208 @@
               {
                 "charIndex": 1,
                 "startMs": 340,
-                "endMs": 740
+                "endMs": 620
               },
               {
                 "charIndex": 2,
-                "startMs": 740,
-                "endMs": 1240
+                "startMs": 803,
+                "endMs": 1110
               },
               {
                 "charIndex": 3,
-                "startMs": 1240,
-                "endMs": 1688
+                "startMs": 1110,
+                "endMs": 1450
               },
               {
                 "charIndex": 4,
-                "startMs": 2318,
-                "endMs": 2520
+                "startMs": 1450,
+                "endMs": 1786
               },
               {
                 "charIndex": 5,
-                "startMs": 2520,
-                "endMs": 2860
+                "startMs": 2119,
+                "endMs": 2260
               },
               {
                 "charIndex": 6,
-                "startMs": 2860,
-                "endMs": 3200
+                "startMs": 2260,
+                "endMs": 2500
               },
               {
                 "charIndex": 7,
-                "startMs": 3200,
-                "endMs": 3430
+                "startMs": 2500,
+                "endMs": 2720
               },
               {
                 "charIndex": 8,
-                "startMs": 3430,
-                "endMs": 3660
+                "startMs": 2720,
+                "endMs": 2980
               },
               {
                 "charIndex": 9,
-                "startMs": 3660,
-                "endMs": 4120
+                "startMs": 2980,
+                "endMs": 3240
               },
               {
                 "charIndex": 10,
-                "startMs": 4120,
-                "endMs": 4503
+                "startMs": 3240,
+                "endMs": 3520
+              },
+              {
+                "charIndex": 11,
+                "startMs": 3520,
+                "endMs": 3853
               }
             ],
-            "spokenText": "我會修車不必向爸爸求助"
+            "spokenText": "爸爸會修車不必向別人求助"
+          }
+        },
+        {
+          "id": "O2",
+          "text": "爸爸會洗車，不必向別人求助。",
+          "correct": false,
+          "spokenText": "爸爸會洗車不必向別人求助",
+          "audioSrc": "/assets/lessons/L600/audio/L600-G05-wrong-one.m4a",
+          "audio": {
+            "src": "/assets/lessons/L600/audio/L600-G05-wrong-one.m4a",
+            "durationMs": 4230,
+            "charTimings": [
+              {
+                "charIndex": 0,
+                "startMs": 0,
+                "endMs": 190
+              },
+              {
+                "charIndex": 1,
+                "startMs": 190,
+                "endMs": 380
+              },
+              {
+                "charIndex": 2,
+                "startMs": 380,
+                "endMs": 800
+              },
+              {
+                "charIndex": 3,
+                "startMs": 800,
+                "endMs": 1100
+              },
+              {
+                "charIndex": 4,
+                "startMs": 1100,
+                "endMs": 1511
+              },
+              {
+                "charIndex": 5,
+                "startMs": 1974,
+                "endMs": 2140
+              },
+              {
+                "charIndex": 6,
+                "startMs": 2140,
+                "endMs": 2460
+              },
+              {
+                "charIndex": 7,
+                "startMs": 2460,
+                "endMs": 2720
+              },
+              {
+                "charIndex": 8,
+                "startMs": 2720,
+                "endMs": 2960
+              },
+              {
+                "charIndex": 9,
+                "startMs": 2960,
+                "endMs": 3220
+              },
+              {
+                "charIndex": 10,
+                "startMs": 3220,
+                "endMs": 3500
+              },
+              {
+                "charIndex": 11,
+                "startMs": 3500,
+                "endMs": 3835
+              }
+            ],
+            "spokenText": "爸爸會洗車不必向別人求助"
+          }
+        },
+        {
+          "id": "O3",
+          "text": "爸爸會修車，不必向媽媽求助。",
+          "correct": false,
+          "spokenText": "爸爸會修車不必向媽媽求助",
+          "audioSrc": "/assets/lessons/L600/audio/L600-G05-wrong-two.m4a",
+          "audio": {
+            "src": "/assets/lessons/L600/audio/L600-G05-wrong-two.m4a",
+            "durationMs": 4340,
+            "charTimings": [
+              {
+                "charIndex": 0,
+                "startMs": 0,
+                "endMs": 180
+              },
+              {
+                "charIndex": 1,
+                "startMs": 180,
+                "endMs": 360
+              },
+              {
+                "charIndex": 2,
+                "startMs": 360,
+                "endMs": 840
+              },
+              {
+                "charIndex": 3,
+                "startMs": 840,
+                "endMs": 1240
+              },
+              {
+                "charIndex": 4,
+                "startMs": 1240,
+                "endMs": 1648
+              },
+              {
+                "charIndex": 5,
+                "startMs": 2104,
+                "endMs": 2260
+              },
+              {
+                "charIndex": 6,
+                "startMs": 2260,
+                "endMs": 2560
+              },
+              {
+                "charIndex": 7,
+                "startMs": 2560,
+                "endMs": 2800
+              },
+              {
+                "charIndex": 8,
+                "startMs": 2800,
+                "endMs": 3080
+              },
+              {
+                "charIndex": 9,
+                "startMs": 3080,
+                "endMs": 3320
+              },
+              {
+                "charIndex": 10,
+                "startMs": 3320,
+                "endMs": 3620
+              },
+              {
+                "charIndex": 11,
+                "startMs": 3620,
+                "endMs": 3969
+              }
+            ],
+            "spokenText": "爸爸會修車不必向媽媽求助"
           }
         }
       ]
@@ -1097,8 +1111,8 @@
         "玩火。"
       ],
       "focusChar": "證",
-      "imageNotes": "主角媽媽已收起打火機，嚴肅叮嚀主角女孩，女孩知錯舉手認真保證。無明火。",
-      "imagePrompt": "以 L058 全套為畫風參考，精修範例與指定角色參考護持比例和角色身份。正方形細緻鉛筆水彩、留安全邊界、適合手機辨識。全圖無文字與數字。媽媽收起打火機，女孩舉手保證。",
+      "imageNotes": "主角媽媽把紅色打火機和火柴盒收進高處抽屜，嚴肅叮嚀主角女孩，女孩知錯舉手認真保證。無明火。",
+      "imagePrompt": "以 L058 全套為畫風參考，精修範例與指定角色參考護持比例和角色身份。正方形細緻鉛筆水彩、留安全邊界、適合手機辨識。全圖無文字與數字。媽媽正要關上高處抽屜，裡面清楚可見紅色打火機和印有火焰圖案的火柴盒，女孩舉手保證。",
       "approved": true,
       "imageSrc": "/assets/lessons/L600/images/L600-S02.webp",
       "audio": {
@@ -1165,10 +1179,10 @@
     },
     {
       "id": "L600-S03",
-      "text": "我會修車，不必向別人求助。",
-      "spokenText": "我會修車不必向別人求助",
+      "text": "爸爸會修車，不必向別人求助。",
+      "spokenText": "爸爸會修車不必向別人求助",
       "displayLines": [
-        "我會修車，",
+        "爸爸會修車，",
         "不必向",
         "別人求助。"
       ],
@@ -1179,62 +1193,67 @@
       "imageSrc": "/assets/lessons/L600/images/L600-S03.webp",
       "audio": {
         "src": "/assets/lessons/L600/audio/L600-S03.m4a",
-        "durationMs": 3850,
+        "durationMs": 4240,
         "charTimings": [
           {
             "charIndex": 0,
             "startMs": 0,
-            "endMs": 160
+            "endMs": 340
           },
           {
             "charIndex": 1,
-            "startMs": 160,
-            "endMs": 420
+            "startMs": 340,
+            "endMs": 620
           },
           {
             "charIndex": 2,
-            "startMs": 420,
-            "endMs": 760
+            "startMs": 803,
+            "endMs": 1110
           },
           {
             "charIndex": 3,
-            "startMs": 760,
-            "endMs": 1136
+            "startMs": 1110,
+            "endMs": 1450
           },
           {
             "charIndex": 4,
-            "startMs": 1399,
-            "endMs": 1540
+            "startMs": 1450,
+            "endMs": 1786
           },
           {
             "charIndex": 5,
-            "startMs": 1540,
-            "endMs": 1780
+            "startMs": 2119,
+            "endMs": 2260
           },
           {
             "charIndex": 6,
-            "startMs": 1780,
-            "endMs": 2020
+            "startMs": 2260,
+            "endMs": 2500
           },
           {
             "charIndex": 7,
-            "startMs": 2020,
-            "endMs": 2240
+            "startMs": 2500,
+            "endMs": 2720
           },
           {
             "charIndex": 8,
-            "startMs": 2240,
-            "endMs": 2480
+            "startMs": 2720,
+            "endMs": 2980
           },
           {
             "charIndex": 9,
-            "startMs": 2480,
-            "endMs": 2740
+            "startMs": 2980,
+            "endMs": 3240
           },
           {
             "charIndex": 10,
-            "startMs": 2740,
-            "endMs": 3056
+            "startMs": 3240,
+            "endMs": 3520
+          },
+          {
+            "charIndex": 11,
+            "startMs": 3520,
+            "endMs": 3853
           }
         ]
       }

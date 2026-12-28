@@ -15,13 +15,13 @@
     },
     {
       "file": "L600-S02.webp",
-      "bytes": 141308,
+      "bytes": 123810,
       "width": 1024,
       "height": 1024,
       "styleLock": "PASS",
       "cast": "PASS",
-      "details": "固定媽媽關上高處抽屜，女孩舉手保證，無明火。",
-      "sha256": "307228862113d08bd1129c3055e0e1f74f4a5024731ef3e71a27b568b1230bcb"
+      "details": "媽媽收起打火機與火柴，女孩舉手保證，無明火。",
+      "sha256": "275db772083aee9a157dd8bddd9124f33cc7d81087dd02239e63b73794a7cbbe"
     },
     {
       "file": "L600-S03.webp",
@@ -57,7 +57,7 @@
   "rejectedImages": [],
   "unit": "L600",
   "packageStatus": "dependency-blocked-asset-complete",
-  "assetBytes": 1244687,
+  "assetBytes": 1235767,
   "audioFiles": [
     {
       "file": "char-u8b49.m4a",
@@ -82,17 +82,17 @@
     },
     {
       "file": "L600-G05-wrong-one.m4a",
-      "bytes": 52106,
-      "sha256": "44e2a10039cc0a2fe2b8a6724297618c1c14bfb4eec9899df921f1e8bec3e858",
-      "whisper": "我會休閒,不必向別人求助。",
-      "senseVoice": "我会修鞋，不必向别人求助。"
+      "bytes": 52806,
+      "sha256": "d4e08cc4aeeb1a1065f76994db43699e9d9837cb9d2a03c1a526a30e7dbad5a9",
+      "whisper": "爸爸會洗車,不必向別人求助。",
+      "senseVoice": "爸爸会洗车，不必向别人求助。"
     },
     {
       "file": "L600-G05-wrong-two.m4a",
-      "bytes": 60230,
-      "sha256": "b9fdddbb4890cfe9548a25d8d447ee91741620502ea6f100daa8d38dc6437257",
-      "whisper": "我會修車, 不必向爸爸求助。",
-      "senseVoice": "我会修车，不必向爸爸求助。"
+      "bytes": 52664,
+      "sha256": "4b23dce1e3b02f52aff3612908a8a122417b27a00f2e70018f8c0e04eb9a17d8",
+      "whisper": "爸爸會修車,不必向媽媽求助。",
+      "senseVoice": "爸爸会修车，不必向妈妈求助。"
     },
     {
       "file": "L600-S01.m4a",
@@ -110,10 +110,10 @@
     },
     {
       "file": "L600-S03.m4a",
-      "bytes": 41340,
-      "sha256": "8dc7ee1e180370a276a08141fe89412d64addeb9e087c44c6d9b0a7315ee1e1c",
-      "whisper": "我會修車,不必向別人求助。",
-      "senseVoice": "我会修车，不必向别人求助。"
+      "bytes": 56784,
+      "sha256": "de49eaf5f9c04049c22705a29e6d9ff71f39087277a4a95f568eda61475e5abe",
+      "whisper": "爸爸會修車,不必向別人求助。",
+      "senseVoice": "爸爸会修车，不必向别人求助。"
     },
     {
       "file": "L600-S04.m4a",
@@ -156,31 +156,31 @@
       },
       {
         "file": "L600-G05-wrong-one.m4a",
-        "meanDb": -18.4,
-        "peakDb": -2.9,
+        "meanDb": -18,
+        "peakDb": -3.2,
         "gaps": [
           [
-            1.5012,
-            1.9393
+            1.51129,
+            1.97458
           ],
           [
-            3.82376,
-            4.20281
+            3.83512,
+            4.24925
           ]
         ]
       },
       {
         "file": "L600-G05-wrong-two.m4a",
-        "meanDb": -18.9,
-        "peakDb": -2.3,
+        "meanDb": -18,
+        "peakDb": -2.1,
         "gaps": [
           [
-            1.68823,
-            2.31823
+            1.64841,
+            2.10408
           ],
           [
-            4.50322,
-            5.52635
+            3.96932,
+            4.34213
           ]
         ]
       },
@@ -216,16 +216,20 @@
       },
       {
         "file": "L600-S03.m4a",
-        "meanDb": -18.9,
-        "peakDb": -3.2,
+        "meanDb": -18.4,
+        "peakDb": -2,
         "gaps": [
           [
-            1.13649,
-            1.39966
+            0.619955,
+            0.803197
           ],
           [
-            3.05565,
-            3.85451
+            1.78583,
+            2.11887
+          ],
+          [
+            3.8532,
+            4.24925
           ]
         ]
       },
@@ -268,12 +272,12 @@
       }
     ],
     "g05MeanDb": [
-      -18.4,
-      -18.9,
-      -18.9
+      -18,
+      -18,
+      -18.4
     ]
   },
-  "choiceMeanSpread": 0.5,
+  "choiceMeanSpread": 0.3999999999999986,
   "pronounced": [
     {
       "file": "char-u8b49.m4a",
@@ -417,45 +421,29 @@
       ]
     },
     {
-      "file": "L600-G05-wrong-one.m4a",
-      "expected": "修鞋 ㄒㄧㄡ ㄒㄧㄝˊ",
-      "evidence": "SenseVoice 辨識修鞋，Whisper 辨識休閒。鞋的末端保留開口母音，音高由 152 Hz 上升至 208 Hz。",
+      "file": "L600-S03.m4a",
+      "expected": "爸爸",
+      "evidence": "重錄主句與兩個錯項，皆為完整十二字。",
       "f0Hz": [
         [
-          1270,
-          163
+          270,
+          193
         ],
         [
-          1295,
-          157
+          295,
+          188
         ],
         [
-          1320,
-          154
+          470,
+          145
         ],
         [
-          1345,
-          152
+          520,
+          137
         ],
         [
-          1370,
-          152
-        ],
-        [
-          1395,
-          155
-        ],
-        [
-          1420,
-          162
-        ],
-        [
-          1470,
-          198
-        ],
-        [
-          1495,
-          208
+          545,
+          133
         ]
       ]
     },
@@ -551,12 +539,12 @@
       },
       {
         "src": "audio/L600-G05-wrong-one.m4a",
-        "duration": 4.2,
+        "duration": 4.23,
         "ended": true
       },
       {
         "src": "audio/L600-G05-wrong-two.m4a",
-        "duration": 5.526009,
+        "duration": 4.34,
         "ended": true
       },
       {
@@ -571,7 +559,7 @@
       },
       {
         "src": "audio/L600-S03.m4a",
-        "duration": 3.85,
+        "duration": 4.24,
         "ended": true
       },
       {
@@ -606,13 +594,13 @@
       ],
       [
         "L600-G05-wrong-one.m4a",
-        4200,
-        11
+        4230,
+        12
       ],
       [
         "L600-G05-wrong-two.m4a",
-        5526,
-        11
+        4340,
+        12
       ],
       [
         "L600-S01.m4a",
@@ -626,8 +614,8 @@
       ],
       [
         "L600-S03.m4a",
-        3850,
-        11
+        4240,
+        12
       ],
       [
         "L600-S04.m4a",
