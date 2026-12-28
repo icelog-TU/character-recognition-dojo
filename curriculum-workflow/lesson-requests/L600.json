@@ -767,6 +767,7 @@
       "targetCharIndex": 8,
       "prompt": "把字卡排回正確順序。",
       "missingIndexes": [
+        7,
         8,
         9,
         10
@@ -774,19 +775,25 @@
       "options": [
         {
           "id": "O1",
-          "text": "品",
+          "text": "需",
           "correct": true,
           "correctOrder": 2
         },
         {
           "id": "O2",
-          "text": "必",
+          "text": "的",
+          "correct": true,
+          "correctOrder": 3
+        },
+        {
+          "id": "O3",
+          "text": "所",
           "correct": true,
           "correctOrder": 0
         },
         {
-          "id": "O3",
-          "text": "需",
+          "id": "O4",
+          "text": "必",
           "correct": true,
           "correctOrder": 1
         }
@@ -1234,21 +1241,21 @@
     },
     {
       "id": "L600-S04",
-      "text": "水和食物是生活的必需品。",
-      "spokenText": "水和食物是生活的必需品",
+      "text": "水和陽光是花草所必需的。",
+      "spokenText": "水和陽光是花草所必需的",
       "displayLines": [
-        "水和食物",
-        "是生活的",
-        "必需品。"
+        "水和陽光",
+        "是花草",
+        "所必需的。"
       ],
       "focusChar": "必",
-      "imageNotes": "家中餐桌清楚呈現一壺飲用水、一杯水、白飯、蔬菜、雞蛋和水果。",
-      "imagePrompt": "以 L058 全套為畫風參考，精修範例與指定角色參考護持比例和角色身份。正方形細緻鉛筆水彩、留安全邊界、適合手機辨識。全圖無文字與數字。家中餐桌靜物，所有食物與水均清楚可見。",
+      "imageNotes": "明亮的陽台小花園，主角女孩用小澆水壺給花草澆水，清楚看到水流落向根部泥土，陽光從斜上方照亮花朵與綠葉。讓光和水都一眼可見，無文字。",
+      "imagePrompt": "以 L058 全套為畫風參考，精修範例與指定角色參考護持比例和角色身份。正方形細緻鉛筆水彩、留安全邊界、適合手機辨識。全圖無文字與數字。陽台花園，主角女孩用澆水壺把水澆到根部泥土，斜上方陽光照亮花朵與葉片。",
       "approved": true,
       "imageSrc": "/assets/lessons/L600/images/L600-S04.webp",
       "audio": {
         "src": "/assets/lessons/L600/audio/L600-S04.m4a",
-        "durationMs": 4645,
+        "durationMs": 3940,
         "charTimings": [
           {
             "charIndex": 0,
@@ -1258,52 +1265,52 @@
           {
             "charIndex": 1,
             "startMs": 400,
-            "endMs": 720
+            "endMs": 660
           },
           {
             "charIndex": 2,
-            "startMs": 720,
-            "endMs": 1100
+            "startMs": 660,
+            "endMs": 920
           },
           {
             "charIndex": 3,
-            "startMs": 1100,
-            "endMs": 1405
+            "startMs": 920,
+            "endMs": 1301
           },
           {
             "charIndex": 4,
-            "startMs": 1567,
-            "endMs": 1800
+            "startMs": 1537,
+            "endMs": 1760
           },
           {
             "charIndex": 5,
-            "startMs": 1800,
-            "endMs": 2110
+            "startMs": 1760,
+            "endMs": 2080
           },
           {
             "charIndex": 6,
-            "startMs": 2110,
-            "endMs": 2420
+            "startMs": 2080,
+            "endMs": 2440
           },
           {
             "charIndex": 7,
-            "startMs": 2420,
-            "endMs": 2748
+            "startMs": 2440,
+            "endMs": 2745
           },
           {
             "charIndex": 8,
-            "startMs": 3020,
-            "endMs": 3160
+            "startMs": 2860,
+            "endMs": 2980
           },
           {
             "charIndex": 9,
-            "startMs": 3160,
-            "endMs": 3540
+            "startMs": 2980,
+            "endMs": 3340
           },
           {
             "charIndex": 10,
-            "startMs": 3540,
-            "endMs": 3964
+            "startMs": 3340,
+            "endMs": 3561
           }
         ]
       }
@@ -1370,7 +1377,7 @@
     }
   ],
   "teacherNotes": [
-    "要求的要讀ㄧㄠ。必需品用需。",
+    "要求的要讀ㄧㄠ。必需用需。",
     "S05 老師特批證書正面僅有認字證書四字，螢幕外讀者領獎。"
   ],
   "generationConstraints": {

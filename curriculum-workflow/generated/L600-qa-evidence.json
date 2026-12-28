@@ -35,13 +35,13 @@
     },
     {
       "file": "L600-S04.webp",
-      "bytes": 164584,
+      "bytes": 189416,
       "width": 1024,
       "height": 1024,
       "styleLock": "PASS",
-      "cast": "N/A",
-      "details": "桌上飲用水、白飯、蔬菜、雞蛋、水果齊全。",
-      "sha256": "69f554115ea0f7b50d65f61868be94c39e0b72e62c94d8bf424829a62809192f"
+      "cast": "PASS",
+      "details": "主角女孩在陽台澆花，水落向根部泥土，斜射陽光照亮花葉。",
+      "sha256": "4d7af28ba0410ca8993c74b96f9d7134c5a3c1fe1c201455a10b6acdc1dcaff7"
     },
     {
       "file": "L600-S05.webp",
@@ -57,7 +57,7 @@
   "rejectedImages": [],
   "unit": "L600",
   "packageStatus": "dependency-blocked-asset-complete",
-  "assetBytes": 1224295,
+  "assetBytes": 1244687,
   "audioFiles": [
     {
       "file": "char-u8b49.m4a",
@@ -117,10 +117,10 @@
     },
     {
       "file": "L600-S04.m4a",
-      "bytes": 56400,
-      "sha256": "4eb9fa1fc0c1b1df64e05678593b78e8c830d96e6403228a791888988af422c4",
-      "whisper": "水和食物是生活的必需品。",
-      "senseVoice": "水和食物是生活的必需品。"
+      "bytes": 51960,
+      "sha256": "4404368f8d4a24bfe585cbf32e05d5f5d7b7ec9b16c98421d46478cb9973492d",
+      "whisper": "水和陽光是花草所必須的。",
+      "senseVoice": "水和阳光是花草所必须的。"
     },
     {
       "file": "L600-S05.m4a",
@@ -231,20 +231,16 @@
       },
       {
         "file": "L600-S04.m4a",
-        "meanDb": -18.3,
-        "peakDb": -2.7,
+        "meanDb": -18.8,
+        "peakDb": -3.7,
         "gaps": [
           [
-            1.40494,
-            1.56728
+            1.3012,
+            1.53676
           ],
           [
-            2.74787,
-            3.02059
-          ],
-          [
-            3.96429,
-            4.66721
+            3.56079,
+            3.94739
           ]
         ]
       },
@@ -580,7 +576,7 @@
       },
       {
         "src": "audio/L600-S04.m4a",
-        "duration": 4.645011,
+        "duration": 3.94,
         "ended": true
       },
       {
@@ -635,7 +631,7 @@
       ],
       [
         "L600-S04.m4a",
-        4645,
+        3940,
         11
       ],
       [
